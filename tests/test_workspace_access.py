@@ -20,6 +20,8 @@ def test_workspace_ownership_and_database_persistence(tmp_path, monkeypatch):
             assert client.get('/api/runs/private-run',headers={'Authorization':'Bearer '+one['token']}).status_code==200
             assert client.get('/api/runs/private-run',headers={'Authorization':'Bearer '+two['token']}).status_code==404
             assert client.get('/api/runs/private-run').status_code==401
+            assert client.get('/api/runs/private-run/analysis',headers={'Authorization':'Bearer '+two['token']}).status_code==404
+            assert client.post('/api/runs/private-run/analysis',headers={'Authorization':'Bearer '+two['token']},json={'paper_ids':[]}).status_code==404
     finally:
         db.Session.configure(bind=original)
         test_engine.dispose()

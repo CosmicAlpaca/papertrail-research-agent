@@ -1,22 +1,22 @@
 # PaperTrail
 
-An evidence-led paper-finding agent built from scratch for complex research questions. OpenAlex provides the scholarly records; a hosted LLM plans searches and assesses criteria; a CPU cross-encoder reranks real candidates. The interface keeps uncertainty, counter-evidence, search provenance, and citations visible.
+Search arXiv and OpenAlex, then read and compare papers with page-cited AI analysis. A local int8 GTE ModernBERT reranker selects relevant papers; a hosted model explains methods, evaluation results and limitations from available PDF text. The interface offers accessible day and night themes with a white/blue and navy/blue palette.
 
 **Live app:** https://papertrail-production-da48fd85.up.railway.app
 
-[Read the pilot report](docs/PaperTrail-Research-Report.pdf) · [Watch the 4:53 narrated walkthrough](docs/PaperTrail-Narrated-Walkthrough.mp4)
+[Watch the silent feature tour](docs/PaperTrail-Feature-Tour.mp4) · [Historical pilot report (25 November)](docs/PaperTrail-Research-Report.pdf)
 
 ## What works
 
 - Review/edit LLM-generated queries, inclusion criteria, publication years, and access filters before searching.
-- OpenAlex keyword + native semantic search; DOI/title deduplication; reciprocal-rank fusion; real local neural reranking.
+- arXiv search plus OpenAlex keyword + native semantic search; DOI/title deduplication; reciprocal-rank fusion; real local neural reranking.
 - A bounded LangGraph workflow with citation exploration and one criterion-driven repair round when evidence coverage is incomplete.
 - Per-paper criterion ledger: supported, contradicted, or uncertain. Non-uncertain judgments require an exact source quote found independently in the supplied metadata.
-- Criteria-first results, evidence matrix, actual reference links, discovery trace, relevance feedback, and JSON/CSV/BibTeX exports.
-- Ask questions about the returned reading list; each returned claim requires a valid paper ID and matching source quote.
-- Separate workspaces, durable PostgreSQL in production, SQLite for local development, and a browser-held recovery key.
+- Criteria-first results, source quotation inspector, actual reference links, discovery trace, and JSON/CSV/BibTeX exports.
+- Select up to four papers for saved analyses: plain-English explanations, method comparisons, datasets, results and limitations. Each finding needs a checked source quote and an actual PDF page or an abstract reference.
+- Separate workspaces, saved analyses, durable PostgreSQL in production and SQLite locally. Settings provide day/night mode and an optional private access-file transfer.
 
-This is a research prototype. It reads **titles and abstracts**, not full PDFs. Quote matching checks attribution, not logical entailment. No overall superiority over Google Scholar or Asta is claimed. The pilot findings and comparison limitations are documented under `docs/` and `evaluation/`.
+Analysis reads bounded excerpts from available **arXiv PDFs**, with page citations. Other papers use explicitly labelled abstracts. Source matching checks attribution, not logical entailment. Uploaded private PDFs are not supported in this version. No overall superiority over Google Scholar or Asta is claimed. The pilot findings and comparison limitations are documented under `docs/` and `evaluation/`.
 
 ## Models
 
@@ -54,7 +54,7 @@ On this machine the existing working Python environment is `D:\LiteratureReviewA
 
 Local default: `sqlite:///./work/papertrail.sqlite3`. Production accepts `postgres://`, `postgresql://`, or `postgresql+psycopg://` URLs and uses psycopg 3. Tables are created on startup. Set `DATABASE_URL` to a database you control.
 
-The browser stores a random workspace capability. Only its SHA-256 hash is stored server-side. Use **Workspace & data -> Copy recovery key** and keep that key privately. A lost key cannot be recovered from the database. Workspace authorization applies to reads, feedback, chat, and exports. Optional `ACCESS_CODE` limits workspace creation.
+The browser stores a random workspace capability. The access file contains that private capability; do not share it publicly. Only its SHA-256 hash is stored server-side. Use **Settings -> Access on another device -> Save access file** and keep the file private. A lost key cannot be recovered from the database. Workspace authorization applies to reads, feedback, chat, and exports. Optional `ACCESS_CODE` limits workspace creation.
 
 Current Railway project `6817ba60-5ba4-49d2-a073-6719f0787de1` is in **Hai Nguyen's Projects**, with separate `papertrail` and `Postgres` services. Manage it at https://railway.com/project/6817ba60-5ba4-49d2-a073-6719f0787de1 . Database access, backups, variables, billing, and service lifecycle remain under that account. The original literature-review deployment is separate.
 
@@ -89,7 +89,7 @@ The pilot makes real API/inference calls. The initial eight-run pilot used MiniL
 ```mermaid
 flowchart LR
  Q[Research question] --> P[LLM plan + user review]
- P --> R[OpenAlex keyword + semantic search]
+ P --> R[arXiv + OpenAlex keyword + semantic search]
  R --> D[Deduplicate + RRF]
  D --> N[CPU cross-encoder]
  N --> C[Citation expansion]
@@ -100,6 +100,10 @@ flowchart LR
  R2 --> N2[Rerank + reassess]
  G -->|Complete or budget reached| O[Evidence ledger + exports + grounded Q&A]
  N2 --> O
+ O --> S[Select up to four papers]
+ S --> T[arXiv PDF excerpts or labelled abstract]
+ T --> A[Hosted analysis + independent quotation checks]
+ A --> U[Saved notes with source page links]
 ```
 
 External documents and model output are untrusted. Metadata filters are rechecked after citation expansion. Keys never reach the browser. Workspace IDs are checked server-side, errors omit provider payloads, and CSV exports neutralize spreadsheet formula prefixes.
@@ -107,3 +111,14 @@ External documents and model output are untrusted. Metadata filters are rechecke
 ## Attribution
 
 Inspired by the user's original Automated-Literature-Review-with-Multi-Agent-AI project; this is a fresh implementation. Dependencies keep their own licenses. OpenAlex data/API, Google Gemini, the MS MARCO cross-encoder, LangGraph, React, FastAPI, and LitSearch are credited in `docs/references.md`. Provider terms, data coverage, and third-party service availability still apply.
+
+## December update: retrieval and deeper reading
+
+- arXiv uses the official HTTPS equivalent of `http://export.arxiv.org/api/query`. Atom metadata is parsed into the same deduplicated candidate pool as OpenAlex.
+- All arXiv network access is serialized with at least 3.1 seconds between requests. Search metadata is cached for 24 hours, readable PDF text for 14 days; temporary provider failures respect Retry-After and can use a labelled older search cache. No claim of unlimited or 429-free API access is made.
+- Hosted requests are serialized, paced and cached; failed models cool down before fallback. Neural query/document scores are also cached, so citation expansion can reuse previous inference.
+- Reading is bounded to 20 MB and 60 extracted pages per PDF. Up to 48,000 characters per selected paper enter analysis, prioritizing experiments and retaining page boundaries. Image-only documents fall back to metadata.
+- Analyses are workspace-isolated background jobs. Source quotations are independently matched to the selected paper text; incorrect passage labels are repaired only when an exact source passage is found. Cross-paper claims require evidence from at least two papers.
+- Existing PostgreSQL tables are preserved; startup adds the `analyses` table. Use one app worker/replica for process-local queues and provider pacing.
+
+Primary API documentation: https://info.arxiv.org/help/api/user-manual.html ; https://info.arxiv.org/help/api/tou.html . The November report and eight-query benchmark describe the earlier implementation and do not evaluate the December PDF-analysis upgrade. A wider independent comparison is still needed before claiming superiority over Google Scholar.

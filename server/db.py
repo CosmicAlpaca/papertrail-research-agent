@@ -39,6 +39,16 @@ class Cache(Base):
     created_at = Column(Float, default=time.time)
     payload = Column(JSON)
 
+class Analysis(Base):
+    __tablename__ = 'analyses'
+    id = Column(String, primary_key=True)
+    run_id = Column(String, index=True, nullable=False)
+    workspace_id = Column(String, index=True, nullable=False)
+    created_at = Column(String, default=now)
+    status = Column(String, default='queued')
+    request = Column(JSON, default=dict)
+    result = Column(JSON, default=dict)
+
 def token_hash(token):
     return hashlib.sha256(token.encode()).hexdigest()
 

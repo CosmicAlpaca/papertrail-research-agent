@@ -15,10 +15,11 @@ from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from server.config import ROOT, settings
-from server.db import Base, engine, Session, Workspace, Run, token_hash
+from server.db import Base, engine, Session, Workspace, Run, Analysis, token_hash
 from server.schemas import PlanRequest, Plan, Criterion, SearchRequest, Feedback
 from server import agent, llm
 from server import grounded_chat
+from server import analysis as research_analysis
 
 executor = ThreadPoolExecutor(max_workers=2)
 limits = defaultdict(deque)
@@ -37,6 +38,8 @@ async def lifespan(app):
     with Session() as db:
         for run in db.query(Run).filter(Run.status.in_(['queued', 'running'])).all():
             run.status = 'failed'; run.result = {'error': 'The server restarted during this run. Your search plan is preserved; run it again.'}
+        for note in db.query(Analysis).filter(Analysis.status.in_(['queued','running'])).all():
+            note.status='failed';note.result={'error':'Analysis was interrupted. Your paper selection is saved; please retry.'}
         db.commit()
     agent.warm_reranker()
     yield
@@ -62,7 +65,7 @@ def run_json(row):
 
 @app.get('/api/status')
 def status():
-    return {'app': 'PaperTrail', 'openalex_configured': bool(settings.openalex_api_key),
+    return {'app': 'PaperTrail', 'arxiv_available':True, 'openalex_configured': bool(settings.openalex_api_key),
             'llm_configured': bool(settings.llm_api_key), 'llm_model': settings.llm_model if settings.llm_api_key else None,
             'reranker_ready': agent._model is not None, 'reranker_enabled': settings.reranker_enabled,
             'reranker_model': settings.reranker_model, 'reranker_backend': settings.reranker_backend,
@@ -127,6 +130,46 @@ def list_runs(workspace_id: str = Depends(current_workspace)):
 @app.get('/api/runs/{run_id}')
 def read_run(run_id: str, workspace_id: str = Depends(current_workspace)):
     return run_json(owned_run(run_id, workspace_id))
+
+class AnalysisRequest(BaseModel):
+    question: str = Field(default='Explain the methods, compare the evaluation evidence, and identify limitations.',min_length=5,max_length=1200)
+    paper_ids: list[str] = Field(default_factory=list,max_length=4)
+
+def note_json(row):
+    return {'id':row.id,'run_id':row.run_id,'created_at':row.created_at,'status':row.status,'request':row.request,'result':row.result}
+
+@app.post('/api/runs/{run_id}/analysis',status_code=202)
+def start_analysis(run_id: str,payload: AnalysisRequest,workspace_id: str=Depends(current_workspace)):
+    row=owned_run(run_id,workspace_id)
+    if row.status!='complete':raise HTTPException(409,'Wait for the paper search to finish.')
+    rate_limit('analysis:'+workspace_id,count=20)
+    lookup={p['id']:p for p in row.result.get('papers',[])}
+    ids=list(dict.fromkeys(payload.paper_ids)) or list(lookup)[:3]
+    if not ids:raise HTTPException(422,'Select at least one paper.')
+    if any(id not in lookup for id in ids):raise HTTPException(404,'Select papers from this search.')
+    with Session() as db:
+        pending=db.query(Analysis).filter(Analysis.status.in_(['queued','running'])).count()
+        pending+=db.query(Run).filter(Run.status.in_(['queued','running'])).count()
+        if pending>=4:raise HTTPException(503,'The reading queue is busy. Please try again shortly.')
+        note_id=str(uuid4())
+        db.add(Analysis(id=note_id,run_id=run_id,workspace_id=workspace_id,request={'question':payload.question,'paper_ids':ids},result={}))
+        db.commit()
+    executor.submit(research_analysis.execute,note_id,[lookup[id] for id in ids],payload.question)
+    return {'id':note_id}
+
+@app.get('/api/runs/{run_id}/analysis')
+def list_analysis(run_id: str,workspace_id: str=Depends(current_workspace)):
+    owned_run(run_id,workspace_id)
+    with Session() as db:
+        return [note_json(n) for n in db.query(Analysis).filter_by(run_id=run_id,workspace_id=workspace_id).order_by(Analysis.created_at.desc()).limit(15)]
+
+@app.get('/api/runs/{run_id}/analysis/{note_id}')
+def read_analysis(run_id: str,note_id: str,workspace_id: str=Depends(current_workspace)):
+    owned_run(run_id,workspace_id)
+    with Session() as db:
+        note=db.get(Analysis,note_id)
+        if not note or note.run_id!=run_id or note.workspace_id!=workspace_id:raise HTTPException(404,'Analysis not found.')
+        return note_json(note)
 
 @app.post('/api/runs/{run_id}/feedback')
 def save_feedback(run_id: str, payload: Feedback, workspace_id: str = Depends(current_workspace)):

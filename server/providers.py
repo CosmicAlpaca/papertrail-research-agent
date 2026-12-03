@@ -23,6 +23,7 @@ def abstract_text(index):
     return ' '.join(words[i] for i in sorted(words))
 
 def paper_from_openalex(item):
+    from server.arxiv import identifier
     location = item.get('primary_location') or {}
     best = item.get('best_oa_location') or {}
     source = location.get('source') or {}
@@ -33,7 +34,8 @@ def paper_from_openalex(item):
             'open_access': bool((item.get('open_access') or {}).get('is_oa')),
             'url': item.get('doi') or location.get('landing_page_url') or item['id'],
             'pdf_url': best.get('pdf_url'), 'references': item.get('referenced_works', [])[:40],
-            'retracted': bool(item.get('is_retracted')), 'provenance': [], 'criteria': []}
+            'arxiv_id':next((aid for aid in [identifier(item.get('doi')),identifier(location.get('landing_page_url')),identifier(best.get('pdf_url'))] if aid),None),
+            'source':'OpenAlex','retracted': bool(item.get('is_retracted')), 'provenance': [], 'criteria': []}
 
 def request_openalex(params):
     global _last_semantic

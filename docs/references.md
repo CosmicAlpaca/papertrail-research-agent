@@ -21,3 +21,5 @@ The task brief supplied by the user is stored privately outside this repository.
 
 15. Deployed GTE ModernBERT reranker and official int8 ONNX weights: https://huggingface.co/Alibaba-NLP/gte-reranker-modernbert-base
 16. Sentence Transformers CPU/ONNX efficiency documentation: https://www.sbert.net/docs/cross_encoder/usage/efficiency.html
+
+17. arXiv API manual and usage limits: https://info.arxiv.org/help/api/user-manual.html ; https://info.arxiv.org/help/api/tou.html

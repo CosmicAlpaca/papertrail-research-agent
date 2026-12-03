@@ -10,3 +10,5 @@ transformers>=4.48,<6
 huggingface-hub>=0.28,<2
 onnxruntime>=1.20,<2
 numpy>=1.26,<3
+pypdf>=5,<7
+fonttools>=4.55,<5

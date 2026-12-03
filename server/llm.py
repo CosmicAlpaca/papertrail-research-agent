@@ -2,11 +2,25 @@ import json
 import logging
 import re
 import time
+import hashlib
+from threading import Lock
 import httpx
 from server.config import settings
 
 logger = logging.getLogger(__name__)
 _cooldowns = {}
+_completion_lock = Lock()
+_last_request = 0.0
+
+def _cached(key):
+    from server.arxiv import cache_get
+    try: return cache_get(key)
+    except Exception: return None
+
+def _save(key,value):
+    from server.arxiv import cache_put
+    try: cache_put(key,value)
+    except Exception: pass
 
 class LLMUnavailable(RuntimeError):
     def __init__(self, message, attempts=0):
@@ -15,6 +29,18 @@ class LLMUnavailable(RuntimeError):
 
 
 def json_completion(system: str, payload: dict) -> dict:
+    key='llm:v2:'+hashlib.sha256(json.dumps([settings.llm_base_url,settings.llm_model,settings.llm_fallback_model,system,payload],sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+    cached=_cached(key)
+    if cached:return {**cached,'_attempts':0,'_cache_hit':True}
+    with _completion_lock:
+        cached=_cached(key)
+        if cached:return {**cached,'_attempts':0,'_cache_hit':True}
+        result=_complete(system,payload)
+        _save(key,result)
+        return result
+
+def _complete(system: str, payload: dict) -> dict:
+    global _last_request
     if not settings.llm_api_key:
         raise LLMUnavailable('Hosted LLM key is not configured')
     models = list(dict.fromkeys(m for m in [settings.llm_model, settings.llm_fallback_model] if m))
@@ -24,8 +50,11 @@ def json_completion(system: str, payload: dict) -> dict:
             errors.append(f'{model}: temporarily cooling down')
             continue
         try:
+            delay=3.1-(time.monotonic()-_last_request)
+            if delay>0:time.sleep(delay)
+            _last_request=time.monotonic()
             attempts += 1
-            with httpx.Client(timeout=65) as client:
+            with httpx.Client(timeout=35 if model==settings.llm_model and settings.llm_fallback_model else 65) as client:
                 response = client.post(settings.llm_base_url.rstrip('/') + '/chat/completions',
                     headers={'Authorization': 'Bearer ' + settings.llm_api_key},
                     json={'model': model, 'temperature': 0, 'max_completion_tokens': 8000,
@@ -33,7 +62,8 @@ def json_completion(system: str, payload: dict) -> dict:
                           'messages': [{'role': 'system', 'content': system},
                                        {'role': 'user', 'content': json.dumps(payload, ensure_ascii=False)}]})
                 if response.status_code != 200:
-                    _cooldowns[model] = time.monotonic() + (65 if response.status_code == 429 else 15)
+                    from server.arxiv import retry_seconds
+                    _cooldowns[model] = time.monotonic() + retry_seconds(response.headers.get('Retry-After'),65 if response.status_code==429 else 15)
                     errors.append(f'{model}: HTTP {response.status_code}')
                     continue
                 content = response.json()['choices'][0]['message']['content']
@@ -43,6 +73,7 @@ def json_completion(system: str, payload: dict) -> dict:
                 result['_model'], result['_attempts'] = model, attempts
                 return result
         except Exception as exc:
+            _cooldowns[model]=time.monotonic()+120
             logger.warning('LLM output unavailable: %s', type(exc).__name__)
             errors.append(f'{model}: invalid or unavailable response')
     raise LLMUnavailable('Hosted analysis unavailable (' + '; '.join(errors) + ')', attempts=attempts)

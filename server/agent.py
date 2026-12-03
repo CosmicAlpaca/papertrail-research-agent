@@ -2,13 +2,14 @@
 import math
 import re
 import time
+import hashlib
 from collections import defaultdict
 from threading import Lock, Thread
 from typing import TypedDict
 from langgraph.graph import StateGraph, START, END
 from server.config import settings
-from server.db import event, update_run
-from server import providers, llm
+from server.db import event, update_run, Session, Cache
+from server import providers, llm, arxiv
 
 _model = None
 _model_lock = Lock()
@@ -37,10 +38,30 @@ def neural_scores(query, papers):
     if _model is None:
         warm_reranker()
         return None
+    pairs=[(query,p['title']+'\n'+p.get('abstract','')) for p in papers]
+    prefix=f'neural:v1:{settings.reranker_model}:{settings.reranker_revision}:{settings.reranker_backend}:'
+    keys=[hashlib.sha256((prefix+q+'\0'+text).encode()).hexdigest() for q,text in pairs]
     with _inference_lock:
-        values = _model.predict([(query, p['title'] + '\n' + p.get('abstract', '')) for p in papers], batch_size=4)
-    values = [float(x) for x in values]
-    return values if len(values) == len(papers) and all(math.isfinite(x) for x in values) else None
+        cached={}
+        try:
+            with Session() as db:
+                cached={r.key:r.payload['score'] for r in db.query(Cache).filter(Cache.key.in_(['neural:'+k for k in keys])).all() if isinstance(r.payload,dict) and isinstance(r.payload.get('score'),(float,int)) and math.isfinite(r.payload['score'])}
+        except Exception:pass
+        missing=[i for i,k in enumerate(keys) if 'neural:'+k not in cached]
+        values=[None]*len(pairs)
+        if missing:
+            computed=[float(x) for x in _model.predict([pairs[i] for i in missing],batch_size=4)]
+            if len(computed)!=len(missing) or not all(math.isfinite(x) for x in computed):return None
+            try:
+                with Session() as db:
+                    for key,value in dict(('neural:'+keys[i],value) for i,value in zip(missing,computed)).items():
+                        db.add(Cache(key=key,payload={'score':value}))
+                    db.commit()
+            except Exception:pass
+            for i,value in zip(missing,computed):values[i]=value
+        for i,k in enumerate(keys):
+            if values[i] is None:values[i]=cached['neural:'+k]
+    return values
 
 def normalize_title(title):
     return re.sub(r'[^\w]+', ' ', title.casefold()).strip()
@@ -60,6 +81,10 @@ def merge_papers(lists):
             if label not in row['provenance']: row['provenance'].append(label)
             if p['id'] not in row['aliases']: row['aliases'].append(p['id'])
             if len(p.get('abstract', '')) > len(row.get('abstract', '')): row['abstract'] = p['abstract']
+            for field in ['arxiv_id','pdf_url','doi']:
+                if p.get(field) and not row.get(field): row[field]=p[field]
+            row['references']=list(dict.fromkeys(row.get('references',[])+p.get('references',[])))
+            row['sources']=list(dict.fromkeys(row.get('sources',[row.get('source','OpenAlex')])+[p.get('source','OpenAlex')]))
             if doi: doi_map[doi] = canonical
             if len(title) > 20: title_map[title] = canonical
     return sorted(merged.values(), key=lambda p: p['rrf'], reverse=True)
@@ -112,6 +137,16 @@ def retrieve(state: State):
     plan = state['request']['plan']
     state.update(lists=[], papers=[], usage={'api_calls': 0, 'cache_hits': 0, 'llm_calls': 0}, warnings=[], repaired=False, ablations={}, candidate_index={})
     for i, query in enumerate(plan['queries']):
+        if i<2 and state['usage']['api_calls']<settings.max_api_calls:
+            try:
+                rows,hit=arxiv.search(query,plan)
+                state['usage']['cache_hits' if hit else 'api_calls']+=1
+                state['lists'].append((f'arXiv: {query}',rows))
+                state['candidate_index'].update({p['id']:{'title':p['title'],'year':p.get('year')} for p in rows})
+                event(state['run_id'],'retrieve',f'{len(rows)} papers from arXiv',query=query,cache_hit=hit)
+                if any(p.get('cache_stale') for p in rows):state['warnings'].append('arXiv supplied cached results while its service is busy.')
+            except arxiv.ArxivUnavailable as exc:
+                state['usage']['api_calls']+=1;state['warnings'].append(str(exc))
         for semantic in [False, True]:
             if state['usage']['api_calls'] >= settings.max_api_calls: break
             try:
