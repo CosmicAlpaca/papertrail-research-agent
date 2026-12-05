@@ -1,0 +1,307 @@
+{
+  "arxiv_id": "2305.18290",
+  "elapsed_seconds": 33.38,
+  "abstract": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "The proposed DPO algorithm avoids reinforcement learning"
+      },
+      {
+        "id": "c2",
+        "text": "Evaluates sentiment generation using IMDb"
+      },
+      {
+        "id": "c3",
+        "text": "Evaluates TL;DR summarization"
+      },
+      {
+        "id": "c4",
+        "text": "Requires sampling from the language model during fine-tuning"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "criterion_id": "c1",
+        "criterion": "The proposed DPO algorithm avoids reinforcement learning",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The passage notes that DPO solves the standard RLHF problem using a classification loss, but does not explicitly state that it avoids reinforcement learning."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "criterion_id": "c2",
+        "criterion": "Evaluates sentiment generation using IMDb",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The passage mentions evaluating control of sentiment of generations, but does not explicitly mention using the IMDb dataset."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "criterion_id": "c3",
+        "criterion": "Evaluates TL;DR summarization",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The passage mentions evaluating response quality in summarization, but does not explicitly name the TL;DR dataset."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "criterion_id": "c4",
+        "criterion": "Requires sampling from the language model during fine-tuning",
+        "before": "uncertain",
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2305.18290",
+            "passage_id": "abstract",
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "page": null,
+            "url": "https://arxiv.org/abs/2305.18290",
+            "quote": "eliminating the need for sampling from the LM during fine-tuning or performing significant hyperparameter tuning."
+          }
+        ],
+        "reason": "The passage explicitly states that DPO eliminates the need for sampling from the language model during fine-tuning."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "criterion_id": "c5",
+        "criterion": "Reports training energy consumption in kilowatt-hours",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The passage does not mention or report training energy consumption in kilowatt-hours."
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "decision": "exclude",
+        "changed_cells": 1
+      }
+    ],
+    "changed_cells": 1,
+    "resolved_cells": 1,
+    "unresolved_criteria": [
+      {
+        "id": "c1",
+        "text": "The proposed DPO algorithm avoids reinforcement learning"
+      },
+      {
+        "id": "c2",
+        "text": "Evaluates sentiment generation using IMDb"
+      },
+      {
+        "id": "c3",
+        "text": "Evaluates TL;DR summarization"
+      },
+      {
+        "id": "c4",
+        "text": "Requires sampling from the language model during fine-tuning"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "url": "https://arxiv.org/abs/2305.18290",
+        "basis": "Abstract only",
+        "context_pages": [],
+        "pages_total": null,
+        "pages_read": 0
+      }
+    ],
+    "model": "gemini-3.6-flash",
+    "sections": [],
+    "citation_check": "Quotations checked against selected passages; eligibility is an AI assessment, not a systematic-review verdict."
+  },
+  "pdf": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "The proposed DPO algorithm avoids reinforcement learning"
+      },
+      {
+        "id": "c2",
+        "text": "Evaluates sentiment generation using IMDb"
+      },
+      {
+        "id": "c3",
+        "text": "Evaluates TL;DR summarization"
+      },
+      {
+        "id": "c4",
+        "text": "Requires sampling from the language model during fine-tuning"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "criterion_id": "c1",
+        "criterion": "The proposed DPO algorithm avoids reinforcement learning",
+        "before": "uncertain",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2305.18290",
+            "passage_id": "page-2",
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "page": 2,
+            "url": "https://arxiv.org/pdf/2305.18290#page=2",
+            "quote": "In this paper, we show how to directly optimize a language model to adhere to human preferences, without explicit reward modeling or reinforcement learning."
+          }
+        ],
+        "reason": "The proposed DPO algorithm optimizes language models to adhere to human preferences without reinforcement learning."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "criterion_id": "c2",
+        "criterion": "Evaluates sentiment generation using IMDb",
+        "before": "uncertain",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2305.18290",
+            "passage_id": "page-7",
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "page": 7,
+            "url": "https://arxiv.org/pdf/2305.18290#page=7",
+            "quote": "In controlledsentiment generation, x is a prefix of a movie review from the IMDb dataset [24], and the policy must generate y with positive sentiment."
+          }
+        ],
+        "reason": "The paper evaluates sentiment generation using prompts derived from movie reviews in the IMDb dataset."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "criterion_id": "c3",
+        "criterion": "Evaluates TL;DR summarization",
+        "before": "uncertain",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2305.18290",
+            "passage_id": "page-9",
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "page": 9,
+            "url": "https://arxiv.org/pdf/2305.18290#page=9",
+            "quote": "We evaluate different methods by sampling completions on the test split of TL;DR summarization dataset, and computing the average win rate against reference completions in the test set."
+          }
+        ],
+        "reason": "The paper evaluates DPO and baseline methods on the test split of the TL;DR summarization dataset."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "criterion_id": "c4",
+        "criterion": "Requires sampling from the language model during fine-tuning",
+        "before": "contradicted",
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2305.18290",
+            "passage_id": "page-1",
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "page": 1,
+            "url": "https://arxiv.org/pdf/2305.18290#page=1",
+            "quote": "The resulting algorithm, which we call Direct Preference Optimization (DPO), is stable, performant, and computationally lightweight, eliminating the need for sampling from the LM during fine-tuning or performing significant hyperparameter tuning."
+          }
+        ],
+        "reason": "DPO explicitly eliminates the need to sample from the language model during fine-tuning."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "criterion_id": "c5",
+        "criterion": "Reports training energy consumption in kilowatt-hours",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The paper does not report training energy consumption in kilowatt-hours."
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "decision": "exclude",
+        "changed_cells": 3
+      }
+    ],
+    "changed_cells": 3,
+    "resolved_cells": 3,
+    "unresolved_criteria": [
+      {
+        "id": "c4",
+        "text": "Requires sampling from the language model during fine-tuning"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "url": "https://arxiv.org/abs/2305.18290",
+        "pdf_url": "https://arxiv.org/pdf/2305.18290",
+        "basis": "PDF excerpts",
+        "pages_total": 27,
+        "pages_read": 27,
+        "context_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          14,
+          15,
+          18,
+          20
+        ]
+      }
+    ],
+    "model": "gemini-3.6-flash",
+    "sections": [],
+    "citation_check": "Quotations checked against selected passages; eligibility is an AI assessment, not a systematic-review verdict."
+  },
+  "source_hash_verified": true,
+  "reference_pages_in_context": {
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true
+  }
+}

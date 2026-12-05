@@ -1,0 +1,138 @@
+[
+  {
+    "task_id": "litsearch-109",
+    "titles": [
+      "Large language models are human-level prompt engineers",
+      "Autoprompt: Eliciting knowledge from language models with automatically generated prompts",
+      "Stableprompt: Automatic prompt tuning using reinforcement learning for large language model",
+      "Autohint: Automatic prompt optimization with hint generation",
+      "Token-level optimization for enhanced text generation: A prompt engineering framework with large language models",
+      "Recursive in-context learning for autonomous prompt generation in large language models: A self-instructed approach",
+      "Prompt engineering in large language models",
+      "Automatic prompt selection for large language models",
+      "Automatic prompt selection for large language models",
+      "Promptomatix: An automatic prompt optimization framework for large language models"
+    ],
+    "observed_at": "2026-12-05T04:04:35.420Z",
+    "query": "language model automatic prompt generation task input output"
+  },
+  {
+    "task_id": "litsearch-111",
+    "titles": [
+      "Comparative effectiveness of convolutional neural network (CNN) and recurrent neural network (RNN) architectures for radiology text report classification",
+      "Improving medical code prediction from clinical text via incorporating online knowledge sources",
+      "[PDF][PDF] Clinical context-aware biomedical text summarization using deep neural network: model development and validation",
+      "[HTML][HTML] Recurrent neural networks with specialized word embeddings for health-domain named-entity recognition",
+      "[HTML][HTML] Information extraction from electronic medical records using multitask recurrent neural network with contextual word embedding",
+      "ML-Net: multi-label classification of biomedical texts with deep neural networks",
+      "Recurrent neural networks (RNNs): architectures, training tricks, and introduction to influential research",
+      "[HTML][HTML] Recurrent neural networks for classifying relations in clinical notes",
+      "Entity recognition from clinical texts via recurrent neural network",
+      "Deep Neural Networks for Real-Time Medical Streaming in 6G Cross-Modal Semantic Communication Systems"
+    ],
+    "observed_at": "2026-12-05T04:05:58.061Z",
+    "query": "clinical text multiple input sources modular recurrent neural networks"
+  },
+  {
+    "task_id": "litsearch-112",
+    "titles": [
+      "Decomposed meta-learning for few-shot sequence labeling",
+      "[PDF][PDF] Few-shot event detection with prototypical amortized conditional random field",
+      "Few-shot emotion recognition in conversation with sequential prototypical networks",
+      "Few-shot intent classification and slot filling with retrieved examples",
+      "HCL-TAT: A hybrid contrastive learning method for few-shot event detection with task-adaptive threshold",
+      "Meta-ed: Cross-lingual event detection using meta-learning for indian languages",
+      "Relation-guided few-shot relational triple extraction",
+      "[PDF][PDF] Mcml: A novel memory-based contrastive meta-learning method for few shot slot tagging",
+      "Multi-channels Prototype Contrastive Learning with Condition Adversarial Attacks for Few-shot Event Detection: F. Zhang et al.",
+      "[HTML][HTML] KG-APC: Knowledge Graph-Guided Adaptive Prototype Correction for Few-Shot Entity Recognition in Industrial Maintenance Information Systems"
+    ],
+    "observed_at": "2026-12-05T04:07:22.155Z",
+    "query": "few shot slot tagging episodic micro F1"
+  },
+  {
+    "task_id": "litsearch-378",
+    "titles": [
+      "Diffsim: Taming diffusion models for evaluating visual similarity",
+      "Measuring style similarity in diffusion models",
+      "Diff-instruct: A universal approach for transferring knowledge from pre-trained diffusion models",
+      "The emergence of reproducibility and consistency in diffusion models",
+      "Knowledge diffusion for neural dialogue generation",
+      "RsDiff: Rational score based knowledge graph diffusion for recommendation",
+      "[PDF][PDF] Distilling the knowledge in diffusion models",
+      "Simdiff: Simple denoising probabilistic latent diffusion model for data augmentation on multi-modal knowledge graph",
+      "Score-based generative diffusion models for social recommendations",
+      "Recdiff: Diffusion model for social recommendation"
+    ],
+    "observed_at": "2026-12-05T04:09:30.761Z",
+    "query": "diffusion models knowledge similarity scores"
+  },
+  {
+    "task_id": "litsearch-387",
+    "titles": [
+      "Multi-level knowledge distillation for out-of-distribution detection in text",
+      "KDDT: Knowledge distillation-empowered digital twin for anomaly detection",
+      "Large language models for anomaly and out-of-distribution detection: A survey",
+      "Large language model guided knowledge distillation for time series anomaly detection",
+      "An anomaly detection model training method based on LLM knowledge distillation",
+      "Behavioral Knowledge Distillation for Dynamic Graph Anomaly Detection in Trustworthy Power Grid Dispatching",
+      "Context-aware knowledge distillation for anomaly detection",
+      "Ensemble distillation for out-of-distribution detection",
+      "BReAD: Boosting Relational Knowledge Distillation with Large Language Model for Acoustic Industrial Anomaly Detection",
+      "Efficient log-based anomaly detection with knowledge distillation"
+    ],
+    "observed_at": "2026-12-05T04:10:45.830Z",
+    "query": "knowledge distillation language models out of distribution anomaly detection"
+  },
+  {
+    "task_id": "litsearch-512",
+    "titles": [
+      "Learning to relax: Setting solver parameters across a sequence of linear system instances",
+      "Parallel distributed computing using Python",
+      "Distributed optimization and statistical learning via the alternating direction method of multipliers",
+      "Probabilistic linear solvers for machine learning",
+      "Stochastic dynamic linear programming: A sequential sampling algorithm for multistage stochastic linear programming",
+      "SuperLU_DIST: A scalable distributed-memory sparse direct solver for unsymmetric linear systems",
+      "Sequential model-based optimization for general algorithm configuration",
+      "Solving systems of linear equations via gradient systems with discontinuous righthand sides: application to LS-SVM",
+      "Dynamic linear solver selection for transient simulations using machine learning on distributed systems",
+      "Solving large scale linear prediction problems using stochastic gradient descent algorithms"
+    ],
+    "observed_at": "2026-12-05T04:11:50.867Z",
+    "query": "learning configure linear system solver distribution right hand sides sequential"
+  },
+  {
+    "task_id": "litsearch-519",
+    "titles": [
+      "Cotran: An llm-based code translator using reinforcement learning with feedback from compiler and symbolic execution",
+      "Rlsf: Reinforcement learning via symbolic feedback",
+      "{QiMeng-Xpiler}: Transcompiling Tensor Programs for Deep Learning Systems with a {Neural-Symbolic} Approach",
+      "The neural compiler: Program-to-network translation for hybrid scientific machine learning",
+      "Deep learning for source code modeling and generation: Models, applications, and challenges",
+      "A survey of machine learning for big code and naturalness",
+      "Codexglue: A machine learning benchmark dataset for code understanding and generation",
+      "On learning meaningful code changes via neural machine translation",
+      "Deep learning for code intelligence: Survey, benchmark and toolkit",
+      "Leveraging statistical machine translation for code search"
+    ],
+    "observed_at": "2026-12-05T04:13:01.070Z",
+    "query": "code translation machine learning solver"
+  },
+  {
+    "task_id": "litsearch-579",
+    "titles": [
+      "Multi-head transformers provably learn symbolic multi-step reasoning via gradient descent",
+      "When can transformers reason with abstract symbols?",
+      "[HTML][HTML] AI reasoning in deep learning era: From symbolic AI to neural–symbolic AI",
+      "Invariant learning dynamics of transformers in inductive reasoning tasks",
+      "Feature Resemblance: Towards a Theoretical Understanding of Analogical Reasoning in Transformers",
+      "Relational reasoning and inductive bias in transformers and large language models",
+      "How far can transformers reason? the globality barrier and inductive scratchpad",
+      "Inductive Biases for Relational Reasoning in Neural Networks",
+      "Transformers learn to implement multi-step gradient descent with chain of thought",
+      "Examining relational reasoning and inductive bias in transformers trained on a transitive inference task"
+    ],
+    "observed_at": "2026-12-05T04:15:18.971Z",
+    "query": "transformer relational reasoning gradient descent theoretical learning"
+  }
+]

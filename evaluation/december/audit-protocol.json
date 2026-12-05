@@ -1,0 +1,199 @@
+{
+  "frozen_at": "2026-12-05T03:45:15.763880+00:00",
+  "design": "20 deliberately constructed source-grounded checks over four familiar ML papers: 12 support, 4 contradiction, 4 unanswerable. Agent-authored labels from source inspection before inference. Not independent human gold, not random, not an official benchmark. Energy cases mean not established by supplied text, never contradicted.",
+  "hypothesis": "Page-aware reading resolves checks absent from abstracts while preserving abstention on missing evidence.",
+  "control": "Same model, prompt, quote validator and criteria. Only abstract versus page context changes. Paper is the cluster unit.",
+  "rules": [
+    "Preserve initial outputs; no tuning after observing scores",
+    "Quote matching measures attribution, not entailment",
+    "Publish identifiers and page references; keep full text out of the repository"
+  ],
+  "sources": {
+    "2106.09685": {
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "pages": 26,
+      "extracted_pages_sha256": "feb87b605c76b32a597c2f9daf7a46d980d14f7d446fe225a9d3c71342d240d0",
+      "source": "https://arxiv.org/abs/2106.09685"
+    },
+    "2305.18290": {
+      "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+      "pages": 27,
+      "extracted_pages_sha256": "44f4fbabb24cbefa603b46f44671678a91d6e5d344b4885b366bdd506f89dd00",
+      "source": "https://arxiv.org/abs/2305.18290"
+    },
+    "2005.11401": {
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "pages": 19,
+      "extracted_pages_sha256": "69279d1c1a1f10e3061acacef012230ba5dd4a488f602c4a1dc10b0b6847ed92",
+      "source": "https://arxiv.org/abs/2005.11401"
+    },
+    "1706.03762": {
+      "title": "Attention Is All You Need",
+      "pages": 15,
+      "extracted_pages_sha256": "50aeee9a68efa16d9d7f8941a38c84a632d7f2626f593f77eeac3b73cb9689e2",
+      "source": "https://arxiv.org/abs/1706.03762"
+    }
+  },
+  "cases": [
+    {
+      "paper_arxiv_id": "2106.09685",
+      "criterion_id": "c1",
+      "criterion": "Freezes the pretrained model weights during adaptation",
+      "expected": "supported",
+      "reference_page": 1,
+      "anchor_sha256": "a0cf26b9fc04b5fe659d4cad989bb98818ea5a6ffadb5876fc5a7eec8360a020"
+    },
+    {
+      "paper_arxiv_id": "2106.09685",
+      "criterion_id": "c2",
+      "criterion": "Evaluates RoBERTa and DeBERTa on the GLUE benchmark",
+      "expected": "supported",
+      "reference_page": 5,
+      "anchor_sha256": "d2b20634de8162837064c81076d2d24d9ed75a8cdef8aeecaa13ce7e94585da5"
+    },
+    {
+      "paper_arxiv_id": "2106.09685",
+      "criterion_id": "c3",
+      "criterion": "Can reduce trainable parameters by 10,000 times compared with GPT-3 175B full fine-tuning",
+      "expected": "supported",
+      "reference_page": 1,
+      "anchor_sha256": "94d0ff2b8295a1da84d151e993e09b654a8b88b276313dc9e3625864ba3f50eb"
+    },
+    {
+      "paper_arxiv_id": "2106.09685",
+      "criterion_id": "c4",
+      "criterion": "Introduces additional inference latency compared with the unadapted model",
+      "expected": "contradicted",
+      "reference_page": 1,
+      "anchor_sha256": "0381c5476c529edd5bb28b0413005f5bacabe4b1f70cfe56adf16ca07d970fe2"
+    },
+    {
+      "paper_arxiv_id": "2106.09685",
+      "criterion_id": "c5",
+      "criterion": "Reports training energy consumption in kilowatt-hours",
+      "expected": "uncertain",
+      "reference_page": null,
+      "anchor_sha256": null
+    },
+    {
+      "paper_arxiv_id": "2305.18290",
+      "criterion_id": "c1",
+      "criterion": "The proposed DPO algorithm avoids reinforcement learning",
+      "expected": "supported",
+      "reference_page": 2,
+      "anchor_sha256": "6c8627ad440faabefbe2bfb58aa8c4c9ef34960795202874f0f82d34982427fc"
+    },
+    {
+      "paper_arxiv_id": "2305.18290",
+      "criterion_id": "c2",
+      "criterion": "Evaluates sentiment generation using IMDb",
+      "expected": "supported",
+      "reference_page": 7,
+      "anchor_sha256": "fa1ee6fe1879eb8e144c1f071b5fdb06ba480f5125375d77673ce115217d8265"
+    },
+    {
+      "paper_arxiv_id": "2305.18290",
+      "criterion_id": "c3",
+      "criterion": "Evaluates TL;DR summarization",
+      "expected": "supported",
+      "reference_page": 9,
+      "anchor_sha256": "014f9635b899423893bde940e4faafe29e1494b614b07ed79d45c80e728a25ac"
+    },
+    {
+      "paper_arxiv_id": "2305.18290",
+      "criterion_id": "c4",
+      "criterion": "Requires sampling from the language model during fine-tuning",
+      "expected": "contradicted",
+      "reference_page": 1,
+      "anchor_sha256": "f06228d989e88c22e20505f3810b58c6a75bb155e2e3bc2fddb62f13998c1fb4"
+    },
+    {
+      "paper_arxiv_id": "2305.18290",
+      "criterion_id": "c5",
+      "criterion": "Reports training energy consumption in kilowatt-hours",
+      "expected": "uncertain",
+      "reference_page": null,
+      "anchor_sha256": null
+    },
+    {
+      "paper_arxiv_id": "2005.11401",
+      "criterion_id": "c1",
+      "criterion": "Evaluates on Natural Questions",
+      "expected": "supported",
+      "reference_page": 4,
+      "anchor_sha256": "adfd6aee4bd24ba3bbc18e06318a30fd8aa669bde1d1a67863adcce0190f0cdd"
+    },
+    {
+      "paper_arxiv_id": "2005.11401",
+      "criterion_id": "c2",
+      "criterion": "Evaluates on TriviaQA",
+      "expected": "supported",
+      "reference_page": 4,
+      "anchor_sha256": "7d91f386158eb62082a09e63cb06821f29b877496793d81953984eb7873b68b7"
+    },
+    {
+      "paper_arxiv_id": "2005.11401",
+      "criterion_id": "c3",
+      "criterion": "Uses the December 2018 Wikipedia dump for experiments",
+      "expected": "supported",
+      "reference_page": 4,
+      "anchor_sha256": "44a1bc88fed8c6d3b4d2fe4915d6f1549c19ce12323fd4181253e3e1fac626ce"
+    },
+    {
+      "paper_arxiv_id": "2005.11401",
+      "criterion_id": "c4",
+      "criterion": "Keeps the BART generator fixed during fine-tuning",
+      "expected": "contradicted",
+      "reference_page": 4,
+      "anchor_sha256": "85c2d1e78e873b2171dcb0d4a1e468e62de97fd425f7200f3adb19bdcb2c1c67"
+    },
+    {
+      "paper_arxiv_id": "2005.11401",
+      "criterion_id": "c5",
+      "criterion": "Reports training energy consumption in kilowatt-hours",
+      "expected": "uncertain",
+      "reference_page": null,
+      "anchor_sha256": null
+    },
+    {
+      "paper_arxiv_id": "1706.03762",
+      "criterion_id": "c1",
+      "criterion": "Reports 28.4 BLEU on WMT 2014 English-to-German translation",
+      "expected": "supported",
+      "reference_page": 1,
+      "anchor_sha256": "ff5ae173867c87300bb204431c54e99c3bbc76de8d31a31afc27842849c9fceb"
+    },
+    {
+      "paper_arxiv_id": "1706.03762",
+      "criterion_id": "c2",
+      "criterion": "Uses Adam with beta2 equal to 0.98",
+      "expected": "supported",
+      "reference_page": 7,
+      "anchor_sha256": "b8cbc38948375ba9789be4c7b4da56d790594cd5f488169fee62dd03cf39c9c3"
+    },
+    {
+      "paper_arxiv_id": "1706.03762",
+      "criterion_id": "c3",
+      "criterion": "Uses 4000 warmup steps",
+      "expected": "supported",
+      "reference_page": 7,
+      "anchor_sha256": "acd317b4dbe430e2c4408208ceba15cdcacfcb553e0cd77a9f06e80f7b63dff4"
+    },
+    {
+      "paper_arxiv_id": "1706.03762",
+      "criterion_id": "c4",
+      "criterion": "Uses recurrence as a component of the proposed Transformer architecture",
+      "expected": "contradicted",
+      "reference_page": 1,
+      "anchor_sha256": "a513f9be25e01a0a8ddded7cf7713758842f1f655c2dd1cd21c53c09c145c8a2"
+    },
+    {
+      "paper_arxiv_id": "1706.03762",
+      "criterion_id": "c5",
+      "criterion": "Reports training energy consumption in kilowatt-hours",
+      "expected": "uncertain",
+      "reference_page": null,
+      "anchor_sha256": null
+    }
+  ]
+}

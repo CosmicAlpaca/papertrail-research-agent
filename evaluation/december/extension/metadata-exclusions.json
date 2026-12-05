@@ -1,0 +1,11 @@
+{
+  "detected_at": "2026-12-05T04:10:45.703688+00:00",
+  "rule": "A target title must contain at least one canonical alphanumeric character to score exact-title known-target retrieval. Do not treat missing gold as an irrelevant or missed paper. Frozen protocol and source hashes remain unchanged.",
+  "unscorable": [
+    {
+      "task_id": "litsearch-111",
+      "corpus_id": 235097235,
+      "reason": "The official corpus_clean title is empty. Preserve all system outputs as a qualitative case; exclude from title-based denominators for every system."
+    }
+  ]
+}

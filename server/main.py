@@ -1,4 +1,5 @@
 import csv
+import hashlib
 import hmac
 import io
 import json
@@ -10,16 +11,18 @@ from concurrent.futures import ThreadPoolExecutor
 from contextlib import asynccontextmanager
 from threading import Lock
 from uuid import uuid4
-from fastapi import Depends, FastAPI, Header, HTTPException, Request
+from fastapi import Depends, FastAPI, Header, HTTPException, Request, UploadFile, File
 from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from server.config import ROOT, settings
-from server.db import Base, engine, Session, Workspace, Run, Analysis, token_hash
+from server.db import Base, engine, Session, Workspace, Run, Analysis, Document, token_hash
 from server.schemas import PlanRequest, Plan, Criterion, SearchRequest, Feedback
 from server import agent, llm
 from server import grounded_chat
 from server import analysis as research_analysis
+from server import audit, reading
+from typing import Literal
 
 executor = ThreadPoolExecutor(max_workers=2)
 limits = defaultdict(deque)
@@ -114,6 +117,7 @@ def create_run(payload: SearchRequest, workspace_id: str = Depends(current_works
     rate_limit('run:' + workspace_id, count=12)
     with Session() as db:
         pending = db.query(Run).filter(Run.status.in_(['queued', 'running'])).count()
+        pending += db.query(Analysis).filter(Analysis.status.in_(['queued', 'running'])).count()
         if pending >= 4: raise HTTPException(429, 'The research queue is full. Please wait for an active search to finish.')
         run_id = str(uuid4())
         db.add(Run(id=run_id, workspace_id=workspace_id, request=payload.model_dump(), result={}, events=[], feedback={}))
@@ -134,6 +138,8 @@ def read_run(run_id: str, workspace_id: str = Depends(current_workspace)):
 class AnalysisRequest(BaseModel):
     question: str = Field(default='Explain the methods, compare the evaluation evidence, and identify limitations.',min_length=5,max_length=1200)
     paper_ids: list[str] = Field(default_factory=list,max_length=4)
+    mode: Literal['explain','audit'] = 'explain'
+    criteria: list[Criterion] = Field(default_factory=list,max_length=5)
 
 def note_json(row):
     return {'id':row.id,'run_id':row.run_id,'created_at':row.created_at,'status':row.status,'request':row.request,'result':row.result}
@@ -147,15 +153,91 @@ def start_analysis(run_id: str,payload: AnalysisRequest,workspace_id: str=Depend
     ids=list(dict.fromkeys(payload.paper_ids)) or list(lookup)[:3]
     if not ids:raise HTTPException(422,'Select at least one paper.')
     if any(id not in lookup for id in ids):raise HTTPException(404,'Select papers from this search.')
+    audit_criteria=payload.criteria or row.request.get('plan',{}).get('criteria',[])
+    audit_criteria=[c.model_dump() if isinstance(c,Criterion) else c for c in audit_criteria]
+    if payload.mode=='audit' and (not audit_criteria or len({c['id'] for c in audit_criteria})!=len(audit_criteria)):
+        raise HTTPException(422,'Add one to five distinct inclusion criteria.')
     with Session() as db:
         pending=db.query(Analysis).filter(Analysis.status.in_(['queued','running'])).count()
         pending+=db.query(Run).filter(Run.status.in_(['queued','running'])).count()
         if pending>=4:raise HTTPException(503,'The reading queue is busy. Please try again shortly.')
         note_id=str(uuid4())
-        db.add(Analysis(id=note_id,run_id=run_id,workspace_id=workspace_id,request={'question':payload.question,'paper_ids':ids},result={}))
+        for id in ids:
+            if lookup[id].get('document_id'):
+                doc=db.get(Document,lookup[id]['document_id'])
+                if not doc or doc.workspace_id!=workspace_id:raise HTTPException(404,'Document not available in this workspace.')
+        db.add(Analysis(id=note_id,run_id=run_id,workspace_id=workspace_id,request={'question':'Eligibility audit' if payload.mode=='audit' else payload.question,'paper_ids':ids,'mode':payload.mode,'criteria':audit_criteria},result={}))
         db.commit()
-    executor.submit(research_analysis.execute,note_id,[lookup[id] for id in ids],payload.question)
+    if payload.mode=='audit':
+        original={c['id']:c['text'] for c in row.request['plan']['criteria']}
+        comparable={c['id'] for c in audit_criteria if original.get(c['id'])==c['text']}
+        selected=[{**lookup[id],'criteria':[c for c in lookup[id].get('criteria',[]) if c['criterion_id'] in comparable]} for id in ids]
+        executor.submit(audit.execute,note_id,selected,audit_criteria)
+    else:executor.submit(research_analysis.execute,note_id,[lookup[id] for id in ids],payload.question)
     return {'id':note_id}
+
+MAX_UPLOAD=20_000_000
+
+def document_paper(doc):
+    return {'id':'document:'+doc.id,'document_id':doc.id,'title':doc.title,'authors':[],
+        'year':None,'abstract':'First-page excerpt: '+doc.extracted['pages'][0]['text'][:1800],
+        'url':'/api/documents/'+doc.id+'/pdf','source':'My PDFs','sources':['My PDFs'],
+        'criteria':[],'references':[],'open_access':False}
+
+@app.post('/api/documents',status_code=201)
+def upload_document(file: UploadFile=File(...),workspace_id: str=Depends(current_workspace)):
+    rate_limit('upload:'+workspace_id,count=20)
+    data=file.file.read(MAX_UPLOAD+1)
+    if len(data)>MAX_UPLOAD:raise HTTPException(413,'Choose a PDF smaller than 20 MB.')
+    if not data.startswith(b'%PDF-'):raise HTTPException(422,'Choose a valid PDF document.')
+    digest=hashlib.sha256(data).hexdigest()
+    with Session() as db:
+        old=db.query(Document).filter_by(workspace_id=workspace_id,digest=digest).first()
+        if old:return {'id':old.id,'paper':document_paper(old),'duplicate':True}
+        if db.query(Document).filter_by(workspace_id=workspace_id).count()>=20:
+            raise HTTPException(409,'This workspace has reached its 20-PDF upload limit.')
+    try:extracted=reading.extract_pages(data)
+    except Exception:raise HTTPException(422,'This PDF could not be read. Try an unprotected, text-based PDF.') from None
+    if not extracted['pages']:raise HTTPException(422,'No readable text was found. OCR is not available yet.')
+    filename=(file.filename or 'Research paper').replace('\\','/').rsplit('/',1)[-1]
+    title=re.sub(r'\.pdf$','',filename,flags=re.I)[:180] or 'Research paper'
+    with Session() as db:
+        doc=Document(id=str(uuid4()),workspace_id=workspace_id,title=title,digest=digest,content=data,extracted=extracted)
+        db.add(doc);db.commit()
+        return {'id':doc.id,'paper':document_paper(doc),'pages':extracted['pages_total']}
+
+@app.get('/api/documents')
+def list_documents(workspace_id: str=Depends(current_workspace)):
+    with Session() as db:
+        return [{'id':d.id,'title':d.title,'pages':d.extracted['pages_total'],'created_at':d.created_at}
+            for d in db.query(Document).filter_by(workspace_id=workspace_id).order_by(Document.created_at.desc()).limit(20)]
+
+@app.get('/api/documents/{document_id}/pdf')
+def get_document_pdf(document_id: str,workspace_id: str=Depends(current_workspace)):
+    with Session() as db:
+        doc=db.get(Document,document_id)
+        if not doc or doc.workspace_id!=workspace_id:raise HTTPException(404,'Document not found.')
+        return Response(doc.content,media_type='application/pdf',headers={'Cache-Control':'private, no-store','Content-Disposition':'inline; filename="paper.pdf"','X-Content-Type-Options':'nosniff'})
+
+class DocumentCollection(BaseModel):
+    document_ids: list[str] = Field(min_length=1,max_length=4)
+    question: str = Field(default='Read and compare my papers',min_length=5,max_length=300)
+
+@app.post('/api/document-collections',status_code=201)
+def create_document_collection(payload: DocumentCollection,workspace_id: str=Depends(current_workspace)):
+    rate_limit('collection:'+workspace_id,count=20)
+    with Session() as db:
+        papers=[]
+        for id in dict.fromkeys(payload.document_ids):
+            doc=db.get(Document,id)
+            if not doc or doc.workspace_id!=workspace_id:raise HTTPException(404,'Document not found.')
+            papers.append(document_paper(doc))
+        id=str(uuid4())
+        db.add(Run(id=id,workspace_id=workspace_id,status='complete',request={'kind':'documents','plan':{
+            'question':payload.question,'criteria':[],'queries':[],'mode':'fast','open_access':False}},
+            result={'papers':papers,'citation_edges':[],'warnings':[],'evidence_basis':'Uploaded PDF excerpts'},events=[],feedback={}))
+        db.commit()
+    return {'id':id}
 
 @app.get('/api/runs/{run_id}/analysis')
 def list_analysis(run_id: str,workspace_id: str=Depends(current_workspace)):

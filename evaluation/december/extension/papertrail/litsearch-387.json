@@ -1,0 +1,3588 @@
+{
+  "id": "7e74e867-9895-4aeb-84e2-af74859d333e",
+  "created_at": "2026-12-05T04:01:48.420360+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?",
+      "queries": [
+        "knowledge distillation language models textual out of distribution detection",
+        "knowledge distillation anomaly detection text classification",
+        "out of distribution detection language models distillation"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "Leverages knowledge distillation of language models"
+        },
+        {
+          "id": "c2",
+          "text": "Focuses on textual out-of-distribution (OOD) detection or textual anomaly detection"
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "gemini-2.5-flash"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W7140960214",
+        "title": "Out-of-distribution detection of machine generated text",
+        "doi": null,
+        "year": 2026,
+        "abstract": "Detecting machine generated text is increasingly important as Large Language Models (LLMs) evolve rapidly. In practice, detectors often fail to generalize Out-of-Distribution (OOD), degrading under domain shifts, topic changes, unseen generators, and paraphrasing attacks. This thesis studies whether compact machine generated text detectors can retain stronger OOD robustness through teacher-student training. The student is optimized with supervised cross-entropy, optional logit-based knowledge distillation via temperature-scaled KL divergence, and teacher-guided representation alignment using triplet loss and supervised contrastive learning. Experiments on the MAGE benchmark follow its OOD testbed protocol across unseen domain, unseen model, combined shift, and paraphrasing settings. To support deployment-oriented evaluation, performance is reported both before and after decision-threshold calibration. The results show that triplet-based teacher guidance is the strongest distillation strategy among the distilled variants, with the best final model combining cross-entropy, knowledge distillation, and teacher-guided triplet alignment. Overall, the proposed distilled detector is competitive with the MAGE Longformer baseline on standard OOD settings and achieves substantially lower inference latency, yielding a lightweight and practically efficient detector for robust machine generated text detection beyond the training distribution.",
+        "authors": [
+          "Prodromos Kampouridis",
+          "Πρόδρομος Φίλιππος Καμπουρίδης"
+        ],
+        "venue": "Dione (University of Piraeus)",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://dione.lib.unipi.gr/xmlui/handle/unipi/19043",
+        "pdf_url": "https://dione.lib.unipi.gr/xmlui/bitstream/unipi/19043/1/Kampouridis_2203.pdf",
+        "references": [
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W2096733369",
+          "https://openalex.org/W2152575748",
+          "https://openalex.org/W2158698691",
+          "https://openalex.org/W2520766080",
+          "https://openalex.org/W2531327146",
+          "https://openalex.org/W2623399293",
+          "https://openalex.org/W2626967530",
+          "https://openalex.org/W2947813521",
+          "https://openalex.org/W2949028947",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2978017171",
+          "https://openalex.org/W3008170323",
+          "https://openalex.org/W3018378048",
+          "https://openalex.org/W3021153741",
+          "https://openalex.org/W3033187248",
+          "https://openalex.org/W3034756453",
+          "https://openalex.org/W3041609598",
+          "https://openalex.org/W3101045333",
+          "https://openalex.org/W3105966348",
+          "https://openalex.org/W3204318298",
+          "https://openalex.org/W4243342770",
+          "https://openalex.org/W4250089123",
+          "https://openalex.org/W4289639938",
+          "https://openalex.org/W4317553041",
+          "https://openalex.org/W4318149317",
+          "https://openalex.org/W4353007481",
+          "https://openalex.org/W4383815588",
+          "https://openalex.org/W4386555993",
+          "https://openalex.org/W4387559712",
+          "https://openalex.org/W4389518647",
+          "https://openalex.org/W4389520338",
+          "https://openalex.org/W4391158973",
+          "https://openalex.org/W4400949264",
+          "https://openalex.org/W4401041989",
+          "https://openalex.org/W4402672003",
+          "https://openalex.org/W4405182784",
+          "https://openalex.org/W4406236959",
+          "https://openalex.org/W6908654188"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?",
+          "keyword: out of distribution detection language models distillation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "optional logit-based knowledge distillation via temperature-scaled KL divergence, and teacher-guided representation alignment using triplet loss and supervised contrastive learning",
+            "quote_verified": true,
+            "reason": "The paper explicitly discusses knowledge distillation of language models in the context of compact machine generated text detectors."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Out-of-distribution detection of machine generated text",
+            "quote_verified": true,
+            "reason": "The paper focuses on out-of-distribution detection for textual data."
+          }
+        ],
+        "rrf": 0.02133696515718988,
+        "aliases": [
+          "https://openalex.org/W7140960214"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.58849,
+        "score": 2.58849
+      },
+      {
+        "id": "https://openalex.org/W4385571597",
+        "title": "Multi-Level Knowledge Distillation for Out-of-Distribution Detection in Text",
+        "doi": "https://doi.org/10.18653/v1/2023.acl-long.403",
+        "year": 2023,
+        "abstract": "Self-supervised representation learning has proved to be a valuable component for out-of-distribution (OoD) detection with only the texts of in-distribution (ID) examples. These approaches either train a language model from scratch or fine-tune a pre-trained language model using ID examples, and then take the perplexity output by the language model as OoD scores. In this paper, we analyze the complementary characteristic of both methods and propose a multi-level knowledge distillation approach that integrates their strengths while mitigating their limitations. Specifically, we use a fine-tuned model as the teacher to teach a randomly initialized student model on the ID examples. Besides the prediction layer distillation, we present a similarity-based intermediate layer distillation method to thoroughly explore the representation space of the teacher model. In this way, the learned student can better represent the ID data manifold while gaining a stronger ability to map OoD examples outside the ID data manifold with the regularization inherited from pre-training. Besides, the student model sees only ID examples during parameter learning, further promoting more distinguishable features for OoD detection. We conduct extensive experiments over multiple benchmark datasets, i.e., CLINC150, SST, ROSTD, 20 NewsGroups, and AG News; showing that the proposed method yields new state-of-the-art performance. We also explore its application as an AIGC detector to distinguish answers generated by ChatGPT and human experts. It is observed that our model exceeds human evaluators in the pair-expert task on the Human ChatGPT Comparison Corpus.",
+        "authors": [
+          "Qianhui Wu",
+          "Huiqiang Jiang",
+          "Haonan Yin",
+          "Börje F. Karlsson",
+          "Chin-Yew Lin"
+        ],
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "citations": 17,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2023.acl-long.403",
+        "pdf_url": "https://aclanthology.org/2023.acl-long.403.pdf",
+        "references": [
+          "https://openalex.org/W1493526108",
+          "https://openalex.org/W1840435438",
+          "https://openalex.org/W1959608418",
+          "https://openalex.org/W1970088130",
+          "https://openalex.org/W2130158090",
+          "https://openalex.org/W2132870739",
+          "https://openalex.org/W2170240176",
+          "https://openalex.org/W2187089797",
+          "https://openalex.org/W2250539671",
+          "https://openalex.org/W2251939518",
+          "https://openalex.org/W2345720230",
+          "https://openalex.org/W2531327146",
+          "https://openalex.org/W2787947370",
+          "https://openalex.org/W2803255133",
+          "https://openalex.org/W2898856000",
+          "https://openalex.org/W2904981516",
+          "https://openalex.org/W2948947170",
+          "https://openalex.org/W2949972936",
+          "https://openalex.org/W2952409498",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963564844",
+          "https://openalex.org/W2963693742",
+          "https://openalex.org/W2963924212",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2971418622",
+          "https://openalex.org/W2995793065",
+          "https://openalex.org/W2996035354",
+          "https://openalex.org/W2997140799",
+          "https://openalex.org/W3034408878",
+          "https://openalex.org/W3034630076",
+          "https://openalex.org/W3115311694",
+          "https://openalex.org/W3121064530",
+          "https://openalex.org/W3158291412",
+          "https://openalex.org/W3159630167",
+          "https://openalex.org/W3170220135",
+          "https://openalex.org/W3173783447",
+          "https://openalex.org/W3174540647",
+          "https://openalex.org/W3175204457",
+          "https://openalex.org/W3175534941",
+          "https://openalex.org/W3176617324"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: knowledge distillation language models textual out of distribution detection",
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?",
+          "keyword: knowledge distillation anomaly detection text classification",
+          "keyword: out of distribution detection language models distillation",
+          "semantic: out of distribution detection language models distillation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "propose a multi-level knowledge distillation approach that integrates their strengths while mitigating their limitations. Specifically, we use a fine-tuned model as the teacher to teach a randomly initialized student model on the ID examples.",
+            "quote_verified": true,
+            "reason": "The paper utilizes knowledge distillation from a fine-tuned language model teacher to a student model."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Multi-Level Knowledge Distillation for Out-of-Distribution Detection in Text",
+            "quote_verified": true,
+            "reason": "The paper focuses on out-of-distribution detection in text."
+          }
+        ],
+        "rrf": 0.07723740978435249,
+        "aliases": [
+          "https://openalex.org/W4385571597"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.57041,
+        "score": 2.57041
+      },
+      {
+        "id": "https://openalex.org/W4402673636",
+        "title": "An Anomaly Detection Model Training Method Based on LLM Knowledge Distillation",
+        "doi": "https://doi.org/10.1109/nana63151.2024.00084",
+        "year": 2024,
+        "abstract": "In contemporary machine learning, large pre-trained models such as LLM and GPT have achieved outstanding success, but the deployment and practical application of these models are limited by the huge computational resource required for them, which is especially difficult to be employed in the current edge computing networks. Therefore, we proposed an anomaly detection model training method based on knowledge distillation of LLM, aiming to utilize the knowledge of LLM to improve the performance of lightweight anomaly detection models. we first use a large pre-trained language model llama27B as the base model and conduct supervised fine-tuning using the large-scale textual dataset UNSW-NB 15 with LoRA method for anomaly detection mission to capture the abundant domain knowledge and semantic information. Then apply knowledge distillation to allow the LLM to guide the lightweight model for training, enabling the lightweight model to learn the representations and features that similar to those of the LLM, and implement the knowledge transformation of the LLM. Experimental results show that our method significantly reduces the computational overhead of the model, while maintaining high accuracy, also improve the generalization ability of the model and the recognition rate of anomaly data, making it applicable to anomaly detection applications on resource-constrained edge devices.",
+        "authors": [
+          "Yang Yang",
+          "Bo Tian",
+          "Fei Yu",
+          "Yuanhang He"
+        ],
+        "venue": "International Conference on Networking and Network Applications (NaNA)",
+        "citations": 29,
+        "open_access": false,
+        "url": "https://doi.org/10.1109/nana63151.2024.00084",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2050699972",
+          "https://openalex.org/W2284098035",
+          "https://openalex.org/W2296509296",
+          "https://openalex.org/W2334853001",
+          "https://openalex.org/W2342408547",
+          "https://openalex.org/W2407386500",
+          "https://openalex.org/W2613480438",
+          "https://openalex.org/W2625602624",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2740755977",
+          "https://openalex.org/W2767863364",
+          "https://openalex.org/W2768211408",
+          "https://openalex.org/W2803881474",
+          "https://openalex.org/W2840169530",
+          "https://openalex.org/W2886533716",
+          "https://openalex.org/W2896409484",
+          "https://openalex.org/W2928842143",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2980576170",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3093410479",
+          "https://openalex.org/W3102359135",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3180641418",
+          "https://openalex.org/W3193176023",
+          "https://openalex.org/W4281701520",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385571011",
+          "https://openalex.org/W4387994989",
+          "https://openalex.org/W4390306823"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?",
+          "semantic: knowledge distillation anomaly detection text classification"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "An Anomaly Detection Model Training Method Based on LLM Knowledge Distillation",
+            "quote_verified": true,
+            "reason": "The paper uses knowledge distillation of large language models."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "An Anomaly Detection Model Training Method Based on LLM Knowledge Distillation",
+            "quote_verified": true,
+            "reason": "The paper focuses on anomaly detection using textual datasets."
+          }
+        ],
+        "rrf": 0.029236022193768675,
+        "aliases": [
+          "https://openalex.org/W4402673636"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.45676,
+        "score": 2.45676
+      },
+      {
+        "id": "https://openalex.org/W4411119927",
+        "title": "Large Language Models for Anomaly and Out-of-Distribution Detection: A Survey",
+        "doi": "https://doi.org/10.18653/v1/2025.findings-naacl.333",
+        "year": 2025,
+        "abstract": "Detecting anomalies or out-of-distribution (OOD) samples is critical for maintaining the reliability and trustworthiness of machine learning systems. Recently, Large Language Models (LLMs) have demonstrated their effectiveness not only in natural language processing but also in broader applications due to their advanced comprehension and generative capabilities. The integration of LLMs into anomaly and OOD detection marks a significant shift from the traditional paradigm in the field. This survey focuses on the problem of anomaly and OOD detection under the context of LLMs. We propose a new taxonomy to categorize existing approaches into two classes based on the role played by LLMs. Following our proposed taxonomy, we further discuss the related work under each of the categories and finally discuss potential challenges and directions for future research in this field. We also provide an up-to-date reading list of relevant papers: https://github.com/rux001/Awesome-LLM-Anomaly-OOD-Detection.",
+        "authors": [
+          "Ruiyao Xu",
+          "Kaize Ding"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: NAACL",
+        "citations": 79,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2025.findings-naacl.333",
+        "pdf_url": "https://aclanthology.org/2025.findings-naacl.333.pdf",
+        "references": [
+          "https://openalex.org/W1493526108",
+          "https://openalex.org/W1959608418",
+          "https://openalex.org/W2017814585",
+          "https://openalex.org/W2047643928",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2118020555",
+          "https://openalex.org/W2119531440",
+          "https://openalex.org/W2122538988",
+          "https://openalex.org/W2141348467",
+          "https://openalex.org/W2163922914",
+          "https://openalex.org/W2251939518",
+          "https://openalex.org/W2267126114",
+          "https://openalex.org/W2531327146",
+          "https://openalex.org/W2554388950",
+          "https://openalex.org/W2732026016",
+          "https://openalex.org/W2763008059",
+          "https://openalex.org/W2783882151",
+          "https://openalex.org/W2786599352",
+          "https://openalex.org/W2786715987",
+          "https://openalex.org/W2788633781",
+          "https://openalex.org/W2788979378",
+          "https://openalex.org/W2797977484",
+          "https://openalex.org/W2803697594",
+          "https://openalex.org/W2819579046",
+          "https://openalex.org/W2860343088",
+          "https://openalex.org/W2867167548",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2899867782",
+          "https://openalex.org/W2901866350",
+          "https://openalex.org/W2925312408",
+          "https://openalex.org/W2927351257",
+          "https://openalex.org/W2948982773",
+          "https://openalex.org/W2962974533",
+          "https://openalex.org/W2963693742",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2983598759",
+          "https://openalex.org/W2992005611",
+          "https://openalex.org/W3013557831"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: knowledge distillation language models textual out of distribution detection",
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?",
+          "keyword: out of distribution detection language models distillation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Large Language Models for Anomaly and Out-of-Distribution Detection: A Survey",
+            "quote_verified": true,
+            "reason": "The survey focuses on anomaly and out-of-distribution detection."
+          }
+        ],
+        "rrf": 0.04439970975965274,
+        "aliases": [
+          "https://openalex.org/W4411119927"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.3898,
+        "score": 2.3898
+      },
+      {
+        "id": "https://openalex.org/W4416034834",
+        "title": "Can LLMs Find a Needle in a Haystack? A Look at Anomaly Detection Language Modeling",
+        "doi": "https://doi.org/10.18653/v1/2025.findings-emnlp.341",
+        "year": 2025,
+        "abstract": "Anomaly detection (AD), also known as Outlier Detection, is a longstanding problem in machine learning, which has recently been applied to text data. In these datasets, a textual anomaly is a part of the text that does not fit the overall topic of the text. Some recent approaches to textual AD have used transformer models, achieving positive results but with trade-offs in pre-training time and inflexibility with respect to new domains. Others have used linear models which are fast and more flexible but not always competitive on certain datasets. We introduce a new approach based on Large Pre-trained Language Models in three modalities. Our findings indicate that LLMs beat baselines when AD is presented as an imbalanced classification problem regardless of the concentration of anomalous samples. However, their performance is markedly worse on unsupervised AD, suggesting that the concept of “anomaly” may somehow elude the LLM reasoning process.",
+        "authors": [
+          "Leslie Barrett",
+          "Vikram Sunil Bajaj",
+          "Robert J. Kingan"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.341",
+        "pdf_url": "https://aclanthology.org/2025.findings-emnlp.341.pdf",
+        "references": [
+          "https://openalex.org/W1981143068",
+          "https://openalex.org/W2131904035",
+          "https://openalex.org/W2574822076",
+          "https://openalex.org/W2914812111",
+          "https://openalex.org/W2949972936",
+          "https://openalex.org/W3158291412",
+          "https://openalex.org/W3198845989",
+          "https://openalex.org/W3199830576",
+          "https://openalex.org/W4256141317",
+          "https://openalex.org/W4386566663",
+          "https://openalex.org/W4389520455",
+          "https://openalex.org/W4400023714",
+          "https://openalex.org/W4404781812",
+          "https://openalex.org/W4405469618",
+          "https://openalex.org/W7131797832"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Can LLMs Find a Needle in a Haystack? A Look at Anomaly Detection Language Modeling",
+            "quote_verified": true,
+            "reason": "The paper focuses on textual anomaly detection."
+          }
+        ],
+        "rrf": 0.022616917965755177,
+        "aliases": [
+          "https://openalex.org/W4416034834",
+          "https://openalex.org/W7106838529"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.26976,
+        "score": 2.26976
+      },
+      {
+        "id": "https://openalex.org/W4286894482",
+        "title": "Distributionally Robust Recurrent Decoders with Random Network Distillation",
+        "doi": "https://doi.org/10.48550/arxiv.2110.13229",
+        "year": 2021,
+        "abstract": "Neural machine learning models can successfully model language that is similar to their training distribution, but they are highly susceptible to degradation under distribution shift, which occurs in many practical applications when processing out-of-domain (OOD) text. This has been attributed to “shortcut learning”\":\" relying on weak correlations over arbitrary large contexts. We propose a method based on OOD detection with Random Network Distillation to allow an autoregressive language model to automatically disregard OOD context during inference, smoothly transitioning towards a less expressive but more robust model as the data becomes more OOD, while retaining its full context capability when operating in-distribution. We apply our method to a GRU architecture, demonstrating improvements on multiple language modeling (LM) datasets.",
+        "authors": [
+          "Antonio Valerio Miceli-Barone",
+          "Alexandra Birch",
+          "Rico Sennrich"
+        ],
+        "venue": "arXiv",
+        "citations": 2,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2110.13229",
+        "pdf_url": "https://arxiv.org/pdf/2110.13229",
+        "references": [
+          "https://openalex.org/W179875071",
+          "https://openalex.org/W1815076433",
+          "https://openalex.org/W1816313093",
+          "https://openalex.org/W1902237438",
+          "https://openalex.org/W1915251500",
+          "https://openalex.org/W2133564696",
+          "https://openalex.org/W2157331557",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2751777443",
+          "https://openalex.org/W2767321762",
+          "https://openalex.org/W2787237356",
+          "https://openalex.org/W2889746679",
+          "https://openalex.org/W2896060389",
+          "https://openalex.org/W2899205164",
+          "https://openalex.org/W2921802966",
+          "https://openalex.org/W2933138175",
+          "https://openalex.org/W2952494384",
+          "https://openalex.org/W2953494151",
+          "https://openalex.org/W2953937638",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2964213727",
+          "https://openalex.org/W2970558573",
+          "https://openalex.org/W2970789589",
+          "https://openalex.org/W2980827866",
+          "https://openalex.org/W2996246027",
+          "https://openalex.org/W3007592798",
+          "https://openalex.org/W3016092023",
+          "https://openalex.org/W3016970897",
+          "https://openalex.org/W3017374003",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3036175207",
+          "https://openalex.org/W3041866211",
+          "https://openalex.org/W3105718208",
+          "https://openalex.org/W3135588948",
+          "https://openalex.org/W6907861883"
+        ],
+        "arxiv_id": "2110.13229",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: out of distribution detection language models distillation",
+          "semantic: out of distribution detection language models distillation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.045616429877515956,
+        "aliases": [
+          "https://openalex.org/W4286894482",
+          "https://openalex.org/W3209812359"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.21611,
+        "score": 2.21611
+      },
+      {
+        "id": "https://openalex.org/W4390871831",
+        "title": "Distilling Large Vision-Language Model with Out-of-Distribution Generalizability",
+        "doi": "https://doi.org/10.1109/iccv51070.2023.00236",
+        "year": 2023,
+        "abstract": "Large vision-language models have achieved outstanding performance, but their size and computational requirements make their deployment on resource-constrained devices and time-sensitive tasks impractical. Model distillation, the process of creating smaller, faster models that maintain the performance of larger models, is a promising direction towards the solution. This paper investigates the distillation of visual representations in large teacher vision-language models into lightweight student models using a small- or mid-scale dataset. Notably, this study focuses on open-vocabulary out-of-distribution (OOD) generalization, a challenging problem that has been overlooked in previous model distillation literature. We propose two principles from vision and language modality perspectives to enhance student’s OOD generalization: (1) by better imitating teacher’s visual representation space, and carefully promoting better coherence in vision-language alignment with the teacher; (2) by enriching the teacher’s language representations with informative and fine-grained semantic attributes to effectively distinguish between different labels. We propose several metrics and conduct extensive experiments to investigate their techniques. The results demonstrate significant improvements in zero-shot and few-shot student performance on open-vocabulary out-of-distribution classification, highlighting the effectiveness of our proposed approaches. Code released at this link.",
+        "authors": [
+          "Xuanlin Li",
+          "Yunhao Fang",
+          "Minghua Liu",
+          "Zhan Ling",
+          "Zhuowen Tu",
+          "Hao Su"
+        ],
+        "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+        "citations": 70,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/iccv51070.2023.00236",
+        "pdf_url": "https://arxiv.org/pdf/2307.03135",
+        "references": [
+          "https://openalex.org/W12634471",
+          "https://openalex.org/W14333344",
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W1977295328",
+          "https://openalex.org/W2017814585",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2138011018",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2566079294",
+          "https://openalex.org/W2612445135",
+          "https://openalex.org/W2626967530",
+          "https://openalex.org/W2682189153",
+          "https://openalex.org/W2754517384",
+          "https://openalex.org/W2787035179",
+          "https://openalex.org/W2946948417",
+          "https://openalex.org/W2950220847",
+          "https://openalex.org/W2955192706",
+          "https://openalex.org/W2963140444",
+          "https://openalex.org/W2981794819",
+          "https://openalex.org/W2993466051",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3094502228",
+          "https://openalex.org/W3099587965",
+          "https://openalex.org/W3116489684",
+          "https://openalex.org/W3119786062",
+          "https://openalex.org/W3121052760",
+          "https://openalex.org/W3135367836",
+          "https://openalex.org/W3139732141",
+          "https://openalex.org/W3159619744",
+          "https://openalex.org/W3175593095",
+          "https://openalex.org/W3177196641",
+          "https://openalex.org/W3181158454",
+          "https://openalex.org/W3193402170",
+          "https://openalex.org/W3198002980",
+          "https://openalex.org/W3198377975",
+          "https://openalex.org/W3199400376",
+          "https://openalex.org/W3205068155",
+          "https://openalex.org/W3206072662",
+          "https://openalex.org/W3209532394",
+          "https://openalex.org/W3211483028"
+        ],
+        "arxiv_id": "2307.03135",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: out of distribution detection language models distillation",
+          "semantic: out of distribution detection language models distillation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.027777777777777776,
+        "aliases": [
+          "https://openalex.org/W4390871831"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.20176,
+        "score": 2.20176
+      },
+      {
+        "id": "https://openalex.org/W7166838977",
+        "title": "Protecting Language Models Against Unauthorized Distillation through Trace Rewriting",
+        "doi": "https://doi.org/10.18653/v1/2026.acl-long.519",
+        "year": 2026,
+        "abstract": "Knowledge distillation is a widely adopted technique for transferring capabilities from LLMs to smaller, more efficient student models. However, unauthorized use of knowledge distillation takes unfair advantage of the considerable effort and cost put into developing frontier models. We investigate methods for modifying teacher-generated reasoning traces to achieve two objectives that deter unauthorized distillation: (1) \\emph{anti-distillation}, or degrading the training usefulness of query responses, and (2) \\emph{API watermarking}, which embeds verifiable signatures in student models. We introduce several approaches for dynamically rewriting a teacher's reasoning outputs while preserving answer correctness and semantic coherence. Two of these leverage the rewriting capabilities of LLMs, while others use gradient-based techniques. Our experiments show that a simple instruction-based rewriting approach achieves a strong anti-distillation effect while maintaining or even improving teacher performance. Furthermore, we show that our rewriting approach also enables embedding watermarks that can be reliably detected with essentially no false alarms. Our code is available at \\url{https://github.com/xhOwenMa/trace-rewriting}.",
+        "authors": [
+          "Xinhang Ma",
+          "William Yeoh",
+          "Ning Zhang",
+          "Yevgeniy Vorobeychik"
+        ],
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "citations": 13,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.519",
+        "pdf_url": "https://aclanthology.org/2026.acl-long.519.pdf",
+        "references": [
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W2799194071",
+          "https://openalex.org/W2898759955",
+          "https://openalex.org/W2973049837",
+          "https://openalex.org/W2978017171",
+          "https://openalex.org/W3034368386",
+          "https://openalex.org/W3083410900",
+          "https://openalex.org/W3085190015",
+          "https://openalex.org/W3092546671",
+          "https://openalex.org/W3117572899",
+          "https://openalex.org/W3134642945",
+          "https://openalex.org/W3158172841",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4211047985",
+          "https://openalex.org/W4214851787",
+          "https://openalex.org/W4226014375",
+          "https://openalex.org/W4288758078",
+          "https://openalex.org/W4308244910",
+          "https://openalex.org/W4318149317",
+          "https://openalex.org/W4319653506",
+          "https://openalex.org/W4320526977",
+          "https://openalex.org/W4367701241",
+          "https://openalex.org/W4377865883",
+          "https://openalex.org/W4382317564",
+          "https://openalex.org/W4383046637",
+          "https://openalex.org/W4385567130",
+          "https://openalex.org/W4385571011",
+          "https://openalex.org/W4386554921",
+          "https://openalex.org/W4386839807",
+          "https://openalex.org/W4387321091",
+          "https://openalex.org/W4387963849",
+          "https://openalex.org/W4392019445",
+          "https://openalex.org/W4399115263",
+          "https://openalex.org/W4401042463",
+          "https://openalex.org/W4401042646",
+          "https://openalex.org/W4405420189",
+          "https://openalex.org/W4405766390",
+          "https://openalex.org/W4406302454",
+          "https://openalex.org/W4407231846"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?",
+          "semantic: out of distribution detection language models distillation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03786027568922305,
+        "aliases": [
+          "https://openalex.org/W7166838977",
+          "https://openalex.org/W7168390944"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.18759,
+        "score": 2.18759
+      },
+      {
+        "id": "https://openalex.org/W4404781172",
+        "title": "Distance-aware Calibration for Pre-trained Language Models",
+        "doi": "https://doi.org/10.18653/v1/2024.findings-emnlp.725",
+        "year": 2024,
+        "abstract": "Language Models for text classification often produce overconfident predictions for both in-distribution and out-of-distribution samples, i.e., the model’s output probabilities do not match their accuracy. Prior work showed that simple post-hoc approaches are effective for mitigating this issue, but are not robust in noisy settings, e.g., when the distribution shift is caused by spelling mistakes. In this work, we propose Distance Aware Calibration (DAC), a post-hoc approach that changes the confidence scores of a Language Model leveraging the distance between new samples been evaluated and the in-domain training set. We show that using DAC on top of a Language Model can improve in-domain calibration, robustness to different kind of distribution shift and also the model’s ability to detect out-of-distribution samples. We provide an extensive evaluation on common text classification benchmark for both calibration and out-of-distribution detection tasks.",
+        "authors": [
+          "Alberto Gasparin",
+          "Gianluca Detommaso"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+        "citations": 7,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.725",
+        "pdf_url": "https://aclanthology.org/2024.findings-emnlp.725.pdf",
+        "references": [
+          "https://openalex.org/W2097749765",
+          "https://openalex.org/W2113459411",
+          "https://openalex.org/W2144902422",
+          "https://openalex.org/W2164411961",
+          "https://openalex.org/W2167085024",
+          "https://openalex.org/W2185175083",
+          "https://openalex.org/W2251939518",
+          "https://openalex.org/W2500751094",
+          "https://openalex.org/W2549019841",
+          "https://openalex.org/W2593864460",
+          "https://openalex.org/W2607892599",
+          "https://openalex.org/W2626967530",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963508788",
+          "https://openalex.org/W2963661177",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2971418622",
+          "https://openalex.org/W2980282514",
+          "https://openalex.org/W3009086677",
+          "https://openalex.org/W3012209028",
+          "https://openalex.org/W3035101152",
+          "https://openalex.org/W3177382889",
+          "https://openalex.org/W3211561698",
+          "https://openalex.org/W4221157176",
+          "https://openalex.org/W4382202556",
+          "https://openalex.org/W4385571417",
+          "https://openalex.org/W4385572786",
+          "https://openalex.org/W4385573323",
+          "https://openalex.org/W4386065840",
+          "https://openalex.org/W4393247884"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?",
+          "semantic: out of distribution detection language models distillation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.024250440917107582,
+        "aliases": [
+          "https://openalex.org/W4404781172"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.15816,
+        "score": 2.15816
+      },
+      {
+        "id": "https://openalex.org/W4401024335",
+        "title": "Large Language Model Guided Knowledge Distillation for Time Series Anomaly Detection",
+        "doi": "https://doi.org/10.24963/ijcai.2024/239",
+        "year": 2024,
+        "abstract": "Self-supervised methods have gained prominence in time series anomaly detection due to the scarcity of available annotations. Nevertheless, they typically demand extensive training data to acquire a generalizable representation map, which conflicts with scenarios of a few available samples, thereby limiting their performance. To overcome the limitation, we propose AnomalyLLM, a knowledge distillation-based time series anomaly detection approach where the student network is trained to mimic the features of the large language model (LLM)-based teacher network that is pretrained on large-scale datasets. During the testing phase, anomalies are detected when the discrepancy between the features of the teacher and student networks is large. To circumvent the student network from learning the teacher network’s feature of anomalous samples, we devise two key strategies. 1) Prototypical signals are incorporated into the student network to consolidate the normal feature extraction. 2) We use synthetic anomalies to enlarge the representation gap between the two networks. AnomalyLLM demonstrates state-of-the-art performance on 15 datasets, improving accuracy by at least 14.5% in the UCR dataset.",
+        "authors": [
+          "Chen Liu",
+          "Shibo He",
+          "Qihang Zhou",
+          "Shizhong Li",
+          "Wenchao Meng"
+        ],
+        "venue": "International Joint Conference on Artificial Intelligence",
+        "citations": 85,
+        "open_access": true,
+        "url": "https://doi.org/10.24963/ijcai.2024/239",
+        "pdf_url": "https://arxiv.org/pdf/2401.15123",
+        "references": [
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W2765308781",
+          "https://openalex.org/W2803697594",
+          "https://openalex.org/W2950361482",
+          "https://openalex.org/W2965433388",
+          "https://openalex.org/W3005893373",
+          "https://openalex.org/W3030708895",
+          "https://openalex.org/W3034314048",
+          "https://openalex.org/W3046296398",
+          "https://openalex.org/W3081497074",
+          "https://openalex.org/W3089028909",
+          "https://openalex.org/W3091751937",
+          "https://openalex.org/W3099971460",
+          "https://openalex.org/W3108261849",
+          "https://openalex.org/W3163375505",
+          "https://openalex.org/W3169450514",
+          "https://openalex.org/W3190152617",
+          "https://openalex.org/W3199473923",
+          "https://openalex.org/W3204263062",
+          "https://openalex.org/W4221150214",
+          "https://openalex.org/W4281388377",
+          "https://openalex.org/W4283696437",
+          "https://openalex.org/W4289866548",
+          "https://openalex.org/W4302013153",
+          "https://openalex.org/W4303438998",
+          "https://openalex.org/W4310416691",
+          "https://openalex.org/W4312274522",
+          "https://openalex.org/W4365398010",
+          "https://openalex.org/W4375959039",
+          "https://openalex.org/W4378697395",
+          "https://openalex.org/W4382239918",
+          "https://openalex.org/W4385562572",
+          "https://openalex.org/W4385965698",
+          "https://openalex.org/W4387355843",
+          "https://openalex.org/W4387427696",
+          "https://openalex.org/W4387559560",
+          "https://openalex.org/W4387724855",
+          "https://openalex.org/W4390590953",
+          "https://openalex.org/W4391054939",
+          "https://openalex.org/W4394699135"
+        ],
+        "arxiv_id": "2401.15123",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: knowledge distillation language models textual out of distribution detection",
+          "keyword: knowledge distillation anomaly detection text classification",
+          "keyword: out of distribution detection language models distillation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.04670793048402157,
+        "aliases": [
+          "https://openalex.org/W4401024335"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.15662,
+        "score": 2.15662
+      },
+      {
+        "id": "https://openalex.org/W4388964606",
+        "title": "Detecting out-of-distribution text using topological features of transformer-based language models",
+        "doi": "https://doi.org/10.48550/arxiv.2311.13102",
+        "year": 2024,
+        "abstract": "To safeguard machine learning systems that operate on textual data against out-of-distribution (OOD) inputs that could cause unpredictable behaviour, we explore the use of topological features of self-attention maps from transformer-based language models to detect when input text is out of distribution. Self-attention forms the core of transformer-based language models, dynamically assigning vectors to words based on context, thus in theory our methodology is applicable to any transformer-based language model with multihead self-attention. We evaluate our approach on BERT and compare it to a traditional OOD approach using CLS embeddings. Our results show that our approach outperforms CLS embeddings in distinguishing in-distribution samples from far-out-of-domain samples, but struggles with near or same-domain datasets.",
+        "authors": [
+          "Andres Pollano",
+          "Chaudhuri, Anupam",
+          "Simmons, Anj"
+        ],
+        "venue": "CEUR Workshop Proceedings",
+        "citations": 4,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2311.13102",
+        "pdf_url": "https://ceur-ws.org/Vol-3856/paper_3.pdf",
+        "references": [
+          "https://openalex.org/W2062279006",
+          "https://openalex.org/W2113459411",
+          "https://openalex.org/W2606974598",
+          "https://openalex.org/W2867167548",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2964534207",
+          "https://openalex.org/W3121064530",
+          "https://openalex.org/W3201369838",
+          "https://openalex.org/W3211439810",
+          "https://openalex.org/W4206339000",
+          "https://openalex.org/W4223977507",
+          "https://openalex.org/W4283780544",
+          "https://openalex.org/W4284670372",
+          "https://openalex.org/W4297165521",
+          "https://openalex.org/W4310273902",
+          "https://openalex.org/W4385570168",
+          "https://openalex.org/W4389215127",
+          "https://openalex.org/W4399929809"
+        ],
+        "arxiv_id": "2311.13102",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.0125,
+        "aliases": [
+          "https://openalex.org/W4388964606"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.1547,
+        "score": 2.1547
+      },
+      {
+        "id": "https://openalex.org/W4393160778",
+        "title": "Unsupervised Layer-Wise Score Aggregation for Textual OOD Detection",
+        "doi": "https://doi.org/10.1609/aaai.v38i16.29742",
+        "year": 2024,
+        "abstract": "Out-of-distribution (OOD) detection is a rapidly growing field due to new robustness and security requirements driven by an increased number of AI-based systems. Existing OOD textual detectors often rely on anomaly scores (\\textit{e.g.}, Mahalanobis distance) computed on the embedding output of the last layer of the encoder. In this work, we observe that OOD detection performance varies greatly depending on the task and layer output. More importantly, we show that the usual choice (the last layer) is rarely the best one for OOD detection and that far better results can be achieved, provided that an oracle selects the best layer. We propose a data-driven, unsupervised method to leverage this observation to combine layer-wise anomaly scores. In addition, we extend classical textual OOD benchmarks by including classification tasks with a more significant number of classes (up to 150), which reflects more realistic settings. On this augmented benchmark, we show that the proposed post-aggregation methods achieve robust and consistent results comparable to using the best layer according to an oracle while removing manual feature selection altogether.",
+        "authors": [
+          "Maxime Darrin",
+          "Guillaume Staerman",
+          "Eduardo Dadalto Camara Gomes",
+          "Jackie Chi Kit Cheung",
+          "Pablo Piantanida",
+          "Pierre Colombo"
+        ],
+        "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "citations": 27,
+        "open_access": true,
+        "url": "https://doi.org/10.1609/aaai.v38i16.29742",
+        "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/29742/31278",
+        "references": [
+          "https://openalex.org/W1493526108",
+          "https://openalex.org/W1572786359",
+          "https://openalex.org/W1970409510",
+          "https://openalex.org/W2006647942",
+          "https://openalex.org/W2096152098",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2113459411",
+          "https://openalex.org/W2251939518",
+          "https://openalex.org/W2253609223",
+          "https://openalex.org/W2296719434",
+          "https://openalex.org/W2531327146",
+          "https://openalex.org/W2607892599",
+          "https://openalex.org/W2735138736",
+          "https://openalex.org/W2767414122",
+          "https://openalex.org/W2793381978",
+          "https://openalex.org/W2799054028",
+          "https://openalex.org/W2867167548",
+          "https://openalex.org/W2887344700",
+          "https://openalex.org/W2891555348",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2896811665",
+          "https://openalex.org/W2901324294",
+          "https://openalex.org/W2907106603",
+          "https://openalex.org/W2911598536",
+          "https://openalex.org/W2945456671",
+          "https://openalex.org/W2948689753",
+          "https://openalex.org/W2963693742",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2970752815",
+          "https://openalex.org/W2971418622",
+          "https://openalex.org/W2976969310",
+          "https://openalex.org/W2978017171",
+          "https://openalex.org/W2981902149",
+          "https://openalex.org/W2982180741",
+          "https://openalex.org/W2990704537",
+          "https://openalex.org/W3012396850",
+          "https://openalex.org/W3017190214",
+          "https://openalex.org/W3022113899",
+          "https://openalex.org/W3032375861",
+          "https://openalex.org/W3034408878"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014925373134328358,
+        "aliases": [
+          "https://openalex.org/W4393160778"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.13448,
+        "score": 2.13448
+      },
+      {
+        "id": "https://openalex.org/W3034368386",
+        "title": "Knowledge Distillation: A Survey",
+        "doi": "https://doi.org/10.1007/s11263-021-01453-z",
+        "year": 2021,
+        "abstract": "",
+        "authors": [
+          "Jianping Gou",
+          "Baosheng Yu",
+          "Stephen J. Maybank",
+          "Dacheng Tao"
+        ],
+        "venue": "International Journal of Computer Vision",
+        "citations": 5849,
+        "open_access": true,
+        "url": "https://doi.org/10.1007/s11263-021-01453-z",
+        "pdf_url": "https://arxiv.org/pdf/2006.05525",
+        "references": [
+          "https://openalex.org/W591148856",
+          "https://openalex.org/W753847829",
+          "https://openalex.org/W1690739335",
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W1836465849",
+          "https://openalex.org/W1845051632",
+          "https://openalex.org/W1902934009",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2134797427",
+          "https://openalex.org/W2163605009",
+          "https://openalex.org/W2163922914",
+          "https://openalex.org/W2167215970",
+          "https://openalex.org/W2174868984",
+          "https://openalex.org/W2178031510",
+          "https://openalex.org/W2182629226",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2232010405",
+          "https://openalex.org/W2233116163",
+          "https://openalex.org/W2253986341",
+          "https://openalex.org/W2257979135",
+          "https://openalex.org/W2294370754",
+          "https://openalex.org/W2300770211",
+          "https://openalex.org/W2323738766",
+          "https://openalex.org/W2337627957",
+          "https://openalex.org/W2463402750",
+          "https://openalex.org/W2473930607",
+          "https://openalex.org/W2507699225",
+          "https://openalex.org/W2508418541",
+          "https://openalex.org/W2526170246",
+          "https://openalex.org/W2531409750",
+          "https://openalex.org/W2532781556",
+          "https://openalex.org/W2541993794",
+          "https://openalex.org/W2543539599",
+          "https://openalex.org/W2544912866",
+          "https://openalex.org/W2560540238",
+          "https://openalex.org/W2561238782",
+          "https://openalex.org/W2586087033",
+          "https://openalex.org/W2587694128",
+          "https://openalex.org/W2592691248",
+          "https://openalex.org/W2612445135"
+        ],
+        "arxiv_id": "2006.05525",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: knowledge distillation language models textual out of distribution detection",
+          "keyword: knowledge distillation anomaly detection text classification"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.030776515151515152,
+        "aliases": [
+          "https://openalex.org/W3034368386"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.09602,
+        "score": 2.09602
+      },
+      {
+        "id": "https://openalex.org/W4399399234",
+        "title": "Envisioning Outlier Exposure by Large Language Models for Out-of-Distribution Detection",
+        "doi": "https://doi.org/10.48550/arxiv.2406.00806",
+        "year": 2024,
+        "abstract": "Detecting out-of-distribution (OOD) samples is essential when deploying machine learning models in open-world scenarios. Zero-shot OOD detection, requiring no training on in-distribution (ID) data, has been possible with the advent of vision-language models like CLIP. Existing methods build a text-based classifier with only closed-set labels. However, this largely restricts the inherent capability of CLIP to recognize samples from large and open label space. In this paper, we propose to tackle this constraint by leveraging the expert knowledge and reasoning capability of large language models (LLM) to Envision potential Outlier Exposure, termed EOE, without access to any actual OOD data. Owing to better adaptation to open-world scenarios, EOE can be generalized to different tasks, including far, near, and fine-grained OOD detection. Technically, we design (1) LLM prompts based on visual similarity to generate potential outlier class labels specialized for OOD detection, as well as (2) a new score function based on potential outlier penalty to distinguish hard OOD samples effectively. Empirically, EOE achieves state-of-the-art performance across different OOD tasks and can be effectively scaled to the ImageNet-1K dataset. The code is publicly available at: https://github.com/tmlr-group/EOE.",
+        "authors": [
+          "Cao, Chentao",
+          "Zhun Zhong",
+          "Zhanke Zhou",
+          "Liu, Yang",
+          "Tongliang Liu",
+          "Bo Han"
+        ],
+        "venue": "International Conference on Machine Learning",
+        "citations": 55,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2406.00806",
+        "pdf_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/cao24d/cao24d.pdf",
+        "references": [
+          "https://openalex.org/W12634471",
+          "https://openalex.org/W967544008",
+          "https://openalex.org/W1797268635",
+          "https://openalex.org/W1875842236",
+          "https://openalex.org/W1977295328",
+          "https://openalex.org/W2017814585",
+          "https://openalex.org/W2047643928",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2138011018",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2531327146",
+          "https://openalex.org/W2732026016",
+          "https://openalex.org/W2767414122",
+          "https://openalex.org/W2797977484",
+          "https://openalex.org/W2886641317",
+          "https://openalex.org/W2904693122",
+          "https://openalex.org/W2904981516",
+          "https://openalex.org/W2905631704",
+          "https://openalex.org/W2948689753",
+          "https://openalex.org/W2970018230",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W3009328596",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3113089224",
+          "https://openalex.org/W3119786062",
+          "https://openalex.org/W3125314187",
+          "https://openalex.org/W3126337491",
+          "https://openalex.org/W3135367836",
+          "https://openalex.org/W3181933907",
+          "https://openalex.org/W3198377975",
+          "https://openalex.org/W3203485920",
+          "https://openalex.org/W3207447946",
+          "https://openalex.org/W3208763156",
+          "https://openalex.org/W3212962470",
+          "https://openalex.org/W4223977507",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4283317722",
+          "https://openalex.org/W4283819124",
+          "https://openalex.org/W4312284582",
+          "https://openalex.org/W4312310776"
+        ],
+        "arxiv_id": "2406.00806",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://openalex.org/W4399399234"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.0919,
+        "score": 2.0919
+      },
+      {
+        "id": "https://openalex.org/W4375861276",
+        "title": "Two-stage reverse knowledge distillation incorporated and Self-Supervised Masking strategy for industrial anomaly detection",
+        "doi": "https://doi.org/10.1016/j.knosys.2023.110611",
+        "year": 2023,
+        "abstract": "",
+        "authors": [
+          "Guoxiang Tong",
+          "Quanquan Li",
+          "Yan Song"
+        ],
+        "venue": "Knowledge-Based Systems",
+        "citations": 38,
+        "open_access": false,
+        "url": "https://doi.org/10.1016/j.knosys.2023.110611",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1522301498",
+          "https://openalex.org/W2040990397",
+          "https://openalex.org/W2132870739",
+          "https://openalex.org/W2133665775",
+          "https://openalex.org/W2156387975",
+          "https://openalex.org/W2163605009",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2752782242",
+          "https://openalex.org/W2803446235",
+          "https://openalex.org/W2803674491",
+          "https://openalex.org/W2803697594",
+          "https://openalex.org/W2803969099",
+          "https://openalex.org/W2948982773",
+          "https://openalex.org/W2964137095",
+          "https://openalex.org/W2976482555",
+          "https://openalex.org/W2987228832",
+          "https://openalex.org/W2987821246",
+          "https://openalex.org/W3005949141",
+          "https://openalex.org/W3011738477",
+          "https://openalex.org/W3014819769",
+          "https://openalex.org/W3023868590",
+          "https://openalex.org/W3034314048",
+          "https://openalex.org/W3040197085",
+          "https://openalex.org/W3048633961",
+          "https://openalex.org/W3092704883",
+          "https://openalex.org/W3099658315",
+          "https://openalex.org/W3106848223",
+          "https://openalex.org/W3108261849",
+          "https://openalex.org/W3140120701",
+          "https://openalex.org/W3154719617",
+          "https://openalex.org/W3159648608",
+          "https://openalex.org/W3166166117",
+          "https://openalex.org/W3186300274",
+          "https://openalex.org/W3189108671",
+          "https://openalex.org/W3191585269",
+          "https://openalex.org/W3195599616",
+          "https://openalex.org/W3197294349",
+          "https://openalex.org/W3200904534",
+          "https://openalex.org/W3202233540",
+          "https://openalex.org/W3203598078"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: knowledge distillation anomaly detection text classification"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015151515151515152,
+        "aliases": [
+          "https://openalex.org/W4375861276"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.08088,
+        "score": 2.08088
+      },
+      {
+        "id": "https://openalex.org/W4399929809",
+        "title": "Generalized Out-of-Distribution Detection: A Survey",
+        "doi": "https://doi.org/10.1007/s11263-024-02117-4",
+        "year": 2024,
+        "abstract": "",
+        "authors": [
+          "Jingkang Yang",
+          "Kaiyang Zhou",
+          "Yixuan Li",
+          "Ziwei Liu"
+        ],
+        "venue": "International Journal of Computer Vision",
+        "citations": 1837,
+        "open_access": true,
+        "url": "https://doi.org/10.1007/s11263-024-02117-4",
+        "pdf_url": "https://arxiv.org/pdf/2110.11334",
+        "references": [
+          "https://openalex.org/W46659105",
+          "https://openalex.org/W61962043",
+          "https://openalex.org/W150914396",
+          "https://openalex.org/W572355794",
+          "https://openalex.org/W582134693",
+          "https://openalex.org/W1032927584",
+          "https://openalex.org/W1499399937",
+          "https://openalex.org/W1500351990",
+          "https://openalex.org/W1505878979",
+          "https://openalex.org/W1530944465",
+          "https://openalex.org/W1534477342",
+          "https://openalex.org/W1543388142",
+          "https://openalex.org/W1567512734",
+          "https://openalex.org/W1577499353",
+          "https://openalex.org/W1595276678",
+          "https://openalex.org/W1673310716",
+          "https://openalex.org/W1677182931",
+          "https://openalex.org/W1824259148",
+          "https://openalex.org/W1917989004",
+          "https://openalex.org/W1932198206",
+          "https://openalex.org/W1945616565",
+          "https://openalex.org/W1959608418",
+          "https://openalex.org/W1968262959",
+          "https://openalex.org/W1969082358",
+          "https://openalex.org/W1971935224",
+          "https://openalex.org/W1981367467",
+          "https://openalex.org/W1992479858",
+          "https://openalex.org/W1996118086",
+          "https://openalex.org/W2003092530",
+          "https://openalex.org/W2015468740",
+          "https://openalex.org/W2018459374",
+          "https://openalex.org/W2018573225",
+          "https://openalex.org/W2018588330",
+          "https://openalex.org/W2020657476",
+          "https://openalex.org/W2025946330",
+          "https://openalex.org/W2032280284",
+          "https://openalex.org/W2036021116",
+          "https://openalex.org/W2040975718",
+          "https://openalex.org/W2042790056",
+          "https://openalex.org/W2058625389"
+        ],
+        "arxiv_id": "2110.11334",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: knowledge distillation language models textual out of distribution detection",
+          "keyword: out of distribution detection language models distillation"
+        ],
+        "criteria": [],
+        "rrf": 0.02292152292152292,
+        "aliases": [
+          "https://openalex.org/W4399929809"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.05655,
+        "score": 2.05655
+      },
+      {
+        "id": "https://openalex.org/W4401042269",
+        "title": "GOLD: Generalized Knowledge Distillation via Out-of-Distribution-Guided Language Data Generation",
+        "doi": "https://doi.org/10.18653/v1/2024.findings-naacl.272",
+        "year": 2024,
+        "abstract": "Knowledge distillation from LLMs is essential for the efficient deployment of language models. Prior works have proposed data generation using LLMs for preparing distilled models. We argue that generating data with LLMs is prone to sampling mainly from the center of original content distribution. This limitation hinders the distilled model from learning the true underlying data distribution and to forget the tails of the distributions (samples with lower probability). To this end, we propose GOLD, a task-agnostic data generation and knowledge distillation framework, which employs an iterative out-of-distribution-guided feedback mechanism for the LLM. As a result, the generated data improves the generalizability of distilled models. An energy-based OOD evaluation approach is also introduced to deal with noisy generated data. Our extensive experiments on 10 different classification and sequence-to-sequence tasks in NLP show that GOLD respectively outperforms prior arts and the LLM with an average improvement of 5% and 14%. We will also show that the proposed method is applicable to less explored and novel tasks. Code is available in the Appendix.",
+        "authors": [
+          "Mohsen Gholami",
+          "Mohammad Akbari",
+          "Tianxi Hu",
+          "Vaden Masrani",
+          "Zhiguo Wang",
+          "Yong Zhang"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: NAACL",
+        "citations": 11,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.findings-naacl.272",
+        "pdf_url": "https://aclanthology.org/2024.findings-naacl.272.pdf",
+        "references": [
+          "https://openalex.org/W2090487162",
+          "https://openalex.org/W2154652894",
+          "https://openalex.org/W2923014074",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2981873476",
+          "https://openalex.org/W3003928769",
+          "https://openalex.org/W3101367735",
+          "https://openalex.org/W3138392969",
+          "https://openalex.org/W4221147223",
+          "https://openalex.org/W4286900343",
+          "https://openalex.org/W4327668989",
+          "https://openalex.org/W4378499145",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385567101",
+          "https://openalex.org/W4385571011",
+          "https://openalex.org/W4385573325",
+          "https://openalex.org/W4386566731",
+          "https://openalex.org/W4389524489",
+          "https://openalex.org/W4390871949"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?",
+          "keyword: out of distribution detection language models distillation",
+          "semantic: out of distribution detection language models distillation"
+        ],
+        "criteria": [],
+        "rrf": 0.03823245478224441,
+        "aliases": [
+          "https://openalex.org/W4401042269"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.02996,
+        "score": 2.02996
+      },
+      {
+        "id": "https://openalex.org/W4317672125",
+        "title": "A Cohesive Distillation Architecture for Neural Language Models",
+        "doi": "https://doi.org/10.48550/arxiv.2301.08130",
+        "year": 2023,
+        "abstract": "A recent trend in Natural Language Processing is the exponential growth in Language Model (LM) size, which prevents research groups without a necessary hardware infrastructure from taking part in the development process. This study investigates methods for Knowledge Distillation (KD) to provide efficient alternatives to large-scale models. In this context, KD means the extraction of information about language encoded in a Neural Network and Lexical Knowledge Databases. To test our hypothesis that efficient architectures can gain knowledge from LMs and extract valuable information from lexical sources, we developed two methods. First, we present a technique to learn confident probability distribution for Masked Language Modeling by prediction weighting of multiple teacher networks. Second, we propose a method for Word Sense Disambiguation (WSD) and lexical KD that is general enough to be adapted to many LMs.Our results show that KD with multiple teachers leads to an improved training convergence. When using our lexical pre-training method, LM characteristics are not lost, leading to increased performance in Natural Language Understanding (NLU) tasks over the state-of-the-art while adding no parameters. Moreover, the improved semantic understanding of our model increased the task performance beyond WSD and NLU in a real-problem scenario (Plagiarism Detection). This study suggests that sophisticated training methods and network architectures can be superior over scaling trainable parameters. On this basis, we suggest the research area should encourage the development and use of efficient models and rate impacts resulting from growing LM size equally against task performance.v I express my special thanks to Norman Meuschke and Tomáš Foltýnek for their support and helpful discussions in our joint research projects. Furthermore, I want to",
+        "authors": [
+          "Jan Philip Wahle"
+        ],
+        "venue": "arXiv",
+        "citations": 3,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2301.08130",
+        "pdf_url": "https://arxiv.org/pdf/2301.08130",
+        "references": [
+          "https://openalex.org/W1483870316",
+          "https://openalex.org/W1498436455",
+          "https://openalex.org/W1508567213",
+          "https://openalex.org/W1566289585",
+          "https://openalex.org/W1614298861",
+          "https://openalex.org/W1690739335",
+          "https://openalex.org/W1816313093",
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W1934041838",
+          "https://openalex.org/W2004075483",
+          "https://openalex.org/W2016089260",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2065157922",
+          "https://openalex.org/W2096194908",
+          "https://openalex.org/W2102184039",
+          "https://openalex.org/W2107878631",
+          "https://openalex.org/W2121879602",
+          "https://openalex.org/W2131540451",
+          "https://openalex.org/W2131744502",
+          "https://openalex.org/W2133564696",
+          "https://openalex.org/W2133656308",
+          "https://openalex.org/W2153579005",
+          "https://openalex.org/W2157331557",
+          "https://openalex.org/W2402268235",
+          "https://openalex.org/W2438439141",
+          "https://openalex.org/W2480068437",
+          "https://openalex.org/W2566563465",
+          "https://openalex.org/W2612953412",
+          "https://openalex.org/W2731516819",
+          "https://openalex.org/W2739879705",
+          "https://openalex.org/W2740714844",
+          "https://openalex.org/W2740782137",
+          "https://openalex.org/W2743289088",
+          "https://openalex.org/W2775461895",
+          "https://openalex.org/W2787560479",
+          "https://openalex.org/W2805206884",
+          "https://openalex.org/W2866343820",
+          "https://openalex.org/W2885185669",
+          "https://openalex.org/W2886756692",
+          "https://openalex.org/W2891031945"
+        ],
+        "arxiv_id": "2301.08130",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: out of distribution detection language models distillation"
+        ],
+        "criteria": [],
+        "rrf": 0.020416666666666666,
+        "aliases": [
+          "https://openalex.org/W4317672125",
+          "https://openalex.org/W4318768054"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.0259,
+        "score": 2.0259
+      },
+      {
+        "id": "https://openalex.org/W4386566613",
+        "title": "Fine-Tuning Deteriorates General Textual Out-of-Distribution Detection by Distorting Task-Agnostic Features",
+        "doi": "https://doi.org/10.18653/v1/2023.findings-eacl.41",
+        "year": 2023,
+        "abstract": "Detecting out-of-distribution (OOD) inputs is crucial for the safe deployment of natural language processing (NLP) models. Though existing methods, especially those based on the statistics in the feature space of fine-tuned pre-trained language models (PLMs), are claimed to be effective, their effectiveness on different types of distribution shifts remains underexplored. In this work, we take the first step to comprehensively evaluate the mainstream textual OOD detection methods for detecting semantic and non-semantic shifts. We find that: (1) no existing method behaves well in both settings; (2) fine-tuning PLMs on in-distribution data benefits detecting semantic shifts but severely deteriorates detecting non-semantic shifts, which can be attributed to the distortion of task-agnostic features. To alleviate the issue, we present a simple yet effective general OOD score named GNOME that integrates the confidence scores derived from the task-agnostic and task-specific representations. Experiments show that GNOME works well in both semantic and non-semantic shift scenarios, and further brings significant improvement on two cross-task benchmarks where both kinds of shifts simultaneously take place. Our code is available at https://github.com/lancopku/GNOME.",
+        "authors": [
+          "Sishuo Chen",
+          "Wenkai Yang",
+          "Xiaohan Bi",
+          "Xu Sun"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: EACL",
+        "citations": 22,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2023.findings-eacl.41",
+        "pdf_url": "https://aclanthology.org/2023.findings-eacl.41.pdf",
+        "references": [
+          "https://openalex.org/W582134693",
+          "https://openalex.org/W1493526108",
+          "https://openalex.org/W1840435438",
+          "https://openalex.org/W1997452128",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2113459411",
+          "https://openalex.org/W2130158090",
+          "https://openalex.org/W2187089797",
+          "https://openalex.org/W2251939518",
+          "https://openalex.org/W2345720230",
+          "https://openalex.org/W2462906003",
+          "https://openalex.org/W2512924740",
+          "https://openalex.org/W2531327146",
+          "https://openalex.org/W2560321925",
+          "https://openalex.org/W2785615365",
+          "https://openalex.org/W2867167548",
+          "https://openalex.org/W2948689753",
+          "https://openalex.org/W2952409498",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963693742",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2964165804",
+          "https://openalex.org/W2964204621",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2968923568",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2971418622",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W2997140799",
+          "https://openalex.org/W3009328596",
+          "https://openalex.org/W3011574394",
+          "https://openalex.org/W3034230713",
+          "https://openalex.org/W3034408878",
+          "https://openalex.org/W3101367735",
+          "https://openalex.org/W3104215796",
+          "https://openalex.org/W3110638534",
+          "https://openalex.org/W3113775519",
+          "https://openalex.org/W3121064530",
+          "https://openalex.org/W3154229486",
+          "https://openalex.org/W3159630167"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?"
+        ],
+        "criteria": [],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://openalex.org/W4386566613"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.01293,
+        "score": 2.01293
+      },
+      {
+        "id": "https://openalex.org/W4323240504",
+        "title": "MixedTeacher: Knowledge Distillation for Fast Inference Textural Anomaly Detection",
+        "doi": "https://doi.org/10.5220/0011633100003417",
+        "year": 2023,
+        "abstract": "For a very long time, unsupervised learning for anomaly detection has been at the heart of image processing research and a stepping stone for high performance industrial automation process. With the emergence of CNN, several methods have been proposed such as Autoencoders, GAN, deep feature extraction, etc. In this paper, we propose a new method based on the promising concept of knowledge distillation which consists of training a network (the student) on normal samples while considering the output of a larger pretrained network (the teacher). The main contributions of this paper are twofold: First, a reduced student architecture with optimal layer selection is proposed, then a new Student-Teacher architecture with network bias reduction combining two teachers is proposed in order to jointly enhance the performance of anomaly detection and its localization accuracy. The proposed texture anomaly detector has an outstanding capability to detect defects in any texture and a fast inference time compared to the SOTA methods.",
+        "authors": [
+          "Simon Thomine",
+          "Hichem Snoussi",
+          "Mahmoud Soua"
+        ],
+        "venue": "International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications (VISIGRAPP)",
+        "citations": 9,
+        "open_access": true,
+        "url": "https://doi.org/10.5220/0011633100003417",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2076758681",
+          "https://openalex.org/W2795647708",
+          "https://openalex.org/W2914570111",
+          "https://openalex.org/W2920949764",
+          "https://openalex.org/W2946948417",
+          "https://openalex.org/W2948982773",
+          "https://openalex.org/W2949650786",
+          "https://openalex.org/W2990943125",
+          "https://openalex.org/W3036401654",
+          "https://openalex.org/W3081828334",
+          "https://openalex.org/W3154719617",
+          "https://openalex.org/W3166166117",
+          "https://openalex.org/W3204520143",
+          "https://openalex.org/W3214308028",
+          "https://openalex.org/W3216908833",
+          "https://openalex.org/W4285288113",
+          "https://openalex.org/W4286588141",
+          "https://openalex.org/W4287119107",
+          "https://openalex.org/W4287281153",
+          "https://openalex.org/W4287887190",
+          "https://openalex.org/W4298289240",
+          "https://openalex.org/W4312772600",
+          "https://openalex.org/W4385195017"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?",
+          "semantic: knowledge distillation anomaly detection text classification"
+        ],
+        "criteria": [],
+        "rrf": 0.02475171886936593,
+        "aliases": [
+          "https://openalex.org/W4323240504"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.00955,
+        "score": 2.00955
+      },
+      {
+        "id": "https://openalex.org/W4385571893",
+        "title": "Pseudo Outlier Exposure for Out-of-Distribution Detection using Pretrained Transformers",
+        "doi": "https://doi.org/10.18653/v1/2023.findings-acl.95",
+        "year": 2023,
+        "abstract": "For real-world language applications, detecting an out-of-distribution (OOD) sample is helpful to alert users or reject such unreliable samples. However, modern over-parameterized language models often produce overconfident predictions for both in-distribution (ID) and OOD samples. In particular, language models suffer from OOD samples with a similar semantic representation to ID samples since these OOD samples lie near the ID manifold.A rejection network can be trained with ID and diverse outlier samples to detect test OOD samples, but explicitly collecting auxiliary OOD datasets brings an additional burden for data collection. In this paper, we propose a simple but effective method called Pseudo Outlier Exposure (POE) that constructs a surrogate OOD dataset by sequentially masking tokens related to ID classes. The surrogate OOD sample introduced by POE shows a similar representation to ID data, which is most effective in training a rejection network. Our method does not require any external OOD data and can be easily implemented within off-the-shelf Transformers.A comprehensive comparison with state-of-the-art algorithms demonstrates POE’s competitiveness on several text classification benchmarks.",
+        "authors": [
+          "Jaeyoung Kim",
+          "Kyuheon Jung",
+          "Dongbin Na",
+          "Sion Jang",
+          "Eunbin Park",
+          "Sungchul Choi"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "citations": 15,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2023.findings-acl.95",
+        "pdf_url": "https://aclanthology.org/2023.findings-acl.95.pdf",
+        "references": [
+          "https://openalex.org/W2113459411",
+          "https://openalex.org/W2170240176",
+          "https://openalex.org/W2251939518",
+          "https://openalex.org/W2531327146",
+          "https://openalex.org/W2560321925",
+          "https://openalex.org/W2768927604",
+          "https://openalex.org/W2867167548",
+          "https://openalex.org/W2904981516",
+          "https://openalex.org/W2908510526",
+          "https://openalex.org/W2950813464",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963693742",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2968210605",
+          "https://openalex.org/W2970586934",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W2991382858",
+          "https://openalex.org/W2994934025",
+          "https://openalex.org/W3034230713",
+          "https://openalex.org/W3034978746",
+          "https://openalex.org/W3099142828",
+          "https://openalex.org/W3101367735",
+          "https://openalex.org/W3106061119",
+          "https://openalex.org/W3116248585",
+          "https://openalex.org/W3159630167",
+          "https://openalex.org/W3211439810",
+          "https://openalex.org/W3213465214",
+          "https://openalex.org/W4206339000",
+          "https://openalex.org/W4254182148",
+          "https://openalex.org/W4285141652",
+          "https://openalex.org/W4312284582",
+          "https://openalex.org/W6885007896"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?"
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W4385571893"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.98039,
+        "score": 1.98039
+      },
+      {
+        "id": "https://openalex.org/W4300980582",
+        "title": "Out-of-Distribution Detection and Selective Generation for Conditional Language Models",
+        "doi": "https://doi.org/10.48550/arxiv.2209.15558",
+        "year": 2023,
+        "abstract": "Machine learning algorithms typically assume independent and identically distributed samples in training and at test time. Much work has shown that high-performing ML classifiers can degrade significantly and provide overly-confident, wrong classification predictions, particularly for out-of-distribution (OOD) inputs. Conditional language models (CLMs) are predominantly trained to classify the next token in an output sequence, and may suffer even worse degradation on OOD inputs as the prediction is done auto-regressively over many steps. Furthermore, the space of potential low-quality outputs is larger as arbitrary text can be generated and it is important to know when to trust the generated output. We present a highly accurate and lightweight OOD detection method for CLMs, and demonstrate its effectiveness on abstractive summarization and translation. We also show how our method can be used under the common and realistic setting of distribution shift for selective generation (analogous to selective prediction for classification) of high-quality outputs, while automatically abstaining from low-quality ones, enabling safer deployment of generative language models.",
+        "authors": [
+          "Jie Ren",
+          "Jiaming Luo",
+          "Yao Zhao",
+          "K. Siva Krishna",
+          "Saleh, Mohammad",
+          "Balaji Lakshminarayanan",
+          "Peter J. Liu"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 256,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2209.15558",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1544827683",
+          "https://openalex.org/W1932198206",
+          "https://openalex.org/W1945616565",
+          "https://openalex.org/W2147947791",
+          "https://openalex.org/W2161813894",
+          "https://openalex.org/W2251994258",
+          "https://openalex.org/W2525778437",
+          "https://openalex.org/W2531327146",
+          "https://openalex.org/W2560321925",
+          "https://openalex.org/W2606974598",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2767414122",
+          "https://openalex.org/W2787214294",
+          "https://openalex.org/W2797328513",
+          "https://openalex.org/W2799064010",
+          "https://openalex.org/W2867167548",
+          "https://openalex.org/W2888482885",
+          "https://openalex.org/W2889746679",
+          "https://openalex.org/W2899386490",
+          "https://openalex.org/W2904981516",
+          "https://openalex.org/W2938704169",
+          "https://openalex.org/W2947681066",
+          "https://openalex.org/W2948194985",
+          "https://openalex.org/W2948689753",
+          "https://openalex.org/W2963613748",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2982407184",
+          "https://openalex.org/W2983040767",
+          "https://openalex.org/W2989743967",
+          "https://openalex.org/W3021338988",
+          "https://openalex.org/W3023783150",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3034408878",
+          "https://openalex.org/W3034715004",
+          "https://openalex.org/W3035016936",
+          "https://openalex.org/W3035128703",
+          "https://openalex.org/W3035898727",
+          "https://openalex.org/W3041609598",
+          "https://openalex.org/W3044129898"
+        ],
+        "arxiv_id": "2209.15558",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: out of distribution detection language models distillation"
+        ],
+        "criteria": [],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://openalex.org/W4300980582"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.96933,
+        "score": 1.96933
+      },
+      {
+        "id": "https://openalex.org/W4403221502",
+        "title": "Survey on Knowledge Distillation for Large Language Models: Methods, Evaluation, and Application",
+        "doi": "https://doi.org/10.1145/3699518",
+        "year": 2025,
+        "abstract": "Large Language Models (LLMs) have showcased exceptional capabilities in various domains, attracting significant interest from both academia and industry. Despite their impressive performance, the substantial size and computational demands of LLMs pose considerable challenges for practical deployment, particularly in environments with limited resources. The endeavor to compress language models while maintaining their accuracy has become a focal point of research. Among the various methods, knowledge distillation has emerged as an effective technique to enhance inference speed without greatly compromising performance. This article presents a thorough survey from three aspects: method, evaluation, and application, exploring knowledge distillation techniques tailored specifically for LLMs. Specifically, we divide the methods into white-box KD and black-box KD to better illustrate their differences. Furthermore, we also explored the evaluation tasks and distillation effects between different distillation methods and proposed directions for future research. Through in-depth understanding of the latest advancements and practical applications, this survey provides valuable resources for researchers, paving the way for sustained progress in this field.",
+        "authors": [
+          "Chuanpeng Yang",
+          "Yao Tai Zhu",
+          "Lu Wang",
+          "Yidong Wang",
+          "Qian Chen",
+          "Chenlong Gao",
+          "Bingjie Yan",
+          "Yiqiang Chen"
+        ],
+        "venue": "ACM Transactions on Intelligent Systems and Technology",
+        "citations": 239,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3699518",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3699518",
+        "references": [
+          "https://openalex.org/W131533222",
+          "https://openalex.org/W1690739335",
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W2061873838",
+          "https://openalex.org/W2113459411",
+          "https://openalex.org/W2133280805",
+          "https://openalex.org/W2154652894",
+          "https://openalex.org/W2170240176",
+          "https://openalex.org/W2174424190",
+          "https://openalex.org/W2251935656",
+          "https://openalex.org/W2251939518",
+          "https://openalex.org/W2257408573",
+          "https://openalex.org/W2419501139",
+          "https://openalex.org/W2512924740",
+          "https://openalex.org/W2594633041",
+          "https://openalex.org/W2738674657",
+          "https://openalex.org/W2739351760",
+          "https://openalex.org/W2742113707",
+          "https://openalex.org/W2787560479",
+          "https://openalex.org/W2806120502",
+          "https://openalex.org/W2886851211",
+          "https://openalex.org/W2888482885",
+          "https://openalex.org/W2890894339",
+          "https://openalex.org/W2891012317",
+          "https://openalex.org/W2903314293",
+          "https://openalex.org/W2919420119",
+          "https://openalex.org/W2923014074",
+          "https://openalex.org/W2924902521",
+          "https://openalex.org/W2939876107",
+          "https://openalex.org/W2947312908",
+          "https://openalex.org/W2951939640",
+          "https://openalex.org/W2962798930",
+          "https://openalex.org/W2962994687",
+          "https://openalex.org/W2963323070",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963736842",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2963995027",
+          "https://openalex.org/W2969515962",
+          "https://openalex.org/W2970476646"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: knowledge distillation language models textual out of distribution detection",
+          "keyword: out of distribution detection language models distillation"
+        ],
+        "criteria": [],
+        "rrf": 0.029083245521601686,
+        "aliases": [
+          "https://openalex.org/W4403221502"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.95958,
+        "score": 1.95958
+      },
+      {
+        "id": "https://openalex.org/W4386719732",
+        "title": "KDDT: Knowledge Distillation-Empowered Digital Twin for Anomaly Detection",
+        "doi": "https://doi.org/10.1145/3611643.3613879",
+        "year": 2023,
+        "abstract": "Cyber-physical systems (CPSs), like train control and management systems (TCMS), are becoming ubiquitous in critical infrastructures. As safety-critical systems, ensuring their dependability during operation is crucial. Digital twins (DTs) have been increasingly studied for this purpose owing to their capability of runtime monitoring and warning, prediction and detection of anomalies, etc. However, constructing a DT for anomaly detection in TCMS necessitates sufficient training data and extracting both chronological and context features with high quality. Hence, in this paper, we propose a novel method named KDDT for TCMS anomaly detection. KDDT harnesses a language model (LM) and a long short-term memory (LSTM) network to extract contexts and chronological features, respectively. To enrich data volume, KDDT benefits from out-of-domain data with knowledge distillation (KD). We evaluated KDDT with two datasets from our industry partner Alstom and obtained the F1 scores of 0.931 and 0.915, respectively, demonstrating the effectiveness of KDDT. We also explored individual contributions of the DT model, LM, and KD to the overall performance of KDDT, via a comprehensive empirical study, and observed average F1 score improvements of 12.4%, 3%, and 6.05%, respectively.",
+        "authors": [
+          "Qinghua Xu",
+          "Shaukat Ali",
+          "Tao Yue",
+          "Nedim Zaimovic",
+          "Inderjeet Singh"
+        ],
+        "venue": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+        "citations": 15,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3611643.3613879",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3611643.3613879",
+        "references": [
+          "https://openalex.org/W1543388142",
+          "https://openalex.org/W2007178835",
+          "https://openalex.org/W2138428785",
+          "https://openalex.org/W2278186031",
+          "https://openalex.org/W2346505350",
+          "https://openalex.org/W2594033539",
+          "https://openalex.org/W2734915908",
+          "https://openalex.org/W2766315530",
+          "https://openalex.org/W2787560479",
+          "https://openalex.org/W2790556686",
+          "https://openalex.org/W2794284562",
+          "https://openalex.org/W2883778034",
+          "https://openalex.org/W2887130502",
+          "https://openalex.org/W2891602716",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2899771611",
+          "https://openalex.org/W2908510526",
+          "https://openalex.org/W2919231285",
+          "https://openalex.org/W2944299032",
+          "https://openalex.org/W2944851425",
+          "https://openalex.org/W2953291403",
+          "https://openalex.org/W2985576076",
+          "https://openalex.org/W3012041784",
+          "https://openalex.org/W3086963535",
+          "https://openalex.org/W3136021864",
+          "https://openalex.org/W3144293453",
+          "https://openalex.org/W3159888105",
+          "https://openalex.org/W3164160032",
+          "https://openalex.org/W3164800436",
+          "https://openalex.org/W3165946426",
+          "https://openalex.org/W3197822720",
+          "https://openalex.org/W3216171614",
+          "https://openalex.org/W4210793970",
+          "https://openalex.org/W4253802431",
+          "https://openalex.org/W4283026156",
+          "https://openalex.org/W4289021311",
+          "https://openalex.org/W4295064770",
+          "https://openalex.org/W4308643157",
+          "https://openalex.org/W4308643563",
+          "https://openalex.org/W4311411307"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: knowledge distillation language models textual out of distribution detection",
+          "keyword: knowledge distillation anomaly detection text classification"
+        ],
+        "criteria": [],
+        "rrf": 0.02832415420928403,
+        "aliases": [
+          "https://openalex.org/W4386719732"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.95735,
+        "score": 1.95735
+      },
+      {
+        "id": "https://openalex.org/W4400644218",
+        "title": "A Survey on Symbolic Knowledge Distillation of Large Language Models",
+        "doi": "https://doi.org/10.1109/tai.2024.3428519",
+        "year": 2024,
+        "abstract": "This survey article delves into the emerging and critical area of symbolic knowledge distillation in large language models (LLMs). As LLMs such as generative pretrained transformer-3 (GPT-3) and bidirectional encoder representations from transformers (BERT) continue to expand in scale and complexity, the challenge of effectively harnessing their extensive knowledge becomes paramount. This survey concentrates on the process of distilling the intricate, often implicit knowledge contained within these models into a more symbolic, explicit form. This transformation is crucial for enhancing the interpretability, efficiency, and applicability of LLMs. We categorize the existing research based on methodologies and applications, focusing on how symbolic knowledge distillation can be used to improve the transparency and functionality of smaller, more efficient artificial intelligence (AI) models. The survey discusses the core challenges, including maintaining the depth of knowledge in a comprehensible format, and explores the various approaches and techniques that have been developed in this field. We identify gaps in current research and potential opportunities for future advancements. This survey aims to provide a comprehensive overview of symbolic knowledge distillation in LLMs, spotlighting its significance in the progression toward more accessible and efficient AI systems.",
+        "authors": [
+          "Acharya Kamal",
+          "Alvaro Velasquez",
+          "Houbing Song"
+        ],
+        "venue": "IEEE Transactions on Artificial Intelligence",
+        "citations": 84,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/tai.2024.3428519",
+        "pdf_url": "https://arxiv.org/pdf/2408.10210",
+        "references": [
+          "https://openalex.org/W1525482321",
+          "https://openalex.org/W1614298861",
+          "https://openalex.org/W1690739335",
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W1845051632",
+          "https://openalex.org/W1902934009",
+          "https://openalex.org/W2021021293",
+          "https://openalex.org/W2035301451",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2079145130",
+          "https://openalex.org/W2097333193",
+          "https://openalex.org/W2100506586",
+          "https://openalex.org/W2130942839",
+          "https://openalex.org/W2140679639",
+          "https://openalex.org/W2163922914",
+          "https://openalex.org/W2167215970",
+          "https://openalex.org/W2174868984",
+          "https://openalex.org/W2182629226",
+          "https://openalex.org/W2233116163",
+          "https://openalex.org/W2250539671",
+          "https://openalex.org/W2294370754",
+          "https://openalex.org/W2440159969",
+          "https://openalex.org/W2561238782",
+          "https://openalex.org/W2618851150",
+          "https://openalex.org/W2620998106",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2731516819",
+          "https://openalex.org/W2739879705",
+          "https://openalex.org/W2754084392",
+          "https://openalex.org/W2766839578",
+          "https://openalex.org/W2783538964",
+          "https://openalex.org/W2786945063",
+          "https://openalex.org/W2787560479",
+          "https://openalex.org/W2794557536",
+          "https://openalex.org/W2798599891",
+          "https://openalex.org/W2799054028",
+          "https://openalex.org/W2884022415",
+          "https://openalex.org/W2886756692",
+          "https://openalex.org/W2887783173",
+          "https://openalex.org/W2891177506"
+        ],
+        "arxiv_id": "2408.10210",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: knowledge distillation language models textual out of distribution detection",
+          "keyword: out of distribution detection language models distillation"
+        ],
+        "criteria": [],
+        "rrf": 0.028665028665028666,
+        "aliases": [
+          "https://openalex.org/W4400644218"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.91845,
+        "score": 1.91845
+      },
+      {
+        "id": "https://openalex.org/W4392019445",
+        "title": "A Survey on Knowledge Distillation of Large Language Models",
+        "doi": "https://doi.org/10.48550/arxiv.2402.13116",
+        "year": 2024,
+        "abstract": "In the era of Large Language Models (LLMs), Knowledge Distillation (KD) emerges as a pivotal methodology for transferring advanced capabilities from leading proprietary LLMs, such as GPT-4, to their open-source counterparts like LLaMA and Mistral. Additionally, as open-source LLMs flourish, KD plays a crucial role in both compressing these models, and facilitating their self-improvement by employing themselves as teachers. This paper presents a comprehensive survey of KD's role within the realm of LLM, highlighting its critical function in imparting advanced knowledge to smaller models and its utility in model compression and self-improvement. Our survey is meticulously structured around three foundational pillars: \\textit{algorithm}, \\textit{skill}, and \\textit{verticalization} -- providing a comprehensive examination of KD mechanisms, the enhancement of specific cognitive abilities, and their practical implications across diverse fields. Crucially, the survey navigates the intricate interplay between data augmentation (DA) and KD, illustrating how DA emerges as a powerful paradigm within the KD framework to bolster LLMs' performance. By leveraging DA to generate context-rich, skill-specific training data, KD transcends traditional boundaries, enabling open-source models to approximate the contextual adeptness, ethical alignment, and deep semantic insights characteristic of their proprietary counterparts. This work aims to provide an insightful guide for researchers and practitioners, offering a detailed overview of current methodologies in KD and proposing future research directions. Importantly, we firmly advocate for compliance with the legal terms that regulate the use of LLMs, ensuring ethical and lawful application of KD of LLMs. An associated Github repository is available at https://github.com/Tebmer/Awesome-Knowledge-Distillation-of-LLMs.",
+        "authors": [
+          "Xiaohan Xu",
+          "Ming Li",
+          "Chongyang Tao",
+          "Tao Shen",
+          "Reynold Cheng",
+          "Li, Jinyang",
+          "Can Xu",
+          "Dacheng Tao",
+          "Tianyi Zhou"
+        ],
+        "venue": "arXiv",
+        "citations": 823,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2402.13116",
+        "pdf_url": "https://arxiv.org/pdf/2402.13116",
+        "references": [
+          "https://openalex.org/W1773149199",
+          "https://openalex.org/W2101105183",
+          "https://openalex.org/W2119144962",
+          "https://openalex.org/W2143331230",
+          "https://openalex.org/W2154652894",
+          "https://openalex.org/W2518143623",
+          "https://openalex.org/W2560647685",
+          "https://openalex.org/W2605043629",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2791091755",
+          "https://openalex.org/W2898073868",
+          "https://openalex.org/W2902456977",
+          "https://openalex.org/W2922368466",
+          "https://openalex.org/W2959353218",
+          "https://openalex.org/W2963736842",
+          "https://openalex.org/W2963902936",
+          "https://openalex.org/W2969515962",
+          "https://openalex.org/W2973379954",
+          "https://openalex.org/W2978017171",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2986532682",
+          "https://openalex.org/W2998733856",
+          "https://openalex.org/W3034368386",
+          "https://openalex.org/W3034457371",
+          "https://openalex.org/W3048823912",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3095273266",
+          "https://openalex.org/W3101731278",
+          "https://openalex.org/W3105966348",
+          "https://openalex.org/W3113303810",
+          "https://openalex.org/W3152786510",
+          "https://openalex.org/W3154863804",
+          "https://openalex.org/W3162734203",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3175060421",
+          "https://openalex.org/W3196820561",
+          "https://openalex.org/W3200980294",
+          "https://openalex.org/W3201090304",
+          "https://openalex.org/W3207166518"
+        ],
+        "arxiv_id": "2402.13116",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: knowledge distillation language models textual out of distribution detection",
+          "keyword: out of distribution detection language models distillation"
+        ],
+        "criteria": [],
+        "rrf": 0.032018442622950824,
+        "aliases": [
+          "https://openalex.org/W4392019445"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.90986,
+        "score": 1.90986
+      },
+      {
+        "id": "https://openalex.org/W7196981974",
+        "title": "An Information-theoretical Framework for Understanding Out-of-distribution Detection with Pretrained Vision-Language Models",
+        "doi": "https://doi.org/10.52202/085713-0071",
+        "year": 2025,
+        "abstract": "Out-of-distribution (OOD) detection, recognized for its ability to identify samples of unknown classes, provides solid advantages in ensuring the reliability of machine learning models. Among existing OOD detection methods, pre-trained visionlanguage models have emerged as powerful post-hoc OOD detectors by leveraging textual and visual information. Despite the empirical success, there still remains a lack of research on a formal understanding of their effectiveness. This paper bridges the gap by theoretically demonstrating that existing CLIP-based posthoc methods effectively perform a stochastic estimation of the point-wise mutual information (PMI) between the input image and each in-distribution label. This estimation is then utilized to construct energy functions for modeling in-distribution distributions. Different from prior methods that inherently consider PMI estimation as a whole task, we, motivated by the divide-and-conquer philosophy, decompose PMI estimation into multiple easier sub-tasks by applying the chain rule of PMI, which not only reduces the estimation complexity but also provably increases the estimation upper bound to reduce the underestimation bias. Extensive evaluations across mainstream benchmarks empirically manifest that our method establishes a new state-of-the-art in a variety of OOD detection setups.",
+        "authors": [
+          "Bo Peng",
+          "Jie Lü",
+          "Guangquan Zhang",
+          "Zhen Fang"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 20,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/085713-0071",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1593045043",
+          "https://openalex.org/W1932198206",
+          "https://openalex.org/W2017814585",
+          "https://openalex.org/W2047643928",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2129018774",
+          "https://openalex.org/W2161914416",
+          "https://openalex.org/W2531327146",
+          "https://openalex.org/W2605576515",
+          "https://openalex.org/W2732026016",
+          "https://openalex.org/W2746314669",
+          "https://openalex.org/W2767414122",
+          "https://openalex.org/W2768927604",
+          "https://openalex.org/W2797977484",
+          "https://openalex.org/W2867167548",
+          "https://openalex.org/W2884367402",
+          "https://openalex.org/W2890487780",
+          "https://openalex.org/W2904981516",
+          "https://openalex.org/W2917551568",
+          "https://openalex.org/W2970018230",
+          "https://openalex.org/W2994434574",
+          "https://openalex.org/W3034370310",
+          "https://openalex.org/W3036286896",
+          "https://openalex.org/W3113089224",
+          "https://openalex.org/W3135367836",
+          "https://openalex.org/W3163939464",
+          "https://openalex.org/W3177096435",
+          "https://openalex.org/W3185020563",
+          "https://openalex.org/W3202703311",
+          "https://openalex.org/W3208763156",
+          "https://openalex.org/W3214903388",
+          "https://openalex.org/W4224941647",
+          "https://openalex.org/W4283819124",
+          "https://openalex.org/W4297808394",
+          "https://openalex.org/W4312776478",
+          "https://openalex.org/W4312884880",
+          "https://openalex.org/W4312980231",
+          "https://openalex.org/W4323570317",
+          "https://openalex.org/W4376865102",
+          "https://openalex.org/W4386075650"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?"
+        ],
+        "criteria": [],
+        "rrf": 0.014084507042253521,
+        "aliases": [
+          "https://openalex.org/W7196981974"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.87707,
+        "score": 1.87707
+      },
+      {
+        "id": "https://openalex.org/W4385573481",
+        "title": "Enhancing Out-of-Distribution Detection in Natural Language Understanding via Implicit Layer Ensemble",
+        "doi": "https://doi.org/10.18653/v1/2022.findings-emnlp.55",
+        "year": 2022,
+        "abstract": "Out-of-distribution (OOD) detection aims to discern outliers from the intended data distribution, which is crucial to maintaining high reliability and a good user experience. Most recent studies in OOD detection utilize the information from a single representation that resides in the penultimate layer to determine whether the input is anomalous or not. Although such a method is straightforward, the potential of diverse information in the intermediate layers is overlooked. In this paper, we propose a novel framework based on contrastive learning that encourages intermediate features to learn layer-specialized representations and assembles them implicitly into a single representation to absorb rich information in the pre-trained language model. Extensive experiments in various intent classification and OOD datasets demonstrate that our approach is significantly more effective than other works.",
+        "authors": [
+          "Hyunsoo Cho",
+          "Choonghyun Park",
+          "Jaewook Kang",
+          "Kang Min Yoo",
+          "Taeuk Kim",
+          "Sang‐goo Lee"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+        "citations": 14,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2022.findings-emnlp.55",
+        "pdf_url": "https://aclanthology.org/2022.findings-emnlp.55.pdf",
+        "references": [
+          "https://openalex.org/W2107386336",
+          "https://openalex.org/W2115629999",
+          "https://openalex.org/W2284660317",
+          "https://openalex.org/W2475167333",
+          "https://openalex.org/W2531327146",
+          "https://openalex.org/W2768927604",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2867167548",
+          "https://openalex.org/W2904981516",
+          "https://openalex.org/W2905485203",
+          "https://openalex.org/W2910243263",
+          "https://openalex.org/W2923014074",
+          "https://openalex.org/W2933138175",
+          "https://openalex.org/W2946359678",
+          "https://openalex.org/W2946417913",
+          "https://openalex.org/W2948947170",
+          "https://openalex.org/W2952409498",
+          "https://openalex.org/W2953337107",
+          "https://openalex.org/W2963215553",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963924212",
+          "https://openalex.org/W2971418622",
+          "https://openalex.org/W3012396850",
+          "https://openalex.org/W3014773921",
+          "https://openalex.org/W3016970897",
+          "https://openalex.org/W3034370310",
+          "https://openalex.org/W3034978746",
+          "https://openalex.org/W3035060554",
+          "https://openalex.org/W3041609598",
+          "https://openalex.org/W3043138801",
+          "https://openalex.org/W3089659770",
+          "https://openalex.org/W3096299031",
+          "https://openalex.org/W3101367735",
+          "https://openalex.org/W3110664450",
+          "https://openalex.org/W3122838366",
+          "https://openalex.org/W3125314187",
+          "https://openalex.org/W3156636935",
+          "https://openalex.org/W3158291412",
+          "https://openalex.org/W3159630167",
+          "https://openalex.org/W3160851104"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?"
+        ],
+        "criteria": [],
+        "rrf": 0.013333333333333334,
+        "aliases": [
+          "https://openalex.org/W4385573481"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.8751,
+        "score": 1.8751
+      },
+      {
+        "id": "https://openalex.org/W4403555630",
+        "title": "Oddballness: universal anomaly detection with language models",
+        "doi": "https://doi.org/10.48550/arxiv.2409.03046",
+        "year": 2024,
+        "abstract": "We present a new method to detect anomalies in texts (in general: in sequences of any data), using language models, in a totally unsupervised manner. The method considers probabilities (likelihoods) generated by a language model, but instead of focusing on low-likelihood tokens, it considers a new metric introduced in this paper: oddballness. Oddballness measures how ``strange'' a given token is according to the language model. We demonstrate in grammatical error detection tasks (a specific case of text anomaly detection) that oddballness is better than just considering low-likelihood events, if a totally unsupervised setup is assumed.",
+        "authors": [
+          "Filip Graliński",
+          "Ryszard Staruch",
+          "Krzysztof Jan Jurkiewicz"
+        ],
+        "venue": "arXiv",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2409.03046",
+        "pdf_url": "https://arxiv.org/pdf/2409.03046",
+        "references": [
+          "https://openalex.org/W2124725212",
+          "https://openalex.org/W2132870739",
+          "https://openalex.org/W2296719434",
+          "https://openalex.org/W2478432301",
+          "https://openalex.org/W2953083125",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2977788613",
+          "https://openalex.org/W3199174176",
+          "https://openalex.org/W3212044575",
+          "https://openalex.org/W4254182148",
+          "https://openalex.org/W4367599042",
+          "https://openalex.org/W4376645491",
+          "https://openalex.org/W4391096001"
+        ],
+        "arxiv_id": "2409.03046",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?"
+        ],
+        "criteria": [],
+        "rrf": 0.01282051282051282,
+        "aliases": [
+          "https://openalex.org/W4403555630"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.8666,
+        "score": 1.8666
+      },
+      {
+        "id": "https://openalex.org/W7128814765",
+        "title": "On-Policy Context Distillation for Language Models",
+        "doi": "https://doi.org/10.48550/arxiv.2602.12275",
+        "year": 2026,
+        "abstract": "Context distillation enables language models to internalize in-context knowledge into their parameters. In our work, we propose On-Policy Context Distillation (OPCD), a framework that bridges on-policy distillation with context distillation by training a student model on its own generated trajectories while minimizing reverse Kullback-Leibler divergence against a context-conditioned teacher. We demonstrate the effectiveness of OPCD on two important applications: experiential knowledge distillation, where models extract and consolidate transferable knowledge from their historical solution traces, and system prompt distillation, where models internalize beneficial behaviors encoded in optimized prompts. Across mathematical reasoning, text-based games, and domain-specific tasks, OPCD consistently outperforms baseline methods, achieving higher task accuracy while better preserving out-of-distribution capabilities. We further show that OPCD enables effective cross-size distillation, where smaller student models can internalize experiential knowledge from larger teachers.",
+        "authors": [
+          "Tianzhu Ye",
+          "Li Dong",
+          "Xun Wu",
+          "Shaohan Huang",
+          "Furu Wei"
+        ],
+        "venue": "arXiv",
+        "citations": 246,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2602.12275",
+        "pdf_url": "https://arxiv.org/pdf/2602.12275",
+        "references": [
+          "https://openalex.org/W3094002940",
+          "https://openalex.org/W3120042896",
+          "https://openalex.org/W3215698779",
+          "https://openalex.org/W4206500717",
+          "https://openalex.org/W4221154592",
+          "https://openalex.org/W4380993498",
+          "https://openalex.org/W4382173266",
+          "https://openalex.org/W4388718089",
+          "https://openalex.org/W4401306886",
+          "https://openalex.org/W4404782964",
+          "https://openalex.org/W4405655184",
+          "https://openalex.org/W4414939355",
+          "https://openalex.org/W4415967437",
+          "https://openalex.org/W4416052871",
+          "https://openalex.org/W4416454742",
+          "https://openalex.org/W4417098256",
+          "https://openalex.org/W7080122776",
+          "https://openalex.org/W7083807690",
+          "https://openalex.org/W7125861034",
+          "https://openalex.org/W7125915072",
+          "https://openalex.org/W7126034091",
+          "https://openalex.org/W7128026050",
+          "https://openalex.org/W7133192525",
+          "https://openalex.org/W7196953391"
+        ],
+        "arxiv_id": "2602.12275",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: out of distribution detection language models distillation"
+        ],
+        "criteria": [],
+        "rrf": 0.01639344262295082,
+        "aliases": [
+          "https://openalex.org/W7128814765"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.858,
+        "score": 1.858
+      }
+    ],
+    "usage": {
+      "api_calls": 9,
+      "cache_hits": 0,
+      "llm_calls": 3,
+      "models_used": [
+        "gemini-2.5-flash"
+      ]
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [],
+    "repaired": false,
+    "warnings": [
+      "Hosted analysis unavailable (gemini-3.6-flash: temporarily cooling down; gemini-2.5-flash: HTTP 503)",
+      "Hosted analysis unavailable (gemini-3.6-flash: temporarily cooling down; gemini-2.5-flash: temporarily cooling down)"
+    ],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W7166838977",
+        "target": "https://openalex.org/W3034368386"
+      },
+      {
+        "source": "https://openalex.org/W7166838977",
+        "target": "https://openalex.org/W4392019445"
+      },
+      {
+        "source": "https://openalex.org/W4388964606",
+        "target": "https://openalex.org/W4399929809"
+      },
+      {
+        "source": "https://openalex.org/W4392019445",
+        "target": "https://openalex.org/W3034368386"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W4411119927",
+        "https://openalex.org/W7131797832",
+        "https://openalex.org/W4385570168",
+        "https://openalex.org/W4399399234",
+        "https://openalex.org/W4385571597",
+        "https://openalex.org/W4402673636",
+        "https://openalex.org/W4393160778",
+        "https://openalex.org/W4386566613",
+        "https://openalex.org/W4394867291",
+        "https://openalex.org/W4385571893",
+        "https://openalex.org/W7196981974",
+        "https://openalex.org/W3209843720",
+        "https://openalex.org/W4387994378",
+        "https://openalex.org/W4406405174",
+        "https://openalex.org/W4385573481",
+        "https://openalex.org/W7166838977",
+        "https://openalex.org/W4401042269",
+        "https://openalex.org/W4403555630",
+        "https://openalex.org/W4414928245",
+        "https://openalex.org/W4388964606",
+        "https://openalex.org/W7131854062",
+        "https://openalex.org/W4223945106",
+        "https://openalex.org/W7133236141",
+        "https://openalex.org/W4404781172",
+        "https://openalex.org/W4323240504",
+        "https://openalex.org/W4416034834",
+        "https://openalex.org/W3180136059",
+        "https://openalex.org/W7196931304",
+        "https://openalex.org/W4415152319",
+        "https://openalex.org/W4402340041",
+        "https://openalex.org/W7106838529",
+        "https://openalex.org/W7160144326",
+        "https://openalex.org/W7128031427",
+        "https://openalex.org/W4401043398",
+        "https://openalex.org/W3023500672",
+        "https://openalex.org/W4393180506",
+        "https://openalex.org/W4392313204",
+        "https://openalex.org/W3177932343",
+        "https://openalex.org/W7140960214",
+        "https://openalex.org/W7204567258"
+      ],
+      "rrf": [
+        "https://openalex.org/W4385571597",
+        "https://openalex.org/W4401024335",
+        "https://openalex.org/W4414928245",
+        "https://openalex.org/W4286894482",
+        "https://openalex.org/W4411119927",
+        "https://openalex.org/W4401042269",
+        "https://openalex.org/W7166838977",
+        "https://openalex.org/W4392019445",
+        "https://openalex.org/W7131797832",
+        "https://openalex.org/W4385570168",
+        "https://openalex.org/W3034368386",
+        "https://openalex.org/W4396727768",
+        "https://arxiv.org/abs/2412.20201",
+        "https://openalex.org/W4394620074",
+        "https://openalex.org/W4402783842",
+        "https://openalex.org/W4402673636",
+        "https://openalex.org/W4403221502",
+        "https://openalex.org/W4416383678",
+        "https://openalex.org/W4400644218",
+        "https://openalex.org/W4394867291",
+        "https://openalex.org/W4313139298",
+        "https://openalex.org/W4386719732",
+        "https://openalex.org/W4412886669",
+        "https://openalex.org/W4390871831",
+        "https://openalex.org/W4387994378",
+        "https://openalex.org/W2962737704",
+        "https://openalex.org/W7133310968",
+        "https://openalex.org/W4323240504",
+        "https://openalex.org/W4404781172",
+        "https://openalex.org/W4402733597",
+        "https://openalex.org/W4399929809",
+        "https://openalex.org/W4303447594",
+        "https://openalex.org/W4416034834",
+        "https://openalex.org/W7140960214",
+        "https://openalex.org/W4317672125",
+        "https://openalex.org/W4312772600",
+        "https://openalex.org/W7128814765",
+        "https://openalex.org/W4382173266",
+        "https://openalex.org/W1959608418",
+        "https://arxiv.org/abs/2508.04845",
+        "https://openalex.org/W4224999518",
+        "https://openalex.org/W4300980582",
+        "https://openalex.org/W1821462560",
+        "https://openalex.org/W4390872847",
+        "https://openalex.org/W3206072662",
+        "https://openalex.org/W2158698691",
+        "https://openalex.org/W4399399234",
+        "https://openalex.org/W4312274522",
+        "https://openalex.org/W2096733369",
+        "https://openalex.org/W4391231270",
+        "https://openalex.org/W4403662533",
+        "https://openalex.org/W7128037996",
+        "https://openalex.org/W2152575748",
+        "https://openalex.org/W4375861276",
+        "https://openalex.org/W4226462869",
+        "https://openalex.org/W2132870739",
+        "https://openalex.org/W4393160778",
+        "https://openalex.org/W4390659368",
+        "https://openalex.org/W2996184071",
+        "https://openalex.org/W2296509296",
+        "https://openalex.org/W4386566613",
+        "https://openalex.org/W4385571893",
+        "https://openalex.org/W7196981974",
+        "https://openalex.org/W3209843720",
+        "https://openalex.org/W4406405174",
+        "https://openalex.org/W4385573481",
+        "https://openalex.org/W4403555630",
+        "https://openalex.org/W4388964606"
+      ],
+      "rerank": [
+        "https://openalex.org/W7140960214",
+        "https://openalex.org/W4385571597",
+        "https://openalex.org/W4402673636",
+        "https://openalex.org/W4411119927",
+        "https://openalex.org/W4416034834",
+        "https://openalex.org/W4286894482",
+        "https://openalex.org/W4390871831",
+        "https://openalex.org/W7166838977",
+        "https://openalex.org/W4404781172",
+        "https://openalex.org/W4401024335",
+        "https://openalex.org/W4388964606",
+        "https://openalex.org/W4393160778",
+        "https://openalex.org/W3034368386",
+        "https://openalex.org/W4399399234",
+        "https://openalex.org/W4375861276",
+        "https://openalex.org/W4399929809",
+        "https://openalex.org/W4401042269",
+        "https://openalex.org/W4317672125",
+        "https://openalex.org/W4386566613",
+        "https://openalex.org/W4323240504",
+        "https://openalex.org/W4385571893",
+        "https://openalex.org/W4300980582",
+        "https://openalex.org/W4403221502",
+        "https://openalex.org/W4386719732",
+        "https://openalex.org/W4400644218",
+        "https://openalex.org/W4392019445",
+        "https://openalex.org/W7196981974",
+        "https://openalex.org/W4385573481",
+        "https://openalex.org/W4403555630",
+        "https://openalex.org/W7128814765",
+        "https://openalex.org/W4385570168",
+        "https://openalex.org/W7128037996",
+        "https://arxiv.org/abs/2412.20201",
+        "https://openalex.org/W7131797832",
+        "https://openalex.org/W4312772600",
+        "https://openalex.org/W4394867291",
+        "https://openalex.org/W4406405174",
+        "https://openalex.org/W4382173266",
+        "https://openalex.org/W4416383678",
+        "https://openalex.org/W4390659368",
+        "https://openalex.org/W3209843720",
+        "https://openalex.org/W4402783842",
+        "https://openalex.org/W4391231270",
+        "https://openalex.org/W4312274522",
+        "https://openalex.org/W4394620074",
+        "https://openalex.org/W4403662533",
+        "https://openalex.org/W4226462869",
+        "https://openalex.org/W3206072662",
+        "https://openalex.org/W4224999518",
+        "https://openalex.org/W4414928245",
+        "https://openalex.org/W4390872847",
+        "https://openalex.org/W4402733597",
+        "https://arxiv.org/abs/2508.04845",
+        "https://openalex.org/W4412886669",
+        "https://openalex.org/W1821462560",
+        "https://openalex.org/W7133310968",
+        "https://openalex.org/W2962737704",
+        "https://openalex.org/W4303447594",
+        "https://openalex.org/W4387994378",
+        "https://openalex.org/W4396727768",
+        "https://openalex.org/W2996184071",
+        "https://openalex.org/W4313139298",
+        "https://openalex.org/W2132870739",
+        "https://openalex.org/W2158698691",
+        "https://openalex.org/W2152575748",
+        "https://openalex.org/W1959608418",
+        "https://openalex.org/W2096733369",
+        "https://openalex.org/W2296509296"
+      ]
+    },
+    "candidate_index": {
+      "https://openalex.org/W4392019445": {
+        "title": "A Survey on Knowledge Distillation of Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4401024335": {
+        "title": "Large Language Model Guided Knowledge Distillation for Time Series Anomaly Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4385571597": {
+        "title": "Multi-Level Knowledge Distillation for Out-of-Distribution Detection in Text",
+        "year": 2023
+      },
+      "https://openalex.org/W3034368386": {
+        "title": "Knowledge Distillation: A Survey",
+        "year": 2021
+      },
+      "https://openalex.org/W4403221502": {
+        "title": "Survey on Knowledge Distillation for Large Language Models: Methods, Evaluation, and Application",
+        "year": 2025
+      },
+      "https://openalex.org/W4400644218": {
+        "title": "A Survey on Symbolic Knowledge Distillation of Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W2962737704": {
+        "title": "Visual Relationship Detection with Internal and External Linguistic Knowledge Distillation",
+        "year": 2017
+      },
+      "https://openalex.org/W4416383678": {
+        "title": "Knowledge distillation and dataset distillation of large language models: emerging trends, challenges, and future directions",
+        "year": 2025
+      },
+      "https://openalex.org/W4313139298": {
+        "title": "Open-Vocabulary One-Stage Detection with Hierarchical Visual-Language Knowledge Distillation",
+        "year": 2022
+      },
+      "https://openalex.org/W4402783842": {
+        "title": "PromptKD: Unsupervised Prompt Distillation for Vision-Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4405087416": {
+        "title": "Semantic Entanglement Modeling for Knowledge Distillation in Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4402502487": {
+        "title": "Transferring Backdoors between Large Language Models by Knowledge Distillation",
+        "year": 2024
+      },
+      "https://openalex.org/W4409364401": {
+        "title": "Large Language Model Meets Graph Neural Network in Knowledge Distillation",
+        "year": 2025
+      },
+      "https://openalex.org/W4411119927": {
+        "title": "Large Language Models for Anomaly and Out-of-Distribution Detection: A Survey",
+        "year": 2025
+      },
+      "https://openalex.org/W7224499228": {
+        "title": "A Survey on Knowledge Distillation of Vision-Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4402808682": {
+        "title": "Optimizing Knowledge Distillation in Large Language Models via Recursive Multi-Modal Distribution Alignment",
+        "year": 2024
+      },
+      "https://openalex.org/W4226452284": {
+        "title": "Enabling Multimodal Generation on CLIP via Vision-Language Knowledge Distillation",
+        "year": 2022
+      },
+      "https://openalex.org/W4385571308": {
+        "title": "EfficientVLM: Fast and Accurate Vision-Language Models via Knowledge Distillation and Modal-adaptive Pruning",
+        "year": 2023
+      },
+      "https://openalex.org/W4389945750": {
+        "title": "Web Content Filtering Through Knowledge Distillation of Large Language Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4393118389": {
+        "title": "MMIDR: Teaching Large Language Model to Interpret Multimodal Misinformation via Knowledge Distillation",
+        "year": 2024
+      },
+      "https://openalex.org/W4399407106": {
+        "title": "Lightweight Model Pre-Training via Language Guided Knowledge Distillation",
+        "year": 2024
+      },
+      "https://openalex.org/W4386719732": {
+        "title": "KDDT: Knowledge Distillation-Empowered Digital Twin for Anomaly Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W4413254185": {
+        "title": "Violent Text Detection Model With Knowledge Distillation in Sensitive Domains",
+        "year": 2025
+      },
+      "https://openalex.org/W4414198429": {
+        "title": "Multi-aspect Knowledge Distillation with Large Language Model",
+        "year": 2025
+      },
+      "https://openalex.org/W4303447594": {
+        "title": "Less is More: Task-aware Layer-wise Distillation for Language Model Compression",
+        "year": 2023
+      },
+      "https://openalex.org/W4386804245": {
+        "title": "Train Your Own GNN Teacher: Graph-Aware Distillation on Textual Graphs",
+        "year": 2023
+      },
+      "https://openalex.org/W7164042037": {
+        "title": "A generalist biomedical vision-language model via multi-CLIP knowledge distillation",
+        "year": 2026
+      },
+      "https://openalex.org/W3196301314": {
+        "title": "BERTtoCNN: Similarity-preserving enhanced knowledge distillation for stance detection",
+        "year": 2021
+      },
+      "https://openalex.org/W7167801546": {
+        "title": "RED: Retrieval-enhanced knowledge distillation for smaller language models",
+        "year": 2026
+      },
+      "https://openalex.org/W4386066010": {
+        "title": "Object-Aware Distillation Pyramid for Open-Vocabulary Object Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W7160314104": {
+        "title": "Standing on the Shoulders of Giants: Stabilized Knowledge Distillation for Cross--Language Code Clone Detection",
+        "year": 2026
+      },
+      "https://openalex.org/W4402733597": {
+        "title": "Generalized Out-of-Distribution Detection and Beyond in Vision Language Model Era: A Survey",
+        "year": 2025
+      },
+      "https://openalex.org/W4401201702": {
+        "title": "LLAVADI: What Matters For Multimodal Large Language Models Distillation",
+        "year": 2024
+      },
+      "https://openalex.org/W4412944694": {
+        "title": "Just KIDDIN’ : Knowledge Infusion and Distillation for Detection of INdecent Memes",
+        "year": 2025
+      },
+      "https://openalex.org/W4413360950": {
+        "title": "Efficient Multivariate Time Series Forecasting via Calibrated Language Models with Privileged Knowledge Distillation",
+        "year": 2025
+      },
+      "https://openalex.org/W4413969988": {
+        "title": "A generalizable pathology foundation model using a unified knowledge distillation pretraining framework",
+        "year": 2025
+      },
+      "https://openalex.org/W3200369555": {
+        "title": "UniMS: A Unified Framework for Multimodal Summarization with Knowledge Distillation",
+        "year": 2022
+      },
+      "https://openalex.org/W4405425099": {
+        "title": "ComKD-CLIP: Comprehensive Knowledge Distillation for Contrastive Language-Image Pre-traning Model",
+        "year": 2024
+      },
+      "https://openalex.org/W4399929809": {
+        "title": "Generalized Out-of-Distribution Detection: A Survey",
+        "year": 2024
+      },
+      "https://openalex.org/W4409366299": {
+        "title": "GCD: Advancing Vision-Language Models for Incremental Object Detection via Global Alignment and Correspondence Distillation",
+        "year": 2025
+      },
+      "https://openalex.org/W7131797832": {
+        "title": "How Good Are LLMs at Out-of-Distribution Detection?",
+        "year": 2024
+      },
+      "https://openalex.org/W4385570168": {
+        "title": "Is Fine-tuning Needed? Pre-trained Language Models Are Near Perfect for Out-of-Domain Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W4399399234": {
+        "title": "Envisioning Outlier Exposure by Large Language Models for Out-of-Distribution Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4402673636": {
+        "title": "An Anomaly Detection Model Training Method Based on LLM Knowledge Distillation",
+        "year": 2024
+      },
+      "https://openalex.org/W4393160778": {
+        "title": "Unsupervised Layer-Wise Score Aggregation for Textual OOD Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4386566613": {
+        "title": "Fine-Tuning Deteriorates General Textual Out-of-Distribution Detection by Distorting Task-Agnostic Features",
+        "year": 2023
+      },
+      "https://openalex.org/W4394867291": {
+        "title": "Your Finetuned Large Language Model is Already a Powerful Out-of-distribution Detector",
+        "year": 2025
+      },
+      "https://openalex.org/W4385571893": {
+        "title": "Pseudo Outlier Exposure for Out-of-Distribution Detection using Pretrained Transformers",
+        "year": 2023
+      },
+      "https://openalex.org/W7196981974": {
+        "title": "An Information-theoretical Framework for Understanding Out-of-distribution Detection with Pretrained Vision-Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W3209843720": {
+        "title": "PnPOOD : Out-Of-Distribution Detection for Text Classification via Plug andPlay Data Augmentation",
+        "year": 2021
+      },
+      "https://openalex.org/W4387994378": {
+        "title": "Likelihood-based Out-of-Distribution Detection with Denoising Diffusion Probabilistic Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4406405174": {
+        "title": "Textual out-of-distribution (OOD) detection for LLM quality assurance",
+        "year": 2025
+      },
+      "https://openalex.org/W4385573481": {
+        "title": "Enhancing Out-of-Distribution Detection in Natural Language Understanding via Implicit Layer Ensemble",
+        "year": 2022
+      },
+      "https://openalex.org/W7166838977": {
+        "title": "Protecting Language Models Against Unauthorized Distillation through Trace Rewriting",
+        "year": 2026
+      },
+      "https://openalex.org/W4401042269": {
+        "title": "GOLD: Generalized Knowledge Distillation via Out-of-Distribution-Guided Language Data Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4403555630": {
+        "title": "Oddballness: universal anomaly detection with language models",
+        "year": 2024
+      },
+      "https://openalex.org/W4414928245": {
+        "title": "Knowledge Distillation Detection for Open-weights Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4388964606": {
+        "title": "Detecting out-of-distribution text using topological features of transformer-based language models",
+        "year": 2024
+      },
+      "https://openalex.org/W7131854062": {
+        "title": "VI-OOD: A Unified Framework of Representation Learning for Textual Out-of-distribution Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4223945106": {
+        "title": "Self-Supervised Losses for One-Class Textual Anomaly Detection",
+        "year": 2022
+      },
+      "https://openalex.org/W7133236141": {
+        "title": "Learning to Augment Distributions for Out-of-distribution Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W4404781172": {
+        "title": "Distance-aware Calibration for Pre-trained Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4323240504": {
+        "title": "MixedTeacher: Knowledge Distillation for Fast Inference Textural Anomaly Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W4416034834": {
+        "title": "Can LLMs Find a Needle in a Haystack? A Look at Anomaly Detection Language Modeling",
+        "year": 2025
+      },
+      "https://openalex.org/W3180136059": {
+        "title": "Thinkback: Task-SpecificOut-of-Distribution Detection",
+        "year": 2021
+      },
+      "https://openalex.org/W7196931304": {
+        "title": "DualCnst: Enhancing Zero-Shot Out-of-Distribution Detection via Text-Image Consistency in Vision-Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4415152319": {
+        "title": "Mechanistic Anomaly Detection for \"Quirky\" Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4402340041": {
+        "title": "Language Models as Reasoners for Out-of-Distribution Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W7106838529": {
+        "title": "Can LLMs Find a Needle in a Haystack? A Look at Anomaly Detection Language Modeling",
+        "year": 2025
+      },
+      "https://openalex.org/W7160144326": {
+        "title": "Useful Features, Backward Scores: OOD in Language-Model Trajectories",
+        "year": 2026
+      },
+      "https://openalex.org/W7128031427": {
+        "title": "AP-OOD: Attention Pooling for Out-of-Distribution Detection",
+        "year": 2026
+      },
+      "https://openalex.org/W4401043398": {
+        "title": "Using Locally Learnt Word Representations for better Textual Anomaly Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W3023500672": {
+        "title": "Learning Out-of-distribution Detection without Out-of-distribution Data",
+        "year": 2019
+      },
+      "https://openalex.org/W4393180506": {
+        "title": "Ensemble Distillation for Out-of-distribution Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W4392313204": {
+        "title": "An Empirical Evaluation of Out-of-Distribution Detection Using Pretrained Language Models",
+        "year": 2023
+      },
+      "https://openalex.org/W3177932343": {
+        "title": "Out-of-Distribution Detection using Vision Transformers",
+        "year": 2021
+      },
+      "https://openalex.org/W7140960214": {
+        "title": "Out-of-distribution detection of machine generated text",
+        "year": 2026
+      },
+      "https://openalex.org/W7204567258": {
+        "title": "Construction of a Small Model Based on Large Model Knowledge Distillation in Anomaly Behaviour Recognition for Intelligent Connected Vehicles",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2412.20201": {
+        "title": "Injecting Explainability and Lightweight Design into Weakly Supervised Video Anomaly Detection Systems",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2508.04845": {
+        "title": "Multi-Stage Knowledge-Distilled VGAE and GAT for Robust Controller-Area-Network Intrusion Detection",
+        "year": 2025
+      },
+      "https://openalex.org/W4396727768": {
+        "title": "MCAD: Multi-classification anomaly detection with relational knowledge distillation",
+        "year": 2024
+      },
+      "https://openalex.org/W4394620074": {
+        "title": "Dual-student knowledge distillation for visual anomaly detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4391231270": {
+        "title": "Ensemble-Based Knowledge Distillation for Video Anomaly Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4405766353": {
+        "title": "CyberSentinel: Efficient Anomaly Detection in Programmable Switch using Knowledge Distillation",
+        "year": 2024
+      },
+      "https://openalex.org/W4392903665": {
+        "title": "One-Class Knowledge Distillation for Spoofing Speech Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W7133310968": {
+        "title": "What Knowledge Transfers in Tabular Anomaly Detection? A Teacher–Student Distillation Analysis",
+        "year": 2026
+      },
+      "https://openalex.org/W2951603891": {
+        "title": "Text Classification Techniques: A Literature Review",
+        "year": 2018
+      },
+      "https://openalex.org/W4367016885": {
+        "title": "Deep Isolation Forest for Anomaly Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W7162571007": {
+        "title": "Generalist Graph Anomaly Detection via Prototype-Based Distillation",
+        "year": 2026
+      },
+      "https://openalex.org/W4405955673": {
+        "title": "Injecting Explainability and Lightweight Design into Weakly Supervised Video Anomaly Detection Systems",
+        "year": 2024
+      },
+      "https://openalex.org/W7134848664": {
+        "title": "PDD: Manifold-Prior Diverse Distillation for Medical Anomaly Detection",
+        "year": 2026
+      },
+      "https://openalex.org/W4414212350": {
+        "title": "YOLOSAM: A unified and efficient anomaly detection model based on auto mask prompt",
+        "year": 2025
+      },
+      "https://openalex.org/W4416055209": {
+        "title": "Batch Distillation Data for Developing Machine Learning Anomaly Detection Methods",
+        "year": 2026
+      },
+      "https://openalex.org/W4387351203": {
+        "title": "A Discrepancy Aware Framework for Robust Anomaly Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W4413184869": {
+        "title": "Incomplete multimodal industrial anomaly detection via cross-modal distillation",
+        "year": 2025
+      },
+      "https://openalex.org/W4407687339": {
+        "title": "LLM-driven Knowledge Distillation for Dynamic Text-Attributed Graphs",
+        "year": 2025
+      },
+      "https://openalex.org/W4405483116": {
+        "title": "A unified multi‐class anomaly detection model based on reverse distillation",
+        "year": 2024
+      },
+      "https://openalex.org/W4385895828": {
+        "title": "Teacher-Student Architecture for Knowledge Distillation: A Survey",
+        "year": 2023
+      },
+      "https://openalex.org/W4412515232": {
+        "title": "A Lightweight Intrusion Detection System for IoT and UAV Using Deep Neural Networks with Knowledge Distillation",
+        "year": 2025
+      },
+      "https://openalex.org/W4404199604": {
+        "title": "Few-Shot Anomaly-Driven Generation for Anomaly Classification and Segmentation",
+        "year": 2024
+      },
+      "https://openalex.org/W4408585377": {
+        "title": "ICARE: cross-domain text classification with incremental class-aware representation and distillation learning",
+        "year": 2025
+      },
+      "https://openalex.org/W4387385613": {
+        "title": "Parameter-Efficient and Student-Friendly Knowledge Distillation",
+        "year": 2023
+      },
+      "https://openalex.org/W7223393516": {
+        "title": "Multi-dataset cross-domain knowledge distillation for unified medical image segmentation, classification, and detection",
+        "year": 2026
+      },
+      "https://openalex.org/W3032968349": {
+        "title": "CNN-MoE Based Framework for Classification of Respiratory Anomalies and Lung Disease Detection",
+        "year": 2021
+      },
+      "https://openalex.org/W3040266635": {
+        "title": "Deep Learning for Anomaly Detection: A Review",
+        "year": 2021
+      },
+      "https://openalex.org/W4382536227": {
+        "title": "A Novel Anomaly Detection Method for Strip Steel Based on Multi-Scale Knowledge Distillation and Feature Information Banks Network",
+        "year": 2023
+      },
+      "https://openalex.org/W4386346493": {
+        "title": "Knowledge distillation for efficient standard scanplane detection of fetal ultrasound",
+        "year": 2023
+      },
+      "https://openalex.org/W2937423263": {
+        "title": "Text Classification Algorithms: A Survey",
+        "year": 2019
+      },
+      "https://openalex.org/W4407642752": {
+        "title": "Enhancing Smart Home Security: Blockchain-Enabled Federated Learning with Knowledge Distillation for Intrusion Detection",
+        "year": 2025
+      },
+      "https://openalex.org/W7170097013": {
+        "title": "Rationale-Guided Knowledge Distillation for Cross-Lingual Stance Detection",
+        "year": 2026
+      },
+      "https://openalex.org/W7172513463": {
+        "title": "ProtoFocus: Industrial Anomaly Detection with Prototype distillation and Latent Inhibition",
+        "year": 2026
+      },
+      "https://openalex.org/W4405934235": {
+        "title": "FocusCLIP: Focusing on Anomaly Regions by Visual-Text Discrepancies",
+        "year": 2024
+      },
+      "https://openalex.org/W4403561931": {
+        "title": "Applications of knowledge distillation in remote sensing: A survey",
+        "year": 2024
+      },
+      "https://openalex.org/W4386065385": {
+        "title": "WinCLIP: Zero-/Few-Shot Anomaly Classification and Segmentation",
+        "year": 2023
+      },
+      "https://openalex.org/W4413392520": {
+        "title": "Knowledge Distillation for Lightweight and Explainable Intrusion Detection in Resource-Constrained Consumer Devices",
+        "year": 2025
+      },
+      "https://openalex.org/W4392151673": {
+        "title": "DTCM: Deep Transformer Capsule Mutual Distillation for Multivariate Time Series Classification",
+        "year": 2024
+      },
+      "https://openalex.org/W4312772600": {
+        "title": "Anomaly Detection via Reverse Distillation from One-Class Embedding",
+        "year": 2022
+      },
+      "https://openalex.org/W4224999518": {
+        "title": "Informative knowledge distillation for image anomaly segmentation",
+        "year": 2022
+      },
+      "https://openalex.org/W4390872847": {
+        "title": "Remembering Normality: Memory-guided Knowledge Distillation for Unsupervised Anomaly Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W4312274522": {
+        "title": "Pull & Push: Leveraging Differential Knowledge Distillation for Efficient Unsupervised Anomaly Detection and Localization",
+        "year": 2022
+      },
+      "https://openalex.org/W4403662533": {
+        "title": "Dual-Modeling Decouple Distillation for Unsupervised Anomaly Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4375861276": {
+        "title": "Two-stage reverse knowledge distillation incorporated and Self-Supervised Masking strategy for industrial anomaly detection",
+        "year": 2023
+      },
+      "https://openalex.org/W4390659368": {
+        "title": "Enhanced Multi-Scale Features Mutual Mapping Fusion Based on Reverse Knowledge Distillation for Industrial Anomaly Detection and Localization",
+        "year": 2024
+      },
+      "https://openalex.org/W4383503751": {
+        "title": "Extensive Knowledge Distillation Model: An End-to-End Effective Anomaly Detection Model for Real-Time Industrial Applications",
+        "year": 2023
+      },
+      "https://openalex.org/W4360604065": {
+        "title": "Anomaly detection based on multi-teacher knowledge distillation",
+        "year": 2023
+      },
+      "https://openalex.org/W3209486928": {
+        "title": "Relation-Based Knowledge Distillation for Anomaly Detection",
+        "year": 2021
+      },
+      "https://openalex.org/W4323338462": {
+        "title": "Defect Detection Method Based on Knowledge Distillation",
+        "year": 2023
+      },
+      "https://openalex.org/W7134200854": {
+        "title": "Context-aware knowledge distillation for anomaly detection",
+        "year": 2026
+      },
+      "https://openalex.org/W4411202973": {
+        "title": "Knowledge Distillation-Based Anomaly Detection via Adaptive Discrepancy Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4391505556": {
+        "title": "Dual-Student Knowledge Distillation Networks for Unsupervised Anomaly Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4394575836": {
+        "title": "Cosine similarity knowledge distillation for surface anomaly detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4386707571": {
+        "title": "Unsupervised anomaly detection via knowledge distillation with non-directly-coupled student block fusion",
+        "year": 2023
+      },
+      "https://openalex.org/W4401083499": {
+        "title": "Unsupervised anomaly detection and localization via bidirectional knowledge distillation",
+        "year": 2024
+      },
+      "https://openalex.org/W4386072499": {
+        "title": "Mixed Distillation for Unsupervised Anomaly Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W4386815442": {
+        "title": "Knowledge Distillation for Anomaly Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W7214092724": {
+        "title": "Lightweight anomaly detection via knowledge distillation from ensemble teachers",
+        "year": 2026
+      },
+      "https://openalex.org/W4401328985": {
+        "title": "VDKD: A ViT-Based Student-Teacher Knowledge Distillation for Multi-Texture Class Anomaly Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4414217082": {
+        "title": "KD-KI: Knowledge distillation with knowledge infusion for anomaly detection and localization",
+        "year": 2025
+      },
+      "https://openalex.org/W4319780907": {
+        "title": "An Improved Reverse Distillation Model for Unsupervised Anomaly Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W4386597252": {
+        "title": "Abnormal-Aware Loss and Full Distillation for Unsupervised Anomaly Detection Based on Knowledge Distillation",
+        "year": 2023
+      },
+      "https://openalex.org/W4405076566": {
+        "title": "A Refined Knowledge Distillation Network for Unsupervised Anomaly Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4395008973": {
+        "title": "Score distillation for anomaly detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4310614798": {
+        "title": "mKDNAD: A network flow anomaly detection method based on multi-teacher knowledge distillation",
+        "year": 2022
+      },
+      "https://openalex.org/W7224100790": {
+        "title": "Minding Anomaly Patterns via Uncertainty-Guided Heterogeneous Knowledge Distillation with Denoising",
+        "year": 2026
+      },
+      "https://openalex.org/W4386598307": {
+        "title": "CKT: Cross-Image Knowledge Transfer for Texture Anomaly Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W4416057802": {
+        "title": "A Coarse-Precise Refinement Learning-Based Knowledge Distillation Network for Anomaly Detection",
+        "year": 2025
+      },
+      "https://openalex.org/W7172041503": {
+        "title": "Knowledge Distillation",
+        "year": 2026
+      },
+      "https://openalex.org/W4210972654": {
+        "title": "An adaptive knowledge distillation algorithm for text classification",
+        "year": 2021
+      },
+      "https://openalex.org/W4399728036": {
+        "title": "Heterogeneous Knowledge Distillation for Anomaly Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4386609202": {
+        "title": "Autoencoder-Like Knowledge Distillation Network for Anomaly Detection",
+        "year": 2023
+      },
+      "https://openalex.org/W7128814765": {
+        "title": "On-Policy Context Distillation for Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W3206072662": {
+        "title": "Open-vocabulary Object Detection via Vision and Language Knowledge Distillation",
+        "year": 2022
+      },
+      "https://openalex.org/W7128037996": {
+        "title": "Semantic Self-Distillation for Language Model Uncertainty",
+        "year": 2026
+      },
+      "https://openalex.org/W2996184071": {
+        "title": "Ensemble Distribution Distillation",
+        "year": 2019
+      },
+      "https://openalex.org/W4389524481": {
+        "title": "Lion: Adversarial Distillation of Proprietary Large Language Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4412886669": {
+        "title": "Quantification of Large Language Model Distillation",
+        "year": 2025
+      },
+      "https://openalex.org/W2990578161": {
+        "title": "Relation Distillation Networks for Video Object Detection",
+        "year": 2019
+      },
+      "https://openalex.org/W4386576728": {
+        "title": "Robustness Challenges in Model Distillation and Pruning for Natural Language Understanding",
+        "year": 2023
+      },
+      "https://openalex.org/W4385681676": {
+        "title": "UniversalNER: Targeted Distillation from Large Language Models for Open Named Entity Recognition",
+        "year": 2024
+      },
+      "https://openalex.org/W4415797645": {
+        "title": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+        "year": 2024
+      },
+      "https://openalex.org/W4286894482": {
+        "title": "Distributionally Robust Recurrent Decoders with Random Network Distillation",
+        "year": 2021
+      },
+      "https://openalex.org/W4390871831": {
+        "title": "Distilling Large Vision-Language Model with Out-of-Distribution Generalizability",
+        "year": 2023
+      },
+      "https://openalex.org/W3209812359": {
+        "title": "Distributionally Robust Recurrent Decoders with Random Network Distillation",
+        "year": 2022
+      },
+      "https://openalex.org/W4321854396": {
+        "title": "A framework for benchmarking class-out-of-distribution detection and its application to ImageNet",
+        "year": 2023
+      },
+      "https://openalex.org/W7124812048": {
+        "title": "Distillation for Adaptation Language Models to Russian Language",
+        "year": 2025
+      },
+      "https://openalex.org/W4381189764": {
+        "title": "Enhancing Offensive Language Detection with Data Augmentation and Knowledge Distillation",
+        "year": 2023
+      },
+      "https://openalex.org/W4385889997": {
+        "title": "Vision-Language Dataset Distillation",
+        "year": 2024
+      },
+      "https://openalex.org/W7138711853": {
+        "title": "Knowledge Distillation for Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7133243858": {
+        "title": "OpenOOD: Benchmarking Generalized Out-Of-Distribution Detection",
+        "year": 2022
+      },
+      "https://openalex.org/W4416756922": {
+        "title": "Boosting Large Language Models for Mental Manipulation Detection via Data Augmentation and Distillation",
+        "year": 2026
+      },
+      "https://openalex.org/W4317672125": {
+        "title": "A Cohesive Distillation Architecture for Neural Language Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4377121419": {
+        "title": "Logit-Based Ensemble Distribution Distillation for Robust Autoregressive Sequence Uncertainties",
+        "year": 2023
+      },
+      "https://openalex.org/W4403760819": {
+        "title": "SILC: Improving Vision Language Pretraining with Self-distillation",
+        "year": 2024
+      },
+      "https://openalex.org/W4318768054": {
+        "title": "A Cohesive Distillation Architecture for Neural Language Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4382173266": {
+        "title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes",
+        "year": 2024
+      },
+      "https://openalex.org/W4300980582": {
+        "title": "Out-of-Distribution Detection and Selective Generation for Conditional Language Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4226462869": {
+        "title": "Causal Distillation for Language Models",
+        "year": 2022
+      },
+      "https://openalex.org/W4407208821": {
+        "title": "On Teacher Hacking in Language Model Distillation",
+        "year": 2025
+      },
+      "https://openalex.org/W7168291054": {
+        "title": "Reference-Based Distillation Detection in LLMs",
+        "year": 2026
+      },
+      "https://openalex.org/W4327652274": {
+        "title": "FairDistillation: Mitigating Stereotyping in Language Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4385571230": {
+        "title": "Bridging the Gap between Decision and Logits in Decision-based Knowledge Distillation for Pre-trained Language Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4386566583": {
+        "title": "Revisiting Intermediate Layer Distillation for Compressing Language Models: An Overfitting Perspective",
+        "year": 2023
+      },
+      "https://openalex.org/W4411119419": {
+        "title": "On the Analysis and Distillation of Emergent Outlier Properties in Pre-trained Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4416374253": {
+        "title": "Detecting Distillation Data from Reasoning Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4287888655": {
+        "title": "Lost in Distillation: A Case Study in Toxicity Modeling",
+        "year": 2022
+      },
+      "https://openalex.org/W7131387397": {
+        "title": "Don't Ignore the Tail: Decoupling top-K Probabilities for Efficient Language Model Distillation",
+        "year": 2026
+      },
+      "https://openalex.org/W7222006676": {
+        "title": "Outcome-Routed Distillation and Reinforcement Learning for Diffusion Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7168289780": {
+        "title": "EasyOPD: An Easy-to-use On-Policy Distillation Framework for Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4385718153": {
+        "title": "Probing Out-of-Distribution Robustness of Language Models with Parameter-Efficient Transfer Learning",
+        "year": 2023
+      },
+      "https://openalex.org/W7163572464": {
+        "title": "The Phoropter: A Biological Assay Framework for Behavioral Drift Detection and Deceptive Output Detection in Distilled Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7161264723": {
+        "title": "Distribution Corrected Offline Data Distillation for Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7167087992": {
+        "title": "Distill to Detect: Exposing Stealth Biases in LLMs through Cartridge Distillation",
+        "year": 2026
+      },
+      "https://openalex.org/W7214807864": {
+        "title": "Model Distillation and Small Language Models: Production Architecture, Current Research, Real-World Use Case, Implementation, and Verification",
+        "year": 2026
+      },
+      "https://openalex.org/W4407719547": {
+        "title": "Warmup-Distill: Bridge the Distribution Mismatch between Teacher and Student before Knowledge Distillation",
+        "year": 2025
+      },
+      "https://openalex.org/W7213996827": {
+        "title": "Do Student LLMs Inherit OOD Robustness? Invariance-Weighted Distillation for Reliable Knowledge Transfer",
+        "year": 2026
+      },
+      "https://openalex.org/W7131896896": {
+        "title": "Task-agnostic Distillation of Encoder-Decoder Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W7205422820": {
+        "title": "Efficient Language Modeling using Knowledge Distillation",
+        "year": 2026
+      },
+      "https://openalex.org/W7168390944": {
+        "title": "Protecting Language Models Against Unauthorized Distillation through Trace Rewriting",
+        "year": 2026
+      },
+      "https://openalex.org/W7240045198": {
+        "title": "Does an Off-the-Shelf Teacher Help Small Student Language Models? Evidence From TinyStories",
+        "year": 2026
+      },
+      "https://openalex.org/W7221132743": {
+        "title": "POSTER: A Preliminary Study of LLM Distillation Inference",
+        "year": 2026
+      },
+      "https://openalex.org/W7221552649": {
+        "title": "Knowledge Distillation in Large Language Models: From Model Compression to Capability Transfer",
+        "year": 2026
+      },
+      "https://openalex.org/W1959608418": {
+        "title": "Auto-Encoding Variational Bayes",
+        "year": 2013
+      },
+      "https://openalex.org/W1821462560": {
+        "title": "Distilling the Knowledge in a Neural Network",
+        "year": 2015
+      },
+      "https://openalex.org/W2158698691": {
+        "title": "An introduction to ROC analysis",
+        "year": 2005
+      },
+      "https://openalex.org/W2096733369": {
+        "title": "FaceNet: A unified embedding for face recognition and clustering",
+        "year": 2015
+      },
+      "https://openalex.org/W2152575748": {
+        "title": "Index for rating diagnostic tests",
+        "year": 1950
+      },
+      "https://openalex.org/W2132870739": {
+        "title": "Estimating the Support of a High-Dimensional Distribution",
+        "year": 2001
+      },
+      "https://openalex.org/W2296509296": {
+        "title": "UNSW-NB15: a comprehensive data set for network intrusion detection systems (UNSW-NB15 network data set)",
+        "year": 2015
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": false,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T04:01:49.469260+00:00",
+      "step": "retrieve",
+      "message": "0 papers from arXiv",
+      "query": "knowledge distillation language models textual out of distribution detection",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:01:52.851880+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "knowledge distillation language models textual out of distribution detection",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:01:55.747409+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:01:56.811263+00:00",
+      "step": "retrieve",
+      "message": "2 papers from arXiv",
+      "query": "knowledge distillation anomaly detection text classification",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:01:59.280589+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "knowledge distillation anomaly detection text classification",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:02:02.342079+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "knowledge distillation anomaly detection text classification",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:02:04.990310+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "out of distribution detection language models distillation",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:02:07.720344+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "out of distribution detection language models distillation",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:02:37.785532+00:00",
+      "step": "rank",
+      "message": "Ranked 66 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:02:39.803691+00:00",
+      "step": "citations",
+      "message": "Explored 18 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T04:02:42.144018+00:00",
+      "step": "rank",
+      "message": "Ranked 68 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:02:42.156124+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T04:02:50.086197+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T04:02:51.071629+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T04:02:51.086253+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 0 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T04:02:51.109397+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T04:02:51.123435+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 62.67
+    }
+  ],
+  "feedback": {},
+  "task_id": "litsearch-387",
+  "elapsed_seconds": 66.03
+}

@@ -1,0 +1,3634 @@
+{
+  "id": "deb2fcb2-874b-4afa-b75b-2d70c46abbef",
+  "created_at": "2026-12-05T03:45:51.448792+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks.",
+      "queries": [
+        "pretrained sequence to sequence generator dense Wikipedia index knowledge intensive NLP",
+        "retrieval augmented generation dense index sequence to sequence generator",
+        "dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "Combines a pretrained sequence-to-sequence generator with a dense Wikipedia index"
+        },
+        {
+          "id": "c2",
+          "text": "Evaluated on or designed for knowledge-intensive NLP tasks"
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "gemini-3.6-flash"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W3098425262",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "doi": "https://doi.org/10.48550/arxiv.2005.11401",
+        "year": 2020,
+        "abstract": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory can overcome this issue, but have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, the other can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state-of-the-art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+        "authors": [
+          "Patrick Lewis",
+          "Ethan Perez",
+          "Aleksandra Piktus",
+          "Fabio Petroni",
+          "Vladimir Karpukhin",
+          "Naman Goyal",
+          "Heinrich Küttler",
+          "Mike Lewis",
+          "Wen-tau Yih",
+          "Tim Rocktäschel",
+          "Sebastian Riedel",
+          "Douwe Kiela"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 21688,
+        "open_access": true,
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf",
+        "references": [
+          "https://openalex.org/W1732222442",
+          "https://openalex.org/W1793121960",
+          "https://openalex.org/W1801866228",
+          "https://openalex.org/W2252136820",
+          "https://openalex.org/W2558203065",
+          "https://openalex.org/W2586847566",
+          "https://openalex.org/W2593864460",
+          "https://openalex.org/W2609826708",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2741263286",
+          "https://openalex.org/W2765390718",
+          "https://openalex.org/W2769395616",
+          "https://openalex.org/W2787214294",
+          "https://openalex.org/W2788277448",
+          "https://openalex.org/W2788330850",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2885421725",
+          "https://openalex.org/W2885623676",
+          "https://openalex.org/W2888812214",
+          "https://openalex.org/W2890397703",
+          "https://openalex.org/W2891103209",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2909544278",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2923014074",
+          "https://openalex.org/W2933138175",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2951534261",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963018920",
+          "https://openalex.org/W2963096510",
+          "https://openalex.org/W2963206148",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963469388",
+          "https://openalex.org/W2963777589",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2969958763",
+          "https://openalex.org/W2970401203",
+          "https://openalex.org/W2970476646"
+        ],
+        "arxiv_id": "2005.11401",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks.",
+          "arXiv: retrieval augmented generation dense index sequence to sequence generator",
+          "keyword: retrieval augmented generation dense index sequence to sequence generator",
+          "keyword: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks",
+          "semantic: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia",
+            "quote_verified": true,
+            "reason": "The paper explicitly states introducing models where the parametric memory is a pre-trained sequence-to-sequence model and the non-parametric memory is a dense vector index of Wikipedia."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks",
+            "quote_verified": true,
+            "reason": "The paper explicitly states that the models are fine-tuned and evaluated on a wide range of knowledge-intensive NLP tasks."
+          }
+        ],
+        "rrf": 0.13035430988894767,
+        "aliases": [
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3027879771",
+          "https://arxiv.org/abs/2005.11401"
+        ],
+        "sources": [
+          "OpenAlex",
+          "arXiv"
+        ],
+        "neural_score": 2.21825,
+        "score": 2.21825
+      },
+      {
+        "id": "https://openalex.org/W4225933709",
+        "title": "The Web Is Your Oyster - Knowledge-Intensive NLP against a Very Large Web Corpus",
+        "doi": "https://doi.org/10.48550/arxiv.2112.09924",
+        "year": 2021,
+        "abstract": "In order to address increasing demands of real-world applications, the research for knowledge-intensive NLP (KI-NLP) should advance by capturing the challenges of a truly open-domain environment: web-scale knowledge, lack of structure, inconsistent quality and noise. To this end, we propose a new setup for evaluating existing knowledge intensive tasks in which we generalize the background corpus to a universal web snapshot. We investigate a slate of NLP tasks which rely on knowledge - either factual or common sense, and ask systems to use a subset of CCNet - the Sphere corpus - as a knowledge source. In contrast to Wikipedia, otherwise a common background corpus in KI-NLP, Sphere is orders of magnitude larger and better reflects the full diversity of knowledge on the web. Despite potential gaps in coverage, challenges of scale, lack of structure and lower quality, we find that retrieval from Sphere enables a state of the art system to match and even outperform Wikipedia-based models on several tasks. We also observe that while a dense index can outperform a sparse BM25 baseline on Wikipedia, on Sphere this is not yet possible. To facilitate further research and minimise the community's reliance on proprietary, black-box search engines, we share our indices, evaluation metrics and infrastructure.",
+        "authors": [
+          "Aleksandra Piktus",
+          "Fabio Petroni",
+          "Vladimir Karpukhin",
+          "Dmytro Okhonko",
+          "Samuel Broscheit",
+          "Gautier Izacard",
+          "Patrick Lewis",
+          "Barlas Oğuz",
+          "Édouard Grave",
+          "Wen-tau Yih",
+          "Sebastian Riedel"
+        ],
+        "venue": "arXiv",
+        "citations": 89,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2112.09924",
+        "pdf_url": "https://arxiv.org/pdf/2112.09924",
+        "references": [
+          "https://openalex.org/W1852777783",
+          "https://openalex.org/W1981208470",
+          "https://openalex.org/W2145755360",
+          "https://openalex.org/W2147152072",
+          "https://openalex.org/W2250770256",
+          "https://openalex.org/W2252136820",
+          "https://openalex.org/W2292253565",
+          "https://openalex.org/W2593864460",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2624677889",
+          "https://openalex.org/W2785611959",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2793065281",
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2898867267",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2936262349",
+          "https://openalex.org/W2946609015",
+          "https://openalex.org/W2947567669",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2951534261",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963056065",
+          "https://openalex.org/W2963995027",
+          "https://openalex.org/W2970780738",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2989588035",
+          "https://openalex.org/W2996908057",
+          "https://openalex.org/W3007672467",
+          "https://openalex.org/W3015759694",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3022006665",
+          "https://openalex.org/W3032816972",
+          "https://openalex.org/W3037854022",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3083182073",
+          "https://openalex.org/W3097547734",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3102999298"
+        ],
+        "arxiv_id": "2112.09924",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "evaluating existing knowledge intensive tasks",
+            "quote_verified": true,
+            "reason": "The abstract explicitly states that the setup is proposed for evaluating existing knowledge-intensive tasks."
+          }
+        ],
+        "rrf": 0.013888888888888888,
+        "aliases": [
+          "https://openalex.org/W4225933709"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.89015,
+        "score": 1.89015
+      },
+      {
+        "id": "https://openalex.org/W4385573010",
+        "title": "An Efficient Memory-Augmented Transformer for Knowledge-Intensive NLP Tasks",
+        "doi": "https://doi.org/10.18653/v1/2022.emnlp-main.346",
+        "year": 2022,
+        "abstract": "Access to external knowledge is essential for many natural language processing tasks, such as question answering and dialogue. Existing methods often rely on a parametric model that stores knowledge in its parameters, or use a retrieval-augmented model that has access to an external knowledge source. Parametric and retrieval-augmented models have complementary strengths in terms of computational efficiency and predictive accuracy. To combine the strength of both approaches, we propose the Efficient Memory-Augmented Transformer (EMAT) – it encodes external knowledge into a key-value memory and exploits the fast maximum inner product search for memory querying. We also introduce pre-training tasks that allow EMAT to encode informative key-value representations, and to learn an implicit strategy to integrate multiple memory slots into the transformer. Experiments on various knowledge-intensive tasks such as question answering and dialogue datasets show that, simply augmenting parametric models (T5-base) using our method produces more accurate results (e.g., 25.8 → 44.3 EM on NQ) while retaining a high throughput (e.g., 1000 queries/s on NQ). Compared to retrieval-augmented models, EMAT runs substantially faster across the board and produces more accurate results on WoW and ELI5.",
+        "authors": [
+          "Yuxiang Wu",
+          "Yu Qian Zhao",
+          "Baotian Hu",
+          "Pasquale Minervini",
+          "Pontus Stenetorp",
+          "Sebastian Riedel"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 88,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2022.emnlp-main.346",
+        "pdf_url": "https://aclanthology.org/2022.emnlp-main.346.pdf",
+        "references": [
+          "https://openalex.org/W2120615054",
+          "https://openalex.org/W2130942839",
+          "https://openalex.org/W2252136820",
+          "https://openalex.org/W2593864460",
+          "https://openalex.org/W2606722458",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2912817604",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963469388",
+          "https://openalex.org/W2970168256",
+          "https://openalex.org/W2970401203",
+          "https://openalex.org/W2970476646",
+          "https://openalex.org/W2971105107",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W3007672467",
+          "https://openalex.org/W3008686018",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3047026265",
+          "https://openalex.org/W3083182073",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3099976981",
+          "https://openalex.org/W3117576675",
+          "https://openalex.org/W3132730484",
+          "https://openalex.org/W3134891661",
+          "https://openalex.org/W3175627818",
+          "https://openalex.org/W3176627646",
+          "https://openalex.org/W3194673245",
+          "https://openalex.org/W3196538463",
+          "https://openalex.org/W3205791561",
+          "https://openalex.org/W4285227756",
+          "https://openalex.org/W4296878971",
+          "https://openalex.org/W4386566764"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: pretrained sequence to sequence generator dense Wikipedia index knowledge intensive NLP",
+          "keyword: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Experiments on various knowledge-intensive tasks such as question answering and dialogue datasets",
+            "quote_verified": true,
+            "reason": "The abstract explicitly states that experiments were conducted on various knowledge-intensive tasks."
+          }
+        ],
+        "rrf": 0.030834914611005692,
+        "aliases": [
+          "https://openalex.org/W4385573010"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.85177,
+        "score": 1.85177
+      },
+      {
+        "id": "https://openalex.org/W4226017874",
+        "title": "TegTok: Augmenting Text Generation via Task-specific and Open-world Knowledge",
+        "doi": "https://doi.org/10.18653/v1/2022.findings-acl.125",
+        "year": 2022,
+        "abstract": "Generating natural and informative texts has been a long-standing problem in NLP. Much effort has been dedicated into incorporating pre-trained language models (PLMs) with various open-world knowledge, such as knowledge graphs or wiki pages. However, their ability to access and manipulate the task-specific knowledge is still limited on downstream tasks, as this type of knowledge is usually not well covered in PLMs and is hard to acquire. To address the problem, we propose augmenting TExt Generation via Task-specific and Open-world Knowledge (TegTok) in a unified framework. Our model selects knowledge entries from two types of knowledge sources through dense retrieval and then injects them into the input encoding and output decoding stages respectively on the basis of PLMs. With the help of these two types of knowledge, our model can learn what and how to generate. Experiments on two text generation tasks of dialogue generation and question generation, and on two datasets show that our method achieves better performance than various baseline models.",
+        "authors": [
+          "Chao-Hong Tan",
+          "Jia-Chen Gu",
+          "Chongyang Tao",
+          "Zhen-Hua Ling",
+          "Can Xu",
+          "Huang Hu",
+          "Xiubo Geng",
+          "Daxin Jiang"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "citations": 24,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2022.findings-acl.125",
+        "pdf_url": "https://aclanthology.org/2022.findings-acl.125.pdf",
+        "references": [
+          "https://openalex.org/W889023230",
+          "https://openalex.org/W1518951372",
+          "https://openalex.org/W1591706642",
+          "https://openalex.org/W1975879668",
+          "https://openalex.org/W2130942839",
+          "https://openalex.org/W2133564696",
+          "https://openalex.org/W2250770256",
+          "https://openalex.org/W2561529111",
+          "https://openalex.org/W2792106437",
+          "https://openalex.org/W2807873315",
+          "https://openalex.org/W2890397703",
+          "https://openalex.org/W2891826200",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2906579211",
+          "https://openalex.org/W2931198394",
+          "https://openalex.org/W2940154139",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2950457956",
+          "https://openalex.org/W2952088495",
+          "https://openalex.org/W2962717047",
+          "https://openalex.org/W2962717182",
+          "https://openalex.org/W2962796276",
+          "https://openalex.org/W2963056065",
+          "https://openalex.org/W2963301433",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963371754",
+          "https://openalex.org/W2963825865",
+          "https://openalex.org/W2963963856",
+          "https://openalex.org/W2964458951",
+          "https://openalex.org/W2970717545",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2988937804",
+          "https://openalex.org/W2991646573",
+          "https://openalex.org/W2994900646",
+          "https://openalex.org/W2995183464",
+          "https://openalex.org/W2996227762",
+          "https://openalex.org/W2997892440",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3022187094"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013157894736842105,
+        "aliases": [
+          "https://openalex.org/W4226017874"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.80512,
+        "score": 1.80512
+      },
+      {
+        "id": "https://openalex.org/W4226099451",
+        "title": "Knowledge Infused Decoding",
+        "doi": "https://doi.org/10.48550/arxiv.2204.03084",
+        "year": 2022,
+        "abstract": "Pre-trained language models (LMs) have been shown to memorize a substantial amount of knowledge from the pre-training corpora; however, they are still limited in recalling factually correct knowledge given a certain context. Hence, they tend to suffer from counterfactual or hallucinatory generation when used in knowledge-intensive natural language generation (NLG) tasks. Recent remedies to this problem focus on modifying either the pre-training or task fine-tuning objectives to incorporate knowledge, which normally require additional costly training or architecture modification of LMs for practical applications. We present Knowledge Infused Decoding (KID) -- a novel decoding algorithm for generative LMs, which dynamically infuses external knowledge into each step of the LM decoding. Specifically, we maintain a local knowledge memory based on the current context, interacting with a dynamically created external knowledge trie, and continuously update the local memory as a knowledge-aware constraint to guide decoding via reinforcement learning. On six diverse knowledge-intensive NLG tasks, task-agnostic LMs (e.g., GPT-2 and BART) armed with KID outperform many task-optimized state-of-the-art models, and show particularly strong performance in few-shot scenarios over seven related knowledge-infusion techniques. Human evaluation confirms KID's ability to generate more relevant and factual language for the input context when compared with multiple baselines. Finally, KID also alleviates exposure bias and provides stable generation quality when generating longer sequences. Code for KID is available at https://github.com/microsoft/KID.",
+        "authors": [
+          "Ruibo Liu",
+          "Guoqing Zheng",
+          "Shashank Gupta",
+          "Radhika Gaonkar",
+          "Gao, Chongyang",
+          "Soroush Vosoughi",
+          "Milad Shokouhi",
+          "Ahmed Hassan Awadallah"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 21,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2204.03084",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1771410628",
+          "https://openalex.org/W2101105183",
+          "https://openalex.org/W2172097231",
+          "https://openalex.org/W2176263492",
+          "https://openalex.org/W2327678559",
+          "https://openalex.org/W2411690432",
+          "https://openalex.org/W2466175319",
+          "https://openalex.org/W2521114121",
+          "https://openalex.org/W2558203065",
+          "https://openalex.org/W2561529111",
+          "https://openalex.org/W2593864460",
+          "https://openalex.org/W2612675303",
+          "https://openalex.org/W2734443755",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2798363023",
+          "https://openalex.org/W2804778516",
+          "https://openalex.org/W2890276793",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2938704169",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2950339735",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2950858167",
+          "https://openalex.org/W2951048068",
+          "https://openalex.org/W2951525151",
+          "https://openalex.org/W2953356739",
+          "https://openalex.org/W2955471745",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963096510",
+          "https://openalex.org/W2963167310",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963825865",
+          "https://openalex.org/W2968289784",
+          "https://openalex.org/W2970391844",
+          "https://openalex.org/W2970476646",
+          "https://openalex.org/W2970986510",
+          "https://openalex.org/W2971300525",
+          "https://openalex.org/W2973049837",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380"
+        ],
+        "arxiv_id": "2204.03084",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "On six diverse knowledge-intensive NLG tasks",
+            "quote_verified": true,
+            "reason": "The abstract explicitly mentions evaluating the method on six diverse knowledge-intensive NLG tasks."
+          }
+        ],
+        "rrf": 0.012987012987012988,
+        "aliases": [
+          "https://openalex.org/W4226099451"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.77467,
+        "score": 1.77467
+      },
+      {
+        "id": "https://openalex.org/W2971300525",
+        "title": "Using Local Knowledge Graph Construction to Scale Seq2Seq Models to Multi-Document Inputs",
+        "doi": "https://doi.org/10.18653/v1/d19-1428",
+        "year": 2019,
+        "abstract": "Query-based open-domain NLP tasks require information synthesis from long and diverse web results. Current approaches extractively select portions of web text as input to Sequence-to-Sequence models using methods such as TF-IDF ranking. We propose constructing a local graph structured knowledge base for each query, which compresses the web search information and reduces redundancy. We show that by linearizing the graph into a structured input sequence, models can encode the graph representations within a standard Sequence-to-Sequence setting. For two generative tasks with very long text input, long-form question answering and multi-document summarization, feeding graph representations as input can achieve better performance than using retrieved text portions.",
+        "authors": [
+          "Angela Fan",
+          "Claire Gardent",
+          "Chloé Braud",
+          "Antoine Bordes"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 112,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/d19-1428",
+        "pdf_url": "https://www.aclweb.org/anthology/D19-1428.pdf",
+        "references": [
+          "https://openalex.org/W102708294",
+          "https://openalex.org/W1595082311",
+          "https://openalex.org/W1662382123",
+          "https://openalex.org/W1771625187",
+          "https://openalex.org/W1816313093",
+          "https://openalex.org/W1939882552",
+          "https://openalex.org/W2023948446",
+          "https://openalex.org/W2118733980",
+          "https://openalex.org/W2122311631",
+          "https://openalex.org/W2144637381",
+          "https://openalex.org/W2149956050",
+          "https://openalex.org/W2150869743",
+          "https://openalex.org/W2156954687",
+          "https://openalex.org/W2161611336",
+          "https://openalex.org/W2167665328",
+          "https://openalex.org/W2234575251",
+          "https://openalex.org/W2250864115",
+          "https://openalex.org/W2251471447",
+          "https://openalex.org/W2399586598",
+          "https://openalex.org/W2410503294",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2526182867",
+          "https://openalex.org/W2551396370",
+          "https://openalex.org/W2559730228",
+          "https://openalex.org/W2584356431",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2740877060",
+          "https://openalex.org/W2765390718",
+          "https://openalex.org/W2785076661",
+          "https://openalex.org/W2787214294",
+          "https://openalex.org/W2787560479",
+          "https://openalex.org/W2796167946",
+          "https://openalex.org/W2803992439",
+          "https://openalex.org/W2804778516",
+          "https://openalex.org/W2890961898",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2897513992",
+          "https://openalex.org/W2904197672",
+          "https://openalex.org/W2911109671",
+          "https://openalex.org/W2916846408"
+        ],
+        "arxiv_id": "1910.08435",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.027984344422700584,
+        "aliases": [
+          "https://openalex.org/W2971300525",
+          "https://openalex.org/W2980668148"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.72428,
+        "score": 1.72428
+      },
+      {
+        "id": "https://openalex.org/W2589218480",
+        "title": "Learning to generate one-sentence biographies from Wikidata",
+        "doi": "https://doi.org/10.18653/v1/e17-1060",
+        "year": 2017,
+        "abstract": "We investigate the generation of one-sentence Wikipedia biographies from facts derived from Wikidata slot-value pairs. We train a recurrent neural network sequence-to-sequence model with attention to select facts and generate textual summaries. Our model incorporates a novel secondary objective that helps ensure it generates sentences that contain the input facts. The model achieves a BLEU score of 41, improving significantly upon the vanilla sequence-to-sequence model and scoring roughly twice that of a simple template baseline. Human preference evaluation suggests the model is nearly as good as the Wikipedia reference. Manual analysis explores content selection, suggesting the model can trade the ability to infer knowledge against the risk of hallucinating incorrect information.",
+        "authors": [
+          "Andrew Chisholm",
+          "Will Radford",
+          "Ben Hachey"
+        ],
+        "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+        "citations": 127,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/e17-1060",
+        "pdf_url": "https://www.aclweb.org/anthology/E17-1060.pdf",
+        "references": [
+          "https://openalex.org/W1521413921",
+          "https://openalex.org/W1543506259",
+          "https://openalex.org/W1591706642",
+          "https://openalex.org/W1843891098",
+          "https://openalex.org/W1869752048",
+          "https://openalex.org/W1948566616",
+          "https://openalex.org/W2043072004",
+          "https://openalex.org/W2058043539",
+          "https://openalex.org/W2084035357",
+          "https://openalex.org/W2101105183",
+          "https://openalex.org/W2102065370",
+          "https://openalex.org/W2107288097",
+          "https://openalex.org/W2108454954",
+          "https://openalex.org/W2110313598",
+          "https://openalex.org/W2130942839",
+          "https://openalex.org/W2134800885",
+          "https://openalex.org/W2143473782",
+          "https://openalex.org/W2150824314",
+          "https://openalex.org/W2165920695",
+          "https://openalex.org/W2170973209",
+          "https://openalex.org/W2172589779",
+          "https://openalex.org/W2185115617",
+          "https://openalex.org/W2204289328",
+          "https://openalex.org/W2250220874",
+          "https://openalex.org/W2250645263",
+          "https://openalex.org/W2523790121",
+          "https://openalex.org/W2962905474",
+          "https://openalex.org/W2963208801",
+          "https://openalex.org/W4236265809",
+          "https://openalex.org/W7002254874"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks.",
+          "semantic: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.030798389007344232,
+        "aliases": [
+          "https://openalex.org/W2589218480"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.70759,
+        "score": 1.70759
+      },
+      {
+        "id": "https://openalex.org/W4225992558",
+        "title": "Evidentiality-guided Generation for Knowledge-Intensive NLP Tasks",
+        "doi": "https://doi.org/10.18653/v1/2022.naacl-main.162",
+        "year": 2022,
+        "abstract": "Retrieval-augmented generation models have shown state-of-the-art performance across many knowledge-intensive NLP tasks such as open-domain question answering and fact verification. These models are trained to generate a final output given retrieved passages that can be irrelevant to an input query, leading to learning spurious cues or memorization. This work introduces a method to incorporate evidentiality of passages-whether a passage contains correct evidence to support the outputinto training the generator. We introduce a multi-task learning framework to jointly generate the final output and predict the evidentiality of each passage. Furthermore, we introduce a new task-agnostic method for obtaining high-quality silver evidentiality labels, addressing the issues of gold evidentiality labels being unavailable in most domains. Our experiments on five datasets across three knowledgeintensive tasks show that our new evidentialityguided generator significantly outperforms its direct counterpart on all of them, and advances the state of the art on three of them. Our analysis shows that the multi-task learning and silver evidentiality mining play key roles.",
+        "authors": [
+          "Akari Asai",
+          "Matt Gardner",
+          "Hannaneh Hajishirzi"
+        ],
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "citations": 74,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2022.naacl-main.162",
+        "pdf_url": "https://aclanthology.org/2022.naacl-main.162.pdf",
+        "references": [
+          "https://openalex.org/W2107598941",
+          "https://openalex.org/W2112644606",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2913352150",
+          "https://openalex.org/W2939380783",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2950618399",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2970168256",
+          "https://openalex.org/W2970750583",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2979196189",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2996035354",
+          "https://openalex.org/W3007129127",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3083182073",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3100292568",
+          "https://openalex.org/W3120772090",
+          "https://openalex.org/W3124337456",
+          "https://openalex.org/W3134521268",
+          "https://openalex.org/W3166035055",
+          "https://openalex.org/W3174114019",
+          "https://openalex.org/W3175291199",
+          "https://openalex.org/W3179219974",
+          "https://openalex.org/W3196679537",
+          "https://openalex.org/W3196697103",
+          "https://openalex.org/W3199011812",
+          "https://openalex.org/W3205791561",
+          "https://openalex.org/W3206427007"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Evidentiality-guided Generation for Knowledge-Intensive NLP Tasks",
+            "quote_verified": true,
+            "reason": "The paper title explicitly mentions knowledge-intensive NLP tasks."
+          }
+        ],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W4225992558"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.65696,
+        "score": 1.65696
+      },
+      {
+        "id": "https://openalex.org/W3006488843",
+        "title": "Proactive Sequence Generator via Knowledge Acquisition",
+        "doi": null,
+        "year": 2019,
+        "abstract": "",
+        "authors": [
+          "Qing Ya Sun",
+          "James Cross",
+          "Dmitriy Genzel"
+        ],
+        "venue": null,
+        "citations": 0,
+        "open_access": false,
+        "url": "https://openreview.net/pdf?id=rJehf0VKwS",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: retrieval augmented generation dense index sequence to sequence generator",
+          "semantic: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.025396825396825397,
+        "aliases": [
+          "https://openalex.org/W3006488843"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.63556,
+        "score": 1.63556
+      },
+      {
+        "id": "https://openalex.org/W4297899309",
+        "title": "Generate rather than Retrieve: Large Language Models are Strong Context Generators",
+        "doi": "https://doi.org/10.48550/arxiv.2209.10063",
+        "year": 2023,
+        "abstract": "Knowledge-intensive tasks, such as open-domain question answering (QA), require access to a large amount of world or domain knowledge. A common approach for knowledge-intensive tasks is to employ a retrieve-then-read pipeline that first retrieves a handful of relevant contextual documents from an external corpus such as Wikipedia and then predicts an answer conditioned on the retrieved documents. In this paper, we present a novel perspective for solving knowledge-intensive tasks by replacing document retrievers with large language model generators. We call our method generate-then-read (GenRead), which first prompts a large language model to generate contextutal documents based on a given question, and then reads the generated documents to produce the final answer. Furthermore, we propose a novel clustering-based prompting method that selects distinct prompts, resulting in the generated documents that cover different perspectives, leading to better recall over acceptable answers. We conduct extensive experiments on three different knowledge-intensive tasks, including open-domain QA, fact checking, and dialogue system. Notably, GenRead achieves 71.6 and 54.4 exact match scores on TriviaQA and WebQ, significantly outperforming the state-of-the-art retrieve-then-read pipeline DPR-FiD by +4.0 and +3.9, without retrieving any documents from any external knowledge source. Lastly, we demonstrate the model performance can be further improved by combining retrieval and generation. Our code and generated documents can be found at https://github.com/wyu97/GenRead.",
+        "authors": [
+          "Wenhao Yu",
+          "Dan Iter",
+          "Shuohang Wang",
+          "Yichong Xu",
+          "Mingxuan Ju",
+          "Soumya Sanyal",
+          "Chenguang Zhu",
+          "Michael Zeng",
+          "Meng Jiang"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 473,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2209.10063",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2252136820",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2938704169",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2970476646",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W3001279689",
+          "https://openalex.org/W3008686018",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3038831159",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3083182073",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3118999024",
+          "https://openalex.org/W3124337456",
+          "https://openalex.org/W3156072192",
+          "https://openalex.org/W3166576616",
+          "https://openalex.org/W3168875417",
+          "https://openalex.org/W3176182290",
+          "https://openalex.org/W3176390686",
+          "https://openalex.org/W3198002980",
+          "https://openalex.org/W3199421823",
+          "https://openalex.org/W3205783417",
+          "https://openalex.org/W3207553988",
+          "https://openalex.org/W3207796810",
+          "https://openalex.org/W4221152111",
+          "https://openalex.org/W4224306499",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4225353277",
+          "https://openalex.org/W4226146865",
+          "https://openalex.org/W4226278401",
+          "https://openalex.org/W4229005866",
+          "https://openalex.org/W4252076394",
+          "https://openalex.org/W4283026156",
+          "https://openalex.org/W4285178342"
+        ],
+        "arxiv_id": "2209.10063",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks.",
+          "semantic: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Knowledge-intensive tasks, such as open-domain question answering (QA), require access to a large amount of world or domain knowledge.",
+            "quote_verified": true,
+            "reason": "The abstract explicitly states that the work addresses knowledge-intensive tasks."
+          }
+        ],
+        "rrf": 0.031754032258064516,
+        "aliases": [
+          "https://openalex.org/W4297899309"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.6263,
+        "score": 1.6263
+      },
+      {
+        "id": "https://openalex.org/W4393146882",
+        "title": "Wikiformer: Pre-training with Structured Information of Wikipedia for Ad-Hoc Retrieval",
+        "doi": "https://doi.org/10.1609/aaai.v38i17.29869",
+        "year": 2024,
+        "abstract": "With the development of deep learning and natural language processing techniques, pre-trained language models have been widely used to solve information retrieval (IR) problems. Benefiting from the pre-training and fine-tuning paradigm, these models achieve state-of-the-art performance. In previous works, plain texts in Wikipedia have been widely used in the pre-training stage. However, the rich structured information in Wikipedia, such as the titles, abstracts, hierarchical heading (multi-level title) structure, relationship between articles, references, hyperlink structures, and the writing organizations, has not been fully explored. In this paper, we devise four pre-training objectives tailored for IR tasks based on the structured knowledge of Wikipedia. Compared to existing pre-training methods, our approach can better capture the semantic knowledge in the training corpus by leveraging the human-edited structured data from Wikipedia. Experimental results on multiple IR benchmark datasets show the superior performance of our model in both zero-shot and fine-tuning settings compared to existing strong retrieval baselines. Besides, experimental results in biomedical and legal domains demonstrate that our approach achieves better performance in vertical domains compared to previous models, especially in scenarios where long text similarity matching is needed. The code is available at https://github.com/oneal2000/Wikiformer.",
+        "authors": [
+          "Weihang Su",
+          "Qingyao Ai",
+          "Xiangsheng Li",
+          "Jia Chen",
+          "Yiqun Liu",
+          "Xiaolong Wu",
+          "Shengluan Hou"
+        ],
+        "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "citations": 34,
+        "open_access": true,
+        "url": "https://doi.org/10.1609/aaai.v38i17.29869",
+        "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/29869/31516",
+        "references": [
+          "https://openalex.org/W1515242458",
+          "https://openalex.org/W1990190154",
+          "https://openalex.org/W2108862644",
+          "https://openalex.org/W2163382007",
+          "https://openalex.org/W2250539671",
+          "https://openalex.org/W2558203065",
+          "https://openalex.org/W2648699835",
+          "https://openalex.org/W2783640434",
+          "https://openalex.org/W2796727080",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2909544278",
+          "https://openalex.org/W2950813464",
+          "https://openalex.org/W2952370363",
+          "https://openalex.org/W2953356739",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2996064239",
+          "https://openalex.org/W3015567033",
+          "https://openalex.org/W3015671442",
+          "https://openalex.org/W3020786614",
+          "https://openalex.org/W3093570284",
+          "https://openalex.org/W3126974869",
+          "https://openalex.org/W3130740619",
+          "https://openalex.org/W3147292006",
+          "https://openalex.org/W3152562554",
+          "https://openalex.org/W3153055969",
+          "https://openalex.org/W3155464023",
+          "https://openalex.org/W3156716744",
+          "https://openalex.org/W3208847423",
+          "https://openalex.org/W4211088835",
+          "https://openalex.org/W4221153690",
+          "https://openalex.org/W4225380759",
+          "https://openalex.org/W4252076394",
+          "https://openalex.org/W4284685989",
+          "https://openalex.org/W4284691245",
+          "https://openalex.org/W4284702754",
+          "https://openalex.org/W4287888899",
+          "https://openalex.org/W4320341543",
+          "https://openalex.org/W4323717735",
+          "https://openalex.org/W4366999416",
+          "https://openalex.org/W4367000087"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013333333333333334,
+        "aliases": [
+          "https://openalex.org/W4393146882"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.59364,
+        "score": 1.59364
+      },
+      {
+        "id": "https://openalex.org/W4413591155",
+        "title": "CorpusBrain++: A Continual Generative Pre-Training Framework for Knowledge-Intensive Language Tasks",
+        "doi": "https://doi.org/10.1145/3763233",
+        "year": 2025,
+        "abstract": "Knowledge-intensive language tasks (KILTs) typically require retrieving relevant documents from trustworthy corpora, e.g., Wikipedia, to produce specific answers. Very recently, a pre-trained generative retrieval model for KILTs, named CorpusBrain, was proposed and reached new state-of-the-art retrieval performance. However, most research on KILTs, including CorpusBrain, has predominantly focused on a static document collection, overlooking the dynamic nature of real-world scenarios, where new documents are continuously being incorporated into the source corpus. To address this gap, it is crucial to explore the capability of retrieval models to effectively handle the dynamic retrieval scenario inherent in KILTs. In this work, we first introduce the continual document learning (CDL) task for KILTs and build a novel benchmark dataset named KILT++ based on the original KILT dataset for evaluation. Then, we conduct a comprehensive study of the use of pre-trained CorpusBrain on KILT++. Unlike the promising results in the stationary scenario, CorpusBrain is prone to catastrophic forgetting in the dynamic scenario, hence hampering retrieval performance. To alleviate this issue, we propose CorpusBrain++, a continual generative pre-training framework that enhances the original model along two key dimensions: (i) We employ a backbone-adapter architecture: the dynamic adapter is learned for each downstream KILT task via task-specific pre-training objectives; the backbone parameters that are task-shared are kept unchanged to offer foundational retrieval capacity. (ii) We use an experience replay strategy based on exemplar documents that are similar to new documents, to prevent catastrophic forgetting of old documents. Empirical results demonstrate the effectiveness and efficiency of CorpusBrain++ in comparison to both traditional and generative information retrieval methods.",
+        "authors": [
+          "Jiafeng Guo",
+          "Changjiang Zhou",
+          "Ruqing Zhang",
+          "Jiangui Chen",
+          "Maarten de Rijke",
+          "Yixing Fan",
+          "Xueqi Cheng"
+        ],
+        "venue": "ACM Transactions on Information Systems",
+        "citations": 18,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3763233",
+        "pdf_url": "https://arxiv.org/pdf/2402.16767",
+        "references": [
+          "https://openalex.org/W8870360",
+          "https://openalex.org/W1992031418",
+          "https://openalex.org/W2054137409",
+          "https://openalex.org/W2115055535",
+          "https://openalex.org/W2150753219",
+          "https://openalex.org/W2473930607",
+          "https://openalex.org/W2554863749",
+          "https://openalex.org/W2560207749",
+          "https://openalex.org/W2560647685",
+          "https://openalex.org/W2579131192",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2618767506",
+          "https://openalex.org/W2734314755",
+          "https://openalex.org/W2770882886",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2803552920",
+          "https://openalex.org/W2804175194",
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2922386288",
+          "https://openalex.org/W2934203733",
+          "https://openalex.org/W2939137134",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2972738865",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3018814697",
+          "https://openalex.org/W3030364939",
+          "https://openalex.org/W3034715004",
+          "https://openalex.org/W3034912391",
+          "https://openalex.org/W3038572442",
+          "https://openalex.org/W3080360467",
+          "https://openalex.org/W3083182073",
+          "https://openalex.org/W3091432621",
+          "https://openalex.org/W3098425262"
+        ],
+        "arxiv_id": "2402.16767",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Knowledge-intensive language tasks (KILTs) typically require retrieving relevant documents from trustworthy corpora, e.g., Wikipedia, to produce specific answers.",
+            "quote_verified": true,
+            "reason": "The paper explicitly focuses on and is evaluated on knowledge-intensive language tasks (KILTs)."
+          }
+        ],
+        "rrf": 0.01282051282051282,
+        "aliases": [
+          "https://openalex.org/W4413591155"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.59289,
+        "score": 1.59289
+      },
+      {
+        "id": "https://openalex.org/W2976855657",
+        "title": "ReBoost: a retrieval-boosted sequence-to-sequence model for neural response generation",
+        "doi": "https://doi.org/10.1007/s10791-019-09364-x",
+        "year": 2019,
+        "abstract": "",
+        "authors": [
+          "Yutao Zhu",
+          "Zhicheng Dou",
+          "Jian‐Yun Nie",
+          "Ji-Rong Wen"
+        ],
+        "venue": "Information Retrieval",
+        "citations": 17,
+        "open_access": false,
+        "url": "https://doi.org/10.1007/s10791-019-09364-x",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W295828404",
+          "https://openalex.org/W1714665356",
+          "https://openalex.org/W1902237438",
+          "https://openalex.org/W2130942839",
+          "https://openalex.org/W2133012565",
+          "https://openalex.org/W2133564696",
+          "https://openalex.org/W2335981466",
+          "https://openalex.org/W2339852062",
+          "https://openalex.org/W2467963359",
+          "https://openalex.org/W2521114121",
+          "https://openalex.org/W2586847566",
+          "https://openalex.org/W2593269848",
+          "https://openalex.org/W2741363662",
+          "https://openalex.org/W2765089403",
+          "https://openalex.org/W2775082024",
+          "https://openalex.org/W2807873315",
+          "https://openalex.org/W2962796276",
+          "https://openalex.org/W2963206148",
+          "https://openalex.org/W2963963856",
+          "https://openalex.org/W2964066832",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W4252076394",
+          "https://openalex.org/W6898505805"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: retrieval augmented generation dense index sequence to sequence generator"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014925373134328358,
+        "aliases": [
+          "https://openalex.org/W2976855657"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.56439,
+        "score": 1.56439
+      },
+      {
+        "id": "https://openalex.org/W2510759893",
+        "title": "WikiReading: A Novel Large-scale Language Understanding Task over Wikipedia",
+        "doi": "https://doi.org/10.18653/v1/p16-1145",
+        "year": 2016,
+        "abstract": "We present WikiReading, a large-scale natural language understanding task and publicly-available dataset with 18 million instances. The task is to predict textual values from the structured knowledge base Wikidata by reading the text of the corresponding Wikipedia articles. The task contains a rich variety of challenging classification and extraction sub-tasks, making it well-suited for end-to-end models such as deep neural networks (DNNs). We compare various state-of-the-art DNN-based architectures for document classification, information extraction, and question answering. We find that models supporting a rich answer space, such as word or character sequences, perform best. Our best-performing model, a word-level sequence to sequence model with a mechanism to copy out-of-vocabulary words, obtains an accuracy of 71.8%.",
+        "authors": [
+          "Daniel Hewlett",
+          "Alexandre Lacoste",
+          "Llion Jones",
+          "Illia Polosukhin",
+          "Andrew Fandrianto",
+          "Jay J. Han",
+          "Matthew Kelcey",
+          "David Berthelot"
+        ],
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "citations": 144,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/p16-1145",
+        "pdf_url": "https://www.aclweb.org/anthology/P16-1145.pdf",
+        "references": [
+          "https://openalex.org/W174427690",
+          "https://openalex.org/W1525961042",
+          "https://openalex.org/W1544827683",
+          "https://openalex.org/W1604644367",
+          "https://openalex.org/W1810943226",
+          "https://openalex.org/W1954715867",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2080133951",
+          "https://openalex.org/W2094728533",
+          "https://openalex.org/W2107598941",
+          "https://openalex.org/W2118434577",
+          "https://openalex.org/W2146304342",
+          "https://openalex.org/W2153579005",
+          "https://openalex.org/W2157331557",
+          "https://openalex.org/W2170240176",
+          "https://openalex.org/W2251622960",
+          "https://openalex.org/W2251818205",
+          "https://openalex.org/W2964106094",
+          "https://openalex.org/W7010402578",
+          "https://openalex.org/W7097023696",
+          "https://openalex.org/W2131744502",
+          "https://openalex.org/W2133564696",
+          "https://openalex.org/W2170973209",
+          "https://openalex.org/W2172700936",
+          "https://openalex.org/W2296268288"
+        ],
+        "arxiv_id": "1608.03542",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.028006267136701922,
+        "aliases": [
+          "https://openalex.org/W2510759893",
+          "https://openalex.org/W2950663335"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.53758,
+        "score": 1.53758
+      },
+      {
+        "id": "https://openalex.org/W2103038530",
+        "title": "A framework for intelligent knowledge sequencing and task sequencing",
+        "doi": "https://doi.org/10.1007/3-540-55606-0_59",
+        "year": 1992,
+        "abstract": "",
+        "authors": [
+          "Peter L. Brusilovsky"
+        ],
+        "venue": "Lecture notes in computer science",
+        "citations": 112,
+        "open_access": false,
+        "url": "https://doi.org/10.1007/3-540-55606-0_59",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1984121805",
+          "https://openalex.org/W1984938651",
+          "https://openalex.org/W2002546268",
+          "https://openalex.org/W2026696399",
+          "https://openalex.org/W2034567983",
+          "https://openalex.org/W2045193582",
+          "https://openalex.org/W2055205197",
+          "https://openalex.org/W2058092879",
+          "https://openalex.org/W2060965839",
+          "https://openalex.org/W2078958265",
+          "https://openalex.org/W2082167984",
+          "https://openalex.org/W2137441118",
+          "https://openalex.org/W2156099979",
+          "https://openalex.org/W2258001801"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://openalex.org/W2103038530"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.48966,
+        "score": 1.48966
+      },
+      {
+        "id": "https://openalex.org/W4400524654",
+        "title": "CorpusLM: Towards a Unified Language Model on Corpus for Knowledge-Intensive Tasks",
+        "doi": "https://doi.org/10.1145/3626772.3657778",
+        "year": 2024,
+        "abstract": "Large language models (LLMs) have gained significant attention in various fields but prone to hallucination, especially in knowledge-intensive (KI) tasks. To address this, retrieval-augmented generation (RAG) has emerged as a popular solution to enhance factual accuracy. However, traditional retrieval modules often rely on large document index and disconnect with generative tasks. With the advent of generative retrieval (GR), language models can retrieve by directly generating document identifiers (DocIDs), offering superior performance in retrieval tasks. However, the potential relationship between GR and downstream tasks remains unexplored. In this paper, we propose CorpusLM, a unified language model that leverages external corpus to tackle various knowledge-intensive tasks by integrating generative retrieval, closed-book generation, and RAG through a unified greedy decoding process. We design the following mechanisms to facilitate effective retrieval and generation, and improve the end-to-end effectiveness of KI tasks: (1) We develop a ranking-oriented DocID list generation strategy, which refines GR by directly learning from a DocID ranking list, to improve retrieval quality. (2) We design a continuous DocIDs-References-Answer generation strategy, which facilitates effective and efficient RAG. (3) We employ well-designed unsupervised DocID understanding tasks, to comprehend DocID semantics and their relevance to downstream tasks. We evaluate our approach on the widely used KILT benchmark with two variants of backbone models, i.e., T5 and Llama2. Experimental results demonstrate the superior performance of our models in both retrieval and downstream tasks.",
+        "authors": [
+          "Xiaoxi Li",
+          "Zhicheng Dou",
+          "Yujia Zhou",
+          "Fangchao Liu"
+        ],
+        "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+        "citations": 39,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3626772.3657778",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3626772.3657778?download=true",
+        "references": [
+          "https://openalex.org/W11298561",
+          "https://openalex.org/W2594284271",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2624677889",
+          "https://openalex.org/W2785611959",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W2980282514",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3021397474",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3034671305",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3081168214",
+          "https://openalex.org/W3083182073",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3118668786",
+          "https://openalex.org/W3119437245",
+          "https://openalex.org/W3120772090",
+          "https://openalex.org/W3129831491",
+          "https://openalex.org/W3166576616",
+          "https://openalex.org/W3185146124",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4226082499",
+          "https://openalex.org/W4226227340",
+          "https://openalex.org/W4252076394",
+          "https://openalex.org/W4283315779",
+          "https://openalex.org/W4292215729",
+          "https://openalex.org/W4292761107",
+          "https://openalex.org/W4301243929",
+          "https://openalex.org/W4307079201",
+          "https://openalex.org/W4309674289",
+          "https://openalex.org/W4310923309"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: pretrained sequence to sequence generator dense Wikipedia index knowledge intensive NLP",
+          "keyword: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+        ],
+        "criteria": [],
+        "rrf": 0.027106227106227107,
+        "aliases": [
+          "https://openalex.org/W4400524654"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.47864,
+        "score": 1.47864
+      },
+      {
+        "id": "https://openalex.org/W2902057493",
+        "title": "WikiSeq: Mining Maximally Informative Simple Sequences from Wikipedia.",
+        "doi": null,
+        "year": 2017,
+        "abstract": "",
+        "authors": [
+          "Goutam Nair",
+          "Vikram Pudi"
+        ],
+        "venue": "National Conference on Artificial Intelligence",
+        "citations": 0,
+        "open_access": false,
+        "url": "http://aaai.org/ocs/index.php/WS/AAAIW17/paper/view/15088",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1553820222",
+          "https://openalex.org/W1784144790",
+          "https://openalex.org/W1880262756",
+          "https://openalex.org/W1927727507",
+          "https://openalex.org/W1996852448",
+          "https://openalex.org/W2073348545",
+          "https://openalex.org/W2110568314",
+          "https://openalex.org/W2112853692",
+          "https://openalex.org/W2133227439",
+          "https://openalex.org/W2150117955",
+          "https://openalex.org/W2153579005",
+          "https://openalex.org/W2169546346"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks.",
+          "semantic: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+        ],
+        "criteria": [],
+        "rrf": 0.025987006496751626,
+        "aliases": [
+          "https://openalex.org/W2902057493"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.47827,
+        "score": 1.47827
+      },
+      {
+        "id": "https://openalex.org/W4292215729",
+        "title": "CorpusBrain: Pre-train a Generative Retrieval Model for Knowledge-Intensive Language Tasks",
+        "doi": "https://doi.org/10.1145/3511808.3557271",
+        "year": 2022,
+        "abstract": "Knowledge-intensive language tasks (KILT) usually require a large body of information to provide correct answers. A popular paradigm to solve this problem is to combine a search system with a machine reader, where the former retrieves supporting evidences and the latter examines them to produce answers. Recently, the reader component has witnessed significant advances with the help of large-scale pre-trained generative models. Meanwhile most existing solutions in the search component rely on the traditional \"index-retrieve-then-rank'' pipeline, which suffers from large memory footprint and difficulty in end-to-end optimization. Inspired by recent efforts in constructing model-based IR models, we propose to replace the traditional multi-step search pipeline with a novel single-step generative model, which can dramatically simplify the search process and be optimized in an end-to-end manner. We show that a strong generative retrieval model can be learned with a set of adequately designed pre-training tasks, and be adopted to improve a variety of downstream KILT tasks with further fine-tuning. We name the pre-trained generative retrieval model as CorpusBrain as all information about the corpus is encoded in its parameters without the need of constructing additional index. Empirical results show that CorpusBrain can significantly outperform strong baselines for the retrieval task on the KILT benchmark and establish new state-of-the-art downstream performances. We also show that CorpusBrain works well under zero- and low-resource settings.",
+        "authors": [
+          "Jiangui Chen",
+          "Ruqing Zhang",
+          "Jiafeng Guo",
+          "Yiqun Liu",
+          "Yixing Fan",
+          "Xueqi Cheng"
+        ],
+        "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+        "citations": 97,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3511808.3557271",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3511808.3557271",
+        "references": [
+          "https://openalex.org/W11298561",
+          "https://openalex.org/W196214544",
+          "https://openalex.org/W1973289172",
+          "https://openalex.org/W2043909051",
+          "https://openalex.org/W2085814658",
+          "https://openalex.org/W2149427297",
+          "https://openalex.org/W2165612380",
+          "https://openalex.org/W2536015822",
+          "https://openalex.org/W2594284271",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2624677889",
+          "https://openalex.org/W2783640434",
+          "https://openalex.org/W2785611959",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2946119234",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2996064239",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3018814697",
+          "https://openalex.org/W3021397474",
+          "https://openalex.org/W3027879771",
+          "https://openalex.org/W3034715004",
+          "https://openalex.org/W3034912391",
+          "https://openalex.org/W3083182073",
+          "https://openalex.org/W3093570284",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3104748221",
+          "https://openalex.org/W3118668786",
+          "https://openalex.org/W3120772090",
+          "https://openalex.org/W3137305332",
+          "https://openalex.org/W3152562554",
+          "https://openalex.org/W3153015371"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks."
+        ],
+        "criteria": [],
+        "rrf": 0.014084507042253521,
+        "aliases": [
+          "https://openalex.org/W4292215729"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.41906,
+        "score": 1.41906
+      },
+      {
+        "id": "https://openalex.org/W2962977247",
+        "title": "Harvesting Paragraph-level Question-Answer Pairs from Wikipedia",
+        "doi": "https://doi.org/10.18653/v1/p18-1177",
+        "year": 2018,
+        "abstract": "We study the task of generating from Wikipedia articles question-answer pairs that cover content beyond a single sentence. We propose a neural network approach that incorporates coreference knowledge via a novel gating mechanism. As compared to models that only take into account sentence-level information (Heilman and Smith, 2010; Du et al., 2017; Zhou et al., 2017), we find that the linguistic knowledge introduced by the coreference representation aids question generation significantly, producing models that outperform the current state-of-the-art. We apply our system (composed of an answer span extraction system and the passage-level QG system) to the 10,000 top ranking Wikipedia articles and create a corpus of over one million question-answer pairs. We provide qualitative analysis for the this large-scale generated corpus from Wikipedia.",
+        "authors": [
+          "Xinya Du",
+          "Claire Cardie"
+        ],
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "citations": 192,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/p18-1177",
+        "pdf_url": "https://www.aclweb.org/anthology/P18-1177.pdf",
+        "references": [
+          "https://openalex.org/W580074167",
+          "https://openalex.org/W1544827683",
+          "https://openalex.org/W1555380324",
+          "https://openalex.org/W1638000437",
+          "https://openalex.org/W1815076433",
+          "https://openalex.org/W1940872118",
+          "https://openalex.org/W2005814556",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2072385577",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2101105183",
+          "https://openalex.org/W2109609717",
+          "https://openalex.org/W2126209950",
+          "https://openalex.org/W2133459682",
+          "https://openalex.org/W2133564696",
+          "https://openalex.org/W2144012961",
+          "https://openalex.org/W2147880316",
+          "https://openalex.org/W2169676805",
+          "https://openalex.org/W2250425483",
+          "https://openalex.org/W2252136820",
+          "https://openalex.org/W2296283641",
+          "https://openalex.org/W2304545146",
+          "https://openalex.org/W2409591106",
+          "https://openalex.org/W2410503294",
+          "https://openalex.org/W2507756961",
+          "https://openalex.org/W2566011400",
+          "https://openalex.org/W2606333299",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2741253951",
+          "https://openalex.org/W2757715585",
+          "https://openalex.org/W2757978590",
+          "https://openalex.org/W2962717047",
+          "https://openalex.org/W2962809918",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2963970792",
+          "https://openalex.org/W4289865932"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks."
+        ],
+        "criteria": [],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://openalex.org/W2962977247"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.38558,
+        "score": 1.38558
+      },
+      {
+        "id": "https://openalex.org/W2147152072",
+        "title": "Indexing by latent semantic analysis",
+        "doi": "https://doi.org/10.1002/(sici)1097-4571(199009)41:6<391::aid-asi1>3.0.co;2-9",
+        "year": 1990,
+        "abstract": "A new method for automatic indexing and retrieval is described. The approach is to take advantage of implicit higher-order structure in the association of terms with documents (“semantic structure”) in order to improve the detection of relevant documents on the basis of terms found in queries. The particular technique used is singular-value decomposition, in which a large term by document matrix is decomposed into a set of ca. 100 orthogonal factors from which the original matrix can be approximated by linear combination. Documents are represented by ca. 100 item vectors of factor weights. Queries are represented as pseudo-document vectors formed from weighted combinations of terms, and documents with supra-threshold cosine values are returned. Initial tests find this completely automatic method for retrieval to be promising. © 1990 John Wiley & Sons, Inc.",
+        "authors": [
+          "Scott C. Deerwester",
+          "Susan Dumais",
+          "George W. Furnas",
+          "Thomas K. Landauer",
+          "Richard A. Harshman"
+        ],
+        "venue": "Journal of the American Society for Information Science",
+        "citations": 14850,
+        "open_access": false,
+        "url": "https://doi.org/10.1002/(sici)1097-4571(199009)41:6<391::aid-asi1>3.0.co;2-9",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1602667807",
+          "https://openalex.org/W1956559956",
+          "https://openalex.org/W1965061793",
+          "https://openalex.org/W1965498893",
+          "https://openalex.org/W1971220772",
+          "https://openalex.org/W1979663447",
+          "https://openalex.org/W1984565341",
+          "https://openalex.org/W1991631392",
+          "https://openalex.org/W2000215628",
+          "https://openalex.org/W2019911971",
+          "https://openalex.org/W2022059930",
+          "https://openalex.org/W2024472735",
+          "https://openalex.org/W2037959581",
+          "https://openalex.org/W2040979742",
+          "https://openalex.org/W2041565863",
+          "https://openalex.org/W2043343585",
+          "https://openalex.org/W2096411881",
+          "https://openalex.org/W2107668593",
+          "https://openalex.org/W2107827038",
+          "https://openalex.org/W2121739212",
+          "https://openalex.org/W2144211451",
+          "https://openalex.org/W2151561903",
+          "https://openalex.org/W2158495995",
+          "https://openalex.org/W3012395598",
+          "https://openalex.org/W4237871323",
+          "https://openalex.org/W4244975643",
+          "https://openalex.org/W4247769007",
+          "https://openalex.org/W7093333580"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "citation neighbors of top-ranked papers"
+        ],
+        "criteria": [],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://openalex.org/W2147152072"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.37473,
+        "score": 1.37473
+      },
+      {
+        "id": "https://openalex.org/W3083182073",
+        "title": "KILT: a Benchmark for Knowledge Intensive Language Tasks",
+        "doi": "https://doi.org/10.18653/v1/2021.naacl-main.200",
+        "year": 2021,
+        "abstract": "Fabio Petroni, Aleksandra Piktus, Angela Fan, Patrick Lewis, Majid Yazdani, Nicola De Cao, James Thorne, Yacine Jernite, Vladimir Karpukhin, Jean Maillard, Vassilis Plachouras, Tim Rocktäschel, Sebastian Riedel. Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies. 2021.",
+        "authors": [
+          "Fabio Petroni",
+          "Aleksandra Piktus",
+          "Angela Fan",
+          "Patrick Lewis",
+          "Majid Yazdani",
+          "Nicola De Cao",
+          "James Thorne",
+          "Yacine Jernite",
+          "Vladimir Karpukhin",
+          "Jean Maillard",
+          "Vassilis Plachouras",
+          "Tim Rocktäschel",
+          "Sebastian Riedel"
+        ],
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "citations": 1049,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.naacl-main.200",
+        "pdf_url": "https://aclanthology.org/2021.naacl-main.200.pdf",
+        "references": [
+          "https://openalex.org/W11298561",
+          "https://openalex.org/W1852412531",
+          "https://openalex.org/W2048110207",
+          "https://openalex.org/W2101105183",
+          "https://openalex.org/W2119332773",
+          "https://openalex.org/W2154652894",
+          "https://openalex.org/W2181629536",
+          "https://openalex.org/W2251817967",
+          "https://openalex.org/W2252136820",
+          "https://openalex.org/W2400672603",
+          "https://openalex.org/W2594284271",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2615146352",
+          "https://openalex.org/W2624677889",
+          "https://openalex.org/W2734823783",
+          "https://openalex.org/W2785611959",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2793065281",
+          "https://openalex.org/W2794325560",
+          "https://openalex.org/W2799054028",
+          "https://openalex.org/W2809324505",
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2902421513",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2920151874",
+          "https://openalex.org/W2933138175",
+          "https://openalex.org/W2946119234",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2952732525",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2964068236",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2970476646",
+          "https://openalex.org/W2971300525",
+          "https://openalex.org/W2980282514",
+          "https://openalex.org/W2981852735"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks."
+        ],
+        "criteria": [],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W3083182073"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.33117,
+        "score": 1.33117
+      },
+      {
+        "id": "https://openalex.org/W1637399612",
+        "title": "Implicit knowledge in sequential learning tasks",
+        "doi": null,
+        "year": 1998,
+        "abstract": "",
+        "authors": [
+          "David R. Shanks",
+          "Theresa Johnstone"
+        ],
+        "venue": null,
+        "citations": 38,
+        "open_access": false,
+        "url": "https://psycnet.apa.org/record/1998-07053-016",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+        ],
+        "criteria": [],
+        "rrf": 0.015151515151515152,
+        "aliases": [
+          "https://openalex.org/W1637399612"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.32976,
+        "score": 1.32976
+      },
+      {
+        "id": "https://openalex.org/W4385573236",
+        "title": "MuRAG: Multimodal Retrieval-Augmented Generator for Open Question Answering over Images and Text",
+        "doi": "https://doi.org/10.18653/v1/2022.emnlp-main.375",
+        "year": 2022,
+        "abstract": "While language Models store a massive amount of world knowledge implicitly in their parameters, even very large models often fail to encode information about rare entities and events, while incurring huge computational costs. Recently, retrieval-augmented models, such as REALM, RAG, and RETRO, have incorporated world knowledge into language generation by leveraging an external non-parametric index and have demonstrated impressive performance with constrained model sizes. However, these methods are restricted to retrieving only textual knowledge, neglecting the ubiquitous amount of knowledge in other modalities like images – much of which contains information not covered by any text. To address this limitation, we propose the first Multimodal Retrieval-Augmented Transformer (MuRAG), which accesses an external non-parametric multimodal memory to augment language generation. MuRAG is pre-trained with a mixture of large-scale image-text and text-only corpora using a joint contrastive and generative loss. We perform experiments on two different datasets that require retrieving and reasoning over both images and text to answer a given query: WebQA, and MultimodalQA. Our results show that MuRAG achieves state-of-the-art accuracy, outperforming existing models by 10-20% absolute on both datasets and under both distractor and full-wiki settings.",
+        "authors": [
+          "Wenhu Chen",
+          "Hexiang Hu",
+          "Xi Chen",
+          "Pat Verga",
+          "William W. Cohen"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 456,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2022.emnlp-main.375",
+        "pdf_url": "https://aclanthology.org/2022.emnlp-main.375.pdf",
+        "references": [
+          "https://openalex.org/W1861492603",
+          "https://openalex.org/W1889081078",
+          "https://openalex.org/W1905882502",
+          "https://openalex.org/W1933349210",
+          "https://openalex.org/W2797328513",
+          "https://openalex.org/W2886641317",
+          "https://openalex.org/W2947312908",
+          "https://openalex.org/W2970608575",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2988841832",
+          "https://openalex.org/W2997591391",
+          "https://openalex.org/W2998536339",
+          "https://openalex.org/W3034671305",
+          "https://openalex.org/W3034696692",
+          "https://openalex.org/W3036878841",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3090449556",
+          "https://openalex.org/W3091588028",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3119786062",
+          "https://openalex.org/W3123868215",
+          "https://openalex.org/W3130033937",
+          "https://openalex.org/W3132730484",
+          "https://openalex.org/W3135367836",
+          "https://openalex.org/W3169726359",
+          "https://openalex.org/W3170560353",
+          "https://openalex.org/W3173220247",
+          "https://openalex.org/W3193402170",
+          "https://openalex.org/W3205010600",
+          "https://openalex.org/W3209532394",
+          "https://openalex.org/W3212554815",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4224442590",
+          "https://openalex.org/W4226082499",
+          "https://openalex.org/W4226278471",
+          "https://openalex.org/W4229042118",
+          "https://openalex.org/W4312643954",
+          "https://openalex.org/W4386566764",
+          "https://openalex.org/W7237397733"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: pretrained sequence to sequence generator dense Wikipedia index knowledge intensive NLP",
+          "keyword: retrieval augmented generation dense index sequence to sequence generator"
+        ],
+        "criteria": [],
+        "rrf": 0.02667140825035562,
+        "aliases": [
+          "https://openalex.org/W4385573236"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.31797,
+        "score": 1.31797
+      },
+      {
+        "id": "https://openalex.org/W4313304293",
+        "title": "Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP",
+        "doi": "https://doi.org/10.48550/arxiv.2212.14024",
+        "year": 2022,
+        "abstract": "Retrieval-augmented in-context learning has emerged as a powerful approach for addressing knowledge-intensive tasks using frozen language models (LM) and retrieval models (RM). Existing work has combined these in simple \"retrieve-then-read\" pipelines in which the RM retrieves passages that are inserted into the LM prompt. To begin to fully realize the potential of frozen LMs and RMs, we propose Demonstrate-Search-Predict (DSP), a framework that relies on passing natural language texts in sophisticated pipelines between an LM and an RM. DSP can express high-level programs that bootstrap pipeline-aware demonstrations, search for relevant passages, and generate grounded predictions, systematically breaking down problems into small transformations that the LM and RM can handle more reliably. We have written novel DSP programs for answering questions in open-domain, multi-hop, and conversational settings, establishing in early evaluations new state-of-the-art in-context learning results and delivering 37-120%, 8-39%, and 80-290% relative gains against the vanilla LM (GPT-3.5), a standard retrieve-then-read pipeline, and a contemporaneous self-ask pipeline, respectively. We release DSP at https://github.com/stanfordnlp/dsp",
+        "authors": [
+          "Omar Khattab",
+          "Keshav Santhanam",
+          "Xiang Lisa Li",
+          "David Hall",
+          "Percy Liang",
+          "Christopher E. Potts",
+          "Matei Zaharia"
+        ],
+        "venue": "arXiv",
+        "citations": 500,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2212.14024",
+        "pdf_url": "https://arxiv.org/pdf/2212.14024",
+        "references": [
+          "https://openalex.org/W2047599666",
+          "https://openalex.org/W2104049510",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2809324505",
+          "https://openalex.org/W2811146799",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2949134692",
+          "https://openalex.org/W2952862139",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3021397474",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3038831159",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3088148579",
+          "https://openalex.org/W3092307876",
+          "https://openalex.org/W3101682885",
+          "https://openalex.org/W3120355935",
+          "https://openalex.org/W3159959439",
+          "https://openalex.org/W3205791561",
+          "https://openalex.org/W3209939081",
+          "https://openalex.org/W3210877910",
+          "https://openalex.org/W3211582110",
+          "https://openalex.org/W3212870931",
+          "https://openalex.org/W3217305727",
+          "https://openalex.org/W4221152111",
+          "https://openalex.org/W4221159960",
+          "https://openalex.org/W4221161352",
+          "https://openalex.org/W4221161695",
+          "https://openalex.org/W4224306499",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4226278401",
+          "https://openalex.org/W4283828387",
+          "https://openalex.org/W4296713955",
+          "https://openalex.org/W4301243929",
+          "https://openalex.org/W4302305884",
+          "https://openalex.org/W4303441863",
+          "https://openalex.org/W4304194220"
+        ],
+        "arxiv_id": "2212.14024",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: pretrained sequence to sequence generator dense Wikipedia index knowledge intensive NLP",
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks.",
+          "keyword: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+        ],
+        "criteria": [],
+        "rrf": 0.04330966365681892,
+        "aliases": [
+          "https://openalex.org/W4313304293"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.30635,
+        "score": 1.30635
+      },
+      {
+        "id": "https://arxiv.org/abs/2203.16714",
+        "arxiv_id": "2203.16714",
+        "title": "End-to-End Table Question Answering via Retrieval-Augmented Generation",
+        "abstract": "Most existing end-to-end Table Question Answering (Table QA) models consist of a two-stage framework with a retriever to select relevant table candidates from a corpus and a reader to locate the correct answers from table candidates. Even though the accuracy of the reader models is significantly improved with the recent transformer-based approaches, the overall performance of such frameworks still suffers from the poor accuracy of using traditional information retrieval techniques as retrievers. To alleviate this problem, we introduce T-RAG, an end-to-end Table QA model, where a non-parametric dense vector index is fine-tuned jointly with BART, a parametric sequence-to-sequence model to generate answer tokens. Given any natural language question, T-RAG utilizes a unified pipeline to automatically search through a table corpus to directly locate the correct answer from the table cells. We apply T-RAG to recent open-domain Table QA benchmarks and demonstrate that the fine-tuned T-RAG model is able to achieve state-of-the-art performance in both the end-to-end Table QA and the table retrieval tasks.",
+        "year": 2022,
+        "published": "2022-03-30T23:30:16Z",
+        "authors": [
+          "Feifei Pan",
+          "Mustafa Canim",
+          "Michael Glass",
+          "Alfio Gliozzo",
+          "James Hendler"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2203.16714",
+        "pdf_url": "https://arxiv.org/pdf/2203.16714",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: retrieval augmented generation dense index sequence to sequence generator"
+        ],
+        "criteria": [],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://arxiv.org/abs/2203.16714"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 1.29764,
+        "score": 1.29764
+      },
+      {
+        "id": "https://openalex.org/W1781023879",
+        "title": "Knowledge consolidation and abstraction in sequence learning",
+        "doi": null,
+        "year": 2000,
+        "abstract": "",
+        "authors": [
+          "Annemie Melis",
+          "Eric L. L. Soetens",
+          "Wim Notebaert"
+        ],
+        "venue": "Ghent University Academic Bibliography (Ghent University)",
+        "citations": 0,
+        "open_access": false,
+        "url": "http://hdl.handle.net/1854/LU-2153621",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks.",
+          "semantic: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+        ],
+        "criteria": [],
+        "rrf": 0.024115296803652965,
+        "aliases": [
+          "https://openalex.org/W1781023879"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.27744,
+        "score": 1.27744
+      },
+      {
+        "id": "https://openalex.org/W2913710968",
+        "title": "Inferring Search Queries from Web Documents via a Graph-Augmented Sequence to Attention Network",
+        "doi": "https://doi.org/10.1145/3308558.3313746",
+        "year": 2019,
+        "abstract": "We study the problem of search query inference from web documents, where a short, comprehensive natural language query is inferred from a long article. Search query generation or inference is of great value to search engines and recommenders in terms of locating potential target users and ranking content. Despite being closely related to other NLP tasks like abstract generation and keyword extraction, we point out that search query inference is, in fact, a new problem, in that the generated natural language query, which consists of a few words, is expected to be comprehensive enough to lead to the click-through of the corresponding document. Therefore, query generation requires an accurate inference of query words, as well as a deeper level of understanding on document semantic structures. Toward this end, we propose a novel generative model called the Graph-augmented Sequence to Attention (G-S2A) network. Adopting an Encoder-Decoder architecture, G-S2A incorporates a sentence-level Graph Convolutional Network (GCN), a keyword-level GCN, as well as a hierarchical recurrent neural network (RNN) into the encoder to generate structural document representations. An attentional Transformer decoder is then applied to combine different types of encoded features to generate a target query. On a query-document dataset from a real-world search engine, our model outperforms several neural generative models on a wide range of metrics.",
+        "authors": [
+          "Fred X. Han",
+          "Di Niu",
+          "Kunfeng Lai",
+          "Weidong Guo",
+          "Yancheng He",
+          "Yu Xu"
+        ],
+        "venue": "International World Wide Web Conference (WWW)",
+        "citations": 21,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3308558.3313746",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W889023230",
+          "https://openalex.org/W1486781940",
+          "https://openalex.org/W1509979276",
+          "https://openalex.org/W1544827683",
+          "https://openalex.org/W1880262756",
+          "https://openalex.org/W1902237438",
+          "https://openalex.org/W1907578970",
+          "https://openalex.org/W1924770834",
+          "https://openalex.org/W1950831375",
+          "https://openalex.org/W2101105183",
+          "https://openalex.org/W2123442489",
+          "https://openalex.org/W2128521126",
+          "https://openalex.org/W2128892113",
+          "https://openalex.org/W2133286915",
+          "https://openalex.org/W2136189984",
+          "https://openalex.org/W2141222516",
+          "https://openalex.org/W2145766604",
+          "https://openalex.org/W2154652894",
+          "https://openalex.org/W2166023018",
+          "https://openalex.org/W2170738476",
+          "https://openalex.org/W2186845332",
+          "https://openalex.org/W2286300105",
+          "https://openalex.org/W2307381258",
+          "https://openalex.org/W2470818894",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2612675303",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2741375528",
+          "https://openalex.org/W2787214294",
+          "https://openalex.org/W2889518897",
+          "https://openalex.org/W2896140001",
+          "https://openalex.org/W2949889664",
+          "https://openalex.org/W2952138241",
+          "https://openalex.org/W2952913664",
+          "https://openalex.org/W2963022926",
+          "https://openalex.org/W2963099470",
+          "https://openalex.org/W2963450096",
+          "https://openalex.org/W2963929190",
+          "https://openalex.org/W2964165364",
+          "https://openalex.org/W4245322178"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks."
+        ],
+        "criteria": [],
+        "rrf": 0.0125,
+        "aliases": [
+          "https://openalex.org/W2913710968"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.27719,
+        "score": 1.27719
+      },
+      {
+        "id": "https://openalex.org/W4404783418",
+        "title": "From RAG to Riches: Retrieval Interlaced with Sequence Generation",
+        "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.502",
+        "year": 2024,
+        "abstract": "We present RICHES, a novel approach that interleaves retrieval with sequence generation tasks. RICHES offers an alternative to conventional RAG systems by eliminating the need for separate retriever and generator. It retrieves documents by directly decoding their contents, constrained on the corpus. Unifying retrieval with generation allows us to adapt to diverse new tasks via prompting alone. RICHES can work with any Instruction-tuned model, without additional training. It provides attributed evidence, supports multi-hop retrievals and interleaves thoughts to plan on what to retrieve next, all within a single decoding pass of the LLM. We demonstrate the strong performance of RICHES across ODQA tasks including attributed and multi-hop QA.",
+        "authors": [
+          "Palak Jain",
+          "Livio Baldini Soares",
+          "Tom Kwiatkowski"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 11,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.emnlp-main.502",
+        "pdf_url": "https://aclanthology.org/2024.emnlp-main.502.pdf",
+        "references": [
+          "https://openalex.org/W1828163288",
+          "https://openalex.org/W2158322625",
+          "https://openalex.org/W2607151106",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2952862139",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3021397474",
+          "https://openalex.org/W3091432621",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3153833878",
+          "https://openalex.org/W3185146124",
+          "https://openalex.org/W3190126809",
+          "https://openalex.org/W3197925522",
+          "https://openalex.org/W3198002980",
+          "https://openalex.org/W3200181722",
+          "https://openalex.org/W4221164017",
+          "https://openalex.org/W4252076394",
+          "https://openalex.org/W4297899309",
+          "https://openalex.org/W4302305884",
+          "https://openalex.org/W4303413719",
+          "https://openalex.org/W4303441863",
+          "https://openalex.org/W4304195432",
+          "https://openalex.org/W4311731003",
+          "https://openalex.org/W4313304293",
+          "https://openalex.org/W4377121468",
+          "https://openalex.org/W4381432831",
+          "https://openalex.org/W4385570444",
+          "https://openalex.org/W4385571082",
+          "https://openalex.org/W4385571271",
+          "https://openalex.org/W4385573970",
+          "https://openalex.org/W4387322982",
+          "https://openalex.org/W4387596640",
+          "https://openalex.org/W4387800173",
+          "https://openalex.org/W4389518663",
+          "https://openalex.org/W4389519598",
+          "https://openalex.org/W4389520747",
+          "https://openalex.org/W4389523905",
+          "https://openalex.org/W4392822465",
+          "https://openalex.org/W4392930030",
+          "https://openalex.org/W4401042773"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: pretrained sequence to sequence generator dense Wikipedia index knowledge intensive NLP",
+          "keyword: retrieval augmented generation dense index sequence to sequence generator",
+          "semantic: retrieval augmented generation dense index sequence to sequence generator",
+          "keyword: dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks"
+        ],
+        "criteria": [],
+        "rrf": 0.049844961601373264,
+        "aliases": [
+          "https://openalex.org/W4404783418"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.26647,
+        "score": 1.26647
+      },
+      {
+        "id": "https://openalex.org/W2787214294",
+        "title": "Generating Wikipedia by Summarizing Long Sequences",
+        "doi": "https://doi.org/10.48550/arxiv.1801.10198",
+        "year": 2018,
+        "abstract": "We show that generating English Wikipedia articles can be approached as a multi- document summarization of source documents. We use extractive summarization to coarsely identify salient information and a neural abstractive model to generate the article. For the abstractive model, we introduce a decoder-only architecture that can scalably attend to very long sequences, much longer than typical encoder- decoder architectures used in sequence transduction. We show that this model can generate fluent, coherent multi-sentence paragraphs and even whole Wikipedia articles. When given reference documents, we show it can extract relevant factual information as reflected in perplexity, ROUGE scores and human evaluations.",
+        "authors": [
+          "Peter J. Liu",
+          "Mohammad Saleh",
+          "Etienne Pot",
+          "Ben Goodrich",
+          "Ryan Sepassi",
+          "Łukasz Kaiser",
+          "Noam Shazeer"
+        ],
+        "venue": "arXiv",
+        "citations": 1027,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.1801.10198",
+        "pdf_url": "https://arxiv.org/pdf/1801.10198",
+        "references": [
+          "https://openalex.org/W100656083",
+          "https://openalex.org/W1525595230",
+          "https://openalex.org/W1552847225",
+          "https://openalex.org/W1843891098",
+          "https://openalex.org/W1854214752",
+          "https://openalex.org/W2133564696",
+          "https://openalex.org/W2157278156",
+          "https://openalex.org/W2158751803",
+          "https://openalex.org/W2467173223",
+          "https://openalex.org/W2523790121",
+          "https://openalex.org/W2525778437",
+          "https://openalex.org/W2581624817",
+          "https://openalex.org/W2612675303",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2950663335",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2963929190",
+          "https://openalex.org/W7097381970"
+        ],
+        "arxiv_id": "1801.10198",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks."
+        ],
+        "criteria": [],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W2787214294"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.21862,
+        "score": 1.21862
+      },
+      {
+        "id": "https://openalex.org/W3156359583",
+        "title": "Progressively Pretrained Dense Corpus Index for Open-Domain Question Answering",
+        "doi": "https://doi.org/10.18653/v1/2021.eacl-main.244",
+        "year": 2021,
+        "abstract": "Commonly used information retrieval methods such as TF-IDF in open-domain question answering (QA) systems are insufficient to capture deep semantic matching that goes beyond lexical overlaps. Some recent studies consider the retrieval process as maximum inner product search (MIPS) using dense question and paragraph representations, achieving promising results on several information-seeking QA datasets. However, the pretraining of the dense vector representations is highly resource-demanding, e.g. , requires a very large batch size and lots of training steps. In this work, we propose a sample-efficient method to pretrain the paragraph encoder. First, instead of using heuristically created pseudo question-paragraph pairs for pretraining, we use an existing pretrained sequence-to-sequence model to build a strong question generator that creates high-quality pretraining data. Second, we propose a simple progressive pretraining algorithm to ensure the existence of effective negative samples in each batch. Across three open-domain QA datasets, our method consistently outperforms a strong dense retrieval baseline that uses 6 times more computation for training. On two of the datasets, our method achieves more than 4-point absolute improvement in terms of answer exact match.",
+        "authors": [
+          "Wenhan Xiong",
+          "Hong Wang",
+          "William Yang Wang"
+        ],
+        "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+        "citations": 21,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.eacl-main.244",
+        "pdf_url": "https://aclanthology.org/2021.eacl-main.244.pdf",
+        "references": [
+          "https://openalex.org/W1801866228",
+          "https://openalex.org/W1840435438",
+          "https://openalex.org/W2055354597",
+          "https://openalex.org/W2086511124",
+          "https://openalex.org/W2115758952",
+          "https://openalex.org/W2132984949",
+          "https://openalex.org/W2171278097",
+          "https://openalex.org/W2252136820",
+          "https://openalex.org/W2256388387",
+          "https://openalex.org/W2296073425",
+          "https://openalex.org/W2413794162",
+          "https://openalex.org/W2593864460",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2612953412",
+          "https://openalex.org/W2765390718",
+          "https://openalex.org/W2769395616",
+          "https://openalex.org/W2786464815",
+          "https://openalex.org/W2799081691",
+          "https://openalex.org/W2828845773",
+          "https://openalex.org/W2889729765",
+          "https://openalex.org/W2912817604",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2950729111",
+          "https://openalex.org/W2962800561",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2970168256",
+          "https://openalex.org/W2971105107",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2989312920",
+          "https://openalex.org/W2994811754",
+          "https://openalex.org/W2995638926",
+          "https://openalex.org/W2996064239",
+          "https://openalex.org/W2997054320",
+          "https://openalex.org/W3007672467",
+          "https://openalex.org/W3008686018",
+          "https://openalex.org/W3015883388"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks."
+        ],
+        "criteria": [],
+        "rrf": 0.012658227848101266,
+        "aliases": [
+          "https://openalex.org/W3156359583"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.21671,
+        "score": 1.21671
+      }
+    ],
+    "usage": {
+      "api_calls": 9,
+      "cache_hits": 0,
+      "llm_calls": 3,
+      "models_used": [
+        "gemini-3.6-flash"
+      ]
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [],
+    "repaired": false,
+    "warnings": [],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W3098425262",
+        "target": "https://openalex.org/W2787214294"
+      },
+      {
+        "source": "https://openalex.org/W4225933709",
+        "target": "https://openalex.org/W2147152072"
+      },
+      {
+        "source": "https://openalex.org/W4225933709",
+        "target": "https://openalex.org/W3083182073"
+      },
+      {
+        "source": "https://openalex.org/W4225933709",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4385573010",
+        "target": "https://openalex.org/W3083182073"
+      },
+      {
+        "source": "https://openalex.org/W4385573010",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4226099451",
+        "target": "https://openalex.org/W2971300525"
+      },
+      {
+        "source": "https://openalex.org/W2971300525",
+        "target": "https://openalex.org/W2787214294"
+      },
+      {
+        "source": "https://openalex.org/W4225992558",
+        "target": "https://openalex.org/W3083182073"
+      },
+      {
+        "source": "https://openalex.org/W4225992558",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4297899309",
+        "target": "https://openalex.org/W3083182073"
+      },
+      {
+        "source": "https://openalex.org/W4297899309",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4413591155",
+        "target": "https://openalex.org/W3083182073"
+      },
+      {
+        "source": "https://openalex.org/W4413591155",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4400524654",
+        "target": "https://openalex.org/W3083182073"
+      },
+      {
+        "source": "https://openalex.org/W4400524654",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4400524654",
+        "target": "https://openalex.org/W4292215729"
+      },
+      {
+        "source": "https://openalex.org/W4292215729",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4292215729",
+        "target": "https://openalex.org/W3083182073"
+      },
+      {
+        "source": "https://openalex.org/W4292215729",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W3083182073",
+        "target": "https://openalex.org/W2971300525"
+      },
+      {
+        "source": "https://openalex.org/W4385573236",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W2913710968",
+        "target": "https://openalex.org/W2787214294"
+      },
+      {
+        "source": "https://openalex.org/W4404783418",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4404783418",
+        "target": "https://openalex.org/W4297899309"
+      },
+      {
+        "source": "https://openalex.org/W4404783418",
+        "target": "https://openalex.org/W4313304293"
+      },
+      {
+        "source": "https://openalex.org/W2787214294",
+        "target": "https://openalex.org/W2510759893"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W3098425262",
+        "https://openalex.org/W3027879771",
+        "https://openalex.org/W2787214294",
+        "https://openalex.org/W4297899309",
+        "https://openalex.org/W3083182073",
+        "https://openalex.org/W4313304293",
+        "https://openalex.org/W2589218480",
+        "https://openalex.org/W2962977247",
+        "https://openalex.org/W2510759893",
+        "https://openalex.org/W2971300525",
+        "https://openalex.org/W4292215729",
+        "https://openalex.org/W4225933709",
+        "https://openalex.org/W2980668148",
+        "https://openalex.org/W2950663335",
+        "https://openalex.org/W4393146882",
+        "https://openalex.org/W4226017874",
+        "https://openalex.org/W4226099451",
+        "https://openalex.org/W4413591155",
+        "https://openalex.org/W3156359583",
+        "https://openalex.org/W2913710968",
+        "https://openalex.org/W2062265378",
+        "https://openalex.org/W4223598146",
+        "https://openalex.org/W4297976341",
+        "https://openalex.org/W2560869767",
+        "https://openalex.org/W3119821914",
+        "https://openalex.org/W4416312503",
+        "https://openalex.org/W2902057493",
+        "https://openalex.org/W4402100592",
+        "https://openalex.org/W7223436915",
+        "https://openalex.org/W4226328677",
+        "https://openalex.org/W4393157852",
+        "https://openalex.org/W2991511378",
+        "https://openalex.org/W7162878042",
+        "https://openalex.org/W2989090247",
+        "https://openalex.org/W2795121159",
+        "https://openalex.org/W1781023879",
+        "https://openalex.org/W7125188566",
+        "https://openalex.org/W3005600387",
+        "https://openalex.org/W7220766868",
+        "https://openalex.org/W7214047571"
+      ],
+      "rrf": [
+        "https://openalex.org/W3098425262",
+        "https://openalex.org/W4404783418",
+        "https://openalex.org/W4313304293",
+        "https://openalex.org/W2885421725",
+        "https://openalex.org/W4297899309",
+        "https://openalex.org/W4385573010",
+        "https://openalex.org/W2589218480",
+        "https://openalex.org/W4384774018",
+        "https://openalex.org/W4385212420",
+        "https://openalex.org/W2510759893",
+        "https://openalex.org/W2971300525",
+        "https://openalex.org/W4400524654",
+        "https://openalex.org/W7166811782",
+        "https://openalex.org/W4385573236",
+        "https://openalex.org/W2902057493",
+        "https://openalex.org/W7128061190",
+        "https://openalex.org/W3006488843",
+        "https://openalex.org/W4415022919",
+        "https://openalex.org/W4287891177",
+        "https://openalex.org/W1781023879",
+        "https://openalex.org/W2751550918",
+        "https://openalex.org/W7214047571",
+        "https://openalex.org/W7220997115",
+        "https://openalex.org/W2130942839",
+        "https://arxiv.org/abs/2203.16714",
+        "https://openalex.org/W2147152072",
+        "https://openalex.org/W4389921502",
+        "https://openalex.org/W2787214294",
+        "https://arxiv.org/abs/2609.08762",
+        "https://openalex.org/W4406031095",
+        "https://openalex.org/W4400528921",
+        "https://openalex.org/W2593864460",
+        "https://openalex.org/W3045733172",
+        "https://arxiv.org/abs/2605.18760",
+        "https://openalex.org/W4226069413",
+        "https://openalex.org/W4416798136",
+        "https://openalex.org/W4385688545",
+        "https://openalex.org/W2103038530",
+        "https://openalex.org/W2606722458",
+        "https://openalex.org/W3083182073",
+        "https://openalex.org/W7118085507",
+        "https://openalex.org/W4400524784",
+        "https://openalex.org/W4225992558",
+        "https://openalex.org/W4224275552",
+        "https://openalex.org/W2612431505",
+        "https://openalex.org/W4403853630",
+        "https://openalex.org/W4416379250",
+        "https://openalex.org/W4381573673",
+        "https://openalex.org/W7133195493",
+        "https://openalex.org/W1637399612",
+        "https://openalex.org/W2120615054",
+        "https://openalex.org/W4365129631",
+        "https://openalex.org/W4389984066",
+        "https://openalex.org/W2976855657",
+        "https://openalex.org/W7126261989",
+        "https://openalex.org/W1572555258",
+        "https://openalex.org/W2252136820",
+        "https://openalex.org/W3163832451",
+        "https://openalex.org/W2962977247",
+        "https://openalex.org/W4404782883",
+        "https://openalex.org/W4292215729",
+        "https://openalex.org/W4225933709",
+        "https://openalex.org/W4393146882",
+        "https://openalex.org/W4226017874",
+        "https://openalex.org/W4226099451",
+        "https://openalex.org/W4413591155",
+        "https://openalex.org/W3156359583",
+        "https://openalex.org/W2913710968"
+      ],
+      "rerank": [
+        "https://openalex.org/W3098425262",
+        "https://openalex.org/W4225933709",
+        "https://openalex.org/W4385573010",
+        "https://openalex.org/W4226017874",
+        "https://openalex.org/W4226099451",
+        "https://openalex.org/W2971300525",
+        "https://openalex.org/W2589218480",
+        "https://openalex.org/W4225992558",
+        "https://openalex.org/W3006488843",
+        "https://openalex.org/W4297899309",
+        "https://openalex.org/W4393146882",
+        "https://openalex.org/W4413591155",
+        "https://openalex.org/W2976855657",
+        "https://openalex.org/W2510759893",
+        "https://openalex.org/W2103038530",
+        "https://openalex.org/W4400524654",
+        "https://openalex.org/W2902057493",
+        "https://openalex.org/W4292215729",
+        "https://openalex.org/W2962977247",
+        "https://openalex.org/W2147152072",
+        "https://openalex.org/W3083182073",
+        "https://openalex.org/W1637399612",
+        "https://openalex.org/W4385573236",
+        "https://openalex.org/W4313304293",
+        "https://arxiv.org/abs/2203.16714",
+        "https://openalex.org/W1781023879",
+        "https://openalex.org/W2913710968",
+        "https://openalex.org/W4404783418",
+        "https://openalex.org/W2787214294",
+        "https://openalex.org/W3156359583",
+        "https://openalex.org/W4389984066",
+        "https://openalex.org/W2751550918",
+        "https://openalex.org/W4287891177",
+        "https://openalex.org/W7166811782",
+        "https://openalex.org/W4381573673",
+        "https://openalex.org/W3163832451",
+        "https://openalex.org/W7214047571",
+        "https://openalex.org/W1572555258",
+        "https://openalex.org/W4415022919",
+        "https://openalex.org/W4403853630",
+        "https://openalex.org/W2885421725",
+        "https://openalex.org/W7118085507",
+        "https://openalex.org/W3045733172",
+        "https://openalex.org/W2612431505",
+        "https://openalex.org/W4416798136",
+        "https://openalex.org/W7133195493",
+        "https://openalex.org/W4416379250",
+        "https://openalex.org/W4224275552",
+        "https://openalex.org/W4384774018",
+        "https://openalex.org/W2130942839",
+        "https://openalex.org/W2252136820",
+        "https://openalex.org/W4400528921",
+        "https://arxiv.org/abs/2609.08762",
+        "https://openalex.org/W7126261989",
+        "https://openalex.org/W7128061190",
+        "https://openalex.org/W4226069413",
+        "https://openalex.org/W4400524784",
+        "https://openalex.org/W4385212420",
+        "https://openalex.org/W7220997115",
+        "https://openalex.org/W2120615054",
+        "https://openalex.org/W4389921502",
+        "https://openalex.org/W2593864460",
+        "https://openalex.org/W4385688545",
+        "https://openalex.org/W4365129631",
+        "https://openalex.org/W4404782883",
+        "https://openalex.org/W4406031095",
+        "https://arxiv.org/abs/2605.18760",
+        "https://openalex.org/W2606722458"
+      ]
+    },
+    "candidate_index": {
+      "https://openalex.org/W4313304293": {
+        "title": "Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP",
+        "year": 2022
+      },
+      "https://openalex.org/W4385573010": {
+        "title": "An Efficient Memory-Augmented Transformer for Knowledge-Intensive NLP Tasks",
+        "year": 2022
+      },
+      "https://openalex.org/W4389921502": {
+        "title": "Dense Text Retrieval Based on Pretrained Language Models: A Survey",
+        "year": 2024
+      },
+      "https://openalex.org/W3045733172": {
+        "title": "Big Bird: Transformers for Longer Sequences",
+        "year": 2020
+      },
+      "https://openalex.org/W4384774018": {
+        "title": "A Symmetric Dual Encoding Dense Retrieval Framework for Knowledge-Intensive Visual Question Answering",
+        "year": 2023
+      },
+      "https://openalex.org/W4403853630": {
+        "title": "Synthetic continued pretraining",
+        "year": 2025
+      },
+      "https://openalex.org/W4365129631": {
+        "title": "A Survey of Text Representation and Embedding Techniques in NLP",
+        "year": 2023
+      },
+      "https://openalex.org/W3163832451": {
+        "title": "The NLP Cookbook: Modern Recipes for Transformer Based Deep Learning Architectures",
+        "year": 2021
+      },
+      "https://openalex.org/W4409203786": {
+        "title": "Integrating Knowledge Retrieval with Generation: A Comprehensive Survey of RAG Models in NLP",
+        "year": 2025
+      },
+      "https://openalex.org/W7128061190": {
+        "title": "Knowledge intensive agents",
+        "year": 2026
+      },
+      "https://openalex.org/W4402683055": {
+        "title": "Proceedings of the 3rd Workshop on Knowledge Augmented Methods for NLP",
+        "year": 2024
+      },
+      "https://openalex.org/W7222043902": {
+        "title": "AFCS: Atomic-Fact-Conditioned Synthesis for Factual Knowledge Pretraining",
+        "year": 2026
+      },
+      "https://openalex.org/W4285227756": {
+        "title": "Proceedings of the 1st Workshop on Semiparametric Methods in NLP: Decoupling Logic from Knowledge",
+        "year": 2022
+      },
+      "https://openalex.org/W4404783418": {
+        "title": "From RAG to Riches: Retrieval Interlaced with Sequence Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W7160907120": {
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive Language Applications",
+        "year": 2026
+      },
+      "https://openalex.org/W4385573236": {
+        "title": "MuRAG: Multimodal Retrieval-Augmented Generator for Open Question Answering over Images and Text",
+        "year": 2022
+      },
+      "https://openalex.org/W7137455314": {
+        "title": "Structured prediction for compute efficient and high accuracy NLP",
+        "year": null
+      },
+      "https://openalex.org/W4400524654": {
+        "title": "CorpusLM: Towards a Unified Language Model on Corpus for Knowledge-Intensive Tasks",
+        "year": 2024
+      },
+      "https://openalex.org/W4385212420": {
+        "title": "Generator-Retriever-Generator Approach for Open-Domain Question Answering",
+        "year": 2023
+      },
+      "https://openalex.org/W4287891177": {
+        "title": "Retrieval-augmented Generation across Heterogeneous Knowledge",
+        "year": 2022
+      },
+      "https://openalex.org/W4285207898": {
+        "title": "Improving Multiple Documents Grounded Goal-Oriented Dialog Systems via Diverse Knowledge Enhanced Pretrained Language Model",
+        "year": 2022
+      },
+      "https://openalex.org/W4415022919": {
+        "title": "Automatic Dataset Generation for Knowledge Intensive Question Answering Tasks",
+        "year": 2025
+      },
+      "https://openalex.org/W4385571997": {
+        "title": "Query Enhanced Knowledge-Intensive Conversation via Unsupervised Joint Modeling",
+        "year": 2023
+      },
+      "https://openalex.org/W7130418637": {
+        "title": "Word Sense Disambiguation with Wikipedia Entities: A Survey of Entity Linking Approaches",
+        "year": 2026
+      },
+      "https://openalex.org/W4252491790": {
+        "title": "Proceedings of the Fifteenth Workshop on Innovative Use of NLP for Building Educational Applications",
+        "year": 2020
+      },
+      "https://openalex.org/W3088148579": {
+        "title": "Answering Complex Open-Domain Questions with Multi-Hop Dense Retrieval",
+        "year": 2021
+      },
+      "https://openalex.org/W4385571915": {
+        "title": "SimLM: Pre-training with Representation Bottleneck for Dense Passage Retrieval",
+        "year": 2023
+      },
+      "https://openalex.org/W4252760000": {
+        "title": "Proceedings of the 1st Workshop on NLP for Positive Impact",
+        "year": 2021
+      },
+      "https://openalex.org/W4245255589": {
+        "title": "Proceedings of the 2019 ACL Workshop BlackboxNLP: Analyzing and Interpreting Neural Networks for NLP",
+        "year": 2019
+      },
+      "https://openalex.org/W7213512376": {
+        "title": "Feature extraction from unstructured clinical notes - A comparison of pretrained models",
+        "year": 2024
+      },
+      "https://openalex.org/W4402706474": {
+        "title": "Making the Most of your Model: Methods for Finetuning and Applying Pretrained Transformers",
+        "year": 2024
+      },
+      "https://openalex.org/W4405996635": {
+        "title": "Neural abstractive summarization: improvements at the sequence-level",
+        "year": 2024
+      },
+      "https://openalex.org/W4255682735": {
+        "title": "Proceedings of the Third Workshop on Computational Typology and Multilingual NLP",
+        "year": 2021
+      },
+      "https://openalex.org/W4386566483": {
+        "title": "The Fourth Workshop on Insights from Negative Results in NLP",
+        "year": 2023
+      },
+      "https://openalex.org/W4411119057": {
+        "title": "Proceedings of the 10th Workshop on Representation Learning for NLP (RepL4NLP-2025)",
+        "year": 2025
+      },
+      "https://openalex.org/W3092288641": {
+        "title": "A Survey of Knowledge-enhanced Text Generation",
+        "year": 2022
+      },
+      "https://openalex.org/W4386065803": {
+        "title": "Reveal: Retrieval-Augmented Visual-Language Pre-Training with Multi-Source Multimodal Knowledge Memory",
+        "year": 2023
+      },
+      "https://openalex.org/W4392340600": {
+        "title": "WIKIGENBENCH: Exploring Full-length Wikipedia Generation under Real-World Scenario",
+        "year": 2024
+      },
+      "https://openalex.org/W4415488958": {
+        "title": "Differentiable Retrieval-Guided Multimodal Reasoning for Knowledge-Intensive Visual Question Understanding",
+        "year": 2025
+      },
+      "https://openalex.org/W4319950034": {
+        "title": "The model thinks what?! Interpreting deep NLP models with rationales and influence",
+        "year": 2022
+      },
+      "https://openalex.org/W3098425262": {
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "year": 2020
+      },
+      "https://openalex.org/W3027879771": {
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "year": 2020
+      },
+      "https://openalex.org/W2787214294": {
+        "title": "Generating Wikipedia by Summarizing Long Sequences",
+        "year": 2018
+      },
+      "https://openalex.org/W4297899309": {
+        "title": "Generate rather than Retrieve: Large Language Models are Strong Context Generators",
+        "year": 2023
+      },
+      "https://openalex.org/W3083182073": {
+        "title": "KILT: a Benchmark for Knowledge Intensive Language Tasks",
+        "year": 2021
+      },
+      "https://openalex.org/W2589218480": {
+        "title": "Learning to generate one-sentence biographies from Wikidata",
+        "year": 2017
+      },
+      "https://openalex.org/W2962977247": {
+        "title": "Harvesting Paragraph-level Question-Answer Pairs from Wikipedia",
+        "year": 2018
+      },
+      "https://openalex.org/W2510759893": {
+        "title": "WikiReading: A Novel Large-scale Language Understanding Task over Wikipedia",
+        "year": 2016
+      },
+      "https://openalex.org/W2971300525": {
+        "title": "Using Local Knowledge Graph Construction to Scale Seq2Seq Models to Multi-Document Inputs",
+        "year": 2019
+      },
+      "https://openalex.org/W4292215729": {
+        "title": "CorpusBrain: Pre-train a Generative Retrieval Model for Knowledge-Intensive Language Tasks",
+        "year": 2022
+      },
+      "https://openalex.org/W4225933709": {
+        "title": "The Web Is Your Oyster - Knowledge-Intensive NLP against a Very Large Web Corpus",
+        "year": 2021
+      },
+      "https://openalex.org/W2980668148": {
+        "title": "Using Local Knowledge Graph Construction to Scale Seq2Seq Models to Multi-Document Inputs",
+        "year": 2019
+      },
+      "https://openalex.org/W2950663335": {
+        "title": "WikiReading: A Novel Large-scale Language Understanding Task over Wikipedia",
+        "year": 2016
+      },
+      "https://openalex.org/W4393146882": {
+        "title": "Wikiformer: Pre-training with Structured Information of Wikipedia for Ad-Hoc Retrieval",
+        "year": 2024
+      },
+      "https://openalex.org/W4226017874": {
+        "title": "TegTok: Augmenting Text Generation via Task-specific and Open-world Knowledge",
+        "year": 2022
+      },
+      "https://openalex.org/W4226099451": {
+        "title": "Knowledge Infused Decoding",
+        "year": 2022
+      },
+      "https://openalex.org/W4413591155": {
+        "title": "CorpusBrain++: A Continual Generative Pre-Training Framework for Knowledge-Intensive Language Tasks",
+        "year": 2025
+      },
+      "https://openalex.org/W3156359583": {
+        "title": "Progressively Pretrained Dense Corpus Index for Open-Domain Question Answering",
+        "year": 2021
+      },
+      "https://openalex.org/W2913710968": {
+        "title": "Inferring Search Queries from Web Documents via a Graph-Augmented Sequence to Attention Network",
+        "year": 2019
+      },
+      "https://openalex.org/W2062265378": {
+        "title": "Supervised query modeling using wikipedia",
+        "year": 2010
+      },
+      "https://openalex.org/W4223598146": {
+        "title": "On the effectiveness of pretrained models for API learning",
+        "year": 2022
+      },
+      "https://openalex.org/W4297976341": {
+        "title": "WikiDes: A Wikipedia-based dataset for generating short descriptions from paragraphs",
+        "year": 2022
+      },
+      "https://openalex.org/W2560869767": {
+        "title": "Generating Paraphrases from DBPedia using Deep Learning",
+        "year": 2016
+      },
+      "https://openalex.org/W3119821914": {
+        "title": "Improving Sequence-to-Sequence Pre-training via Sequence Span Rewriting",
+        "year": 2021
+      },
+      "https://openalex.org/W4416312503": {
+        "title": "NLP - Sequence-to-Sequence Models",
+        "year": 2025
+      },
+      "https://openalex.org/W2902057493": {
+        "title": "WikiSeq: Mining Maximally Informative Simple Sequences from Wikipedia.",
+        "year": 2017
+      },
+      "https://openalex.org/W4402100592": {
+        "title": "KAT5: Knowledge-Aware Transfer Learning with a Text-to-Text Transfer Transformer",
+        "year": 2024
+      },
+      "https://openalex.org/W7223436915": {
+        "title": "Learning Pattern-Based Extractors from Natural Language and Knowledge Graphs Applying Large Language Models to Wikipedia & the Linked Open Data (POSTER)",
+        "year": 2024
+      },
+      "https://openalex.org/W4226328677": {
+        "title": "Surfer100: Generating Surveys From Web Resources, Wikipedia-style",
+        "year": 2022
+      },
+      "https://openalex.org/W4393157852": {
+        "title": "Learning Pattern-Based Extractors from Natural Language and Knowledge Graphs: Applying Large Language Models to Wikipedia and Linked Open Data",
+        "year": 2024
+      },
+      "https://openalex.org/W2991511378": {
+        "title": "Supporting journalism by combining neural language generation and knowledge graphs",
+        "year": 2019
+      },
+      "https://openalex.org/W7162878042": {
+        "title": "Semantic Web and Generative Pre-trained Transformer (GPT)",
+        "year": 2026
+      },
+      "https://openalex.org/W2989090247": {
+        "title": "Reformulating natural language queries using sequence-to-sequence models",
+        "year": 2019
+      },
+      "https://openalex.org/W2795121159": {
+        "title": "A Machine-Aided Approach to Intelligent Index Generation",
+        "year": 2006
+      },
+      "https://openalex.org/W1781023879": {
+        "title": "Knowledge consolidation and abstraction in sequence learning",
+        "year": 2000
+      },
+      "https://openalex.org/W7125188566": {
+        "title": "Deep Sequence-to-Sequence Models for Language Processing",
+        "year": 2022
+      },
+      "https://openalex.org/W3005600387": {
+        "title": "RNN Based Natural Language Sentence Generation from a Knowledge Graph and Keyword Sequence",
+        "year": 2018
+      },
+      "https://openalex.org/W7220766868": {
+        "title": "Dynamic sparsity: enabling efficient, interpretable and generalizable sequence models",
+        "year": 2024
+      },
+      "https://openalex.org/W7214047571": {
+        "title": "MULTI-TASK DEEP LEARNING SEQUENCE PREDICTION FOR BILINGUAL HANDWRITTEN CLINICAL PRESCRIPTIONS",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2005.11401": {
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "year": 2020
+      },
+      "https://arxiv.org/abs/2203.16714": {
+        "title": "End-to-End Table Question Answering via Retrieval-Augmented Generation",
+        "year": 2022
+      },
+      "https://arxiv.org/abs/2609.08762": {
+        "title": "PDMR: Passage-Driven Multi-ID Document Retrieval",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2605.18760": {
+        "title": "DOTRAG: Retrieval-Time Reasoning Along Paths",
+        "year": 2026
+      },
+      "https://openalex.org/W4406031095": {
+        "title": "Retrieval-Augmented Generation with Graphs (GraphRAG)",
+        "year": 2025
+      },
+      "https://openalex.org/W4226069413": {
+        "title": "A Survey on Retrieval-Augmented Text Generation",
+        "year": 2022
+      },
+      "https://openalex.org/W7118085507": {
+        "title": "Retrieval-Augmented Generation for AI-Generated Content: A Survey",
+        "year": 2026
+      },
+      "https://openalex.org/W4416379250": {
+        "title": "Graph Retrieval-Augmented Generation: A Survey",
+        "year": 2025
+      },
+      "https://openalex.org/W4389984066": {
+        "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+        "year": 2023
+      },
+      "https://openalex.org/W4404782883": {
+        "title": "Searching for Best Practices in Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W7166811782": {
+        "title": "ConvX: A Lightweight Converter to Bridge Indexed Dense Representations and Large Language Models for Retrieval-Augmented Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W4388717437": {
+        "title": "Learning to Filter Context for Retrieval-Augmented Generation",
+        "year": 2023
+      },
+      "https://openalex.org/W4406542750": {
+        "title": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG",
+        "year": 2025
+      },
+      "https://openalex.org/W4415152171": {
+        "title": "A Survey of Multimodal Retrieval-Augmented Generation",
+        "year": 2025
+      },
+      "https://openalex.org/W4407197060": {
+        "title": "Accelerating Retrieval-Augmented Generation",
+        "year": 2025
+      },
+      "https://openalex.org/W4402854593": {
+        "title": "Retrieval-augmented generation for natural language processing: a survey",
+        "year": 2026
+      },
+      "https://openalex.org/W4403702563": {
+        "title": "Trustworthiness in Retrieval-Augmented Generation Systems: A Survey",
+        "year": 2024
+      },
+      "https://openalex.org/W4281477951": {
+        "title": "Retrieval-Augmented Multilingual Keyphrase Generation with Retriever-Generator Iterative Training",
+        "year": 2022
+      },
+      "https://openalex.org/W3176182290": {
+        "title": "Generation-Augmented Retrieval for Open-Domain Question Answering",
+        "year": 2021
+      },
+      "https://openalex.org/W4394947112": {
+        "title": "A Survey on Retrieval-Augmented Text Generation for Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4403006857": {
+        "title": "LegalBench-RAG: A Benchmark for Retrieval-Augmented Generation in the Legal Domain",
+        "year": 2024
+      },
+      "https://openalex.org/W4414128336": {
+        "title": "Retrieval-Augmented Generation (RAG) in Healthcare: A Comprehensive Review",
+        "year": 2025
+      },
+      "https://openalex.org/W4415795407": {
+        "title": "RankRAG: Unifying Context Ranking with Retrieval-Augmented Generation in LLMs",
+        "year": 2024
+      },
+      "https://openalex.org/W4309953147": {
+        "title": "Retrieval-Augmented Multimodal Language Modeling",
+        "year": 2023
+      },
+      "https://openalex.org/W4404781523": {
+        "title": "BERGEN: A Benchmarking Library for Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4412377351": {
+        "title": "Boosting Retrieval-Augmented Generation with Generation-Augmented Retrieval: A Co-Training Approach",
+        "year": 2025
+      },
+      "https://openalex.org/W4411119426": {
+        "title": "Fact, Fetch, and Reason: A Unified Evaluation of Retrieval-Augmented Generation",
+        "year": 2025
+      },
+      "https://openalex.org/W4403571069": {
+        "title": "VisRAG: Vision-based Retrieval-augmented Generation on Multi-modality Documents",
+        "year": 2025
+      },
+      "https://openalex.org/W4412889429": {
+        "title": "Question Decomposition for Retrieval-Augmented Generation",
+        "year": 2025
+      },
+      "https://openalex.org/W4415795887": {
+        "title": "xRAG: Extreme Context Compression for Retrieval-augmented Generation with One Token",
+        "year": 2024
+      },
+      "https://openalex.org/W4411203672": {
+        "title": "Retrieval augmented generation for large language models in healthcare: A systematic review",
+        "year": 2025
+      },
+      "https://openalex.org/W4317898419": {
+        "title": "Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering",
+        "year": 2023
+      },
+      "https://openalex.org/W4384652670": {
+        "title": "FiD-Light: Efficient and Effective Retrieval-Augmented Text Generation",
+        "year": 2023
+      },
+      "https://openalex.org/W7214007109": {
+        "title": "A Comparative Evaluation of Dense, Sparse, and Hybrid Retrieval for Improving Retrieval-Augmented Generation Reliability",
+        "year": 2026
+      },
+      "https://openalex.org/W4403578737": {
+        "title": "A Comprehensive Survey of Retrieval-Augmented Generation (RAG): Evolution, Current Landscape and Future Directions",
+        "year": 2024
+      },
+      "https://openalex.org/W4392487838": {
+        "title": "Fine Tuning vs. Retrieval Augmented Generation for Less Popular Knowledge",
+        "year": 2024
+      },
+      "https://openalex.org/W4389162178": {
+        "title": "RAP-Gen: Retrieval-Augmented Patch Generation with CodeT5 for Automatic Program Repair",
+        "year": 2023
+      },
+      "https://openalex.org/W4407186804": {
+        "title": "Rankify: A Comprehensive Python Toolkit for Retrieval, Re-Ranking, and Retrieval-Augmented Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W7114889968": {
+        "title": "A Systematic Literature Review of Retrieval-Augmented Generation: Techniques, Metrics, and Challenges",
+        "year": 2025
+      },
+      "https://openalex.org/W2885421725": {
+        "title": "Retrieve and Refine: Improved Sequence Generation Models For Dialogue",
+        "year": 2018
+      },
+      "https://openalex.org/W2950179609": {
+        "title": "Retrieve and Refine: Improved Sequence Generation Models For Dialogue",
+        "year": 2018
+      },
+      "https://openalex.org/W4400528921": {
+        "title": "Planning Ahead in Generative Retrieval: Guiding Autoregressive Generation through Simultaneous Decoding",
+        "year": 2024
+      },
+      "https://openalex.org/W4416798136": {
+        "title": "Neural-Symbolic Dual-Indexing Architectures for Scalable Retrieval-Augmented Generation",
+        "year": 2025
+      },
+      "https://openalex.org/W4400524784": {
+        "title": "Generative Retrieval as Multi-Vector Dense Retrieval",
+        "year": 2024
+      },
+      "https://openalex.org/W4381573673": {
+        "title": "Generative Retrieval as Dense Retrieval",
+        "year": 2023
+      },
+      "https://openalex.org/W2976855657": {
+        "title": "ReBoost: a retrieval-boosted sequence-to-sequence model for neural response generation",
+        "year": 2019
+      },
+      "https://openalex.org/W7236254786": {
+        "title": "Energy-Optimal Retrieval Depth in Retrieval-Augmented Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W7221745818": {
+        "title": "Enhancing Retrieval-Augmented Generators with Symbolic Query Definitions",
+        "year": 2026
+      },
+      "https://openalex.org/W7148753393": {
+        "title": "Bridging Knowledge and Generation: A Survey on Retrieval-Augmented Generation",
+        "year": 2025
+      },
+      "https://openalex.org/W4417346902": {
+        "title": "AR-RAG: Autoregressive Retrieval Augmentation for Image Generation",
+        "year": 2025
+      },
+      "https://openalex.org/W7119018438": {
+        "title": "Design and Implementation of a Production-Ready Retrieval-Augmented Generation System Using Small Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4403928892": {
+        "title": "FutureFill: Fast Generation from Convolutional Sequence Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7158037048": {
+        "title": "Enhancing Retrieval-Augmented Generators with Symbolic Query Definitions - Companion Repo",
+        "year": 2026
+      },
+      "https://openalex.org/W4389519018": {
+        "title": "DiffusionRet: Diffusion-Enhanced Generative Retriever using Constrained Decoding",
+        "year": 2023
+      },
+      "https://openalex.org/W7118165547": {
+        "title": "The Evolution of Retrieval-Augmented Generation (RAG) in AI",
+        "year": 2026
+      },
+      "https://openalex.org/W7202186863": {
+        "title": "FUSE-RAG: A Unified Architecture for Retrieval-Augmented Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W7133132975": {
+        "title": "A Framework for Source-Traceable Retrieval-Augmented Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W2751550918": {
+        "title": "To Plan or Not to Plan? Sequence to sequence generation for language generation in dialogue systems",
+        "year": 2017
+      },
+      "https://openalex.org/W7140088514": {
+        "title": "Optimization of Retrieval-Augmented Generation (RAG) in Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7211909157": {
+        "title": "RETRIEVAL-AUGMENTED GENERATION AND NEURAL RETRIEVAL: A COMPREHENSIVE FRAMEWORK FOR KNOWLEDGE-GROUNDED LANGUAGE GENERATION WITH EMPIRICAL VALIDATION AND PRACTICAL GUIDELINES",
+        "year": 2026
+      },
+      "https://openalex.org/W7198639517": {
+        "title": "Анализ и оптимизация этапов Retrieval-Augmented Generation систем",
+        "year": 2026
+      },
+      "https://openalex.org/W7211948317": {
+        "title": "Why Retrieval Augmented Generation?",
+        "year": 2024
+      },
+      "https://openalex.org/W7239519618": {
+        "title": "Target-Side Input Augmentation for Sequence to Sequence Generation",
+        "year": 2022
+      },
+      "https://openalex.org/W7161126311": {
+        "title": "Caustic Retrieval and Adaptive Token Pooling: Two Orthogonal Compute Levers for Efficient Retrieval-Augmented Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W7213499118": {
+        "title": "Exploring Temporal Retrieval-Augmented Generation: Methods, Evaluation, and Open Challenges",
+        "year": 2026
+      },
+      "https://openalex.org/W7169834404": {
+        "title": "Design of a Low-Cost Retrieval-Augmented Generation System Based on Hybrid API and Local Vector Architecture",
+        "year": 2026
+      },
+      "https://openalex.org/W3006488843": {
+        "title": "Proactive Sequence Generator via Knowledge Acquisition",
+        "year": 2019
+      },
+      "https://openalex.org/W4411257534": {
+        "title": "Enhancing Retrieval - Augmented Generation with Graph-Based Retrieval and Generative Modeling",
+        "year": 2025
+      },
+      "https://openalex.org/W7160890965": {
+        "title": "Graph-Based Agentic Retrieval-Augmented Generation: A Comprehensive Survey",
+        "year": 2025
+      },
+      "https://openalex.org/W7220997115": {
+        "title": "Enterprise Hybrid-RAG – Production Retrieval-Augmented Generation with NVIDIA NeMo",
+        "year": 2026
+      },
+      "https://openalex.org/W7214182530": {
+        "title": "Enterprise Hybrid-RAG – Production Retrieval-Augmented Generation with NVIDIA NeMo",
+        "year": 2026
+      },
+      "https://openalex.org/W7239732760": {
+        "title": "BRAG: Bayesian Retrieval Augmented Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W7225658810": {
+        "title": "A Comprehensive Survey of Retrieval-Augmented Generation: From Foundations to Frontiers",
+        "year": 2026
+      },
+      "https://openalex.org/W7133348794": {
+        "title": "GAM-RAG: Gain-Adaptive Memory for Evolving Retrieval in Retrieval-Augmented Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W7147292499": {
+        "title": "M-RAG: Semantic Key-Value Indexing for Retrieval-Augmented Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W7160409745": {
+        "title": "Unified Semantic Space and Attention-Based Fusion Framework for Multi-Source Heterogeneous Retrieval- Augmented Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W7211949415": {
+        "title": "Dataset and code for \"Retrieval-Augmented Generation from a Retrieval–Execution Dynamics Perspective: A Large-Scale Empirical Survey\"",
+        "year": 2026
+      },
+      "https://openalex.org/W4385688545": {
+        "title": "Pre-Training Multi-Modal Dense Retrievers for Outside-Knowledge Visual Question Answering",
+        "year": 2023
+      },
+      "https://openalex.org/W4225992558": {
+        "title": "Evidentiality-guided Generation for Knowledge-Intensive NLP Tasks",
+        "year": 2022
+      },
+      "https://openalex.org/W7133195493": {
+        "title": "Knowledge-Augmented Reasoning Distillation for Small Language Models in Knowledge-Intensive Tasks",
+        "year": 2023
+      },
+      "https://openalex.org/W7126261989": {
+        "title": "Quantifying Retriever-Generator Alignment in RAG with Local Explanations",
+        "year": 2026
+      },
+      "https://openalex.org/W4412183874": {
+        "title": "A Retrieval-augmented Generation Framework with Retriever and Generator Modules for Enhancing Factual Consistency",
+        "year": 2025
+      },
+      "https://openalex.org/W4411120190": {
+        "title": "UniHGKR: Unified Instruction-aware Heterogeneous Knowledge Retrievers",
+        "year": 2025
+      },
+      "https://openalex.org/W3205791561": {
+        "title": "Hindsight: Posterior-guided training of retrievers for improved open-ended generation",
+        "year": 2022
+      },
+      "https://openalex.org/W4382202595": {
+        "title": "DyRRen: A Dynamic Retriever-Reranker-Generator Model for Numerical Reasoning over Tabular and Textual Data",
+        "year": 2023
+      },
+      "https://openalex.org/W4389524581": {
+        "title": "Can Retriever-Augmented Language Models Reason? The Blame Game Between the Retriever and the Language Model",
+        "year": 2023
+      },
+      "https://openalex.org/W4385570798": {
+        "title": "Augmentation-Adapted Retriever Improves Generalization of Language Models as Generic Plug-In",
+        "year": 2023
+      },
+      "https://openalex.org/W7223930807": {
+        "title": "Retriever-Free Retrieval: Navigating Documents with Decision Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4412887836": {
+        "title": "Entriever: Energy-based Retriever for Knowledge-Grounded Dialog Systems",
+        "year": 2025
+      },
+      "https://openalex.org/W4385574114": {
+        "title": "Metric-guided Distillation: Distilling Knowledge from the Metric to Ranker and Retriever for Generative Commonsense Reasoning",
+        "year": 2022
+      },
+      "https://openalex.org/W7166805344": {
+        "title": "Rethinking Reasoning-Intensive Retrieval: Evaluating and Advancing Retrievers in Agentic Search Systems",
+        "year": 2026
+      },
+      "https://openalex.org/W7166860947": {
+        "title": "R^3AG: Retriever Routing for Retrieval-Augmented Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W4385571271": {
+        "title": "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions",
+        "year": 2023
+      },
+      "https://openalex.org/W4402672071": {
+        "title": "PreFLMR: Scaling Up Fine-Grained Late-Interaction Multi-modal Retrievers",
+        "year": 2024
+      },
+      "https://openalex.org/W4389518791": {
+        "title": "Dual-Feedback Knowledge Retrieval for Task-Oriented Dialogue Systems",
+        "year": 2023
+      },
+      "https://openalex.org/W4281987817": {
+        "title": "Neural Retriever and Go Beyond: A Thesis Proposal",
+        "year": 2022
+      },
+      "https://openalex.org/W7152545727": {
+        "title": "Retrieval Augmentation Reduces Factual Errors in Knowledge-Intensive Language Model Tasks",
+        "year": 2026
+      },
+      "https://openalex.org/W4385573603": {
+        "title": "Passage-Mask: A Learnable Regularization Strategy for Retriever-Reader Models",
+        "year": 2022
+      },
+      "https://openalex.org/W7224242896": {
+        "title": "RGCC: Retriever-Guided Context Compression for Efficient Vision–Language Alignment in Knowledge-Based VQA",
+        "year": 2026
+      },
+      "https://openalex.org/W4406735028": {
+        "title": "Question-to-Question Retrieval for Hallucination-Free Knowledge Access: An Approach for Wikipedia and Wikidata Question Answering",
+        "year": 2025
+      },
+      "https://openalex.org/W4402670994": {
+        "title": "FinanceMATH: Knowledge-Intensive Math Reasoning in Finance Domains",
+        "year": 2024
+      },
+      "https://openalex.org/W4408347318": {
+        "title": "Unleashing Potential of Evidence in Knowledge-Intensive Dialogue Generation",
+        "year": 2025
+      },
+      "https://openalex.org/W4416037243": {
+        "title": "Training a Utility-based Retriever Through Shared Context Attribution for Retrieval-Augmented Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4417068638": {
+        "title": "Imagine All The Relevance: Scenario-Profiled Indexing with Knowledge Expansion for Dense Retrieval",
+        "year": 2025
+      },
+      "https://openalex.org/W4281254837": {
+        "title": "Modeling Multi-hop Question Answering as Single Sequence Prediction",
+        "year": 2022
+      },
+      "https://openalex.org/W7206151870": {
+        "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+        "year": 2026
+      },
+      "https://openalex.org/W4416451861": {
+        "title": "Retrieval as Exploration: Retriever-Free Retrieval via Corpus-Traversing MCTS",
+        "year": 2025
+      },
+      "https://openalex.org/W2103038530": {
+        "title": "A framework for intelligent knowledge sequencing and task sequencing",
+        "year": 1992
+      },
+      "https://openalex.org/W4224275552": {
+        "title": "End-to-end Dense Video Captioning as Sequence Generation",
+        "year": 2022
+      },
+      "https://openalex.org/W1637399612": {
+        "title": "Implicit knowledge in sequential learning tasks",
+        "year": 1998
+      },
+      "https://openalex.org/W1572555258": {
+        "title": "Learning to Predict Sequences",
+        "year": 1985
+      },
+      "https://openalex.org/W4206128975": {
+        "title": "Sequence Learning: Paradigms, Algorithms, and Applications",
+        "year": 2001
+      },
+      "https://openalex.org/W1508510875": {
+        "title": "Introduction to Sequence Learning",
+        "year": 2000
+      },
+      "https://openalex.org/W3129237304": {
+        "title": "Sequence to Sequence",
+        "year": 2021
+      },
+      "https://openalex.org/W2553108800": {
+        "title": "Answering Complicated Question Intents Expressed in Decomposed Question Sequences",
+        "year": 2016
+      },
+      "https://openalex.org/W2554701276": {
+        "title": "Sequence Learning: Further Explorations",
+        "year": 1993
+      },
+      "https://openalex.org/W2279768127": {
+        "title": "Deep knowledge representation techniques",
+        "year": 1986
+      },
+      "https://openalex.org/W4246308073": {
+        "title": "On the emergence of explicit knowledge in sequence learning",
+        "year": 1997
+      },
+      "https://openalex.org/W2768226611": {
+        "title": "Automatic Extraction and Sequencing of Wikipedia Pages for Smart Course Building",
+        "year": 2017
+      },
+      "https://openalex.org/W4415796334": {
+        "title": "Mini-Sequence Transformers: Optimizing Intermediate Memory for Long Sequences Training",
+        "year": 2024
+      },
+      "https://openalex.org/W3130636120": {
+        "title": "Consolidation and abstraction of implicitly and explicitly learned sequence knowledge",
+        "year": 2005
+      },
+      "https://openalex.org/W2254768279": {
+        "title": "Sequencing instruction as a rule-based activity : towards intelligent database routines",
+        "year": 1988
+      },
+      "https://openalex.org/W7133230712": {
+        "title": "Neurosymbolic Deep Generative Models for Sequence Data with Relational Constraints",
+        "year": 2022
+      },
+      "https://openalex.org/W570772147": {
+        "title": "Knowledge-intensive knowledge acquisition",
+        "year": 1991
+      },
+      "https://openalex.org/W2282230155": {
+        "title": "THE ROLE OF EXPLICIT KNOWLEDGE OF SEQUENCE IN MOTOR SEQUENCE LEARNING",
+        "year": 2007
+      },
+      "https://openalex.org/W3129482562": {
+        "title": "Consolidation and abstraction of implicit and explicit sequence knowledge.",
+        "year": 2007
+      },
+      "https://openalex.org/W7169728643": {
+        "title": "Knowledge Graph RAG Assistant",
+        "year": 2026
+      },
+      "https://openalex.org/W2804057810": {
+        "title": "Generating Knowledge. Introduction",
+        "year": 2018
+      },
+      "https://openalex.org/W7168168874": {
+        "title": "KASM Retriever",
+        "year": 2026
+      },
+      "https://openalex.org/W1594579781": {
+        "title": "Sequential knowledge acquisition: Combining models and cases",
+        "year": 1995
+      },
+      "https://openalex.org/W4400641779": {
+        "title": "Continual Information Extraction Via Sequential Multi-Task Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W7165381193": {
+        "title": "Robust and Fair Sequential Prediction Under Distributional Variations: Methods and Applications in Deep Knowledge Tracing",
+        "year": 2021
+      },
+      "https://openalex.org/W2978831116": {
+        "title": "Semantic category learning through explicit and implicit knowledge of complex sequences",
+        "year": 2009
+      },
+      "https://openalex.org/W7213332576": {
+        "title": "Sequences in Data to Represent Learning Processes: What have you tried until now?",
+        "year": 2026
+      },
+      "https://openalex.org/W7214127747": {
+        "title": "Predicting task context from learned sequence structure accelerates flexible rule inference and stabilizes rule representations",
+        "year": 2026
+      },
+      "https://openalex.org/W2977539607": {
+        "title": "Guided Sequence-to-Sequence Learning with External Rule Memory",
+        "year": 2016
+      },
+      "https://openalex.org/W2916303617": {
+        "title": "Working with Dense Data Part 3",
+        "year": 2016
+      },
+      "https://openalex.org/W2802035631": {
+        "title": "Expert-based reward function training: the novel method to train sequence generators",
+        "year": 2018
+      },
+      "https://openalex.org/W3128108136": {
+        "title": "Consolidation of implicit sequence knowledge",
+        "year": 2010
+      },
+      "https://openalex.org/W2130942839": {
+        "title": "Sequence to Sequence Learning with Neural Networks",
+        "year": 2014
+      },
+      "https://openalex.org/W2147152072": {
+        "title": "Indexing by latent semantic analysis",
+        "year": 1990
+      },
+      "https://openalex.org/W2593864460": {
+        "title": "Billion-Scale Similarity Search with GPUs",
+        "year": 2019
+      },
+      "https://openalex.org/W2606722458": {
+        "title": "In-Datacenter Performance Analysis of a Tensor Processing Unit",
+        "year": 2017
+      },
+      "https://openalex.org/W2612431505": {
+        "title": "TriviaQA: A Large Scale Distantly Supervised Challenge Dataset for Reading Comprehension",
+        "year": 2017
+      },
+      "https://openalex.org/W2120615054": {
+        "title": "A Convolutional Neural Network for Modelling Sentences",
+        "year": 2014
+      },
+      "https://openalex.org/W2252136820": {
+        "title": "Semantic Parsing on Freebase from Question-Answer Pairs",
+        "year": 2013
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": false,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T03:45:52.461144+00:00",
+      "step": "retrieve",
+      "message": "0 papers from arXiv",
+      "query": "pretrained sequence to sequence generator dense Wikipedia index knowledge intensive NLP",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:45:55.058244+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "pretrained sequence to sequence generator dense Wikipedia index knowledge intensive NLP",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:45:58.370828+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks.",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:45:59.378011+00:00",
+      "step": "retrieve",
+      "message": "4 papers from arXiv",
+      "query": "retrieval augmented generation dense index sequence to sequence generator",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:46:01.634129+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "retrieval augmented generation dense index sequence to sequence generator",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:46:04.489409+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "retrieval augmented generation dense index sequence to sequence generator",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:46:07.003364+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:46:09.551898+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "dense Wikipedia retriever sequence to sequence generator knowledge intensive tasks",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:46:43.186783+00:00",
+      "step": "rank",
+      "message": "Ranked 68 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:46:45.129533+00:00",
+      "step": "citations",
+      "message": "Explored 16 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T03:46:48.075377+00:00",
+      "step": "rank",
+      "message": "Ranked 68 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:46:48.091626+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:46:57.682058+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:47:10.394620+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:47:19.370614+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 0 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:47:19.391148+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T03:47:19.404681+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 87.92
+    }
+  ],
+  "feedback": {},
+  "task_id": "rag",
+  "elapsed_seconds": 94.11
+}

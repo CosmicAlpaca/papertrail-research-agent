@@ -1,0 +1,218 @@
+[
+  {
+    "scene": 1,
+    "title": "RESEARCH, WITH CONTEXT",
+    "start_seconds": 0,
+    "end_seconds": 8.333
+  },
+  {
+    "scene": 2,
+    "title": "DAY MODE",
+    "start_seconds": 8.333,
+    "end_seconds": 16.667
+  },
+  {
+    "scene": 3,
+    "title": "NIGHT MODE",
+    "start_seconds": 16.667,
+    "end_seconds": 25.0
+  },
+  {
+    "scene": 4,
+    "title": "ASK A RESEARCH QUESTION",
+    "start_seconds": 25.0,
+    "end_seconds": 33.333
+  },
+  {
+    "scene": 5,
+    "title": "FOLLOW THE SEARCH",
+    "start_seconds": 33.333,
+    "end_seconds": 41.667
+  },
+  {
+    "scene": 6,
+    "title": "YOUR READING LIST",
+    "start_seconds": 41.667,
+    "end_seconds": 50.0
+  },
+  {
+    "scene": 7,
+    "title": "CHECK THE EVIDENCE",
+    "start_seconds": 50.0,
+    "end_seconds": 58.333
+  },
+  {
+    "scene": 8,
+    "title": "CHOOSE WHAT TO COMPARE",
+    "start_seconds": 58.333,
+    "end_seconds": 66.667
+  },
+  {
+    "scene": 9,
+    "title": "READ BEYOND THE ABSTRACT",
+    "start_seconds": 66.667,
+    "end_seconds": 75.0
+  },
+  {
+    "scene": 10,
+    "title": "CONNECT THE IDEAS",
+    "start_seconds": 75.0,
+    "end_seconds": 83.333
+  },
+  {
+    "scene": 11,
+    "title": "FOCUS THE READING LIST",
+    "start_seconds": 83.333,
+    "end_seconds": 91.667
+  },
+  {
+    "scene": 12,
+    "title": "KEEP YOUR RESEARCH",
+    "start_seconds": 91.667,
+    "end_seconds": 100.0
+  },
+  {
+    "scene": 13,
+    "title": "COMPARE THE METHODS",
+    "start_seconds": 100.0,
+    "end_seconds": 108.333
+  },
+  {
+    "scene": 14,
+    "title": "RESULTS, NOT JUST SUMMARIES",
+    "start_seconds": 108.333,
+    "end_seconds": 116.667
+  },
+  {
+    "scene": 15,
+    "title": "FOLLOW THE PAGE REFERENCES",
+    "start_seconds": 116.667,
+    "end_seconds": 125.0
+  },
+  {
+    "scene": 16,
+    "title": "PAGE-CITED ANALYSIS",
+    "start_seconds": 125.0,
+    "end_seconds": 133.333
+  },
+  {
+    "scene": 17,
+    "title": "INSPECT THE EVALUATION",
+    "start_seconds": 133.333,
+    "end_seconds": 141.667
+  },
+  {
+    "scene": 18,
+    "title": "REFINE WITHOUT STARTING OVER",
+    "start_seconds": 141.667,
+    "end_seconds": 150.0
+  },
+  {
+    "scene": 19,
+    "title": "RETURN TO YOUR RESEARCH",
+    "start_seconds": 150.0,
+    "end_seconds": 158.333
+  },
+  {
+    "scene": 20,
+    "title": "SIMPLER SETTINGS",
+    "start_seconds": 158.333,
+    "end_seconds": 166.667
+  },
+  {
+    "scene": 21,
+    "title": "RESEARCH ON THE GO",
+    "start_seconds": 166.667,
+    "end_seconds": 175.0
+  },
+  {
+    "scene": 22,
+    "title": "DIRECT ARXIV DISCOVERY",
+    "start_seconds": 175.0,
+    "end_seconds": 183.333
+  },
+  {
+    "scene": 23,
+    "title": "BRING YOUR OWN PAPERS",
+    "start_seconds": 183.333,
+    "end_seconds": 191.667
+  },
+  {
+    "scene": 24,
+    "title": "KEEP A READING ROOM",
+    "start_seconds": 191.667,
+    "end_seconds": 200.0
+  },
+  {
+    "scene": 25,
+    "title": "ASK THE PAPER A QUESTION",
+    "start_seconds": 200.0,
+    "end_seconds": 208.333
+  },
+  {
+    "scene": 26,
+    "title": "EXPLAIN THE METHOD",
+    "start_seconds": 208.333,
+    "end_seconds": 216.667
+  },
+  {
+    "scene": 27,
+    "title": "FOLLOW THE EVALUATION EVIDENCE",
+    "start_seconds": 216.667,
+    "end_seconds": 225.0
+  },
+  {
+    "scene": 28,
+    "title": "CHECK THE HARD REQUIREMENTS",
+    "start_seconds": 225.0,
+    "end_seconds": 233.333
+  },
+  {
+    "scene": 29,
+    "title": "DISTINGUISH MISSING FROM CONTRADICTED",
+    "start_seconds": 233.333,
+    "end_seconds": 241.667
+  },
+  {
+    "scene": 30,
+    "title": "LEAVE UNANSWERED QUESTIONS OPEN",
+    "start_seconds": 241.667,
+    "end_seconds": 250.0
+  },
+  {
+    "scene": 31,
+    "title": "SAVE THE EVIDENCE WITH THE DECISION",
+    "start_seconds": 250.0,
+    "end_seconds": 258.333
+  },
+  {
+    "scene": 32,
+    "title": "PICK UP THE AUDIT LATER",
+    "start_seconds": 258.333,
+    "end_seconds": 266.667
+  },
+  {
+    "scene": 33,
+    "title": "CHOOSE THE SEARCH GOAL",
+    "start_seconds": 266.667,
+    "end_seconds": 275.0
+  },
+  {
+    "scene": 34,
+    "title": "RESEARCH THAT FITS YOUR SCREEN",
+    "start_seconds": 275.0,
+    "end_seconds": 283.333
+  },
+  {
+    "scene": 35,
+    "title": "MEASURE THE BENEFIT",
+    "start_seconds": 283.333,
+    "end_seconds": 291.667
+  },
+  {
+    "scene": 36,
+    "title": "RESEARCH, WITH CONTEXT",
+    "start_seconds": 291.667,
+    "end_seconds": 300.0
+  }
+]

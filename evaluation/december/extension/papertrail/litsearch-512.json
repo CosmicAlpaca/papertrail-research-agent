@@ -1,0 +1,2496 @@
+{
+  "id": "542744a6-6578-4c83-b7b2-feddb04c37b0",
+  "created_at": "2026-12-05T04:02:51.632802+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+      "queries": [
+        "Are there sequential learning guarantees configuring linear system solver under distributional assumption systems target"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "reviewable rule-based plan; hosted model unavailable"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W4387356445",
+        "title": "Learning to Relax: Setting Solver Parameters Across a Sequence of Linear System Instances",
+        "doi": "https://doi.org/10.48550/arxiv.2310.02246",
+        "year": 2024,
+        "abstract": "Solving a linear system $Ax=b$ is a fundamental scientific computing primitive for which numerous solvers and preconditioners have been developed. These come with parameters whose optimal values depend on the system being solved and are often impossible or too expensive to identify; thus in practice sub-optimal heuristics are used. We consider the common setting in which many related linear systems need to be solved, e.g. during a single numerical simulation. In this scenario, can we sequentially choose parameters that attain a near-optimal overall number of iterations, without extra matrix computations? We answer in the affirmative for Successive Over-Relaxation (SOR), a standard solver whose parameter $ω$ has a strong impact on its runtime. For this method, we prove that a bandit online learning algorithm--using only the number of iterations as feedback--can select parameters for a sequence of instances such that the overall cost approaches that of the best fixed $ω$ as the sequence length increases. Furthermore, when given additional structural information, we show that a contextual bandit method asymptotically achieves the performance of the instance-optimal policy, which selects the best $ω$ for each instance. Our work provides the first learning-theoretic treatment of high-precision linear system solvers and the first end-to-end guarantees for data-driven scientific computing, demonstrating theoretically the potential to speed up numerical methods using well-understood learning algorithms.",
+        "authors": [
+          "Mikhail Khodak",
+          "Edmond Chow",
+          "Maria-Florina F. Balcan",
+          "Ameet Talwalkar"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 11,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2310.02246",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/8fcc228e94aa7e4773a27c6c2d886243-Paper-Conference.pdf",
+        "references": [
+          "https://openalex.org/W149522324",
+          "https://openalex.org/W1546004968",
+          "https://openalex.org/W1570963478",
+          "https://openalex.org/W1680672370",
+          "https://openalex.org/W1917528016",
+          "https://openalex.org/W1967538831",
+          "https://openalex.org/W1975714268",
+          "https://openalex.org/W2010916347",
+          "https://openalex.org/W2023560448",
+          "https://openalex.org/W2032576830",
+          "https://openalex.org/W2033022456",
+          "https://openalex.org/W2056860414",
+          "https://openalex.org/W2074482108",
+          "https://openalex.org/W2077902449",
+          "https://openalex.org/W2079885499",
+          "https://openalex.org/W2087070363",
+          "https://openalex.org/W2097487180",
+          "https://openalex.org/W2103715332",
+          "https://openalex.org/W2105041011",
+          "https://openalex.org/W2129160848",
+          "https://openalex.org/W2132044017",
+          "https://openalex.org/W2136343891",
+          "https://openalex.org/W2157805581",
+          "https://openalex.org/W2177697562",
+          "https://openalex.org/W2189156363",
+          "https://openalex.org/W2282105799",
+          "https://openalex.org/W2485564802",
+          "https://openalex.org/W2625599877",
+          "https://openalex.org/W2799013664",
+          "https://openalex.org/W2890506771",
+          "https://openalex.org/W2923966100",
+          "https://openalex.org/W2931310579",
+          "https://openalex.org/W2937529086",
+          "https://openalex.org/W2948168221",
+          "https://openalex.org/W2950929549",
+          "https://openalex.org/W2965300894",
+          "https://openalex.org/W2972784128",
+          "https://openalex.org/W3006170270",
+          "https://openalex.org/W3007891689",
+          "https://openalex.org/W3010644853"
+        ],
+        "arxiv_id": "2310.02246",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "We consider the common setting in which many related linear systems need to be solved, e.g. during a single numerical simulation. In this scenario, can we sequentially choose parameters that attain a near-optimal overall number of iterations, without extra matrix computations?",
+            "quote_verified": true,
+            "reason": "The abstract discusses sequential parameter selection across a sequence of linear systems but does not state any distributional assumption on the systems' target vectors."
+          }
+        ],
+        "rrf": 0.03007688828584351,
+        "aliases": [
+          "https://openalex.org/W4387356445"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.06586,
+        "score": 2.06586
+      },
+      {
+        "id": "https://openalex.org/W7204759076",
+        "title": "Quantile Randomized Kaczmarz for Streaming Linear Systems with Massart Noise",
+        "doi": "https://doi.org/10.48550/arxiv.2608.27968",
+        "year": 2026,
+        "abstract": "Quantile randomized Kaczmarz (QRK) has proven to be an efficient solver for corrupted linear systems and has received much attention. It was recently shown by Cai et al. (SIAM J. Matrix Anal. Appl. 47(2):802-823, 2026) that using $O(\\log T/\\log(1/β))$ samples for computing the quantile is necessary and sufficient for QRK to converge linearly over $T$ iterations when solving linear systems with a $β$-fraction of arbitrary corruptions, as long as $β$ is small enough. However, it remains unclear how large the corruption level $β$ can be, and how to compute the required subsample size $D$ explicitly, without hidden constants. This paper studies streaming linear systems with Massart noise via QRK using an order-optimal batch size $D=O(\\log T)$ in each update. The independence of samples from previous iterations in the streaming setting enables a sharper analysis, yielding explicit, computable bounds on both the tolerable corruption level and the required subsample size. In particular, we establish linear convergence for corruption levels of up to approximately 7%. We also discuss how the constants improve under oblivious noise.",
+        "authors": [
+          "Emeric Battaglia",
+          "Jian‐Feng Cai",
+          "Junren Chen",
+          "Anna Ma",
+          "Deanna M. Needell",
+          "Tong Wu"
+        ],
+        "venue": "arXiv",
+        "citations": 2,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2608.27968",
+        "pdf_url": "https://arxiv.org/pdf/2608.27968",
+        "references": [
+          "https://openalex.org/W1989651117",
+          "https://openalex.org/W1990919278",
+          "https://openalex.org/W2048305372",
+          "https://openalex.org/W2135294617",
+          "https://openalex.org/W2296319761",
+          "https://openalex.org/W2949745249",
+          "https://openalex.org/W3038651693",
+          "https://openalex.org/W3086603490",
+          "https://openalex.org/W3180462106",
+          "https://openalex.org/W3200213585",
+          "https://openalex.org/W4225003252",
+          "https://openalex.org/W4250954493",
+          "https://openalex.org/W4388666953",
+          "https://openalex.org/W4398230597",
+          "https://openalex.org/W4409891296",
+          "https://openalex.org/W4415798624",
+          "https://openalex.org/W4417488176"
+        ],
+        "arxiv_id": "2608.27968",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.0221001221001221,
+        "aliases": [
+          "https://openalex.org/W7204759076"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.69522,
+        "score": 1.69522
+      },
+      {
+        "id": "https://openalex.org/W2081092264",
+        "title": "Solving Systems of Linear Equations by Distributed Convex Optimization in the Presence of Stochastic Uncertainty",
+        "doi": "https://doi.org/10.3182/20140824-6-za-1003.02706",
+        "year": 2014,
+        "abstract": "",
+        "authors": [
+          "Jing Wang",
+          "Nicola Elia"
+        ],
+        "venue": "IFAC Proceedings Volumes",
+        "citations": 22,
+        "open_access": false,
+        "url": "https://doi.org/10.3182/20140824-6-za-1003.02706",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1490324987",
+          "https://openalex.org/W1574923065",
+          "https://openalex.org/W1980266375",
+          "https://openalex.org/W1994616650",
+          "https://openalex.org/W2024978582",
+          "https://openalex.org/W2026509976",
+          "https://openalex.org/W2050375351",
+          "https://openalex.org/W2057803073",
+          "https://openalex.org/W2070291355",
+          "https://openalex.org/W2104838326",
+          "https://openalex.org/W2316564661"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.028404512489927477,
+        "aliases": [
+          "https://openalex.org/W2081092264"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.66922,
+        "score": 1.66922
+      },
+      {
+        "id": "https://openalex.org/W2048465285",
+        "title": "Sequential analysis in large-scale problems in linear programming",
+        "doi": "https://doi.org/10.1007/bf01082483",
+        "year": 1982,
+        "abstract": "",
+        "authors": [
+          "V. S. Mikhalevich",
+          "V. L. Volkovich",
+          "Alexey F. Voloshin"
+        ],
+        "venue": "Cybernetics and Systems Analysis",
+        "citations": 2,
+        "open_access": false,
+        "url": "https://doi.org/10.1007/bf01082483",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2151909503"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.025987006496751626,
+        "aliases": [
+          "https://openalex.org/W2048465285"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.6619,
+        "score": 1.6619
+      },
+      {
+        "id": "https://openalex.org/W2704043731",
+        "title": "Rigorous Dynamics and Consistent Estimation in Arbitrarily Conditioned Linear Systems",
+        "doi": "https://doi.org/10.48550/arxiv.1706.06054",
+        "year": 2017,
+        "abstract": "The problem of estimating a random vector x from noisy linear measurements y = A x + w with unknown parameters on the distributions of x and w, which must also be learned, arises in a wide range of statistical learning and linear inverse problems. We show that a computationally simple iterative message-passing algorithm can provably obtain asymptotically consistent estimates in a certain high-dimensional large-system limit (LSL) under very general parameterizations. Previous message passing techniques have required i.i.d. sub-Gaussian A matrices and often fail when the matrix is ill-conditioned. The proposed algorithm, called adaptive vector approximate message passing (Adaptive VAMP) with auto-tuning, applies to all right-rotationally random A. Importantly, this class includes matrices with arbitrarily poor conditioning. We show that the parameter estimates and mean squared error (MSE) of x in each iteration converge to deterministic limits that can be precisely predicted by a simple set of state evolution (SE) equations. In addition, a simple testable condition is provided in which the MSE matches the Bayes-optimal value predicted by the replica method. The paper thus provides a computationally simple method with provable guarantees of optimality and consistency over a large class of linear inverse problems.",
+        "authors": [
+          "Alyson K. Fletcher",
+          "Mojtaba Sahraee-Ardakan",
+          "Philip Schniter",
+          "Sundeep Rangan"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 20,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.1706.06054",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2017/file/4e8412ad48562e3c9934f45c3e144d48-Paper.pdf",
+        "references": [
+          "https://openalex.org/W1500149156",
+          "https://openalex.org/W1515272691",
+          "https://openalex.org/W1539800233",
+          "https://openalex.org/W1965384704",
+          "https://openalex.org/W1982226179",
+          "https://openalex.org/W1987772002",
+          "https://openalex.org/W2026933032",
+          "https://openalex.org/W2073868986",
+          "https://openalex.org/W2082029531",
+          "https://openalex.org/W2083042020",
+          "https://openalex.org/W2090842051",
+          "https://openalex.org/W2112239465",
+          "https://openalex.org/W2118902885",
+          "https://openalex.org/W2123907277",
+          "https://openalex.org/W2130676891",
+          "https://openalex.org/W2131210515",
+          "https://openalex.org/W2132381218",
+          "https://openalex.org/W2132900105",
+          "https://openalex.org/W2160051394",
+          "https://openalex.org/W2166471851",
+          "https://openalex.org/W2166670884",
+          "https://openalex.org/W2274015693",
+          "https://openalex.org/W2466557364",
+          "https://openalex.org/W2483978192",
+          "https://openalex.org/W2538202101",
+          "https://openalex.org/W2539338605",
+          "https://openalex.org/W2610971674",
+          "https://openalex.org/W2761315682",
+          "https://openalex.org/W2761643725",
+          "https://openalex.org/W2894923989",
+          "https://openalex.org/W2963602028",
+          "https://openalex.org/W2964047892",
+          "https://openalex.org/W4297041912"
+        ],
+        "arxiv_id": "1706.06054",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013513513513513514,
+        "aliases": [
+          "https://openalex.org/W2704043731"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.61682,
+        "score": 1.61682
+      },
+      {
+        "id": "https://openalex.org/W772029664",
+        "title": "Solutions of linear systems with random coefficients",
+        "doi": null,
+        "year": 1952,
+        "abstract": "",
+        "authors": [
+          "Dallas O. Banks"
+        ],
+        "venue": null,
+        "citations": 0,
+        "open_access": false,
+        "url": "http://ir.library.oregonstate.edu/xmlui/handle/1957/52074",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.02072594501718213,
+        "aliases": [
+          "https://openalex.org/W772029664"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.60927,
+        "score": 1.60927
+      },
+      {
+        "id": "https://openalex.org/W2275407307",
+        "title": "Effective learning of belief rule based systems with sequential linear programming",
+        "doi": null,
+        "year": 2010,
+        "abstract": "",
+        "authors": [
+          "Yiwei Chen",
+          "Dong‐Ling Xu",
+          "Jianbo Yang"
+        ],
+        "venue": "Research Explorer (The University of Manchester)",
+        "citations": 2,
+        "open_access": false,
+        "url": "https://research.manchester.ac.uk/en/publications/7cb7d4ab-defe-4946-9745-94e43e6f075f",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013888888888888888,
+        "aliases": [
+          "https://openalex.org/W2275407307"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.54524,
+        "score": 1.54524
+      },
+      {
+        "id": "https://openalex.org/W3093357505",
+        "title": "Probabilistic Linear Solvers for Machine Learning",
+        "doi": "https://doi.org/10.48550/arxiv.2010.09691",
+        "year": 2020,
+        "abstract": "Linear systems are the bedrock of virtually all numerical computation. Machine learning poses specific challenges for the solution of such systems due to their scale, characteristic structure, stochasticity and the central role of uncertainty in the field. Unifying earlier work we propose a class of probabilistic linear solvers which jointly infer the matrix, its inverse and the solution from matrix-vector product observations. This class emerges from a fundamental set of desiderata which constrains the space of possible algorithms and recovers the method of conjugate gradients under certain conditions. We demonstrate how to incorporate prior spectral information in order to calibrate uncertainty and experimentally showcase the potential of such solvers for machine learning.",
+        "authors": [
+          "Jonathan Wenger",
+          "Philipp Hennig"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 18,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2010.09691",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/4afd521d77158e02aed37e2274b90c9c-Paper.pdf",
+        "references": [
+          "https://openalex.org/W196608856",
+          "https://openalex.org/W1501521416",
+          "https://openalex.org/W1746819321",
+          "https://openalex.org/W1967795974",
+          "https://openalex.org/W1970136394",
+          "https://openalex.org/W1975714268",
+          "https://openalex.org/W1985166471",
+          "https://openalex.org/W2009737642",
+          "https://openalex.org/W2012110988",
+          "https://openalex.org/W2046667530",
+          "https://openalex.org/W2059029453",
+          "https://openalex.org/W2059808679",
+          "https://openalex.org/W2060710554",
+          "https://openalex.org/W2062294426",
+          "https://openalex.org/W2073389244",
+          "https://openalex.org/W2100614560",
+          "https://openalex.org/W2105934661",
+          "https://openalex.org/W2141706197",
+          "https://openalex.org/W2168029744",
+          "https://openalex.org/W2212370034",
+          "https://openalex.org/W2316564661",
+          "https://openalex.org/W2394933259",
+          "https://openalex.org/W2410663418",
+          "https://openalex.org/W2486824498",
+          "https://openalex.org/W2554299566",
+          "https://openalex.org/W2594400676",
+          "https://openalex.org/W2620862757",
+          "https://openalex.org/W2891310554",
+          "https://openalex.org/W2895008870",
+          "https://openalex.org/W2923537029",
+          "https://openalex.org/W2963685981",
+          "https://openalex.org/W2963919773",
+          "https://openalex.org/W3004269604",
+          "https://openalex.org/W3045751695",
+          "https://openalex.org/W3142300713",
+          "https://openalex.org/W4206333827",
+          "https://openalex.org/W4212863985",
+          "https://openalex.org/W4230168603",
+          "https://openalex.org/W4301014524",
+          "https://openalex.org/W4320800818"
+        ],
+        "arxiv_id": "2010.09691",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.030330882352941176,
+        "aliases": [
+          "https://openalex.org/W3093357505"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.54047,
+        "score": 1.54047
+      },
+      {
+        "id": "https://openalex.org/W2267771847",
+        "title": "Stochastic Dual Ascent for Solving Linear Systems",
+        "doi": "https://doi.org/10.48550/arxiv.1512.06890",
+        "year": 2015,
+        "abstract": "We develop a new randomized iterative algorithm---stochastic dual ascent (SDA)---for finding the projection of a given vector onto the solution space of a linear system. The method is dual in nature: with the dual being a non-strongly concave quadratic maximization problem without constraints. In each iteration of SDA, a dual variable is updated by a carefully chosen point in a subspace spanned by the columns of a random matrix drawn independently from a fixed distribution. The distribution plays the role of a parameter of the method. Our complexity results hold for a wide family of distributions of random matrices, which opens the possibility to fine-tune the stochasticity of the method to particular applications. We prove that primal iterates associated with the dual process converge to the projection exponentially fast in expectation, and give a formula and an insightful lower bound for the convergence rate. We also prove that the same rate applies to dual function values, primal function values and the duality gap. Unlike traditional iterative methods, SDA converges under no additional assumptions on the system (e.g., rank, diagonal dominance) beyond consistency. In fact, our lower bound improves as the rank of the system matrix drops. Many existing randomized methods for linear systems arise as special cases of SDA, including randomized Kaczmarz, randomized Newton, randomized coordinate descent, Gaussian descent, and their variants. In special cases where our method specializes to a known algorithm, we either recover the best known rates, or improve upon them. Finally, we show that the framework can be applied to the distributed average consensus problem to obtain an array of new algorithms. The randomized gossip algorithm arises as a special case.",
+        "authors": [
+          "Robert M. Gower",
+          "Peter Richtárik"
+        ],
+        "venue": "arXiv",
+        "citations": 75,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.1512.06890",
+        "pdf_url": "https://arxiv.org/pdf/1512.06890",
+        "references": [
+          "https://openalex.org/W36779469",
+          "https://openalex.org/W134812657",
+          "https://openalex.org/W182881619",
+          "https://openalex.org/W1512309675",
+          "https://openalex.org/W1523661875",
+          "https://openalex.org/W1593331236",
+          "https://openalex.org/W1754711404",
+          "https://openalex.org/W1775859518",
+          "https://openalex.org/W1791038712",
+          "https://openalex.org/W1825512540",
+          "https://openalex.org/W1845160311",
+          "https://openalex.org/W1865797552",
+          "https://openalex.org/W1936085827",
+          "https://openalex.org/W1939652453",
+          "https://openalex.org/W1947202642",
+          "https://openalex.org/W1968697355",
+          "https://openalex.org/W1977769089",
+          "https://openalex.org/W1988844573",
+          "https://openalex.org/W1999593606",
+          "https://openalex.org/W2000769684",
+          "https://openalex.org/W2007399394",
+          "https://openalex.org/W2017681274",
+          "https://openalex.org/W2032395696",
+          "https://openalex.org/W2047152541",
+          "https://openalex.org/W2048305372",
+          "https://openalex.org/W2050916698",
+          "https://openalex.org/W2056910799",
+          "https://openalex.org/W2060777387",
+          "https://openalex.org/W2061228897",
+          "https://openalex.org/W2075226379",
+          "https://openalex.org/W2093417350",
+          "https://openalex.org/W2095984592",
+          "https://openalex.org/W2099119387",
+          "https://openalex.org/W2099586682",
+          "https://openalex.org/W2103628399",
+          "https://openalex.org/W2105693192",
+          "https://openalex.org/W2106728335",
+          "https://openalex.org/W2107438106",
+          "https://openalex.org/W2114643899",
+          "https://openalex.org/W2117686388"
+        ],
+        "arxiv_id": "1512.06890",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W2267771847"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.51409,
+        "score": 1.51409
+      },
+      {
+        "id": "https://openalex.org/W4238217753",
+        "title": "Some technics for solving linear equation systems with guarantee",
+        "doi": "https://doi.org/10.1016/0167-9236(85)90084-3",
+        "year": 1985,
+        "abstract": "",
+        "authors": [
+          "W. Hahn"
+        ],
+        "venue": "Decision Support Systems",
+        "citations": 0,
+        "open_access": false,
+        "url": "https://doi.org/10.1016/0167-9236(85)90084-3",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.0251414204902577,
+        "aliases": [
+          "https://openalex.org/W4238217753"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.4678,
+        "score": 1.4678
+      },
+      {
+        "id": "https://openalex.org/W4243531950",
+        "title": "A fast and stable solver for recursively semi-separable systems of linear equations",
+        "doi": "https://doi.org/10.1090/conm/281/04647",
+        "year": 2001,
+        "abstract": "",
+        "authors": [
+          "S. Chandrasekaran",
+          "Ming Gu"
+        ],
+        "venue": "Contemporary mathematics - American Mathematical Society",
+        "citations": 25,
+        "open_access": false,
+        "url": "https://doi.org/10.1090/conm/281/04647",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.029211087420042643,
+        "aliases": [
+          "https://openalex.org/W4243531950"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.46159,
+        "score": 1.46159
+      },
+      {
+        "id": "https://openalex.org/W2032916537",
+        "title": "Sequential Monte Carlo for linear systems – a practical summary",
+        "doi": "https://doi.org/10.1515/mcma.2008.001",
+        "year": 2008,
+        "abstract": "This paper has been written in response to many requests for a practical guide to the use of the technique of sequential Monte Carlo in the fast numerical solving of large systems of linear equations . This method, which I have used with considerable success to solve such problems, improving the tricks of the trade as I learned more about it, has suffered from some neglect through the mathematical difficulty, for some of those who are more interested in using the tool than in thinking about it, of some of the theoretical aspects of rigorously proving its validity , which – at this juncture – is no longer in question. I hope that I have now closed this gap in the related literature.",
+        "authors": [
+          "John H. Halton"
+        ],
+        "venue": "Monte Carlo Methods and Applications",
+        "citations": 19,
+        "open_access": false,
+        "url": "https://doi.org/10.1515/mcma.2008.001",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2042429197",
+          "https://openalex.org/W2091441835"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.029273504273504274,
+        "aliases": [
+          "https://openalex.org/W2032916537"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.45477,
+        "score": 1.45477
+      },
+      {
+        "id": "https://openalex.org/W3116159773",
+        "title": "Probabilistic Iterative Methods for Linear Systems",
+        "doi": "https://doi.org/10.48550/arxiv.2012.12615",
+        "year": 2020,
+        "abstract": "This paper presents a probabilistic perspective on iterative methods for approximating the solution $\\mathbf{x}_* \\in \\mathbb{R}^d$ of a nonsingular linear system $\\mathbf{A} \\mathbf{x}_* = \\mathbf{b}$. In the approach a standard iterative method on $\\mathbb{R}^d$ is lifted to act on the space of probability distributions $\\mathcal{P}(\\mathbb{R}^d)$. Classically, an iterative method produces a sequence $\\mathbf{x}_m$ of approximations that converge to $\\mathbf{x}_*$. The output of the iterative methods proposed in this paper is, instead, a sequence of probability distributions $μ_m \\in \\mathcal{P}(\\mathbb{R}^d)$. The distributional output both provides a \"best guess\" for $\\mathbf{x}_*$, for example as the mean of $μ_m$, and also probabilistic uncertainty quantification for the value of $\\mathbf{x}_*$ when it has not been exactly determined. Theoretical analysis is provided in the prototypical case of a stationary linear iterative method. In this setting we characterise both the rate of contraction of $μ_m$ to an atomic measure on $\\mathbf{x}_*$ and the nature of the uncertainty quantification being provided. We conclude with an empirical illustration that highlights the insight into solution uncertainty that can be provided by probabilistic iterative methods.",
+        "authors": [
+          "Jon Cockayne",
+          "Ilse C. F. Ipsen",
+          "Chris J. Oates",
+          "Tim W. Reid"
+        ],
+        "venue": "Journal of Machine Learning Research",
+        "citations": 4,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2012.12615",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1506342804",
+          "https://openalex.org/W1968366430",
+          "https://openalex.org/W1974001776",
+          "https://openalex.org/W1985166471",
+          "https://openalex.org/W2023943903",
+          "https://openalex.org/W2034169759",
+          "https://openalex.org/W2060229389",
+          "https://openalex.org/W2071187610",
+          "https://openalex.org/W2086683118",
+          "https://openalex.org/W2100614560",
+          "https://openalex.org/W2212660284",
+          "https://openalex.org/W2243651912",
+          "https://openalex.org/W2316564661",
+          "https://openalex.org/W2410663418",
+          "https://openalex.org/W2486824498",
+          "https://openalex.org/W2594400676",
+          "https://openalex.org/W2797452937",
+          "https://openalex.org/W2895008870",
+          "https://openalex.org/W2945024121",
+          "https://openalex.org/W2952110137",
+          "https://openalex.org/W2963685981",
+          "https://openalex.org/W2963919773",
+          "https://openalex.org/W3093357505",
+          "https://openalex.org/W3114689771",
+          "https://openalex.org/W3178052772",
+          "https://openalex.org/W4206021986",
+          "https://openalex.org/W4229706427",
+          "https://openalex.org/W4243983217",
+          "https://openalex.org/W4248478717",
+          "https://openalex.org/W4292027056"
+        ],
+        "arxiv_id": "2012.12615",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.024422933730454205,
+        "aliases": [
+          "https://openalex.org/W3116159773"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.44311,
+        "score": 1.44311
+      },
+      {
+        "id": "https://openalex.org/W4416246297",
+        "title": "Randomized batch-sampling Kaczmarz methods for solving linear systems",
+        "doi": "https://doi.org/10.48550/arxiv.2511.09872",
+        "year": 2025,
+        "abstract": "To conduct a more in-depth investigation of randomized solvers for solving linear systems, we adopt a unified randomized batch-sampling Kaczmarz framework with per-iteration costs as low as cyclic block methods, and develop a general analysis technique to establish its convergence guarantee. With concentration inequalities, we derive new expected linear convergence rate bounds. The analysis applies to any randomized non-extended block Kaczmarz methods with arbitrary static stochastic samplings. In addition, the new rate bounds are scale-invariant, which eliminate the dependence on the magnitude of the data matrix. In most experiments, the new bounds are significantly tighter than existing ones and better reflect the empirical convergence behavior of block methods. Within this new framework, the batch-sampling distribution, as a learnable parameter, provides the possibility for block methods to achieve efficient performance in specific application scenarios, which deserves further investigation.",
+        "authors": [
+          "Dong-Yue Xie",
+          "Xi Yang"
+        ],
+        "venue": "arXiv",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2511.09872",
+        "pdf_url": "https://arxiv.org/pdf/2511.09872",
+        "references": [
+          "https://openalex.org/W1967981081",
+          "https://openalex.org/W1977769089",
+          "https://openalex.org/W1988844573",
+          "https://openalex.org/W2015853171",
+          "https://openalex.org/W2035080386",
+          "https://openalex.org/W2048305372",
+          "https://openalex.org/W2065791420",
+          "https://openalex.org/W2100503136",
+          "https://openalex.org/W2128529555",
+          "https://openalex.org/W2790998159",
+          "https://openalex.org/W2793070439",
+          "https://openalex.org/W2801289644",
+          "https://openalex.org/W2917346882",
+          "https://openalex.org/W2944568627",
+          "https://openalex.org/W2963227338",
+          "https://openalex.org/W2963747836",
+          "https://openalex.org/W3096719568",
+          "https://openalex.org/W3099862346",
+          "https://openalex.org/W3108353645",
+          "https://openalex.org/W3173367231",
+          "https://openalex.org/W3173974481",
+          "https://openalex.org/W3214217583",
+          "https://openalex.org/W3215667971",
+          "https://openalex.org/W4237006396",
+          "https://openalex.org/W4245577611",
+          "https://openalex.org/W4250954493",
+          "https://openalex.org/W4319864120",
+          "https://openalex.org/W4321649977",
+          "https://openalex.org/W4392016360",
+          "https://openalex.org/W4394629366",
+          "https://openalex.org/W4403679544"
+        ],
+        "arxiv_id": "2511.09872",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.021363636363636362,
+        "aliases": [
+          "https://openalex.org/W4416246297"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.44189,
+        "score": 1.44189
+      },
+      {
+        "id": "https://openalex.org/W2113633207",
+        "title": "On-line learning of linear functions",
+        "doi": "https://doi.org/10.1145/103418.103467",
+        "year": 1991,
+        "abstract": "We present an algorithm for the on-line learning of linear functions which is optimal to within a constant factor with respect to bounds on the sum of squared errors for a worst case sequence of trials. The bounds are logarithmic in the number of variables, Furthermore, the algorithm is shown to be optimally robust with respect to noise in the data (again to within a constant factor). We also discuss an application of our methods to the iterative solution of sparse systems of linear equations.",
+        "authors": [
+          "Nicholas Littlestone",
+          "Philip M. Long",
+          "Manfred K. Warmuth"
+        ],
+        "venue": "ACM Symposium on Theory of Computing (STOC)",
+        "citations": 45,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/103418.103467",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/103418.103467",
+        "references": [
+          "https://openalex.org/W1979036815",
+          "https://openalex.org/W2020114845",
+          "https://openalex.org/W2054716087",
+          "https://openalex.org/W2057405444",
+          "https://openalex.org/W2091401625",
+          "https://openalex.org/W2129113961"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03125763125763126,
+        "aliases": [
+          "https://openalex.org/W2113633207"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.39996,
+        "score": 1.39996
+      },
+      {
+        "id": "https://openalex.org/W7105001014",
+        "title": "Randomized Quantum Linear Systems Solver",
+        "doi": "https://doi.org/10.82503/aqora.2511.1ncth",
+        "year": 2025,
+        "abstract": "",
+        "authors": [
+          "Siddharth Hariprakash"
+        ],
+        "venue": "Aqora Datasets",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.82503/aqora.2511.1ncth",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [],
+        "rrf": 0.023458810692853244,
+        "aliases": [
+          "https://openalex.org/W7105001014"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.35625,
+        "score": 1.35625
+      },
+      {
+        "id": "https://openalex.org/W4386482150",
+        "title": "Randomized Block Adaptive Linear System Solvers",
+        "doi": "https://doi.org/10.1137/22m1488715",
+        "year": 2023,
+        "abstract": "Randomized linear solvers randomly compress and solve a linear system with compelling theoretical convergence rates and computational complexities. However, such solvers suffer a substantial disconnect between their theoretical rates and actual efficiency in practice. Fortunately, these solvers are quite flexible and can be adapted to specific problems and computing environments to ensure high efficiency in practice, even at the cost of lower effectiveness (i.e., having a slower theoretical rate of convergence). While highly efficient adapted solvers can be readily designed by application experts, will such solvers still converge and at what rate? To answer this, we distill three general criteria for randomized adaptive solvers, which, as we show, will guarantee a worst-case exponential rate of convergence of the solver applied to consistent and inconsistent linear systems irrespective of whether such systems are overdetermined, underdetermined, or rank deficient. As a result, we enable application experts to design randomized adaptive solvers that achieve efficiency and can be verified for effectiveness using our theory. We demonstrate our theory on 26 solvers, nine of which are novel or novel block extensions of existing methods to the best of our knowledge.",
+        "authors": [
+          "Vivak Patel",
+          "Mohammad Jahangoshahi",
+          "Daniel Adrian Maldonado"
+        ],
+        "venue": "SIAM Journal on Matrix Analysis and Applications",
+        "citations": 7,
+        "open_access": true,
+        "url": "https://doi.org/10.1137/22m1488715",
+        "pdf_url": "https://arxiv.org/pdf/2204.01653",
+        "references": [
+          "https://openalex.org/W1506342804",
+          "https://openalex.org/W1754711404",
+          "https://openalex.org/W1977277243",
+          "https://openalex.org/W1977769089",
+          "https://openalex.org/W1988844573",
+          "https://openalex.org/W2015853171",
+          "https://openalex.org/W2017966952",
+          "https://openalex.org/W2027925215",
+          "https://openalex.org/W2048305372",
+          "https://openalex.org/W2053171205",
+          "https://openalex.org/W2065791420",
+          "https://openalex.org/W2066349733",
+          "https://openalex.org/W2085475324",
+          "https://openalex.org/W2088658556",
+          "https://openalex.org/W2092968207",
+          "https://openalex.org/W2093813380",
+          "https://openalex.org/W2094136786",
+          "https://openalex.org/W2157988812",
+          "https://openalex.org/W2321466613",
+          "https://openalex.org/W2329579984",
+          "https://openalex.org/W2567138771",
+          "https://openalex.org/W2592062427",
+          "https://openalex.org/W2621759695",
+          "https://openalex.org/W2624091502",
+          "https://openalex.org/W2793070439",
+          "https://openalex.org/W2798909945",
+          "https://openalex.org/W2917346882",
+          "https://openalex.org/W2942316251",
+          "https://openalex.org/W3010837853",
+          "https://openalex.org/W3040050292",
+          "https://openalex.org/W3099862346",
+          "https://openalex.org/W3108353645",
+          "https://openalex.org/W3133673702",
+          "https://openalex.org/W3154576111",
+          "https://openalex.org/W3173367231",
+          "https://openalex.org/W3214217583",
+          "https://openalex.org/W4387047842",
+          "https://openalex.org/W4399418959",
+          "https://openalex.org/W7010707217"
+        ],
+        "arxiv_id": "2204.01653",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [],
+        "rrf": 0.026856524873828405,
+        "aliases": [
+          "https://openalex.org/W4386482150"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.26915,
+        "score": 1.26915
+      },
+      {
+        "id": "https://openalex.org/W4311767246",
+        "title": "Effective distributed algorithm for solving linear matrix equations",
+        "doi": "https://doi.org/10.1007/s11432-021-3485-0",
+        "year": 2022,
+        "abstract": "",
+        "authors": [
+          "Songsong Cheng",
+          "Jinlong Lei",
+          "Xianlin Zeng",
+          "Yuan Cheng Fan",
+          "Yiguang Hong"
+        ],
+        "venue": "Science China Information Sciences",
+        "citations": 3,
+        "open_access": false,
+        "url": "https://doi.org/10.1007/s11432-021-3485-0",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2572437483",
+          "https://openalex.org/W2945523111",
+          "https://openalex.org/W2963333577",
+          "https://openalex.org/W3216703346"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [],
+        "rrf": 0.02506265664160401,
+        "aliases": [
+          "https://openalex.org/W4311767246"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.26465,
+        "score": 1.26465
+      },
+      {
+        "id": "https://openalex.org/W4200632772",
+        "title": "Learning Linear Models Using Distributed Iterative Hessian Sketching",
+        "doi": "https://doi.org/10.48550/arxiv.2112.04101",
+        "year": 2022,
+        "abstract": "This work considers the problem of learning the Markov parameters of a linear system from observed data. Recent non-asymptotic system identification results have characterized the sample complexity of this problem in the single and multi-rollout setting. In both instances, the number of samples required in order to obtain acceptable estimates can produce optimization problems with an intractably large number of decision variables for a second-order algorithm. We show that a randomized and distributed Newton algorithm based on Hessian-sketching can produce $ε$-optimal solutions and converges geometrically. Moreover, the algorithm is trivially parallelizable. Our results hold for a variety of sketching matrices and we illustrate the theory with numerical examples.",
+        "authors": [
+          "Han Wang",
+          "Anderson, James"
+        ],
+        "venue": "Learning for Dynamics and Control",
+        "citations": 2,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2112.04101",
+        "pdf_url": "https://proceedings.mlr.press/v168/wang22b/wang22b.pdf",
+        "references": [
+          "https://openalex.org/W1597303641",
+          "https://openalex.org/W1606153355",
+          "https://openalex.org/W1629785033",
+          "https://openalex.org/W1697545848",
+          "https://openalex.org/W1945899805",
+          "https://openalex.org/W2008776938",
+          "https://openalex.org/W2032395696",
+          "https://openalex.org/W2034198076",
+          "https://openalex.org/W2045390367",
+          "https://openalex.org/W2062294426",
+          "https://openalex.org/W2078831169",
+          "https://openalex.org/W2093813380",
+          "https://openalex.org/W2100007248",
+          "https://openalex.org/W2132001804",
+          "https://openalex.org/W2157988812",
+          "https://openalex.org/W2186128498",
+          "https://openalex.org/W2296319761",
+          "https://openalex.org/W2319568793",
+          "https://openalex.org/W2394933259",
+          "https://openalex.org/W2547193634",
+          "https://openalex.org/W2590556189",
+          "https://openalex.org/W2592062427",
+          "https://openalex.org/W2755278809",
+          "https://openalex.org/W2762498633",
+          "https://openalex.org/W2769669795",
+          "https://openalex.org/W2788862106",
+          "https://openalex.org/W2808559188",
+          "https://openalex.org/W2890935572",
+          "https://openalex.org/W2903088609",
+          "https://openalex.org/W2904188377",
+          "https://openalex.org/W2914137286",
+          "https://openalex.org/W2924534955",
+          "https://openalex.org/W2947648688",
+          "https://openalex.org/W2951863880",
+          "https://openalex.org/W2963060476",
+          "https://openalex.org/W2966348706",
+          "https://openalex.org/W2970236190",
+          "https://openalex.org/W2971507493",
+          "https://openalex.org/W2980579432",
+          "https://openalex.org/W3006441070"
+        ],
+        "arxiv_id": "2112.04101",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [],
+        "rrf": 0.02133696515718988,
+        "aliases": [
+          "https://openalex.org/W4200632772"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.25583,
+        "score": 1.25583
+      },
+      {
+        "id": "https://openalex.org/W4396822440",
+        "title": "Fine-grained Analysis and Faster Algorithms for Iteratively Solving Linear Systems",
+        "doi": "https://doi.org/10.48550/arxiv.2405.05818",
+        "year": 2024,
+        "abstract": "Despite being a key bottleneck in many machine learning tasks, the cost of solving large linear systems has proven challenging to quantify due to problem-dependent quantities such as condition numbers. To tackle this, we consider a fine-grained notion of complexity for solving linear systems, which is motivated by applications where the data exhibits low-dimensional structure, including spiked covariance models and kernel machines, and when the linear system is explicitly regularized, such as ridge regression. Concretely, let $κ_\\ell$ be the ratio between the $\\ell$th largest and the smallest singular value of $n\\times n$ matrix $A$. We give a stochastic algorithm based on the Sketch-and-Project paradigm, that solves the linear system $Ax = b$, that is, finds $\\bar{x}$ such that $\\|A\\bar{x} - b\\| \\le ε\\|b\\|$, in time $\\bar O(κ_\\ell\\cdot n^2\\log 1/ε)$, for any $\\ell = O(n^{0.729})$. This is a direct improvement over preconditioned conjugate gradient, and it provides a stronger separation between stochastic linear solvers and algorithms accessing $A$ only through matrix-vector products. Our main technical contribution is the new analysis of the first and second moments of the random projection matrix that arises in Sketch-and-Project.",
+        "authors": [
+          "Michał Dereziński",
+          "Daniel LeJeune",
+          "Deanna M. Needell",
+          "Elizaveta Rebrova"
+        ],
+        "venue": "arXiv",
+        "citations": 23,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2405.05818",
+        "pdf_url": "https://arxiv.org/pdf/2405.05818",
+        "references": [
+          "https://openalex.org/W1493892051",
+          "https://openalex.org/W1520752838",
+          "https://openalex.org/W1521877013",
+          "https://openalex.org/W1657740035",
+          "https://openalex.org/W1746819321",
+          "https://openalex.org/W1859781365",
+          "https://openalex.org/W1958800402",
+          "https://openalex.org/W1959112989",
+          "https://openalex.org/W1972161707",
+          "https://openalex.org/W1989651117",
+          "https://openalex.org/W1998366068",
+          "https://openalex.org/W2000042664",
+          "https://openalex.org/W2007500622",
+          "https://openalex.org/W2009941369",
+          "https://openalex.org/W2021883397",
+          "https://openalex.org/W2022731896",
+          "https://openalex.org/W2035076036",
+          "https://openalex.org/W2035476608",
+          "https://openalex.org/W2038073775",
+          "https://openalex.org/W2039953809",
+          "https://openalex.org/W2043804332",
+          "https://openalex.org/W2045390367",
+          "https://openalex.org/W2048305372",
+          "https://openalex.org/W2061228897",
+          "https://openalex.org/W2064616889",
+          "https://openalex.org/W2075490698",
+          "https://openalex.org/W2080063509",
+          "https://openalex.org/W2086323639",
+          "https://openalex.org/W2093813380",
+          "https://openalex.org/W2095004008",
+          "https://openalex.org/W2095984592",
+          "https://openalex.org/W2107599050",
+          "https://openalex.org/W2109221784",
+          "https://openalex.org/W2110873104",
+          "https://openalex.org/W2112545207",
+          "https://openalex.org/W2117756735",
+          "https://openalex.org/W2121689290",
+          "https://openalex.org/W2123169298",
+          "https://openalex.org/W2133157266",
+          "https://openalex.org/W2138779671"
+        ],
+        "arxiv_id": "2405.05818",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [],
+        "rrf": 0.014084507042253521,
+        "aliases": [
+          "https://openalex.org/W4396822440"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.25312,
+        "score": 1.25312
+      },
+      {
+        "id": "https://openalex.org/W3170045214",
+        "title": "Linear bandits with limited adaptivity and learning distributional optimal design",
+        "doi": "https://doi.org/10.1145/3406325.3451004",
+        "year": 2021,
+        "abstract": "Motivated by practical needs such as large-scale learning, we study the impact of adaptivity constraints to linear contextual bandits, a central problem in online learning and decision making. We consider two popular limited adaptivity models in literature: batch learning and rare policy switches. We show that, when the context vectors are adversarially chosen in d-dimensional linear contextual bandits, the learner needs O(d logd logT) policy switches to achieve the minimax-optimal regret, and this is optimal up to poly(logd, loglogT) factors; for stochastic context vectors, even in the more restricted batch learning model, only O(loglogT) batches are needed to achieve the optimal regret. Together with the known results in literature, our results present a complete picture about the adaptivity constraints in linear contextual bandits. Along the way, we propose the distributional optimal design, a natural extension of the optimal experiment design, and provide a both statistically and computationally efficient learning algorithm for the problem, which may be of independent interest.",
+        "authors": [
+          "Yufei Ruan",
+          "Jiaqi Yang",
+          "Yuan Zhou"
+        ],
+        "venue": "ACM Symposium on Theory of Computing (STOC)",
+        "citations": 70,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3406325.3451004",
+        "pdf_url": "https://arxiv.org/pdf/2007.01980",
+        "references": [
+          "https://openalex.org/W1923722",
+          "https://openalex.org/W50486269",
+          "https://openalex.org/W1487320471",
+          "https://openalex.org/W1595135966",
+          "https://openalex.org/W1775551395",
+          "https://openalex.org/W1958090791",
+          "https://openalex.org/W2057050711",
+          "https://openalex.org/W2061753713",
+          "https://openalex.org/W2064868327",
+          "https://openalex.org/W2076410399",
+          "https://openalex.org/W2089783325",
+          "https://openalex.org/W2101177173",
+          "https://openalex.org/W2106663919",
+          "https://openalex.org/W2107411554",
+          "https://openalex.org/W2108114251",
+          "https://openalex.org/W2109690147",
+          "https://openalex.org/W2119738618",
+          "https://openalex.org/W2138911442",
+          "https://openalex.org/W2168405694",
+          "https://openalex.org/W2418983643",
+          "https://openalex.org/W2741023895",
+          "https://openalex.org/W2778836815",
+          "https://openalex.org/W2784068905",
+          "https://openalex.org/W2804342876",
+          "https://openalex.org/W2808079723",
+          "https://openalex.org/W2928820257",
+          "https://openalex.org/W2946367621",
+          "https://openalex.org/W2947232011",
+          "https://openalex.org/W2951331794",
+          "https://openalex.org/W2964063414",
+          "https://openalex.org/W2965790996",
+          "https://openalex.org/W2972216047",
+          "https://openalex.org/W2999726870",
+          "https://openalex.org/W3017342111",
+          "https://openalex.org/W3035615432",
+          "https://openalex.org/W3104032756",
+          "https://openalex.org/W3125389293",
+          "https://openalex.org/W3127540145",
+          "https://openalex.org/W3174419385",
+          "https://openalex.org/W4206530644"
+        ],
+        "arxiv_id": "2007.01980",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: Are there sequential learning guarantees configuring linear system solver under distributional assumption systems target"
+        ],
+        "criteria": [],
+        "rrf": 0.014925373134328358,
+        "aliases": [
+          "https://openalex.org/W3170045214"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.24252,
+        "score": 1.24252
+      },
+      {
+        "id": "https://openalex.org/W2273628816",
+        "title": "Asymptotic ordering of probability distributions for linear controlled systems with quadratic cost",
+        "doi": "https://doi.org/10.1007/bfb0041171",
+        "year": 2006,
+        "abstract": "",
+        "authors": [
+          "Petr Mandl"
+        ],
+        "venue": "Springer eBooks",
+        "citations": 12,
+        "open_access": false,
+        "url": "https://doi.org/10.1007/bfb0041171",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2211436427",
+          "https://openalex.org/W6987671555"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W2273628816"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.235,
+        "score": 1.235
+      },
+      {
+        "id": "https://openalex.org/W3180462106",
+        "title": "Quantile-based Random Kaczmarz for corrupted linear systems of equations",
+        "doi": "https://doi.org/10.1093/imaiai/iaab029",
+        "year": 2022,
+        "abstract": "We consider linear systems $Ax = b$ where $A \\in \\mathbb{R}^{m \\times n}$ consists of normalized rows, $\\|a_i\\|_{\\ell ^2} = 1$, and where up to $\\beta m$ entries of $b$ have been corrupted (possibly by arbitrarily large numbers). Haddock, Needell, Rebrova & Swartworth propose a quantile-based Random Kaczmarz method and show that for certain random matrices $A$ it converges with high likelihood to the true solution. We prove a deterministic version by constructing, for any matrix $A$, a number $\\beta _A$ such that there is convergence for all perturbations with $\\beta < \\beta _A$. Assuming a random matrix heuristic, this proves convergence for tall Gaussian matrices with up to $\\sim 0.5\\%$ corruption (a number that can likely be improved).",
+        "authors": [
+          "Stefan Steinerberger"
+        ],
+        "venue": "Information and Inference A Journal of the IMA",
+        "citations": 36,
+        "open_access": true,
+        "url": "https://doi.org/10.1093/imaiai/iaab029",
+        "pdf_url": "https://arxiv.org/pdf/2107.05554",
+        "references": [
+          "https://openalex.org/W1537526063",
+          "https://openalex.org/W1754711404",
+          "https://openalex.org/W1976936504",
+          "https://openalex.org/W1977769089",
+          "https://openalex.org/W1979531523",
+          "https://openalex.org/W1988844573",
+          "https://openalex.org/W1992228381",
+          "https://openalex.org/W2020004242",
+          "https://openalex.org/W2036835849",
+          "https://openalex.org/W2048305372",
+          "https://openalex.org/W2121485651",
+          "https://openalex.org/W2162287622",
+          "https://openalex.org/W2167820643",
+          "https://openalex.org/W2321466613",
+          "https://openalex.org/W2329579984",
+          "https://openalex.org/W2567138771",
+          "https://openalex.org/W2585818889",
+          "https://openalex.org/W2658822119",
+          "https://openalex.org/W2786745188",
+          "https://openalex.org/W2790998159",
+          "https://openalex.org/W2792683018",
+          "https://openalex.org/W2793070439",
+          "https://openalex.org/W2801289644",
+          "https://openalex.org/W2808632227",
+          "https://openalex.org/W2905630211",
+          "https://openalex.org/W2907576235",
+          "https://openalex.org/W2917867399",
+          "https://openalex.org/W2949745249",
+          "https://openalex.org/W2963227338",
+          "https://openalex.org/W2963685382",
+          "https://openalex.org/W2963826889",
+          "https://openalex.org/W2963903233",
+          "https://openalex.org/W2966960289",
+          "https://openalex.org/W2999941859",
+          "https://openalex.org/W3005700677",
+          "https://openalex.org/W3014350880",
+          "https://openalex.org/W3020825378",
+          "https://openalex.org/W3037299979",
+          "https://openalex.org/W3039382320",
+          "https://openalex.org/W3040050292"
+        ],
+        "arxiv_id": "2107.05554",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [],
+        "rrf": 0.015151515151515152,
+        "aliases": [
+          "https://openalex.org/W3180462106"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.22965,
+        "score": 1.22965
+      },
+      {
+        "id": "https://openalex.org/W2104838326",
+        "title": "Gaussian belief propagation solver for systems of linear equations",
+        "doi": "https://doi.org/10.1109/isit.2008.4595311",
+        "year": 2008,
+        "abstract": "Abstract — The canonical problem of solving a system of linear equations arises in numerous contexts in information theory, com-munication theory, and related fields. In this contribution, we de-velop a solution based upon Gaussian belief propagation (GaBP) that does not involve direct matrix inversion. The iterative nature of our approach allows for a distributed message-passing implementation of the solution algorithm. We also address some properties of the GaBP solver, including convergence, exactness, its max-product version and relation to classical solution methods. The application example of decorrelation in CDMA is used to demonstrate the faster convergence rate of the proposed solver in comparison to conventional linear-algebraic iterative solution methods. Solving a system of linear equations Ax = b is one of",
+        "authors": [
+          "Ori Shental",
+          "Paul H. Siegel",
+          "Jack Keil Wolf",
+          "Danny Bickson",
+          "Danny Dolev"
+        ],
+        "venue": "IEEE International Symposium on Information Theory (ISIT)",
+        "citations": 115,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/isit.2008.4595311",
+        "pdf_url": "https://arxiv.org/pdf/0810.1736",
+        "references": [
+          "https://openalex.org/W1536930200",
+          "https://openalex.org/W1546004968",
+          "https://openalex.org/W1981745143",
+          "https://openalex.org/W1995485090",
+          "https://openalex.org/W2067709532",
+          "https://openalex.org/W2105840468",
+          "https://openalex.org/W2111521164",
+          "https://openalex.org/W2124449647",
+          "https://openalex.org/W2132090882",
+          "https://openalex.org/W2137813581",
+          "https://openalex.org/W2139799047",
+          "https://openalex.org/W2158122241",
+          "https://openalex.org/W2169406849",
+          "https://openalex.org/W7018827550",
+          "https://openalex.org/W7097057671",
+          "https://openalex.org/W7097337085",
+          "https://openalex.org/W1506342804",
+          "https://openalex.org/W1560512119",
+          "https://openalex.org/W1746680969",
+          "https://openalex.org/W2030139351",
+          "https://openalex.org/W2159080219",
+          "https://openalex.org/W2795908408",
+          "https://openalex.org/W3106339509"
+        ],
+        "arxiv_id": "0810.1736",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+          "coverage repair: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [],
+        "rrf": 0.05942749474378168,
+        "aliases": [
+          "https://openalex.org/W2104838326",
+          "https://openalex.org/W3098832361"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.16311,
+        "score": 1.16311
+      },
+      {
+        "id": "https://openalex.org/W2151909503",
+        "title": "Sequential optimization algorithms and their application. Part I",
+        "doi": "https://doi.org/10.1007/bf01071444",
+        "year": 1965,
+        "abstract": "",
+        "authors": [
+          "V. S. Mikhalevich"
+        ],
+        "venue": "Cybernetics and Systems Analysis",
+        "citations": 73,
+        "open_access": false,
+        "url": "https://doi.org/10.1007/bf01071444",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2082809721",
+          "https://openalex.org/W2795593773"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "citation neighbors of top-ranked papers"
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W2151909503"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.13172,
+        "score": 1.13172
+      },
+      {
+        "id": "https://openalex.org/W2624091502",
+        "title": "Stochastic Reformulations of Linear Systems: Algorithms and Convergence Theory",
+        "doi": "https://doi.org/10.1137/18m1179249",
+        "year": 2020,
+        "abstract": "We develop a family of reformulations of an arbitrary consistent linear system into a stochastic problem. The reformulations are governed by two user-defined parameters: a positive definite matrix defining a norm, and an arbitrary discrete or continuous distribution over random matrices. Our reformulation has several equivalent interpretations, allowing for researchers from various communities to leverage their domain-specific insights. In particular, our reformulation can be equivalently seen as a stochastic optimization problem, stochastic linear system, stochastic fixed point problem, and a probabilistic intersection problem. We prove sufficient, and necessary and sufficient, conditions for the reformulation to be exact. Further, we propose and analyze three stochastic algorithms for solving the reformulated problem---basic, parallel, and accelerated methods---with global linear convergence rates. The rates can be interpreted as condition numbers of a matrix which depends on the system matrix and on the reformulation parameters. This gives rise to a new phenomenon which we call stochastic preconditioning and which refers to the problem of finding parameters (matrix and distribution) leading to a sufficiently small condition number. Our basic method can be equivalently interpreted as stochastic gradient descent, stochastic Newton method, stochastic proximal point method, stochastic fixed point method, and stochastic projection method, with fixed stepsize (relaxation parameter), applied to the reformulations.",
+        "authors": [
+          "Peter Richtárik",
+          "Martin Takáč"
+        ],
+        "venue": "SIAM Journal on Matrix Analysis and Applications",
+        "citations": 113,
+        "open_access": true,
+        "url": "https://doi.org/10.1137/18m1179249",
+        "pdf_url": "https://epubs.siam.org/doi/pdf/10.1137/18M1179249",
+        "references": [
+          "https://openalex.org/W6657555",
+          "https://openalex.org/W134812657",
+          "https://openalex.org/W1493782845",
+          "https://openalex.org/W1506342804",
+          "https://openalex.org/W1512309675",
+          "https://openalex.org/W1523661875",
+          "https://openalex.org/W1536329667",
+          "https://openalex.org/W1791038712",
+          "https://openalex.org/W1842094663",
+          "https://openalex.org/W1845160311",
+          "https://openalex.org/W1865797552",
+          "https://openalex.org/W1916091028",
+          "https://openalex.org/W1936085827",
+          "https://openalex.org/W1939652453",
+          "https://openalex.org/W1947202642",
+          "https://openalex.org/W1970576574",
+          "https://openalex.org/W1977769089",
+          "https://openalex.org/W1988844573",
+          "https://openalex.org/W1992208280",
+          "https://openalex.org/W1994382933",
+          "https://openalex.org/W1994616650",
+          "https://openalex.org/W2007500622",
+          "https://openalex.org/W2008776938",
+          "https://openalex.org/W2012180727",
+          "https://openalex.org/W2017681274",
+          "https://openalex.org/W2029567033",
+          "https://openalex.org/W2032395696",
+          "https://openalex.org/W2033511209",
+          "https://openalex.org/W2038497950",
+          "https://openalex.org/W2042465463",
+          "https://openalex.org/W2048305372",
+          "https://openalex.org/W2050916698",
+          "https://openalex.org/W2050958540",
+          "https://openalex.org/W2080234606",
+          "https://openalex.org/W2095984592",
+          "https://openalex.org/W2103628399",
+          "https://openalex.org/W2107438106",
+          "https://openalex.org/W2107599050",
+          "https://openalex.org/W2117686388",
+          "https://openalex.org/W2117844706"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [],
+        "rrf": 0.01639344262295082,
+        "aliases": [
+          "https://openalex.org/W2624091502"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.13162,
+        "score": 1.13162
+      },
+      {
+        "id": "https://openalex.org/W3189841872",
+        "title": "QuantileRK: Solving Large-Scale Linear Systems with Corrupted, Noisy Data",
+        "doi": "https://doi.org/10.1109/ieeeconf53345.2021.9723338",
+        "year": 2021,
+        "abstract": "Measurement data in linear systems arising from real-world applications often suffers from both large, sparse corruptions, and widespread small-scale noise. This can render many popular solvers ineffective, as the least squares solution is far from the desired solution, and the underlying consistent system becomes harder to identify and solve. Quan-tileRK is a member of the Kaczmarz family of iterative projective methods that has been shown to converge exponentially for systems with arbitrarily large sparse corruptions. In this paper, we extend the analysis to the case where there are not only corruptions present, but also noise that may affect every data point, and prove that QuantileRK converges with the same rate up to an error threshold. We give both theoretical and experimental results demonstrating QuantileRK’s strength.",
+        "authors": [
+          "Benjamin Jarman",
+          "Deanna M. Needell"
+        ],
+        "venue": "Asilomar Conference on Signals, Systems and Computers (ACSSC)",
+        "citations": 15,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/ieeeconf53345.2021.9723338",
+        "pdf_url": "https://arxiv.org/pdf/2108.02304",
+        "references": [
+          "https://openalex.org/W1977769089",
+          "https://openalex.org/W1992228381",
+          "https://openalex.org/W2048305372",
+          "https://openalex.org/W2123169298",
+          "https://openalex.org/W2135294617",
+          "https://openalex.org/W2767325950",
+          "https://openalex.org/W2786745188",
+          "https://openalex.org/W2905630211",
+          "https://openalex.org/W2949745249",
+          "https://openalex.org/W3086603490",
+          "https://openalex.org/W3099862346",
+          "https://openalex.org/W3180462106",
+          "https://openalex.org/W4300601563"
+        ],
+        "arxiv_id": "2108.02304",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [],
+        "rrf": 0.013333333333333334,
+        "aliases": [
+          "https://openalex.org/W3189841872"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.10748,
+        "score": 1.10748
+      },
+      {
+        "id": "https://openalex.org/W2024978582",
+        "title": "The Convergence of Linear Stationary Iterative Processes for Solving Singular Unstructured Systems of Linear Equations",
+        "doi": "https://doi.org/10.1137/1032122",
+        "year": 1990,
+        "abstract": "This paper reviews the convergence properties of linear stationary iterative processes for solving large unstructured systems of linear equations. Special attention is given to the case where the system to be solved is singular and possibly inconsistent. The review starts by investigating the iteration ${\\bf x}_{k + 1} = H{\\bf x}_k + {\\bf f},\\, k = 0,1,2, \\cdots $, when the system $(I - H){\\bf x} = {\\bf f}$ is inconsistent. In this case the sequence $\\left\\{ {\\bf x_k } \\right\\}$ always diverges. Nevertheless, when H is “convergent” there exists a vector ${\\bf q} \\in \\,{\\text{Null}}(I - H)$ such that the sequence $\\hat {\\bf x}_k = {\\bf x}_k - k{\\bf q}$ converges. The limit of this sequence, $\\hat {\\bf x}$, solves a certain least-squares problem, and the sequence of residual vectors, ${\\bf r}_k = (I - H){\\bf x}_k - {\\bf f}$, converges to $(I - H)\\hat {\\bf x} - {\\bf f}$. Furthermore, if H is similar to a real diagonal matrix then the corresponding norms of ${\\bf r}_k $ and $\\hat {\\bf x}_k - \\hat {\\bf x}$ decreases monotonically. More can be said when ${\\bf x}_0 \\in {\\text{Range}}(I - H)$. There are several iterative methods for solving a symmetric positive semidefinite system of linear equations, $G{\\bf x} = {\\bf h}$, that have the form ${\\bf x}_{k + 1} = Q^{ - 1} (Q - G){\\bf x}_k + Q^{ - 1} {\\bf h}$. Here the iteration matrix, $H = Q^{ - 1} (Q - G)$, is convergent whenever the matrix $P = Q + Q^T - G$ is positive definite. In this case we obtain the surprising result that the sequence of residuals, $\\{ G{\\bf x}_k - {\\bf h}\\} $, converges even when the system $G{\\bf x} = {\\bf h}$ is inconsistent. The developed theory reveals interesting properties of the “basic” iterative methods (e.g., Richardson’s method, Jacobi’s method, SOR, and SSOR) with minimal assumptions on the structure of G. For example, if H is convergent and symmetric as with Richardson’s method, then the sequences $\\{ ||\\hat {\\bf x}_k - \\hat {\\bf x}||\\} $ and $\\{ ||G{\\bf x}_k - {\\bf h}||\\} $ decrease monotonically, and the sequence $\\{ G{\\bf x}_k - {\\bf h}\\} $ converges to $G\\hat {\\bf x} - {\\bf h}$, where $\\hat {\\bf x}$ solves the least-squares problem: minimize $||{\\bf Gx}_k - {\\bf h}||^2 $. Moreover, if ${\\bf x}_0 \\in {\\text{Range}}(G)$ and the system $(I - H){\\bf x} = {\\bf f}$ is solvable, then the sequence $\\{ {\\bf x}_k \\} $ converges to the minimum-norm solution of this system. The paper ends with a discussion of iterative methods for solving a general linear system, $A{\\bf x} = {\\bf b}$, where A is large, sparse, and unstructured. These methods can be divided into two classes. One is aimed at solving the normal equations $A^T A{\\bf x} = A^T {\\bf b}$ (e.g., column SOR or Cimmino’s method), and one is aimed at solving the Björck–Elfving equations ${\\bf x} = A^T {\\bf y}$ and $AA^T {\\bf y} = {\\bf b}$ (e.g., Kaczmarz’s method). It is shown that in both cases the theory developed for symmetric positive semidefinite systems enables us to characterize the behavior of the methods and to derive simplified proofs of convergence.",
+        "authors": [
+          "Achiya Dax"
+        ],
+        "venue": "SIAM Review",
+        "citations": 85,
+        "open_access": false,
+        "url": "https://doi.org/10.1137/1032122",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W304534868",
+          "https://openalex.org/W1982728690",
+          "https://openalex.org/W1989342280",
+          "https://openalex.org/W1990919278",
+          "https://openalex.org/W1998209214",
+          "https://openalex.org/W2000165536",
+          "https://openalex.org/W2000748685",
+          "https://openalex.org/W2009995718",
+          "https://openalex.org/W2022123449",
+          "https://openalex.org/W2022296350",
+          "https://openalex.org/W2024105422",
+          "https://openalex.org/W2028352740",
+          "https://openalex.org/W2029611777",
+          "https://openalex.org/W2032357669",
+          "https://openalex.org/W2041257655",
+          "https://openalex.org/W2053952860",
+          "https://openalex.org/W2064986275",
+          "https://openalex.org/W2077952573",
+          "https://openalex.org/W2081178476",
+          "https://openalex.org/W2088652261",
+          "https://openalex.org/W2135622428",
+          "https://openalex.org/W2144932012",
+          "https://openalex.org/W4300043433",
+          "https://openalex.org/W4300938688",
+          "https://openalex.org/W6982606098",
+          "https://openalex.org/W7093365636"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "citation neighbors of top-ranked papers"
+        ],
+        "criteria": [],
+        "rrf": 0.014084507042253521,
+        "aliases": [
+          "https://openalex.org/W2024978582"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.09604,
+        "score": 1.09604
+      },
+      {
+        "id": "https://openalex.org/W187542397",
+        "title": "Randomized methods for rank-deficient linear systems",
+        "doi": "https://doi.org/10.48550/arxiv.1401.3068",
+        "year": 2014,
+        "abstract": "We present a simple, accurate method for solving consistent, rank-deficient linear systems, with or without additional rank-completing constraints. Such problems arise in a variety of applications, such as the computation of the eigenvectors of a matrix corresponding to a known eigenvalue. The method is based on elementary linear algebra combined with the observation that if the matrix is rank-k deficient, then a random rank-k perturbation yields a nonsingular matrix with probability 1.",
+        "authors": [
+          "Josef Sifuentes",
+          "Zydrunas Gimbutas",
+          "Leslie Greengard"
+        ],
+        "venue": "arXiv",
+        "citations": 17,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.1401.3068",
+        "pdf_url": "https://arxiv.org/pdf/1401.3068",
+        "references": [
+          "https://openalex.org/W1594234351",
+          "https://openalex.org/W1967717294",
+          "https://openalex.org/W1968691112",
+          "https://openalex.org/W1990025588",
+          "https://openalex.org/W1995659425",
+          "https://openalex.org/W2008205484",
+          "https://openalex.org/W2017951318",
+          "https://openalex.org/W2027323444",
+          "https://openalex.org/W2034417793",
+          "https://openalex.org/W2043994139",
+          "https://openalex.org/W2068874164",
+          "https://openalex.org/W2073835183",
+          "https://openalex.org/W2077270836",
+          "https://openalex.org/W2079008951",
+          "https://openalex.org/W2087182773",
+          "https://openalex.org/W2107599050",
+          "https://openalex.org/W2117756735",
+          "https://openalex.org/W4237324918"
+        ],
+        "arxiv_id": "1401.3068",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+        ],
+        "criteria": [],
+        "rrf": 0.012987012987012988,
+        "aliases": [
+          "https://openalex.org/W187542397"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.09029,
+        "score": 1.09029
+      },
+      {
+        "id": "https://openalex.org/W1680672370",
+        "title": "Comparative performance of the conjugate gradient and SOR (Successive Over Relaxation) methods for computational thermal hydraulics",
+        "doi": null,
+        "year": 1987,
+        "abstract": "Finite difference approximations to the continuity, momentum, and energy equations in thermal hydraulics codes result in a system of N by N equations for a problem having N field points. In a three dimensional problem, N increases as the problem becomes larger or more complex, and more rapidly as the computational mesh size is reduced. As a consequence, the execution time required to solve the problem increases, which may lead to placing limits on the problem resolution or accuracy. A conventinal method of solution of these systems of equations is the Successive Over Relaxation (SOR) technique. However, for a wide range of problems the execution time may be reduced by using a more efficient linear equation solver. One such method is the conjugate gradient method which was implemented in COMMIX-1B thermal hydraulics code. It was found that the execution time required to solve the resulting system of equations was reduced by a factor of about 2 for some problems. This paper summarizes the characteristics of these iterative solution procedures and compares their performance in modeling of a variety of reactor thermal hydraulic problems, using the COMMIX-1B computer code.",
+        "authors": [
+          "John Barry King",
+          "Samim Anghaie",
+          "Henry M. Domanus"
+        ],
+        "venue": "University of North Texas Digital Library (University of North Texas)",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://digital.library.unt.edu/ark:/67531/metadc1103437/",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1040030694",
+          "https://openalex.org/W1595604189"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "citation neighbors of top-ranked papers"
+        ],
+        "criteria": [],
+        "rrf": 0.0136986301369863,
+        "aliases": [
+          "https://openalex.org/W1680672370"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.05771,
+        "score": 1.05771
+      }
+    ],
+    "usage": {
+      "api_calls": 5,
+      "cache_hits": 0,
+      "llm_calls": 7,
+      "models_used": [
+        "gemini-2.5-flash"
+      ]
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [
+      {
+        "id": "c1",
+        "text": "Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?"
+      }
+    ],
+    "repaired": true,
+    "warnings": [],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W4387356445",
+        "target": "https://openalex.org/W1680672370"
+      },
+      {
+        "source": "https://openalex.org/W7204759076",
+        "target": "https://openalex.org/W3180462106"
+      },
+      {
+        "source": "https://openalex.org/W2081092264",
+        "target": "https://openalex.org/W2024978582"
+      },
+      {
+        "source": "https://openalex.org/W2081092264",
+        "target": "https://openalex.org/W2104838326"
+      },
+      {
+        "source": "https://openalex.org/W2048465285",
+        "target": "https://openalex.org/W2151909503"
+      },
+      {
+        "source": "https://openalex.org/W3116159773",
+        "target": "https://openalex.org/W3093357505"
+      },
+      {
+        "source": "https://openalex.org/W4386482150",
+        "target": "https://openalex.org/W2624091502"
+      },
+      {
+        "source": "https://openalex.org/W3189841872",
+        "target": "https://openalex.org/W3180462106"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W2624091502",
+        "https://openalex.org/W2104838326",
+        "https://openalex.org/W2267771847",
+        "https://openalex.org/W2068176008",
+        "https://openalex.org/W2113633207",
+        "https://openalex.org/W3180462106",
+        "https://openalex.org/W4387356445",
+        "https://openalex.org/W3093357505",
+        "https://openalex.org/W2895008870",
+        "https://openalex.org/W4243531950",
+        "https://openalex.org/W4396822440",
+        "https://openalex.org/W2032916537",
+        "https://openalex.org/W2081092264",
+        "https://openalex.org/W2704043731",
+        "https://openalex.org/W3189841872",
+        "https://openalex.org/W4386482150",
+        "https://openalex.org/W187542397",
+        "https://openalex.org/W3098832361",
+        "https://openalex.org/W4399565987",
+        "https://openalex.org/W3154576111",
+        "https://openalex.org/W2104544186",
+        "https://openalex.org/W2792683018",
+        "https://openalex.org/W2166007153",
+        "https://openalex.org/W4311767246",
+        "https://openalex.org/W3116159773",
+        "https://openalex.org/W4238217753",
+        "https://openalex.org/W2048465285",
+        "https://openalex.org/W4416246297",
+        "https://openalex.org/W373398790",
+        "https://openalex.org/W7119133639",
+        "https://openalex.org/W7204759076",
+        "https://openalex.org/W3015306407",
+        "https://openalex.org/W3194415232",
+        "https://openalex.org/W7105001014",
+        "https://openalex.org/W7221278440",
+        "https://openalex.org/W7213169161",
+        "https://openalex.org/W772029664",
+        "https://openalex.org/W4376123078",
+        "https://openalex.org/W4200632772",
+        "https://openalex.org/W1545816081"
+      ],
+      "rrf": [
+        "https://openalex.org/W2104838326",
+        "https://openalex.org/W2942219247",
+        "https://openalex.org/W2624091502",
+        "https://openalex.org/W1994616650",
+        "https://openalex.org/W3131242057",
+        "https://openalex.org/W1570963478",
+        "https://openalex.org/W3014974815",
+        "https://openalex.org/W2267771847",
+        "https://openalex.org/W149522324",
+        "https://openalex.org/W7151280715",
+        "https://openalex.org/W2068176008",
+        "https://openalex.org/W1980266375",
+        "https://openalex.org/W4213113494",
+        "https://openalex.org/W2113633207",
+        "https://openalex.org/W1546004968",
+        "https://openalex.org/W1579129365",
+        "https://openalex.org/W3180462106",
+        "https://openalex.org/W1574923065",
+        "https://openalex.org/W3170045214",
+        "https://openalex.org/W4387356445",
+        "https://openalex.org/W1490324987",
+        "https://openalex.org/W4412375006",
+        "https://openalex.org/W3093357505",
+        "https://openalex.org/W2026509976",
+        "https://openalex.org/W3201000358",
+        "https://openalex.org/W2895008870",
+        "https://openalex.org/W1917528016",
+        "https://openalex.org/W4312202522",
+        "https://openalex.org/W4243531950",
+        "https://openalex.org/W2151909503",
+        "https://openalex.org/W4318346022",
+        "https://openalex.org/W4396822440",
+        "https://openalex.org/W2024978582",
+        "https://openalex.org/W2613206411",
+        "https://openalex.org/W2032916537",
+        "https://openalex.org/W1967538831",
+        "https://openalex.org/W2964464273",
+        "https://openalex.org/W2081092264",
+        "https://openalex.org/W1680672370",
+        "https://openalex.org/W4400583135",
+        "https://openalex.org/W2704043731",
+        "https://openalex.org/W7224052128",
+        "https://openalex.org/W3189841872",
+        "https://openalex.org/W7236552391",
+        "https://openalex.org/W4386482150",
+        "https://openalex.org/W4405897622",
+        "https://openalex.org/W187542397",
+        "https://openalex.org/W7161293613",
+        "https://openalex.org/W2991859550",
+        "https://openalex.org/W4399565987",
+        "https://openalex.org/W4307287963",
+        "https://openalex.org/W3154576111",
+        "https://openalex.org/W7165127978",
+        "https://openalex.org/W2104544186",
+        "https://openalex.org/W4212795178",
+        "https://openalex.org/W2792683018",
+        "https://openalex.org/W4386737174",
+        "https://openalex.org/W2166007153",
+        "https://openalex.org/W3169924201",
+        "https://openalex.org/W4311767246"
+      ],
+      "rerank": [
+        "https://openalex.org/W4387356445",
+        "https://openalex.org/W2081092264",
+        "https://openalex.org/W2704043731",
+        "https://openalex.org/W2104544186",
+        "https://openalex.org/W3093357505",
+        "https://openalex.org/W2267771847",
+        "https://openalex.org/W4243531950",
+        "https://openalex.org/W2032916537",
+        "https://openalex.org/W2113633207",
+        "https://openalex.org/W2792683018",
+        "https://openalex.org/W4386482150",
+        "https://openalex.org/W4311767246",
+        "https://openalex.org/W4396822440",
+        "https://openalex.org/W3170045214",
+        "https://openalex.org/W3180462106",
+        "https://openalex.org/W2104838326",
+        "https://openalex.org/W7161293613",
+        "https://openalex.org/W2151909503",
+        "https://openalex.org/W2624091502",
+        "https://openalex.org/W3189841872",
+        "https://openalex.org/W2024978582",
+        "https://openalex.org/W187542397",
+        "https://openalex.org/W1680672370",
+        "https://openalex.org/W2068176008",
+        "https://openalex.org/W2895008870",
+        "https://openalex.org/W2166007153",
+        "https://openalex.org/W1994616650",
+        "https://openalex.org/W2026509976",
+        "https://openalex.org/W1574923065",
+        "https://openalex.org/W4318346022",
+        "https://openalex.org/W1570963478",
+        "https://openalex.org/W3154576111",
+        "https://openalex.org/W1967538831",
+        "https://openalex.org/W7236552391",
+        "https://openalex.org/W4412375006",
+        "https://openalex.org/W1546004968",
+        "https://openalex.org/W7151280715",
+        "https://openalex.org/W2964464273",
+        "https://openalex.org/W2613206411",
+        "https://openalex.org/W4212795178",
+        "https://openalex.org/W7165127978",
+        "https://openalex.org/W4400583135",
+        "https://openalex.org/W2991859550",
+        "https://openalex.org/W4307287963",
+        "https://openalex.org/W4213113494",
+        "https://openalex.org/W4312202522",
+        "https://openalex.org/W1579129365",
+        "https://openalex.org/W149522324",
+        "https://openalex.org/W3201000358",
+        "https://openalex.org/W3169924201",
+        "https://openalex.org/W4405897622",
+        "https://openalex.org/W4386737174",
+        "https://openalex.org/W3131242057",
+        "https://openalex.org/W3014974815",
+        "https://openalex.org/W1917528016",
+        "https://openalex.org/W1490324987",
+        "https://openalex.org/W1980266375",
+        "https://openalex.org/W2942219247",
+        "https://openalex.org/W7224052128",
+        "https://openalex.org/W4399565987"
+      ]
+    },
+    "candidate_index": {
+      "https://openalex.org/W2942219247": {
+        "title": "Features and machine learning systems for structured and sequential data",
+        "year": 2019
+      },
+      "https://openalex.org/W3131242057": {
+        "title": "A Survey of Machine Learning for Computer Architecture and Systems",
+        "year": 2022
+      },
+      "https://openalex.org/W3014974815": {
+        "title": "nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation",
+        "year": 2020
+      },
+      "https://openalex.org/W7151280715": {
+        "title": "Guaranteed properties of dynamical systems under perturbations",
+        "year": 2021
+      },
+      "https://openalex.org/W4213113494": {
+        "title": "Efficient Learning Machines: Theories, Concepts, and Applications for Engineers and System Designers",
+        "year": 2015
+      },
+      "https://openalex.org/W1579129365": {
+        "title": "A review on prognostic techniques for non-stationary and non-linear rotating systems",
+        "year": 2015
+      },
+      "https://openalex.org/W3170045214": {
+        "title": "Linear bandits with limited adaptivity and learning distributional optimal design",
+        "year": 2021
+      },
+      "https://openalex.org/W4412375006": {
+        "title": "A Review of Safe Reinforcement Learning Methods for Modern Power Systems",
+        "year": 2025
+      },
+      "https://openalex.org/W3201000358": {
+        "title": "Deep reinforcement learning in production systems: a systematic literature review",
+        "year": 2021
+      },
+      "https://openalex.org/W4312202522": {
+        "title": "Deep Learning in Diverse Intelligent Sensor Based Systems",
+        "year": 2022
+      },
+      "https://openalex.org/W4318346022": {
+        "title": "Solving Linear Programs with Fast Online Learning Algorithms",
+        "year": 2023
+      },
+      "https://openalex.org/W2613206411": {
+        "title": "Automatic Database Management System Tuning Through Large-scale Machine Learning",
+        "year": 2017
+      },
+      "https://openalex.org/W2964464273": {
+        "title": "A View on Deep Reinforcement Learning in System Optimization",
+        "year": 2019
+      },
+      "https://openalex.org/W4400583135": {
+        "title": "Predicting Configuration Performance in Multiple Environments with Sequential Meta-Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W7224052128": {
+        "title": "Sequential recommender systems for chemical data",
+        "year": 2025
+      },
+      "https://openalex.org/W7236552391": {
+        "title": "On Safety in Sequential Decision Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W4405897622": {
+        "title": "Bidimensionally partitioned online sequential broad learning system for large-scale data stream modeling",
+        "year": 2024
+      },
+      "https://openalex.org/W7161293613": {
+        "title": "Distribution-Aware Programming: Learning Specialized Solvers from Experience",
+        "year": 2026
+      },
+      "https://openalex.org/W2991859550": {
+        "title": "Two-Timescale Voltage Control in Distribution Grids Using Deep Reinforcement Learning",
+        "year": 2019
+      },
+      "https://openalex.org/W4307287963": {
+        "title": "Correctness-guaranteed strategy synthesis and compression for multi-agent autonomous systems",
+        "year": 2022
+      },
+      "https://openalex.org/W7165127978": {
+        "title": "Machine Learning-Assisted Synthesis of Self-Organizing SISO Control Systems with Guaranteed Lyapunov Stability",
+        "year": 2026
+      },
+      "https://openalex.org/W4212795178": {
+        "title": "Machine learning for intrusion detection in industrial control systems: Applications, challenges, and recommendations",
+        "year": 2022
+      },
+      "https://openalex.org/W4386737174": {
+        "title": "Trusted AI in Multiagent Systems: An Overview of Privacy and Security for Distributed Learning",
+        "year": 2023
+      },
+      "https://openalex.org/W3169924201": {
+        "title": "On the Evaluation of Sequential Machine Learning for Network Intrusion Detection",
+        "year": 2021
+      },
+      "https://openalex.org/W3188564259": {
+        "title": "Reinforcement Learning for Intelligent Healthcare Systems: A Comprehensive Survey",
+        "year": 2021
+      },
+      "https://openalex.org/W7134876077": {
+        "title": "Scalable Systems for Machine Learning",
+        "year": 2026
+      },
+      "https://openalex.org/W2898888361": {
+        "title": "Learning to sample: exploiting similarities across environments to learn performance models for configurable systems",
+        "year": 2018
+      },
+      "https://openalex.org/W4382133963": {
+        "title": "Overview on Intrusion Detection Systems Design Exploiting Machine Learning for Networking Cybersecurity",
+        "year": 2023
+      },
+      "https://openalex.org/W7160965702": {
+        "title": "Omni-scale Learning-based Sequential Decision Framework for Order Fulfillment of Tote-handling Robotic Systems",
+        "year": 2026
+      },
+      "https://openalex.org/W1721927365": {
+        "title": "Efficient execution of sequential applications on multicore systems",
+        "year": 2011
+      },
+      "https://openalex.org/W7143383865": {
+        "title": "A Hybrid Framework for Automated Geometric Problem-Solving by Integrating Formal Symbolic Systems and Deep Learning",
+        "year": 2026
+      },
+      "https://openalex.org/W2963690182": {
+        "title": "SimCA*: A Control-theoretic Approach to Handle Uncertainty in Self-adaptive Systems with Guarantees",
+        "year": 2018
+      },
+      "https://openalex.org/W4393023375": {
+        "title": "Function-space Parameterization of Neural Networks for Sequential Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W2949500620": {
+        "title": "Towards Learning for System Behavior",
+        "year": 2019
+      },
+      "https://openalex.org/W1491338406": {
+        "title": "Machine learning for systems pathology",
+        "year": 2013
+      },
+      "https://openalex.org/W3028699153": {
+        "title": "Deep reinforcement learning for robot navigation systems",
+        "year": 2019
+      },
+      "https://openalex.org/W2791583008": {
+        "title": "Advances in Model Learning for Software Systems",
+        "year": 2018
+      },
+      "https://openalex.org/W4400513275": {
+        "title": "Graph Neural Networks for Pressure Estimation in Water Distribution Systems",
+        "year": 2024
+      },
+      "https://openalex.org/W2958095304": {
+        "title": "Improving and Securing Machine Learning Systems",
+        "year": 2018
+      },
+      "https://openalex.org/W4415629103": {
+        "title": "Taming deep reinforcement learning agents with pricing mechanism: Validation in power distribution systems",
+        "year": 2025
+      },
+      "https://openalex.org/W2624091502": {
+        "title": "Stochastic Reformulations of Linear Systems: Algorithms and Convergence Theory",
+        "year": 2020
+      },
+      "https://openalex.org/W2104838326": {
+        "title": "Gaussian belief propagation solver for systems of linear equations",
+        "year": 2008
+      },
+      "https://openalex.org/W2267771847": {
+        "title": "Stochastic Dual Ascent for Solving Linear Systems",
+        "year": 2015
+      },
+      "https://openalex.org/W2068176008": {
+        "title": "Distributions of Solutions of a Set of Linear Equations (with an Application to Linear Programming)",
+        "year": 1955
+      },
+      "https://openalex.org/W2113633207": {
+        "title": "On-line learning of linear functions",
+        "year": 1991
+      },
+      "https://openalex.org/W3180462106": {
+        "title": "Quantile-based Random Kaczmarz for corrupted linear systems of equations",
+        "year": 2022
+      },
+      "https://openalex.org/W4387356445": {
+        "title": "Learning to Relax: Setting Solver Parameters Across a Sequence of Linear System Instances",
+        "year": 2024
+      },
+      "https://openalex.org/W3093357505": {
+        "title": "Probabilistic Linear Solvers for Machine Learning",
+        "year": 2020
+      },
+      "https://openalex.org/W2895008870": {
+        "title": "Probabilistic linear solvers: a unifying view",
+        "year": 2019
+      },
+      "https://openalex.org/W4243531950": {
+        "title": "A fast and stable solver for recursively semi-separable systems of linear equations",
+        "year": 2001
+      },
+      "https://openalex.org/W4396822440": {
+        "title": "Fine-grained Analysis and Faster Algorithms for Iteratively Solving Linear Systems",
+        "year": 2024
+      },
+      "https://openalex.org/W2032916537": {
+        "title": "Sequential Monte Carlo for linear systems – a practical summary",
+        "year": 2008
+      },
+      "https://openalex.org/W2081092264": {
+        "title": "Solving Systems of Linear Equations by Distributed Convex Optimization in the Presence of Stochastic Uncertainty",
+        "year": 2014
+      },
+      "https://openalex.org/W2704043731": {
+        "title": "Rigorous Dynamics and Consistent Estimation in Arbitrarily Conditioned Linear Systems",
+        "year": 2017
+      },
+      "https://openalex.org/W3189841872": {
+        "title": "QuantileRK: Solving Large-Scale Linear Systems with Corrupted, Noisy Data",
+        "year": 2021
+      },
+      "https://openalex.org/W4386482150": {
+        "title": "Randomized Block Adaptive Linear System Solvers",
+        "year": 2023
+      },
+      "https://openalex.org/W187542397": {
+        "title": "Randomized methods for rank-deficient linear systems",
+        "year": 2014
+      },
+      "https://openalex.org/W3098832361": {
+        "title": "Gaussian belief propagation solver for systems of linear equations",
+        "year": null
+      },
+      "https://openalex.org/W4399565987": {
+        "title": "A subspace constrained randomized Kaczmarz method for structure or external knowledge exploitation",
+        "year": 2024
+      },
+      "https://openalex.org/W3154576111": {
+        "title": "Convergence of Adaptive, Randomized, Iterative Linear Solvers",
+        "year": 2021
+      },
+      "https://openalex.org/W2104544186": {
+        "title": "A Recommendation System for Preconditioned Iterative Solvers",
+        "year": 2008
+      },
+      "https://openalex.org/W2792683018": {
+        "title": "Randomized projections for corrupted linear systems",
+        "year": 2018
+      },
+      "https://openalex.org/W2166007153": {
+        "title": "Gaussian Belief Propagation for Solving Systems of Linear Equations: Theory and Application",
+        "year": 2008
+      },
+      "https://openalex.org/W4311767246": {
+        "title": "Effective distributed algorithm for solving linear matrix equations",
+        "year": 2022
+      },
+      "https://openalex.org/W3116159773": {
+        "title": "Probabilistic Iterative Methods for Linear Systems",
+        "year": 2020
+      },
+      "https://openalex.org/W4238217753": {
+        "title": "Some technics for solving linear equation systems with guarantee",
+        "year": 1985
+      },
+      "https://openalex.org/W2048465285": {
+        "title": "Sequential analysis in large-scale problems in linear programming",
+        "year": 1982
+      },
+      "https://openalex.org/W4416246297": {
+        "title": "Randomized batch-sampling Kaczmarz methods for solving linear systems",
+        "year": 2025
+      },
+      "https://openalex.org/W373398790": {
+        "title": "Some techniques for solving linear equation systems with guarantee",
+        "year": 1985
+      },
+      "https://openalex.org/W7119133639": {
+        "title": "Numerical Linear Algebra in Linear Space",
+        "year": 2026
+      },
+      "https://openalex.org/W7204759076": {
+        "title": "Quantile Randomized Kaczmarz for Streaming Linear Systems with Massart Noise",
+        "year": 2026
+      },
+      "https://openalex.org/W3015306407": {
+        "title": "A Private and Finite-Time Algorithm for Solving a Distributed System of Linear Equations",
+        "year": 2020
+      },
+      "https://openalex.org/W3194415232": {
+        "title": "Zur asymptotischen Verteilung des Lösungsvektors bei zufälligen linearen algebraischen Gleichungssystemen",
+        "year": 1975
+      },
+      "https://openalex.org/W7105001014": {
+        "title": "Randomized Quantum Linear Systems Solver",
+        "year": 2025
+      },
+      "https://openalex.org/W7221278440": {
+        "title": "Decentralized Linear Solvers: Communication Cost and Privacy",
+        "year": 2026
+      },
+      "https://openalex.org/W7213169161": {
+        "title": "Affine-Bundle Solvers for General Linear Equality Systems: Independently Verifiable Nearby-Status Certificates and Information-Adaptive Routing",
+        "year": 2026
+      },
+      "https://openalex.org/W772029664": {
+        "title": "Solutions of linear systems with random coefficients",
+        "year": 1952
+      },
+      "https://openalex.org/W4376123078": {
+        "title": "On measurement disturbances in distributed least squares solvers for linear equations",
+        "year": 2026
+      },
+      "https://openalex.org/W4200632772": {
+        "title": "Learning Linear Models Using Distributed Iterative Hessian Sketching",
+        "year": 2022
+      },
+      "https://openalex.org/W1545816081": {
+        "title": "Solving large sparse linear systems with guaranteed accuracy",
+        "year": 1986
+      },
+      "https://openalex.org/W1994616650": {
+        "title": "A Stochastic Approximation Method",
+        "year": 1951
+      },
+      "https://openalex.org/W1570963478": {
+        "title": "Prediction, Learning, and Games",
+        "year": 2006
+      },
+      "https://openalex.org/W149522324": {
+        "title": "Spectra and Pseudospectra: The Behavior of Nonnormal Matrices and Operators",
+        "year": 2005
+      },
+      "https://openalex.org/W1980266375": {
+        "title": "IX. The approximate arithmetical solution by finite differences of physical problems involving differential equations, with an application to the stresses in a masonry dam",
+        "year": 1911
+      },
+      "https://openalex.org/W1546004968": {
+        "title": "Iterative Solution Methods",
+        "year": 1994
+      },
+      "https://openalex.org/W1574923065": {
+        "title": "Parallel and distributed computation",
+        "year": 1989
+      },
+      "https://openalex.org/W1490324987": {
+        "title": "Monte Carlo Sampling Methods",
+        "year": 2003
+      },
+      "https://openalex.org/W2026509976": {
+        "title": "Control approach to distributed optimization",
+        "year": 2010
+      },
+      "https://openalex.org/W1917528016": {
+        "title": "Contextual Multi-Armed Bandits",
+        "year": 2010
+      },
+      "https://openalex.org/W2151909503": {
+        "title": "Sequential optimization algorithms and their application. Part I",
+        "year": 1965
+      },
+      "https://openalex.org/W2024978582": {
+        "title": "The Convergence of Linear Stationary Iterative Processes for Solving Singular Unstructured Systems of Linear Equations",
+        "year": 1990
+      },
+      "https://openalex.org/W1967538831": {
+        "title": "An ad hoc SOR method",
+        "year": 1981
+      },
+      "https://openalex.org/W1680672370": {
+        "title": "Comparative performance of the conjugate gradient and SOR (Successive Over Relaxation) methods for computational thermal hydraulics",
+        "year": 1987
+      },
+      "https://openalex.org/W2273628816": {
+        "title": "Asymptotic ordering of probability distributions for linear controlled systems with quadratic cost",
+        "year": 2006
+      },
+      "https://openalex.org/W2275407307": {
+        "title": "Effective learning of belief rule based systems with sequential linear programming",
+        "year": 2010
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": true,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T04:02:52.748467+00:00",
+      "step": "retrieve",
+      "message": "0 papers from arXiv",
+      "query": "Are there sequential learning guarantees configuring linear system solver under distributional assumption systems target",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:02:54.866175+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "Are there sequential learning guarantees configuring linear system solver under distributional assumption systems target",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:02:58.249073+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:03:29.751555+00:00",
+      "step": "rank",
+      "message": "Ranked 60 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:03:31.536369+00:00",
+      "step": "citations",
+      "message": "Explored 13 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T04:03:36.946640+00:00",
+      "step": "rank",
+      "message": "Ranked 60 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:03:36.958274+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T04:03:40.626410+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T04:03:43.577772+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T04:03:47.678863+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T04:03:50.743582+00:00",
+      "step": "repair",
+      "message": "Targeted a criterion with no supported match: Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+      "query": "Are there sequential learning guarantees configuring linear system solver under distributional assumption systems target Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+      "candidates": 40
+    },
+    {
+      "at": "2026-12-05T04:03:52.370342+00:00",
+      "step": "rank",
+      "message": "Ranked 61 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:03:52.381721+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T04:03:59.105510+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T04:04:03.473461+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T04:04:08.503603+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T04:04:08.529283+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T04:04:08.545321+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 76.89
+    }
+  ],
+  "feedback": {},
+  "task_id": "litsearch-512",
+  "elapsed_seconds": 78.2
+}

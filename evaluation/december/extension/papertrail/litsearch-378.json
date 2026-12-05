@@ -1,0 +1,2723 @@
+{
+  "id": "82ea63ce-4c34-4e37-9a2b-fac00dff75bd",
+  "created_at": "2026-12-05T04:00:27.388478+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Is there a paper that uses similarity scores to check knowledge in diffusion models",
+      "queries": [
+        "Is there uses similarity scores check knowledge diffusion models"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "reviewable rule-based plan; hosted model unavailable"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W4405627739",
+        "title": "DiffSim: Taming Diffusion Models for Evaluating Visual Similarity",
+        "doi": "https://doi.org/10.1109/iccv51701.2025.01570",
+        "year": 2025,
+        "abstract": "Diffusion models have fundamentally transformed the field of generative models, making the assessment of similarity between customized model outputs and reference inputs critically important. However, traditional perceptual similarity metrics operate primarily at the pixel and patch levels, comparing low-level colors and textures but failing to capture mid-level similarities and differences in image layout, object pose, and semantic content. Contrastive learning-based CLIP and self-supervised learning-based DINO are often used to measure semantic similarity, but they highly compress image features, inadequately assessing appearance details. This paper is the first to discover that pretrained diffusion models can be utilized for measuring visual similarity and introduces the DiffSim method, addressing the limitations of traditional metrics in capturing perceptual consistency in custom generation tasks. By aligning features in the attention layers of the denoising$U$Net, DiffSim evaluates both appearance and style similarity, showing superior alignment with human visual preferences. Additionally, we introduce the Sref and IP benchmarks to evaluate visual similarity at the level of style and instance, respectively. Comprehensive evaluations across multiple benchmarks demonstrate that DiffSim achieves state-of-theart performance, providing a robust tool for measuring visual coherence in generative models. Code is released at https://github.com/showlab/DiffSim.",
+        "authors": [
+          "Yiren Song",
+          "Xiaokang Liu",
+          "Mike Zheng Shou"
+        ],
+        "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+        "citations": 26,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/iccv51701.2025.01570",
+        "pdf_url": "https://arxiv.org/pdf/2412.14580",
+        "references": [
+          "https://openalex.org/W1686810756",
+          "https://openalex.org/W1897610886",
+          "https://openalex.org/W1924619199",
+          "https://openalex.org/W2143204933",
+          "https://openalex.org/W2219988151",
+          "https://openalex.org/W2475287302",
+          "https://openalex.org/W2604721644",
+          "https://openalex.org/W2784874046",
+          "https://openalex.org/W2798581339",
+          "https://openalex.org/W2962785568",
+          "https://openalex.org/W2980938713",
+          "https://openalex.org/W3036167779",
+          "https://openalex.org/W3092442149",
+          "https://openalex.org/W3135367836",
+          "https://openalex.org/W3159481202",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3209259379",
+          "https://openalex.org/W3211184446",
+          "https://openalex.org/W4289785045",
+          "https://openalex.org/W4308161934",
+          "https://openalex.org/W4312933868",
+          "https://openalex.org/W4366208220",
+          "https://openalex.org/W4378474372",
+          "https://openalex.org/W4383994075",
+          "https://openalex.org/W4385848774",
+          "https://openalex.org/W4386072096",
+          "https://openalex.org/W4386076215",
+          "https://openalex.org/W4386076425",
+          "https://openalex.org/W4388514904",
+          "https://openalex.org/W4389115686",
+          "https://openalex.org/W4390871982",
+          "https://openalex.org/W4390872297",
+          "https://openalex.org/W4390873054",
+          "https://openalex.org/W4390873372",
+          "https://openalex.org/W4391014188",
+          "https://openalex.org/W4392909361",
+          "https://openalex.org/W4393148505",
+          "https://openalex.org/W4393148714",
+          "https://openalex.org/W4393968975",
+          "https://openalex.org/W4395474967"
+        ],
+        "arxiv_id": "2412.14580",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W4405627739"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.08989,
+        "score": 2.08989
+      },
+      {
+        "id": "https://openalex.org/W7124781878",
+        "title": "When Are Two Scores Better Than One? Investigating Ensembles of Diffusion Models",
+        "doi": "https://doi.org/10.48550/arxiv.2601.11444",
+        "year": 2026,
+        "abstract": "Diffusion models now generate high-quality, diverse samples, with an increasing focus on more powerful models. Although ensembling is a well-known way to improve supervised models, its application to unconditional score-based diffusion models remains largely unexplored. In this work we investigate whether it provides tangible benefits for generative modelling. We find that while ensembling the scores generally improves the score-matching loss and model likelihood, it fails to consistently enhance perceptual quality metrics such as FID on image datasets. We confirm this observation across a breadth of aggregation rules using Deep Ensembles, Monte Carlo Dropout, on CIFAR-10 and FFHQ. We attempt to explain this discrepancy by investigating possible explanations, such as the link between score estimation and image quality. We also look into tabular data through random forests, and find that one aggregation strategy outperforms the others. Finally, we provide theoretical insights into the summing of score models, which shed light not only on ensembling but also on several model composition techniques (e.g. guidance).",
+        "authors": [
+          "Raphaël Razafindralambo",
+          "Rémy Sun",
+          "Fŕed́eric Precioso",
+          "Damien Garreau",
+          "Pierre‐Alexandre Mattei"
+        ],
+        "venue": "Transactions on machine learning research",
+        "citations": 2,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2601.11444",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W582134693",
+          "https://openalex.org/W1505878979",
+          "https://openalex.org/W1533861849",
+          "https://openalex.org/W1534477342",
+          "https://openalex.org/W1901129140",
+          "https://openalex.org/W1991111872",
+          "https://openalex.org/W2013035813",
+          "https://openalex.org/W2024046085",
+          "https://openalex.org/W2030524974",
+          "https://openalex.org/W2034027125",
+          "https://openalex.org/W2090816344",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2099057450",
+          "https://openalex.org/W2103459159",
+          "https://openalex.org/W2116064496",
+          "https://openalex.org/W2135293965",
+          "https://openalex.org/W2160222246",
+          "https://openalex.org/W2167055186",
+          "https://openalex.org/W2172734211",
+          "https://openalex.org/W2183341477",
+          "https://openalex.org/W2418784495",
+          "https://openalex.org/W2560321925",
+          "https://openalex.org/W2612983688",
+          "https://openalex.org/W2786857698",
+          "https://openalex.org/W2803204571",
+          "https://openalex.org/W2808746463",
+          "https://openalex.org/W2890223884",
+          "https://openalex.org/W2907121943",
+          "https://openalex.org/W2911964244",
+          "https://openalex.org/W2912934387",
+          "https://openalex.org/W2954395498",
+          "https://openalex.org/W2959300817",
+          "https://openalex.org/W2963981733",
+          "https://openalex.org/W2992525328",
+          "https://openalex.org/W2995327724",
+          "https://openalex.org/W2995464762",
+          "https://openalex.org/W3007446686",
+          "https://openalex.org/W3009461332",
+          "https://openalex.org/W3015911519",
+          "https://openalex.org/W3092442149"
+        ],
+        "arxiv_id": "2601.11444",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.022403003754693368,
+        "aliases": [
+          "https://openalex.org/W7124781878"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.00447,
+        "score": 2.00447
+      },
+      {
+        "id": "https://openalex.org/W4410361838",
+        "title": "RsDiff: Rational score based knowledge graph diffusion for recommendation",
+        "doi": "https://doi.org/10.1016/j.ins.2025.122292",
+        "year": 2025,
+        "abstract": "",
+        "authors": [
+          "Mengmeng Cui",
+          "Siyu Wu",
+          "Hao Chen",
+          "Xiangnan Zhang"
+        ],
+        "venue": "Information Sciences",
+        "citations": 7,
+        "open_access": false,
+        "url": "https://doi.org/10.1016/j.ins.2025.122292",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2010187764",
+          "https://openalex.org/W2184957013",
+          "https://openalex.org/W2250342289",
+          "https://openalex.org/W2283196293",
+          "https://openalex.org/W2509893387",
+          "https://openalex.org/W2605350416",
+          "https://openalex.org/W2624407581",
+          "https://openalex.org/W2757431232",
+          "https://openalex.org/W2900510321",
+          "https://openalex.org/W2911778742",
+          "https://openalex.org/W2913560138",
+          "https://openalex.org/W2914328083",
+          "https://openalex.org/W2945623882",
+          "https://openalex.org/W2945827670",
+          "https://openalex.org/W2963085847",
+          "https://openalex.org/W2963869731",
+          "https://openalex.org/W2963911286",
+          "https://openalex.org/W2966349618",
+          "https://openalex.org/W2998385486",
+          "https://openalex.org/W3035529900",
+          "https://openalex.org/W3045200674",
+          "https://openalex.org/W3094605801",
+          "https://openalex.org/W3129482887",
+          "https://openalex.org/W3154394390",
+          "https://openalex.org/W3175528029",
+          "https://openalex.org/W3208338073",
+          "https://openalex.org/W4224914537",
+          "https://openalex.org/W4225412853",
+          "https://openalex.org/W4384644330",
+          "https://openalex.org/W4392384521",
+          "https://openalex.org/W4393335819",
+          "https://openalex.org/W4401979966",
+          "https://openalex.org/W4406213719"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.027479766610201392,
+        "aliases": [
+          "https://openalex.org/W4410361838"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.95677,
+        "score": 1.95677
+      },
+      {
+        "id": "https://openalex.org/W3169839597",
+        "title": "ModelDiff: testing-based DNN similarity comparison for model reuse detection",
+        "doi": "https://doi.org/10.1145/3460319.3464816",
+        "year": 2021,
+        "abstract": "The knowledge of a deep learning model may be transferred to a student model, leading to intellectual property infringement or vulnerability propagation. Detecting such knowledge reuse is nontrivial because the suspect models may not be white-box accessible and/or may serve different tasks. In this paper, we propose ModelDiff, a testing-based approach to deep learning model similarity comparison. Instead of directly comparing the weights, activations, or outputs of two models, we compare their behavioral patterns on the same set of test inputs. Specifically, the behavioral pattern of a model is represented as a decision distance vector (DDV), in which each element is the distance between the model's reactions to a pair of inputs. The knowledge similarity between two models is measured with the cosine similarity between their DDVs. To evaluate ModelDiff, we created a benchmark that contains 144 pairs of models that cover most popular model reuse methods, including transfer learning, model compression, and model stealing. Our method achieved 91.7% correctness on the benchmark, which demonstrates the effectiveness of using ModelDiff for model reuse detection. A study on mobile deep learning apps has shown the feasibility of ModelDiff on real-world models.",
+        "authors": [
+          "Yuanchun Li",
+          "Ziqi Zhang",
+          "Bingyan Liu",
+          "Ziyue Yang",
+          "Yunxin Liu"
+        ],
+        "venue": "ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA)",
+        "citations": 94,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3460319.3464816",
+        "pdf_url": "https://arxiv.org/pdf/2106.08890",
+        "references": [
+          "https://openalex.org/W1673923490",
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W1942295288",
+          "https://openalex.org/W1945616565",
+          "https://openalex.org/W1976892921",
+          "https://openalex.org/W1985205072",
+          "https://openalex.org/W2041190309",
+          "https://openalex.org/W2096491586",
+          "https://openalex.org/W2104301886",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2111295912",
+          "https://openalex.org/W2119144962",
+          "https://openalex.org/W2135841285",
+          "https://openalex.org/W2136099030",
+          "https://openalex.org/W2150855759",
+          "https://openalex.org/W2157532207",
+          "https://openalex.org/W2165698076",
+          "https://openalex.org/W2165739648",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2461943168",
+          "https://openalex.org/W2515385951",
+          "https://openalex.org/W2533598788",
+          "https://openalex.org/W2579318729",
+          "https://openalex.org/W2616028256",
+          "https://openalex.org/W2621123093",
+          "https://openalex.org/W2640329709",
+          "https://openalex.org/W2748789698",
+          "https://openalex.org/W2749008552",
+          "https://openalex.org/W2752559890",
+          "https://openalex.org/W2753783305",
+          "https://openalex.org/W2766078762",
+          "https://openalex.org/W2767204723",
+          "https://openalex.org/W2786379237",
+          "https://openalex.org/W2804337238",
+          "https://openalex.org/W2807716166",
+          "https://openalex.org/W2882973660",
+          "https://openalex.org/W2884426148",
+          "https://openalex.org/W2888320512",
+          "https://openalex.org/W2888940765",
+          "https://openalex.org/W2898868990"
+        ],
+        "arxiv_id": "2106.08890",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.030776515151515152,
+        "aliases": [
+          "https://openalex.org/W3169839597"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.95043,
+        "score": 1.95043
+      },
+      {
+        "id": "https://openalex.org/W3167749434",
+        "title": "Maximum Likelihood Training of Score-Based Diffusion Models",
+        "doi": "https://doi.org/10.48550/arxiv.2101.09258",
+        "year": 2021,
+        "abstract": "Score-based diffusion models synthesize samples by reversing a stochastic process that diffuses data to noise, and are trained by minimizing a weighted combination of score matching losses. The log-likelihood of score-based diffusion models can be tractably computed through a connection to continuous normalizing flows, but log-likelihood is not directly optimized by the weighted combination of score matching losses. We show that for a specific weighting scheme, the objective upper bounds the negative log-likelihood, thus enabling approximate maximum likelihood training of score-based diffusion models. We empirically observe that maximum likelihood training consistently improves the likelihood of score-based diffusion models across multiple datasets, stochastic processes, and model architectures. Our best models achieve negative log-likelihoods of 2.83 and 3.76 bits/dim on CIFAR-10 and ImageNet 32x32 without any data augmentation, on a par with state-of-the-art autoregressive models on these tasks.",
+        "authors": [
+          "Yang Sup Song",
+          "Conor Durkan",
+          "Iain Murray",
+          "Stefano Ermon"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 942,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2101.09258",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2021/file/0a9fdbb17feb6ccb7ec405cfb85222c4-Paper.pdf",
+        "references": [
+          "https://openalex.org/W1505878979",
+          "https://openalex.org/W1552154247",
+          "https://openalex.org/W1583912456",
+          "https://openalex.org/W1909320841",
+          "https://openalex.org/W1959608418",
+          "https://openalex.org/W1991111872",
+          "https://openalex.org/W2013035813",
+          "https://openalex.org/W2035364928",
+          "https://openalex.org/W2043371182",
+          "https://openalex.org/W2090816344",
+          "https://openalex.org/W2099057450",
+          "https://openalex.org/W2102268513",
+          "https://openalex.org/W2113300847",
+          "https://openalex.org/W2135044418",
+          "https://openalex.org/W2140574335",
+          "https://openalex.org/W2144144709",
+          "https://openalex.org/W2267126114",
+          "https://openalex.org/W2409550820",
+          "https://openalex.org/W2581236139",
+          "https://openalex.org/W2765233338",
+          "https://openalex.org/W2778792233",
+          "https://openalex.org/W2808746463",
+          "https://openalex.org/W2895434480",
+          "https://openalex.org/W2905634902",
+          "https://openalex.org/W2907938015",
+          "https://openalex.org/W2912298597",
+          "https://openalex.org/W2940744433",
+          "https://openalex.org/W2945959973",
+          "https://openalex.org/W2946117724",
+          "https://openalex.org/W2946551389",
+          "https://openalex.org/W2959300817",
+          "https://openalex.org/W2962736171",
+          "https://openalex.org/W2963170156",
+          "https://openalex.org/W2963636093",
+          "https://openalex.org/W2963981733",
+          "https://openalex.org/W2970555004",
+          "https://openalex.org/W2996897098",
+          "https://openalex.org/W3007345776",
+          "https://openalex.org/W3032032567",
+          "https://openalex.org/W3035384201"
+        ],
+        "arxiv_id": "2101.09258",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03278688524590164,
+        "aliases": [
+          "https://openalex.org/W3167749434"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.90976,
+        "score": 1.90976
+      },
+      {
+        "id": "https://openalex.org/W7196931833",
+        "title": "VarFlow: Proper Scoring-Rule Diffusion Distillation via Energy Matching",
+        "doi": "https://doi.org/10.52202/085713-1847",
+        "year": 2025,
+        "abstract": "",
+        "authors": [
+          "Huiyang Shao",
+          "Xin Xia",
+          "Yuxi Ren",
+          "XING WANG",
+          "Xuefeng Xiao"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 4,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/085713-1847",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.024562989752863168,
+        "aliases": [
+          "https://openalex.org/W7196931833"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.90961,
+        "score": 1.90961
+      },
+      {
+        "id": "https://openalex.org/W2883501959",
+        "title": "Similarity Analysis and Diffusion",
+        "doi": null,
+        "year": 2018,
+        "abstract": "",
+        "authors": [
+          "Khagenrai Jayantkumar Chauhan"
+        ],
+        "venue": null,
+        "citations": 0,
+        "open_access": false,
+        "url": "https://www.amazon.com/Similarity-Analysis-Diffusion-Khagenrai-Chauhan/dp/6137343928",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.027046783625730993,
+        "aliases": [
+          "https://openalex.org/W2883501959"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.87622,
+        "score": 1.87622
+      },
+      {
+        "id": "https://openalex.org/W7163213929",
+        "title": "Score-Control for Hallucination Reduction in Diffusion Models",
+        "doi": "https://doi.org/10.48550/arxiv.2606.00377",
+        "year": 2026,
+        "abstract": "Diffusion models have emerged as the backbone of modern generative AI, powering advances in vision, language, audio and other modalities. Despite their success, they suffer from hallucinations, implausible samples that lie outside the support of true data distribution, which degrade reliability and trust. In this work, we first empirically confirm previously proposed hypothesis that score smoothness causes hallucinations in Image Generation diffusion models and provide a density-based perspective. We further formalize this notion by linking the hallucinations probability mass to lipschitz constant of the learned score function. Motivated by this, we introduce a Variance-Guided Score Modulation (VSM) strategy that controls the score Jacobian, in turn reducing score smoothness and better approximating the ground truth score that decreases hallucinations. Empirical results on synthetic and real-world datasets demonstrate that our approach reduces hallucinations (up to ~25%) while maintaining high fidelity and diversity, providing a principled step toward more reliable diffusion-based image generation. We also propose two benchmark datasets with extreme semantic variation for systematic hallucination evaluation. Code and Datasets are publicly available at https://github.com/bhosalems/VSM.",
+        "authors": [
+          "Mahesh Bhosale",
+          "Naresh Kumar Devulapally",
+          "Abdul Wasi",
+          "Chau Pham",
+          "Vishnu Suresh Lokhande",
+          "David Doermann"
+        ],
+        "venue": "arXiv",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2606.00377",
+        "pdf_url": "https://arxiv.org/pdf/2606.00377",
+        "references": [
+          "https://openalex.org/W2112796928",
+          "https://openalex.org/W2546241758",
+          "https://openalex.org/W2796417745",
+          "https://openalex.org/W2937274663",
+          "https://openalex.org/W2959300817",
+          "https://openalex.org/W3036167779",
+          "https://openalex.org/W3092442149",
+          "https://openalex.org/W3110257065",
+          "https://openalex.org/W3122887982",
+          "https://openalex.org/W3130060171",
+          "https://openalex.org/W3211895319",
+          "https://openalex.org/W3212516020",
+          "https://openalex.org/W4310500489",
+          "https://openalex.org/W4312933868",
+          "https://openalex.org/W4380551188",
+          "https://openalex.org/W4381573345",
+          "https://openalex.org/W4388185854",
+          "https://openalex.org/W4388717724",
+          "https://openalex.org/W4388927954",
+          "https://openalex.org/W4396871259",
+          "https://openalex.org/W4402715899",
+          "https://openalex.org/W4403939214",
+          "https://openalex.org/W4408347147",
+          "https://openalex.org/W4414845289",
+          "https://openalex.org/W4414976350",
+          "https://openalex.org/W4415145279",
+          "https://openalex.org/W4415800649",
+          "https://openalex.org/W4416085611",
+          "https://openalex.org/W4417098391",
+          "https://openalex.org/W6910504945",
+          "https://openalex.org/W7133208595",
+          "https://openalex.org/W7133227015",
+          "https://openalex.org/W7133238235",
+          "https://openalex.org/W7160015214",
+          "https://openalex.org/W7160120524",
+          "https://openalex.org/W7237370443"
+        ],
+        "arxiv_id": "2606.00377",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: Is there uses similarity scores check knowledge diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013513513513513514,
+        "aliases": [
+          "https://openalex.org/W7163213929"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.87544,
+        "score": 1.87544
+      },
+      {
+        "id": "https://openalex.org/W2971219498",
+        "title": "A Contribution to Similarity Measures in the Context of Knowledge Management Systems",
+        "doi": null,
+        "year": 2003,
+        "abstract": "",
+        "authors": [
+          "Manuel Fischer"
+        ],
+        "venue": null,
+        "citations": 0,
+        "open_access": false,
+        "url": "https://graz.pure.elsevier.com/en/publications/a-contribution-to-similarity-measures-in-the-context-of-knowledge",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.023863636363636365,
+        "aliases": [
+          "https://openalex.org/W2971219498"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.86396,
+        "score": 1.86396
+      },
+      {
+        "id": "https://openalex.org/W2262100906",
+        "title": "Diffusion-like recommendation with enhanced similarity of objects",
+        "doi": "https://doi.org/10.1016/j.physa.2016.06.027",
+        "year": 2016,
+        "abstract": "",
+        "authors": [
+          "Ya-Hui An",
+          "Qiang Dong",
+          "Chongjing Sun",
+          "Da-Cheng Nie",
+          "Yan Fu"
+        ],
+        "venue": "Physica A Statistical Mechanics and its Applications",
+        "citations": 21,
+        "open_access": true,
+        "url": "https://doi.org/10.1016/j.physa.2016.06.027",
+        "pdf_url": "https://arxiv.org/pdf/1511.03518",
+        "references": [
+          "https://openalex.org/W1880262756",
+          "https://openalex.org/W1893639437",
+          "https://openalex.org/W1963553570",
+          "https://openalex.org/W1964478986",
+          "https://openalex.org/W1970447570",
+          "https://openalex.org/W1984336972",
+          "https://openalex.org/W1992899758",
+          "https://openalex.org/W2002887509",
+          "https://openalex.org/W2007444087",
+          "https://openalex.org/W2030319410",
+          "https://openalex.org/W2041361001",
+          "https://openalex.org/W2042281163",
+          "https://openalex.org/W2049455633",
+          "https://openalex.org/W2049670925",
+          "https://openalex.org/W2055252587",
+          "https://openalex.org/W2060166436",
+          "https://openalex.org/W2084560547",
+          "https://openalex.org/W2094908976",
+          "https://openalex.org/W2111094216",
+          "https://openalex.org/W2116206254",
+          "https://openalex.org/W2133266261",
+          "https://openalex.org/W2142281120",
+          "https://openalex.org/W2149055390",
+          "https://openalex.org/W2172258615",
+          "https://openalex.org/W3037946710"
+        ],
+        "arxiv_id": "1511.03518",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014925373134328358,
+        "aliases": [
+          "https://openalex.org/W2262100906"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.83067,
+        "score": 1.83067
+      },
+      {
+        "id": "https://openalex.org/W7235822864",
+        "title": "Debiasing Diffusion Models via Score Guidance",
+        "doi": null,
+        "year": 2026,
+        "abstract": "",
+        "authors": [
+          "Piyush Tiwary",
+          "Prabhav Verma",
+          "Prathosh AP"
+        ],
+        "venue": "Transactions on machine learning research",
+        "citations": 2,
+        "open_access": true,
+        "url": "https://openreview.net/pdf?id=vAz8xUHyTe",
+        "pdf_url": "https://openreview.net/pdf?id=vAz8xUHyTe",
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.02458521870286576,
+        "aliases": [
+          "https://openalex.org/W7235822864"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.82314,
+        "score": 1.82314
+      },
+      {
+        "id": "https://openalex.org/W7133210119",
+        "title": "Optimal Transport-Guided Conditional Score-Based Diffusion Model",
+        "doi": "https://doi.org/10.52202/075280-1587",
+        "year": 2023,
+        "abstract": "",
+        "authors": [
+          "Xiang Gu",
+          "Liwei Yang",
+          "Jian Sun",
+          "Zongben Xu"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 19,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/075280-1587",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.02797339593114241,
+        "aliases": [
+          "https://openalex.org/W7133210119"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.81444,
+        "score": 1.81444
+      },
+      {
+        "id": "https://openalex.org/W37417951",
+        "title": "The Knowledge Contained in Similarity Measures",
+        "doi": null,
+        "year": 1995,
+        "abstract": "Of which nature is the knowledge a similarity measure can contain? How to bring the knowledge into the measure? How to retrieve and use the knowledge for actual problems?",
+        "authors": [
+          "Michael M. Richter"
+        ],
+        "venue": "Publication Server of Kaiserslautern University of Technology (Kaiserslautern University of Technology)",
+        "citations": 102,
+        "open_access": false,
+        "url": "https://kluedo.ub.rptu.de/frontdoor/index/index/docId/117",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "The Knowledge Contained in Similarity Measures",
+            "quote_verified": true,
+            "reason": "The text mentions similarity measures and knowledge, but does not mention diffusion models."
+          }
+        ],
+        "rrf": 0.031754032258064516,
+        "aliases": [
+          "https://openalex.org/W37417951"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.80301,
+        "score": 1.80301
+      },
+      {
+        "id": "https://openalex.org/W4402672006",
+        "title": "DiffuCOMET: Contextual Commonsense Knowledge Diffusion",
+        "doi": "https://doi.org/10.18653/v1/2024.acl-long.264",
+        "year": 2024,
+        "abstract": "Inferring contextually-relevant and diverse commonsense to understand narratives remains challenging for knowledge models. In this work, we develop a series of knowledge models, DiffuCOMET, that leverage diffusion to learn to reconstruct the implicit semantic connections between narrative contexts and relevant commonsense knowledge. Across multiple diffusion steps, our method progressively refines a representation of commonsense facts that is anchored to a narrative, producing contextually-relevant and diverse commonsense inferences for an input context. To evaluate DiffuCOMET, we introduce new metrics for commonsense inference that more closely measure knowledge diversity and contextual relevance. Our results on two different benchmarks, ComFact and WebNLG+, show that knowledge generated by DiffuCOMET achieves a better trade-off between commonsense diversity, contextual relevance and alignment to known gold references, compared to baseline knowledge models.",
+        "authors": [
+          "Silin Gao",
+          "Mete Ismayilzada",
+          "Mengjie Zhao",
+          "Hiromi Wakaki",
+          "Yuki Mitsufuji",
+          "Antoine Bosselut"
+        ],
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "citations": 22,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.acl-long.264",
+        "pdf_url": "https://aclanthology.org/2024.acl-long.264.pdf",
+        "references": [
+          "https://openalex.org/W1552847225",
+          "https://openalex.org/W1647671624",
+          "https://openalex.org/W2101105183",
+          "https://openalex.org/W2123301721",
+          "https://openalex.org/W2148488766",
+          "https://openalex.org/W2154652894",
+          "https://openalex.org/W2466175319",
+          "https://openalex.org/W2561529111",
+          "https://openalex.org/W2562836854",
+          "https://openalex.org/W2889002152",
+          "https://openalex.org/W2898867267",
+          "https://openalex.org/W2908510526",
+          "https://openalex.org/W2938704169",
+          "https://openalex.org/W2950339735",
+          "https://openalex.org/W2959300817",
+          "https://openalex.org/W2962736171",
+          "https://openalex.org/W2963825865",
+          "https://openalex.org/W2970641574",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W3034446185",
+          "https://openalex.org/W3093166897",
+          "https://openalex.org/W3094815596",
+          "https://openalex.org/W3104007871",
+          "https://openalex.org/W3122890974",
+          "https://openalex.org/W3131933120",
+          "https://openalex.org/W3171899052",
+          "https://openalex.org/W3172335055",
+          "https://openalex.org/W3199940690",
+          "https://openalex.org/W3207166518",
+          "https://openalex.org/W4226281578",
+          "https://openalex.org/W4226396354",
+          "https://openalex.org/W4285292386",
+          "https://openalex.org/W4300425011",
+          "https://openalex.org/W4312091317",
+          "https://openalex.org/W4312122288",
+          "https://openalex.org/W4385567170",
+          "https://openalex.org/W4385570695",
+          "https://openalex.org/W4385574077",
+          "https://openalex.org/W4385574253"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: Is there uses similarity scores check knowledge diffusion models",
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "DiffuCOMET: Contextual Commonsense Knowledge Diffusion",
+            "quote_verified": true,
+            "reason": "The text discusses knowledge diffusion models, but does not mention using similarity scores to check knowledge."
+          }
+        ],
+        "rrf": 0.0273972602739726,
+        "aliases": [
+          "https://openalex.org/W4402672006"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.78991,
+        "score": 1.78991
+      },
+      {
+        "id": "https://openalex.org/W4364383566",
+        "title": "A Comprehensive Survey on Knowledge Distillation of Diffusion Models",
+        "doi": "https://doi.org/10.48550/arxiv.2304.04262",
+        "year": 2023,
+        "abstract": "Diffusion Models (DMs), also referred to as score-based diffusion models, utilize neural networks to specify score functions. Unlike most other probabilistic models, DMs directly model the score functions, which makes them more flexible to parametrize and potentially highly expressive for probabilistic modeling. DMs can learn fine-grained knowledge, i.e., marginal score functions, of the underlying distribution. Therefore, a crucial research direction is to explore how to distill the knowledge of DMs and fully utilize their potential. Our objective is to provide a comprehensible overview of the modern approaches for distilling DMs, starting with an introduction to DMs and a discussion of the challenges involved in distilling them into neural vector fields. We also provide an overview of the existing works on distilling DMs into both stochastic and deterministic implicit generators. Finally, we review the accelerated diffusion sampling algorithms as a training-free method for distillation. Our tutorial is intended for individuals with a basic understanding of generative models who wish to apply DM's distillation or embark on a research project in this field.",
+        "authors": [
+          "Weijian Luo"
+        ],
+        "venue": "arXiv",
+        "citations": 69,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2304.04262",
+        "pdf_url": "https://arxiv.org/pdf/2304.04262",
+        "references": [
+          "https://openalex.org/W1505878979",
+          "https://openalex.org/W1810943226",
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W1983452151",
+          "https://openalex.org/W2013035813",
+          "https://openalex.org/W2029164135",
+          "https://openalex.org/W2082399300",
+          "https://openalex.org/W2138309709",
+          "https://openalex.org/W2150920547",
+          "https://openalex.org/W2161914416",
+          "https://openalex.org/W2259472270",
+          "https://openalex.org/W2267126114",
+          "https://openalex.org/W2769810959",
+          "https://openalex.org/W2893749619",
+          "https://openalex.org/W2946117724",
+          "https://openalex.org/W2959300817",
+          "https://openalex.org/W2962736171",
+          "https://openalex.org/W2963446712",
+          "https://openalex.org/W2963981733",
+          "https://openalex.org/W2995327724",
+          "https://openalex.org/W3036167779",
+          "https://openalex.org/W3038406429",
+          "https://openalex.org/W3082563516",
+          "https://openalex.org/W3092442149",
+          "https://openalex.org/W3110257065",
+          "https://openalex.org/W3119800657",
+          "https://openalex.org/W3122887982",
+          "https://openalex.org/W3168160162",
+          "https://openalex.org/W4200632170",
+          "https://openalex.org/W4221139906",
+          "https://openalex.org/W4221159371",
+          "https://openalex.org/W4224035735",
+          "https://openalex.org/W4225319995",
+          "https://openalex.org/W4226021997",
+          "https://openalex.org/W4226057201",
+          "https://openalex.org/W4226070784",
+          "https://openalex.org/W4226125322",
+          "https://openalex.org/W4226148126",
+          "https://openalex.org/W4281485151",
+          "https://openalex.org/W4283027669"
+        ],
+        "arxiv_id": "2304.04262",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "A Comprehensive Survey on Knowledge Distillation of Diffusion Models",
+            "quote_verified": true,
+            "reason": "The text discusses knowledge distillation of diffusion models, but does not mention similarity scores to check knowledge."
+          }
+        ],
+        "rrf": 0.030309988518943745,
+        "aliases": [
+          "https://openalex.org/W4364383566"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.77706,
+        "score": 1.77706
+      },
+      {
+        "id": "https://openalex.org/W7133215870",
+        "title": "Knowledge Diffusion for Distillation",
+        "doi": "https://doi.org/10.52202/075280-2849",
+        "year": 2023,
+        "abstract": "The representation gap between teacher and student is an emerging topic in knowledge distillation (KD). To reduce the gap and improve the performance, current methods often resort to complicated training schemes, loss functions, and feature alignments, which are task-specific and feature-specific. In this paper, we state that the essence of these methods is to discard the noisy information and distill the valuable information in the feature, and propose a novel KD method dubbed DiffKD, to explicitly denoise and match features using diffusion models. Our approach is based on the observation that student features typically contain more noises than teacher features due to the smaller capacity of student model. To address this, we propose to denoise student features using a diffusion model trained by teacher features. This allows us to perform better distillation between the refined clean feature and teacher feature. Additionally, we introduce a light-weight diffusion model with a linear autoencoder to reduce the computation cost and an adaptive noise matching module to improve the denoising performance. Extensive experiments demonstrate that DiffKD is effective across various types of features and achieves state-of-the-art performance consistently on image classification, object detection, and semantic segmentation tasks. Code is available at https://github.com/hunto/DiffKD.",
+        "authors": [
+          "Tao Huang",
+          "Yuan Zhang",
+          "Mingkai Zheng",
+          "Shan You",
+          "Fei Wang",
+          "Chen Qian",
+          "Chang Xu"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 165,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/075280-2849",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1690739335",
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W1861492603",
+          "https://openalex.org/W2099001231",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2549139847",
+          "https://openalex.org/W2560023338",
+          "https://openalex.org/W2565639579",
+          "https://openalex.org/W2612445135",
+          "https://openalex.org/W2750432752",
+          "https://openalex.org/W2921853515",
+          "https://openalex.org/W2936864631",
+          "https://openalex.org/W2950141105",
+          "https://openalex.org/W2954054736",
+          "https://openalex.org/W2963140444",
+          "https://openalex.org/W2963163009",
+          "https://openalex.org/W2963351448",
+          "https://openalex.org/W2964241181",
+          "https://openalex.org/W2964309882",
+          "https://openalex.org/W2982157312",
+          "https://openalex.org/W2982770724",
+          "https://openalex.org/W2986357608",
+          "https://openalex.org/W2993466051",
+          "https://openalex.org/W2996569511",
+          "https://openalex.org/W3030901202",
+          "https://openalex.org/W3092442149",
+          "https://openalex.org/W3105676814",
+          "https://openalex.org/W3124819632",
+          "https://openalex.org/W3138516171",
+          "https://openalex.org/W3176459575",
+          "https://openalex.org/W3177196641",
+          "https://openalex.org/W3188026614",
+          "https://openalex.org/W3201822691",
+          "https://openalex.org/W3203532272",
+          "https://openalex.org/W3210296019",
+          "https://openalex.org/W3211605522",
+          "https://openalex.org/W3214153155",
+          "https://openalex.org/W4226426325",
+          "https://openalex.org/W4281917203",
+          "https://openalex.org/W4312309807"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W7133215870"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.74785,
+        "score": 1.74785
+      },
+      {
+        "id": "https://openalex.org/W4377864950",
+        "title": "Is Synthetic Data From Diffusion Models Ready for Knowledge Distillation?",
+        "doi": "https://doi.org/10.48550/arxiv.2305.12954",
+        "year": 2023,
+        "abstract": "Diffusion models have recently achieved astonishing performance in generating high-fidelity photo-realistic images. Given their huge success, it is still unclear whether synthetic images are applicable for knowledge distillation when real images are unavailable. In this paper, we extensively study whether and how synthetic images produced from state-of-the-art diffusion models can be used for knowledge distillation without access to real images, and obtain three key conclusions: (1) synthetic data from diffusion models can easily lead to state-of-the-art performance among existing synthesis-based distillation methods, (2) low-fidelity synthetic images are better teaching materials, and (3) relatively weak classifiers are better teachers. Code is available at https://github.com/zhengli97/DM-KD.",
+        "authors": [
+          "Zheng Li",
+          "Yuxuan Li",
+          "Penghai Zhao",
+          "Renjie Song",
+          "Xiang Li",
+          "Jian Jun Yang"
+        ],
+        "venue": "arXiv",
+        "citations": 38,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2305.12954",
+        "pdf_url": "https://arxiv.org/pdf/2305.12954",
+        "references": [
+          "https://openalex.org/W1686810756",
+          "https://openalex.org/W1690739335",
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2129069237",
+          "https://openalex.org/W2150856297",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2561238782",
+          "https://openalex.org/W2620998106",
+          "https://openalex.org/W2766966408",
+          "https://openalex.org/W2786945063",
+          "https://openalex.org/W2883780447",
+          "https://openalex.org/W2893749619",
+          "https://openalex.org/W2921853515",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2981794819",
+          "https://openalex.org/W2982802130",
+          "https://openalex.org/W2987861506",
+          "https://openalex.org/W2992308087",
+          "https://openalex.org/W2994068082",
+          "https://openalex.org/W2996970889",
+          "https://openalex.org/W3020927126",
+          "https://openalex.org/W3034957837",
+          "https://openalex.org/W3094502228",
+          "https://openalex.org/W3096831136",
+          "https://openalex.org/W3105676814",
+          "https://openalex.org/W3108258117",
+          "https://openalex.org/W3110257065",
+          "https://openalex.org/W3111286375",
+          "https://openalex.org/W3122887982",
+          "https://openalex.org/W3124819632",
+          "https://openalex.org/W3129576130",
+          "https://openalex.org/W3138516171",
+          "https://openalex.org/W3155072588",
+          "https://openalex.org/W3175528029",
+          "https://openalex.org/W3177196641",
+          "https://openalex.org/W3187458216",
+          "https://openalex.org/W3191459272",
+          "https://openalex.org/W3204337703",
+          "https://openalex.org/W3204610735"
+        ],
+        "arxiv_id": "2305.12954",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.02964426877470356,
+        "aliases": [
+          "https://openalex.org/W4377864950"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.74466,
+        "score": 1.74466
+      },
+      {
+        "id": "https://openalex.org/W4317541737",
+        "title": "DeScoD-ECG: Deep Score-Based Diffusion Model for ECG Baseline Wander and Noise Removal",
+        "doi": "https://doi.org/10.1109/jbhi.2023.3237712",
+        "year": 2023,
+        "abstract": "OBJECTIVE: Electrocardiogram (ECG) signals commonly suffer noise interference, such as baseline wander. High-quality and high-fidelity reconstruction of the ECG signals is of great significance to diagnosing cardiovascular diseases. Therefore, this paper proposes a novel ECG baseline wander and noise removal technology. METHODS: We extended the diffusion model in a conditional manner that was specific to the ECG signals, namely the Deep Score-Based Diffusion model for Electrocardiogram baseline wander and noise removal (DeScoD-ECG). Moreover, we deployed a multi-shots averaging strategy that improved signal reconstructions. We conducted the experiments on the QT Database and the MIT-BIH Noise Stress Test Database to verify the feasibility of the proposed method. Baseline methods are adopted for comparison, including traditional digital filter-based and deep learning-based methods. RESULTS: The quantities evaluation results show that the proposed method obtained outstanding performance on four distance-based similarity metrics with at least 20% overall improvement compared with the best baseline method. CONCLUSION: This paper demonstrates the state-of-the-art performance of the DeScoD-ECG for ECG baseline wander and noise removal, which has better approximations of the true data distribution and higher stability under extreme noise corruptions. SIGNIFICANCE: This study is one of the first to extend the conditional diffusion-based generative model for ECG noise removal, and the DeScoD-ECG has the potential to be widely used in biomedical applications.",
+        "authors": [
+          "Huayu Li",
+          "Gregory Ditzler",
+          "Janet Meiling Roveda",
+          "Ao Li"
+        ],
+        "venue": "IEEE Journal of Biomedical and Health Informatics",
+        "citations": 145,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/jbhi.2023.3237712",
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11422060/pdf/nihms-2021443.pdf",
+        "references": [
+          "https://openalex.org/W1522301498",
+          "https://openalex.org/W1901129140",
+          "https://openalex.org/W1959608418",
+          "https://openalex.org/W1972497544",
+          "https://openalex.org/W1979512319",
+          "https://openalex.org/W2013035813",
+          "https://openalex.org/W2025768430",
+          "https://openalex.org/W2044722177",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2097117768",
+          "https://openalex.org/W2115356273",
+          "https://openalex.org/W2129069237",
+          "https://openalex.org/W2148032082",
+          "https://openalex.org/W2154634442",
+          "https://openalex.org/W2162596018",
+          "https://openalex.org/W2162800060",
+          "https://openalex.org/W2165500573",
+          "https://openalex.org/W2166704538",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2520893833",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2791450091",
+          "https://openalex.org/W2879390606",
+          "https://openalex.org/W2886817722",
+          "https://openalex.org/W2945801048",
+          "https://openalex.org/W2959300817",
+          "https://openalex.org/W2962736171",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W3010554449",
+          "https://openalex.org/W3034517989",
+          "https://openalex.org/W3036167779",
+          "https://openalex.org/W3082563516",
+          "https://openalex.org/W3087665158",
+          "https://openalex.org/W3092442149",
+          "https://openalex.org/W3110257065",
+          "https://openalex.org/W3118737132",
+          "https://openalex.org/W3122887982",
+          "https://openalex.org/W3176096490",
+          "https://openalex.org/W3211599330"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: Is there uses similarity scores check knowledge diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://openalex.org/W4317541737"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.73506,
+        "score": 1.73506
+      },
+      {
+        "id": "https://openalex.org/W4226269326",
+        "title": "Palette: Image-to-Image Diffusion Models",
+        "doi": "https://doi.org/10.48550/arxiv.2111.05826",
+        "year": 2021,
+        "abstract": "This paper develops a unified framework for image-to-image translation based on conditional diffusion models and evaluates this framework on four challenging image-to-image translation tasks, namely colorization, inpainting, uncropping, and JPEG restoration. Our simple implementation of image-to-image diffusion models outperforms strong GAN and regression baselines on all tasks, without task-specific hyper-parameter tuning, architecture customization, or any auxiliary loss or sophisticated new techniques needed. We uncover the impact of an L2 vs. L1 loss in the denoising diffusion objective on sample diversity, and demonstrate the importance of self-attention in the neural architecture through empirical studies. Importantly, we advocate a unified evaluation protocol based on ImageNet, with human evaluation and sample quality scores (FID, Inception Score, Classification Accuracy of a pre-trained ResNet-50, and Perceptual Distance against original images). We expect this standardized evaluation protocol to play a role in advancing image-to-image translation research. Finally, we show that a generalist, multi-task diffusion model performs as well or better than task-specific specialist counterparts. Check out https://diffusion-palette.github.io for an overview of the results.",
+        "authors": [
+          "Chitwan Saharia",
+          "William Chan",
+          "Huiwen Chang",
+          "Chris A. Lee",
+          "Jonathan Ho",
+          "Tim Salimans",
+          "David J. Fleet",
+          "Mohammad Norouzi"
+        ],
+        "venue": "arXiv",
+        "citations": 191,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2111.05826",
+        "pdf_url": "https://arxiv.org/pdf/2111.05826",
+        "references": [
+          "https://openalex.org/W134498629",
+          "https://openalex.org/W1959608418",
+          "https://openalex.org/W1993120651",
+          "https://openalex.org/W2092143568",
+          "https://openalex.org/W2095297868",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2121927366",
+          "https://openalex.org/W2142683286",
+          "https://openalex.org/W2173520492",
+          "https://openalex.org/W2214802144",
+          "https://openalex.org/W2295936755",
+          "https://openalex.org/W2308529009",
+          "https://openalex.org/W2326925005",
+          "https://openalex.org/W2409550820",
+          "https://openalex.org/W2552465644",
+          "https://openalex.org/W2553897675",
+          "https://openalex.org/W2554314924",
+          "https://openalex.org/W2581236139",
+          "https://openalex.org/W2584890299",
+          "https://openalex.org/W2586628080",
+          "https://openalex.org/W2605135824",
+          "https://openalex.org/W2607903451",
+          "https://openalex.org/W2613765866",
+          "https://openalex.org/W2618461821",
+          "https://openalex.org/W2630837129",
+          "https://openalex.org/W2732026016",
+          "https://openalex.org/W2738588019",
+          "https://openalex.org/W2741137940",
+          "https://openalex.org/W2753075790",
+          "https://openalex.org/W2768626898",
+          "https://openalex.org/W2798365772",
+          "https://openalex.org/W2807633959",
+          "https://openalex.org/W2819579046",
+          "https://openalex.org/W2911590151",
+          "https://openalex.org/W2914848199",
+          "https://openalex.org/W2921562060",
+          "https://openalex.org/W2945027741",
+          "https://openalex.org/W2948627722",
+          "https://openalex.org/W2954340342",
+          "https://openalex.org/W2962736171"
+        ],
+        "arxiv_id": "2111.05826",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: Is there uses similarity scores check knowledge diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.014084507042253521,
+        "aliases": [
+          "https://openalex.org/W4226269326"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.7175,
+        "score": 1.7175
+      },
+      {
+        "id": "https://openalex.org/W3097291594",
+        "title": "Diffusion Modeling and Intelligence",
+        "doi": null,
+        "year": 2019,
+        "abstract": "",
+        "authors": [
+          "Veronika Lerche",
+          "Mischa von Krause",
+          "Andreas Voß",
+          "Gidon T. Frischkorn",
+          "Anna‐Lena Schubert",
+          "Dirk Hagemann"
+        ],
+        "venue": null,
+        "citations": 0,
+        "open_access": false,
+        "url": "https://osf.io/xpbwe/#!",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.02165262172284644,
+        "aliases": [
+          "https://openalex.org/W3097291594"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.68932,
+        "score": 1.68932
+      },
+      {
+        "id": "https://openalex.org/W7163663103",
+        "title": "Diffusion Models Observe Only Gradients: A Geometric Perspective on Score Matching Errors",
+        "doi": "https://doi.org/10.48550/arxiv.2606.06179",
+        "year": 2026,
+        "abstract": "Score-based diffusion models are typically trained by minimizing the $L^2$ score matching error, and standard theoretical analyses rely on this quantity to bound the sampling discrepancy between the learned and target distributions. Recent work has shown that the score admits an orthogonal decomposition into gradient and solenoidal components in which only the gradient part matters for exact sampling. We apply this decomposition to the score error of trained models and study its quantitative consequences. Since only the gradient component of the error enters the marginal Fokker-Planck dynamics, a model can incur arbitrarily large $L^2$ score error while perfectly matching the target. Starting from this observation, we present three results. First, we derive an upper bound on the Kullback-Leibler divergence that depends only on the observable gradient component of the error. It tightens the standard Girsanov bound for generic score networks and identifies that bound's looseness as the cost of working with path-space rather than marginal-space dynamics. Second, we prove that no non-trivial function of the $L^2$ score error can uniformly lower bound any divergence between the learned and target distributions. Third, we give an estimator of the gradient component, computable from denoising score matching residuals via a dual Sobolev identity, which empirically correlates substantially better with sample quality than the full $L^2$ error.",
+        "authors": [
+          "Naïl Khelifa",
+          "Richard E. Turner",
+          "Ramji Venkataramanan"
+        ],
+        "venue": "arXiv",
+        "citations": 6,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2606.06179",
+        "pdf_url": "https://arxiv.org/pdf/2606.06179",
+        "references": [
+          "https://openalex.org/W18246449",
+          "https://openalex.org/W183133782",
+          "https://openalex.org/W1505878979",
+          "https://openalex.org/W1522301498",
+          "https://openalex.org/W1545761024",
+          "https://openalex.org/W1585160083",
+          "https://openalex.org/W1901129140",
+          "https://openalex.org/W1967421663",
+          "https://openalex.org/W1985506636",
+          "https://openalex.org/W1991111872",
+          "https://openalex.org/W2013035813",
+          "https://openalex.org/W2033812898",
+          "https://openalex.org/W2051144468",
+          "https://openalex.org/W2054723044",
+          "https://openalex.org/W2071048859",
+          "https://openalex.org/W2071796031",
+          "https://openalex.org/W2083731191",
+          "https://openalex.org/W2090816344",
+          "https://openalex.org/W2094649962",
+          "https://openalex.org/W2112796928",
+          "https://openalex.org/W2137983211",
+          "https://openalex.org/W2161914416",
+          "https://openalex.org/W2278678287",
+          "https://openalex.org/W2317977625",
+          "https://openalex.org/W2750384547",
+          "https://openalex.org/W2803629276",
+          "https://openalex.org/W2946117724",
+          "https://openalex.org/W2959300817",
+          "https://openalex.org/W2962736171",
+          "https://openalex.org/W2963097630",
+          "https://openalex.org/W2963981733",
+          "https://openalex.org/W3082030075",
+          "https://openalex.org/W3121345697",
+          "https://openalex.org/W3155914913",
+          "https://openalex.org/W3167749434",
+          "https://openalex.org/W4238209390",
+          "https://openalex.org/W4255839052",
+          "https://openalex.org/W4296957262",
+          "https://openalex.org/W4308245117",
+          "https://openalex.org/W4313142698"
+        ],
+        "arxiv_id": "2606.06179",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.02548701298701299,
+        "aliases": [
+          "https://openalex.org/W7163663103"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.68559,
+        "score": 1.68559
+      },
+      {
+        "id": "https://openalex.org/W7225247962",
+        "title": "Bidirectional Centered Score Matching for Discrete Diffusion Distillation",
+        "doi": "https://doi.org/10.48550/arxiv.2611.04279",
+        "year": 2026,
+        "abstract": "Discrete diffusion models with parallel decoding are often distilled using token-wise KL objectives. Although token-wise KL exactly matches the corresponding product-form block distributions, its probability-space optimization geometry and teacher-only candidate truncation may provide insufficient supervision under aggressive few-step distillation. Concrete Score Matching (CSM) provides an alternative within-position objective by aligning relative logit geometry, but its complete pairwise form incurs \\mathcal{O}(|\\mathcal{V}|^2) complexity. We propose Bidirectional Centered Score Matching (BCSM), an efficient within-position distillation objective that constructs an \\mathcal{O}(K) bidirectional active set, reduces pairwise comparisons to \\mathcal{O}(K^2), and factorizes them into an \\mathcal{O}(K) objective. We further introduce cross-timestep transition alignment. Experiments demonstrate strong quality--efficiency trade-offs, including up to 6\\times NFE reduction with a 16.9\\% relative HumanEval gain and a 15.1\\% relative MMMU gain at single-step inference.",
+        "authors": [
+          "Peng Tu",
+          "Baoyou Chen",
+          "Haoyuan Xia",
+          "Zilong Dong",
+          "Weihao Yuan",
+          "Siyu Zhu"
+        ],
+        "venue": "arXiv",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2611.04279",
+        "pdf_url": "https://arxiv.org/pdf/2611.04279",
+        "references": [
+          "https://openalex.org/W1505878979",
+          "https://openalex.org/W2097749765",
+          "https://openalex.org/W2134797427",
+          "https://openalex.org/W2300770211",
+          "https://openalex.org/W2307512708",
+          "https://openalex.org/W2767206889",
+          "https://openalex.org/W2986772082",
+          "https://openalex.org/W3119280808",
+          "https://openalex.org/W3134642945",
+          "https://openalex.org/W3176120057",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3187295906",
+          "https://openalex.org/W3195140297",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4323076585",
+          "https://openalex.org/W4387356472",
+          "https://openalex.org/W4391631876",
+          "https://openalex.org/W4393968834",
+          "https://openalex.org/W4402667890",
+          "https://openalex.org/W4402726956",
+          "https://openalex.org/W4405399726",
+          "https://openalex.org/W4405655184",
+          "https://openalex.org/W4407679583",
+          "https://openalex.org/W4412944986",
+          "https://openalex.org/W4412945260",
+          "https://openalex.org/W4413157125",
+          "https://openalex.org/W4414580978",
+          "https://openalex.org/W4416048624",
+          "https://openalex.org/W4416051103",
+          "https://openalex.org/W4416453495",
+          "https://openalex.org/W7106708636",
+          "https://openalex.org/W7126246327",
+          "https://openalex.org/W7131909422",
+          "https://openalex.org/W7133190699",
+          "https://openalex.org/W7133216024",
+          "https://openalex.org/W7155057621",
+          "https://openalex.org/W7196930709"
+        ],
+        "arxiv_id": "2611.04279",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.02368937482478273,
+        "aliases": [
+          "https://openalex.org/W7225247962"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.68354,
+        "score": 1.68354
+      },
+      {
+        "id": "https://openalex.org/W4415795203",
+        "title": "DiffuLT: Diffusion for Long-tail Recognition Without External Knowledge",
+        "doi": "https://doi.org/10.52202/079017-3909",
+        "year": 2024,
+        "abstract": "",
+        "authors": [
+          "Jie Shao",
+          "Ke Zhu",
+          "Hanxiao Zhang",
+          "Jianxin Wu"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 34,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/079017-3909",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.014084507042253521,
+        "aliases": [
+          "https://openalex.org/W4415795203"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.68299,
+        "score": 1.68299
+      },
+      {
+        "id": "https://openalex.org/W4387389994",
+        "title": "On Memorization in Diffusion Models",
+        "doi": "https://doi.org/10.48550/arxiv.2310.02664",
+        "year": 2025,
+        "abstract": "Due to their capacity to generate novel and high-quality samples, diffusion models have attracted significant research interest in recent years. Notably, the typical training objective of diffusion models, i.e., denoising score matching, has a closed-form optimal solution that can only generate training data replicating samples. This indicates that a memorization behavior is theoretically expected, which contradicts the common generalization ability of state-of-the-art diffusion models, and thus calls for a deeper understanding. Looking into this, we first observe that memorization behaviors tend to occur on smaller-sized datasets, which motivates our definition of effective model memorization (EMM), a metric measuring the maximum size of training data at which a learned diffusion model approximates its theoretical optimum. Then, we quantify the impact of the influential factors on these memorization behaviors in terms of EMM, focusing primarily on data distribution, model configuration, and training procedure. Besides comprehensive empirical results identifying the influential factors, we surprisingly find that conditioning training data on uninformative random labels can significantly trigger the memorization in diffusion models. Our study holds practical significance for diffusion model users and offers clues to theoretical research in deep generative models. Code is available at https://github.com/sail-sg/DiffMemorize.",
+        "authors": [
+          "Xiangming Gu",
+          "Chao‐Hai Du",
+          "Tianyu Pang",
+          "Chongxuan Li",
+          "Min Lin",
+          "Ye Wang"
+        ],
+        "venue": "Transactions on machine learning research",
+        "citations": 190,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2310.02664",
+        "pdf_url": "https://openreview.net/pdf?id=D3DBqvSDbj",
+        "references": [
+          "https://openalex.org/W1901129140",
+          "https://openalex.org/W2013035813",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2183341477",
+          "https://openalex.org/W2523060838",
+          "https://openalex.org/W2622263826",
+          "https://openalex.org/W2950181023",
+          "https://openalex.org/W2950220847",
+          "https://openalex.org/W2954975122",
+          "https://openalex.org/W2959300817",
+          "https://openalex.org/W2962736171",
+          "https://openalex.org/W2963981733",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W3035384201",
+          "https://openalex.org/W3092442149",
+          "https://openalex.org/W3100352836",
+          "https://openalex.org/W3103242287",
+          "https://openalex.org/W3112689365",
+          "https://openalex.org/W3118901667",
+          "https://openalex.org/W3121345697",
+          "https://openalex.org/W3122887982",
+          "https://openalex.org/W3167804700",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3182247219",
+          "https://openalex.org/W3212449366",
+          "https://openalex.org/W4214510510",
+          "https://openalex.org/W4221149941",
+          "https://openalex.org/W4221159672",
+          "https://openalex.org/W4224035735",
+          "https://openalex.org/W4226125322",
+          "https://openalex.org/W4298185360",
+          "https://openalex.org/W4298187450",
+          "https://openalex.org/W4312933868",
+          "https://openalex.org/W4318718996",
+          "https://openalex.org/W4318719586",
+          "https://openalex.org/W4327993127",
+          "https://openalex.org/W4378473791",
+          "https://openalex.org/W4384918549",
+          "https://openalex.org/W4386065887",
+          "https://openalex.org/W4386076098"
+        ],
+        "arxiv_id": "2310.02664",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://openalex.org/W4387389994"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.65719,
+        "score": 1.65719
+      },
+      {
+        "id": "https://openalex.org/W3205399766",
+        "title": "Score-based diffusion models for accelerated MRI",
+        "doi": "https://doi.org/10.1016/j.media.2022.102479",
+        "year": 2022,
+        "abstract": "",
+        "authors": [
+          "Hyungjin Chung",
+          "Jong Chul Ye"
+        ],
+        "venue": "Medical Image Analysis",
+        "citations": 691,
+        "open_access": true,
+        "url": "https://doi.org/10.1016/j.media.2022.102479",
+        "pdf_url": "https://arxiv.org/pdf/2110.05243",
+        "references": [
+          "https://openalex.org/W66838807",
+          "https://openalex.org/W582134693",
+          "https://openalex.org/W1505878979",
+          "https://openalex.org/W1840847274",
+          "https://openalex.org/W1901129140",
+          "https://openalex.org/W1971159979",
+          "https://openalex.org/W2013035813",
+          "https://openalex.org/W2013816305",
+          "https://openalex.org/W2014547837",
+          "https://openalex.org/W2018760046",
+          "https://openalex.org/W2101675075",
+          "https://openalex.org/W2111388536",
+          "https://openalex.org/W2129069237",
+          "https://openalex.org/W2145020729",
+          "https://openalex.org/W2146428261",
+          "https://openalex.org/W2153374208",
+          "https://openalex.org/W2164278908",
+          "https://openalex.org/W2442117232",
+          "https://openalex.org/W2588955600",
+          "https://openalex.org/W2600383743",
+          "https://openalex.org/W2739748921",
+          "https://openalex.org/W2766527293",
+          "https://openalex.org/W2893749619",
+          "https://openalex.org/W2900756484",
+          "https://openalex.org/W2904367110",
+          "https://openalex.org/W2913314773",
+          "https://openalex.org/W2922772346",
+          "https://openalex.org/W2946117724",
+          "https://openalex.org/W2947708079",
+          "https://openalex.org/W2959300817",
+          "https://openalex.org/W2963470893",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2973306787",
+          "https://openalex.org/W2995327724",
+          "https://openalex.org/W3008759432",
+          "https://openalex.org/W3016717055",
+          "https://openalex.org/W3034546843",
+          "https://openalex.org/W3035028608",
+          "https://openalex.org/W3035384201",
+          "https://openalex.org/W3036167779"
+        ],
+        "arxiv_id": "2110.05243",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: Is there uses similarity scores check knowledge diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.01639344262295082,
+        "aliases": [
+          "https://openalex.org/W3205399766"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.64407,
+        "score": 1.64407
+      },
+      {
+        "id": "https://openalex.org/W4409248685",
+        "title": "Ditto: Accelerating Diffusion Model via Temporal Value Similarity",
+        "doi": "https://doi.org/10.1109/hpca61900.2025.00035",
+        "year": 2025,
+        "abstract": "Diffusion models achieve superior performance in image generation tasks. However, it incurs significant computation overheads due to its iterative structure. To address these overheads, we analyze this iterative structure and observe that adjacent time steps in diffusion models exhibit high value similarity, leading to narrower differences between consecutive time steps. We adapt these characteristics to a quantized diffusion model and reveal that the majority of these differences can be represented with reduced bit-width, and even zero. Based on our observations, we propose the Ditto algorithm, a difference processing algorithm that leverages temporal similarity with quantization to enhance the efficiency of diffusion models. By exploiting the narrower differences and the distributive property of layer operations, it performs full bit-width operations for the initial time step and processes subsequent steps with temporal differences. In addition, Ditto execution flow optimization is designed to mitigate the memory overhead of temporal difference processing, further boosting the efficiency of the Ditto algorithm. We also design the Ditto hardware, a specialized hardware accelerator, fully exploiting the dynamic characteristics of the proposed algorithm. As a result, the Ditto hardware achieves up to $1.5 \\times$ speedup and 17.74% energy saving compared to other accelerators.",
+        "authors": [
+          "Sungbin Kim",
+          "Hyunwuk Lee",
+          "Wonho Cho",
+          "Mincheol Park",
+          "Won Woo Ro"
+        ],
+        "venue": "IEEE International Symposium on High-Performance Computer Architecture (HPCA)",
+        "citations": 46,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/hpca61900.2025.00035",
+        "pdf_url": "https://arxiv.org/pdf/2501.11211",
+        "references": [
+          "https://openalex.org/W24089286",
+          "https://openalex.org/W967544008",
+          "https://openalex.org/W1861492603",
+          "https://openalex.org/W1959608418",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2119144962",
+          "https://openalex.org/W2120000030",
+          "https://openalex.org/W2432004435",
+          "https://openalex.org/W2464177207",
+          "https://openalex.org/W2541839172",
+          "https://openalex.org/W2788838111",
+          "https://openalex.org/W2796649226",
+          "https://openalex.org/W2803549871",
+          "https://openalex.org/W2883899390",
+          "https://openalex.org/W2904327456",
+          "https://openalex.org/W2904773682",
+          "https://openalex.org/W2931118404",
+          "https://openalex.org/W2946572707",
+          "https://openalex.org/W2952777853",
+          "https://openalex.org/W2963367920",
+          "https://openalex.org/W2963981733",
+          "https://openalex.org/W2964347220",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2979439447",
+          "https://openalex.org/W2979515806",
+          "https://openalex.org/W2980084320",
+          "https://openalex.org/W3008659735",
+          "https://openalex.org/W3036167779",
+          "https://openalex.org/W3043406639",
+          "https://openalex.org/W3043504674",
+          "https://openalex.org/W3092442149",
+          "https://openalex.org/W3096831136",
+          "https://openalex.org/W3108690123",
+          "https://openalex.org/W3122887982",
+          "https://openalex.org/W3140099337",
+          "https://openalex.org/W3140633421",
+          "https://openalex.org/W3153469116",
+          "https://openalex.org/W3153887752",
+          "https://openalex.org/W3155072588",
+          "https://openalex.org/W3158020960"
+        ],
+        "arxiv_id": "2501.11211",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: Is there uses similarity scores check knowledge diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://openalex.org/W4409248685"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.6199,
+        "score": 1.6199
+      },
+      {
+        "id": "https://openalex.org/W2112938810",
+        "title": "How Realistic Should Knowledge Diffusion Models Be?",
+        "doi": null,
+        "year": 2007,
+        "abstract": "Knowledge diffusion models typically involve two main features: an underlying social network topology on one side, and a particular design of interaction rules driving knowledge transmission on the other side. Acknowledging the need for realistic topologies and adoption behaviors backed by empirical measurements, it becomes unclear how accurately existing models render real-world phenomena: if indeed both topology and transmission mechanisms have a key impact on these phenomena, to which extent does the use of more or less stylized assumptions affect modeling results? In order to evaluate various classical topologies and mechanisms, we push the comparison to more empirical benchmarks: real-world network structures and empirically measured mechanisms. Special attention is paid to appraising the discrepancy between diffusion phenomena (i) on some real network topologies vs. various kinds of scale-free networks, and (ii) using an empirically-measured transmission mechanism, compared with canonical appropriate models such as threshold models. We find very sensible differences between the more realistic settings and their traditional stylized counterparts. On the whole, our point is thus also epistemological by insisting that models should be tested against simulation-based empirical benchmarks.",
+        "authors": [
+          "Jean‐Philippe Cointet",
+          "Camille Roth"
+        ],
+        "venue": "HAL",
+        "citations": 85,
+        "open_access": true,
+        "url": "https://hal.inrae.fr/hal-02653732",
+        "pdf_url": "https://hal.inrae.fr/hal-02653732v1/document",
+        "references": [
+          "https://openalex.org/W127743642",
+          "https://openalex.org/W1495750374",
+          "https://openalex.org/W1501825524",
+          "https://openalex.org/W1576418684",
+          "https://openalex.org/W1582135188",
+          "https://openalex.org/W1654194294",
+          "https://openalex.org/W1847708015",
+          "https://openalex.org/W1914027636",
+          "https://openalex.org/W1974900022",
+          "https://openalex.org/W1976246173",
+          "https://openalex.org/W1982442837",
+          "https://openalex.org/W1983454294",
+          "https://openalex.org/W1994883697",
+          "https://openalex.org/W1994918139",
+          "https://openalex.org/W1996294374",
+          "https://openalex.org/W2000159446",
+          "https://openalex.org/W2002689588",
+          "https://openalex.org/W2008620264",
+          "https://openalex.org/W2021314079",
+          "https://openalex.org/W2021884758",
+          "https://openalex.org/W2030539428",
+          "https://openalex.org/W2034586501",
+          "https://openalex.org/W2037881439",
+          "https://openalex.org/W2038063928",
+          "https://openalex.org/W2038195874",
+          "https://openalex.org/W2039473144",
+          "https://openalex.org/W2041157860",
+          "https://openalex.org/W2044881936",
+          "https://openalex.org/W2049607688",
+          "https://openalex.org/W2053761479",
+          "https://openalex.org/W2059239694",
+          "https://openalex.org/W2061820396",
+          "https://openalex.org/W2065153599",
+          "https://openalex.org/W2070581732",
+          "https://openalex.org/W2073627497",
+          "https://openalex.org/W2077896874",
+          "https://openalex.org/W2096296558",
+          "https://openalex.org/W2104085672",
+          "https://openalex.org/W2105535951",
+          "https://openalex.org/W2109469951"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.03125763125763126,
+        "aliases": [
+          "https://openalex.org/W2112938810"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.61654,
+        "score": 1.61654
+      },
+      {
+        "id": "https://openalex.org/W7133206742",
+        "title": "Unifying GANs and Score-Based Diffusion as Generative Particle Models",
+        "doi": "https://doi.org/10.52202/075280-2610",
+        "year": 2023,
+        "abstract": "",
+        "authors": [
+          "Jean-Yves Franceschi",
+          "Mike Gartrell",
+          "Ludovic Dos Santos",
+          "Thibaut Issenhuth",
+          "Emmanuel de Bézenac",
+          "Mickaël Chen",
+          "Alain Rakotomamonjy"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 29,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/075280-2610",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://openalex.org/W7133206742"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.61027,
+        "score": 1.61027
+      },
+      {
+        "id": "https://openalex.org/W3045953024",
+        "title": "Diffusion-based models for semantic relatedness",
+        "doi": "https://doi.org/10.13025/15783",
+        "year": 2020,
+        "abstract": "The assessment of semantic relatedness for a given pair of entities in a knowledge graph has become a critical step in a wide variety of artificial intelligence tasks, including but not restricted to fields such as machine learning, natural language processing, and information retrieval. Semantic relatedness is a generalisation of semantic similarity; entities are semantically assessed by virtue of their relationships in the knowledge graph rather than by their inherent similarity. Semantic relatedness measures have been widely addressed in the research literature, producing a wide range of relatedness functions. These functions require to enumerate paths between entities, using a simple and yet powerful intuition: the more the number of paths connecting the entities, the more related. However, extracting paths from knowledge graphs is computationally expensive. Since the number of paths increases exponentially with the number of edges, a denser graph affects the tractability of the assessment. This issue becomes critical in online services where potential computational bottlenecks can be a point of failure and delays. In this thesis, we introduce an approach to semantic relatedness based on diffusion processes over knowledge graphs. We argue that diffusion processes can replace paths as the source of semantics without affecting the performance of these measures in real-world applications. We formalise this form of relatedness, and we compare them against their path-based cousins. We also study the methods to compute diffusion in large knowledge graphs. Our findings show that diffusion-based models behave similarly to path-based ones in terms of ranking of entity pairs and have a better computational performance. We evaluate the computational cost of our models and give recommendations to build real-world applications from them. To this end, we tested and evaluated our model in two relevant applications: entity retrieval in knowledge graphs and entity linking over streams of text. In the former, we introduced a two-stage retrieval model that combined a standard information retrieval model with a re-rank function based on our form of relatedness. In the latter, our model was able to overcome the computational bottleneck of linking entities in microblog posts using diffusion-based relatedness models and producing annotations in the text.",
+        "authors": [
+          "Pablo Torres-Tramón"
+        ],
+        "venue": "Arrow@dit (Dublin Institute of Technology)",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.13025/15783",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W84343632",
+          "https://openalex.org/W86887328",
+          "https://openalex.org/W102708294",
+          "https://openalex.org/W158057341",
+          "https://openalex.org/W755194005",
+          "https://openalex.org/W1552532642",
+          "https://openalex.org/W1614298861",
+          "https://openalex.org/W1811370290",
+          "https://openalex.org/W1814992895",
+          "https://openalex.org/W1859313536",
+          "https://openalex.org/W1969483458",
+          "https://openalex.org/W1973113631",
+          "https://openalex.org/W1977001983",
+          "https://openalex.org/W1997069618",
+          "https://openalex.org/W1997189720",
+          "https://openalex.org/W2011329312",
+          "https://openalex.org/W2016273060",
+          "https://openalex.org/W2018850201",
+          "https://openalex.org/W2022166150",
+          "https://openalex.org/W2022871093",
+          "https://openalex.org/W2026417691",
+          "https://openalex.org/W2030319410",
+          "https://openalex.org/W2046217376",
+          "https://openalex.org/W2049534074",
+          "https://openalex.org/W2055518963",
+          "https://openalex.org/W2059076129",
+          "https://openalex.org/W2067438047",
+          "https://openalex.org/W2070376917",
+          "https://openalex.org/W2070740689",
+          "https://openalex.org/W2080100102",
+          "https://openalex.org/W2080133951",
+          "https://openalex.org/W2082603400",
+          "https://openalex.org/W2094728533",
+          "https://openalex.org/W2096765155",
+          "https://openalex.org/W2097807612",
+          "https://openalex.org/W2098345921",
+          "https://openalex.org/W2102381086",
+          "https://openalex.org/W2110311637",
+          "https://openalex.org/W2112090702",
+          "https://openalex.org/W2115913366"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.023015873015873017,
+        "aliases": [
+          "https://openalex.org/W3045953024"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.60479,
+        "score": 1.60479
+      },
+      {
+        "id": "https://openalex.org/W3119537809",
+        "title": "A review of text-based and knowledge-based semantic similarity measures",
+        "doi": null,
+        "year": 2017,
+        "abstract": "",
+        "authors": [
+          "António Ribeiro",
+          "Liang Yu Zhao",
+          "Alessandra Alaniz Macedo"
+        ],
+        "venue": null,
+        "citations": 1,
+        "open_access": false,
+        "url": "https://repositorio.usp.br/item/002925765",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+          "coverage repair: Is there a paper that uses similarity scores to check knowledge in diffusion models"
+        ],
+        "criteria": [],
+        "rrf": 0.02224694104560623,
+        "aliases": [
+          "https://openalex.org/W3119537809"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.59838,
+        "score": 1.59838
+      }
+    ],
+    "usage": {
+      "api_calls": 5,
+      "cache_hits": 0,
+      "llm_calls": 7,
+      "models_used": [
+        "gemini-2.5-flash",
+        "gemini-3.6-flash"
+      ]
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [
+      {
+        "id": "c1",
+        "text": "Is there a paper that uses similarity scores to check knowledge in diffusion models"
+      }
+    ],
+    "repaired": true,
+    "warnings": [],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W7163663103",
+        "target": "https://openalex.org/W3167749434"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W3167749434",
+        "https://openalex.org/W4387389994",
+        "https://openalex.org/W7133215870",
+        "https://openalex.org/W37417951",
+        "https://openalex.org/W2112938810",
+        "https://openalex.org/W3169839597",
+        "https://openalex.org/W4364383566",
+        "https://openalex.org/W2892013486",
+        "https://openalex.org/W4377864950",
+        "https://openalex.org/W4287891043",
+        "https://openalex.org/W4415795203",
+        "https://openalex.org/W7133210119",
+        "https://openalex.org/W4402672006",
+        "https://openalex.org/W4400519205",
+        "https://openalex.org/W4389072926",
+        "https://openalex.org/W2883501959",
+        "https://openalex.org/W4410361838",
+        "https://openalex.org/W2578085289",
+        "https://openalex.org/W7236521788",
+        "https://openalex.org/W7163663103",
+        "https://openalex.org/W4415309294",
+        "https://openalex.org/W7196942085",
+        "https://openalex.org/W4415330138",
+        "https://openalex.org/W7196931833",
+        "https://openalex.org/W7235822864",
+        "https://openalex.org/W3159724366",
+        "https://openalex.org/W7225247962",
+        "https://openalex.org/W2971219498",
+        "https://openalex.org/W3097291594",
+        "https://openalex.org/W3045953024",
+        "https://openalex.org/W4417077305",
+        "https://openalex.org/W7125165027",
+        "https://openalex.org/W3119537809",
+        "https://openalex.org/W7124781878",
+        "https://openalex.org/W7196990308",
+        "https://openalex.org/W4241783026",
+        "https://openalex.org/W4318305084",
+        "https://openalex.org/W7202206203",
+        "https://openalex.org/W4321065599",
+        "https://openalex.org/W7225617041"
+      ],
+      "rrf": [
+        "https://openalex.org/W4402672006",
+        "https://openalex.org/W3205399766",
+        "https://openalex.org/W3167749434",
+        "https://openalex.org/W1959608418",
+        "https://openalex.org/W4280605483",
+        "https://openalex.org/W4387389994",
+        "https://openalex.org/W1821462560",
+        "https://openalex.org/W4402713133",
+        "https://openalex.org/W7133215870",
+        "https://openalex.org/W1945616565",
+        "https://openalex.org/W4409248685",
+        "https://openalex.org/W37417951",
+        "https://openalex.org/W1673923490",
+        "https://openalex.org/W4386076098",
+        "https://openalex.org/W2112938810",
+        "https://openalex.org/W2605350416",
+        "https://openalex.org/W2892245027",
+        "https://openalex.org/W3169839597",
+        "https://openalex.org/W1909320841",
+        "https://openalex.org/W4404448333",
+        "https://openalex.org/W4364383566",
+        "https://openalex.org/W2283196293",
+        "https://openalex.org/W4317541737",
+        "https://openalex.org/W2892013486",
+        "https://openalex.org/W2184957013",
+        "https://openalex.org/W4386746103",
+        "https://openalex.org/W4377864950",
+        "https://openalex.org/W1583912456",
+        "https://openalex.org/W4390872325",
+        "https://openalex.org/W4287891043",
+        "https://openalex.org/W1505878979",
+        "https://openalex.org/W4226269326",
+        "https://openalex.org/W4415795203",
+        "https://openalex.org/W2250342289",
+        "https://openalex.org/W4318719586",
+        "https://openalex.org/W7133210119",
+        "https://openalex.org/W2509893387",
+        "https://openalex.org/W1991111872",
+        "https://openalex.org/W7163213929",
+        "https://openalex.org/W4400519205",
+        "https://openalex.org/W2010187764",
+        "https://openalex.org/W4366688184",
+        "https://openalex.org/W4389072926",
+        "https://openalex.org/W1942295288",
+        "https://openalex.org/W2104347822",
+        "https://openalex.org/W2883501959",
+        "https://openalex.org/W1552154247",
+        "https://openalex.org/W4384788104",
+        "https://openalex.org/W4410361838",
+        "https://openalex.org/W1985205072",
+        "https://openalex.org/W4413144994",
+        "https://openalex.org/W2578085289",
+        "https://openalex.org/W1976892921",
+        "https://openalex.org/W4402549130",
+        "https://openalex.org/W7236521788",
+        "https://openalex.org/W4396747035",
+        "https://openalex.org/W7163663103",
+        "https://openalex.org/W4385284180",
+        "https://openalex.org/W4415309294",
+        "https://openalex.org/W4390100419"
+      ],
+      "rerank": [
+        "https://openalex.org/W4410361838",
+        "https://openalex.org/W3169839597",
+        "https://openalex.org/W3167749434",
+        "https://openalex.org/W2883501959",
+        "https://openalex.org/W7163213929",
+        "https://openalex.org/W4402549130",
+        "https://openalex.org/W7133210119",
+        "https://openalex.org/W37417951",
+        "https://openalex.org/W4402672006",
+        "https://openalex.org/W4364383566",
+        "https://openalex.org/W7133215870",
+        "https://openalex.org/W4377864950",
+        "https://openalex.org/W4317541737",
+        "https://openalex.org/W4226269326",
+        "https://openalex.org/W7163663103",
+        "https://openalex.org/W4415795203",
+        "https://openalex.org/W2104347822",
+        "https://openalex.org/W4387389994",
+        "https://openalex.org/W3205399766",
+        "https://openalex.org/W4409248685",
+        "https://openalex.org/W2112938810",
+        "https://openalex.org/W4386076098",
+        "https://openalex.org/W4404448333",
+        "https://openalex.org/W7236521788",
+        "https://openalex.org/W2578085289",
+        "https://openalex.org/W4287891043",
+        "https://openalex.org/W4390100419",
+        "https://openalex.org/W4366688184",
+        "https://openalex.org/W4400519205",
+        "https://openalex.org/W4390872325",
+        "https://openalex.org/W4402713133",
+        "https://openalex.org/W4318719586",
+        "https://openalex.org/W4415309294",
+        "https://openalex.org/W4280605483",
+        "https://openalex.org/W4413144994",
+        "https://openalex.org/W4385284180",
+        "https://openalex.org/W4389072926",
+        "https://openalex.org/W1821462560",
+        "https://openalex.org/W2892245027",
+        "https://openalex.org/W4396747035",
+        "https://openalex.org/W4384788104",
+        "https://openalex.org/W1991111872",
+        "https://openalex.org/W4386746103",
+        "https://openalex.org/W2250342289",
+        "https://openalex.org/W1976892921",
+        "https://openalex.org/W1505878979",
+        "https://openalex.org/W1985205072",
+        "https://openalex.org/W2892013486",
+        "https://openalex.org/W1909320841",
+        "https://openalex.org/W1959608418",
+        "https://openalex.org/W1583912456",
+        "https://openalex.org/W1942295288",
+        "https://openalex.org/W2184957013",
+        "https://openalex.org/W2283196293",
+        "https://openalex.org/W2010187764",
+        "https://openalex.org/W1945616565",
+        "https://openalex.org/W1673923490",
+        "https://openalex.org/W2605350416",
+        "https://openalex.org/W1552154247",
+        "https://openalex.org/W2509893387"
+      ]
+    },
+    "candidate_index": {
+      "https://openalex.org/W3205399766": {
+        "title": "Score-based diffusion models for accelerated MRI",
+        "year": 2022
+      },
+      "https://openalex.org/W4280605483": {
+        "title": "Diffusion Models for Adversarial Purification",
+        "year": 2022
+      },
+      "https://openalex.org/W4402713133": {
+        "title": "MMA-Diffusion: MultiModal Attack on Diffusion Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4409248685": {
+        "title": "Ditto: Accelerating Diffusion Model via Temporal Value Similarity",
+        "year": 2025
+      },
+      "https://openalex.org/W4386076098": {
+        "title": "Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models",
+        "year": 2023
+      },
+      "https://openalex.org/W2892245027": {
+        "title": "Empirical evidence for the diffusion of knowledge in land use change",
+        "year": 2018
+      },
+      "https://openalex.org/W4404448333": {
+        "title": "Dynamical regimes of diffusion models",
+        "year": 2024
+      },
+      "https://openalex.org/W4317541737": {
+        "title": "DeScoD-ECG: Deep Score-Based Diffusion Model for ECG Baseline Wander and Noise Removal",
+        "year": 2023
+      },
+      "https://openalex.org/W4386746103": {
+        "title": "A Diffusion Model for POI Recommendation",
+        "year": 2023
+      },
+      "https://openalex.org/W4390872325": {
+        "title": "Versatile Diffusion: Text, Images and Variations All in One Diffusion Model",
+        "year": 2023
+      },
+      "https://openalex.org/W4226269326": {
+        "title": "Palette: Image-to-Image Diffusion Models",
+        "year": 2021
+      },
+      "https://openalex.org/W4318719586": {
+        "title": "Extracting Training Data from Diffusion Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4402672006": {
+        "title": "DiffuCOMET: Contextual Commonsense Knowledge Diffusion",
+        "year": 2024
+      },
+      "https://openalex.org/W7163213929": {
+        "title": "Score-Control for Hallucination Reduction in Diffusion Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4366688184": {
+        "title": "Microstructure reconstruction using diffusion-based generative models",
+        "year": 2023
+      },
+      "https://openalex.org/W2104347822": {
+        "title": "The Diffusion of Ethnic Violence in Germany: The Role of Social Similarity",
+        "year": 2009
+      },
+      "https://openalex.org/W4384788104": {
+        "title": "Synthetic ECG Signal Generation Using Probabilistic Diffusion Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4413144994": {
+        "title": "Scaling Inference Time Compute for Diffusion Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4402549130": {
+        "title": "SADI: Similarity-Aware Diffusion Model-Based Imputation for Incomplete Temporal EHR Data.",
+        "year": 2024
+      },
+      "https://openalex.org/W4396747035": {
+        "title": "Video Diffusion Models: A Survey",
+        "year": 2024
+      },
+      "https://openalex.org/W4385284180": {
+        "title": "GestureDiffuCLIP: Gesture Diffusion Model with CLIP Latents",
+        "year": 2023
+      },
+      "https://openalex.org/W4390100419": {
+        "title": "Towards Generative Modeling of Urban Flow through Knowledge-enhanced Denoising Diffusion",
+        "year": 2023
+      },
+      "https://openalex.org/W4319989813": {
+        "title": "Noise2Music: Text-conditioned Music Generation with Diffusion Models",
+        "year": 2023
+      },
+      "https://openalex.org/W7240039434": {
+        "title": "Rethinking Knowledge Distillation for Diffusion Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4390872921": {
+        "title": "The Stable Signature: Rooting Watermarks in Latent Diffusion Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4405955772": {
+        "title": "An analytic theory of creativity in convolutional diffusion models",
+        "year": 2025
+      },
+      "https://openalex.org/W4384807693": {
+        "title": "Autoregressive Diffusion Model for Graph Generation",
+        "year": 2023
+      },
+      "https://openalex.org/W4391244509": {
+        "title": "Contractive Diffusion Probabilistic Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4306809142": {
+        "title": "Efficient Diffusion Models for Vision: A Survey",
+        "year": 2022
+      },
+      "https://openalex.org/W7133209815": {
+        "title": "Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models",
+        "year": 2023
+      },
+      "https://openalex.org/W4403709756": {
+        "title": "Diffusion of knowledge and the lottery society",
+        "year": 2024
+      },
+      "https://openalex.org/W4393252833": {
+        "title": "CDDM: Channel Denoising Diffusion Models for Wireless Semantic Communications",
+        "year": 2024
+      },
+      "https://openalex.org/W1969709446": {
+        "title": "The NASA/DoD aerospace knowledge diffusion research project",
+        "year": 1991
+      },
+      "https://openalex.org/W4403883083": {
+        "title": "Mining Your Own Secrets: Diffusion Classifier Scores for Continual Personalization of Text-to-Image Diffusion Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4414581708": {
+        "title": "Localizing Knowledge in Diffusion Transformers",
+        "year": 2025
+      },
+      "https://openalex.org/W4413794661": {
+        "title": "Diffusion Models for Image Restoration and Enhancement: A Comprehensive Survey",
+        "year": 2025
+      },
+      "https://openalex.org/W3209749143": {
+        "title": "FacTeR-Check: Semi-automated fact-checking through semantic similarity and natural language inference",
+        "year": 2022
+      },
+      "https://openalex.org/W3119662807": {
+        "title": "Knowledge diffusion and financial development thresholds",
+        "year": 2020
+      },
+      "https://openalex.org/W4363671609": {
+        "title": "Towards Coherent Image Inpainting Using Denoising Diffusion Implicit Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4416283396": {
+        "title": "Automating Evaluation of Diffusion Model Unlearning with (Vision-) Language Model World Knowledge",
+        "year": 2025
+      },
+      "https://openalex.org/W3167749434": {
+        "title": "Maximum Likelihood Training of Score-Based Diffusion Models",
+        "year": 2021
+      },
+      "https://openalex.org/W4387389994": {
+        "title": "On Memorization in Diffusion Models",
+        "year": 2025
+      },
+      "https://openalex.org/W7133215870": {
+        "title": "Knowledge Diffusion for Distillation",
+        "year": 2023
+      },
+      "https://openalex.org/W37417951": {
+        "title": "The Knowledge Contained in Similarity Measures",
+        "year": 1995
+      },
+      "https://openalex.org/W2112938810": {
+        "title": "How Realistic Should Knowledge Diffusion Models Be?",
+        "year": 2007
+      },
+      "https://openalex.org/W3169839597": {
+        "title": "ModelDiff: testing-based DNN similarity comparison for model reuse detection",
+        "year": 2021
+      },
+      "https://openalex.org/W4364383566": {
+        "title": "A Comprehensive Survey on Knowledge Distillation of Diffusion Models",
+        "year": 2023
+      },
+      "https://openalex.org/W2892013486": {
+        "title": "Learning semantic similarity in a continuous space",
+        "year": 2018
+      },
+      "https://openalex.org/W4377864950": {
+        "title": "Is Synthetic Data From Diffusion Models Ready for Knowledge Distillation?",
+        "year": 2023
+      },
+      "https://openalex.org/W4287891043": {
+        "title": "Similarity-Based Content Scoring - How to Make S-BERT Keep Up With BERT",
+        "year": 2022
+      },
+      "https://openalex.org/W4415795203": {
+        "title": "DiffuLT: Diffusion for Long-tail Recognition Without External Knowledge",
+        "year": 2024
+      },
+      "https://openalex.org/W7133210119": {
+        "title": "Optimal Transport-Guided Conditional Score-Based Diffusion Model",
+        "year": 2023
+      },
+      "https://openalex.org/W4400519205": {
+        "title": "Differentiable Optimization of Similarity Scores Between Models and Brains",
+        "year": 2025
+      },
+      "https://openalex.org/W4389072926": {
+        "title": "Cosine Similarity Knowledge Distillation for Individual Class Information Transfer",
+        "year": 2023
+      },
+      "https://openalex.org/W2883501959": {
+        "title": "Similarity Analysis and Diffusion",
+        "year": 2018
+      },
+      "https://openalex.org/W4410361838": {
+        "title": "RsDiff: Rational score based knowledge graph diffusion for recommendation",
+        "year": 2025
+      },
+      "https://openalex.org/W2578085289": {
+        "title": "How to Model Implicit Knowledge? Similarity Learning Methods to Assess Perceptions of Visual Representations.",
+        "year": 2016
+      },
+      "https://openalex.org/W7236521788": {
+        "title": "Improved Convergence Rate for Diffusion Probabilistic Models",
+        "year": 2025
+      },
+      "https://openalex.org/W7163663103": {
+        "title": "Diffusion Models Observe Only Gradients: A Geometric Perspective on Score Matching Errors",
+        "year": 2026
+      },
+      "https://openalex.org/W4415309294": {
+        "title": "Perfect diffusion is $\\mathsf{TC}^0$ -- Bad diffusion is Turing-complete",
+        "year": 2025
+      },
+      "https://openalex.org/W7196942085": {
+        "title": "Composition and Alignment of Diffusion Models using Constrained Learning",
+        "year": 2025
+      },
+      "https://openalex.org/W4415330138": {
+        "title": "Improved Sample Complexity For Diffusion Model Training Without Empirical Risk Minimizer Access",
+        "year": 2026
+      },
+      "https://openalex.org/W7196931833": {
+        "title": "VarFlow: Proper Scoring-Rule Diffusion Distillation via Energy Matching",
+        "year": 2025
+      },
+      "https://openalex.org/W7235822864": {
+        "title": "Debiasing Diffusion Models via Score Guidance",
+        "year": 2026
+      },
+      "https://openalex.org/W3159724366": {
+        "title": "Evolving Knowledge Graph-Based Knowledge Diffusion Model",
+        "year": 2021
+      },
+      "https://openalex.org/W7225247962": {
+        "title": "Bidirectional Centered Score Matching for Discrete Diffusion Distillation",
+        "year": 2026
+      },
+      "https://openalex.org/W2971219498": {
+        "title": "A Contribution to Similarity Measures in the Context of Knowledge Management Systems",
+        "year": 2003
+      },
+      "https://openalex.org/W3097291594": {
+        "title": "Diffusion Modeling and Intelligence",
+        "year": 2019
+      },
+      "https://openalex.org/W3045953024": {
+        "title": "Diffusion-based models for semantic relatedness",
+        "year": 2020
+      },
+      "https://openalex.org/W4417077305": {
+        "title": "The Persistence of Cultural Memory: Investigating Multimodal Iconicity in Diffusion Models",
+        "year": 2025
+      },
+      "https://openalex.org/W7125165027": {
+        "title": "Can't Get You out of My Head: Memorization in Diffusion Models",
+        "year": 2025
+      },
+      "https://openalex.org/W3119537809": {
+        "title": "A review of text-based and knowledge-based semantic similarity measures",
+        "year": 2017
+      },
+      "https://openalex.org/W7124781878": {
+        "title": "When Are Two Scores Better Than One? Investigating Ensembles of Diffusion Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7196990308": {
+        "title": "Semantic-KG: Using Knowledge Graphs to Construct Benchmarks for Measuring Semantic Similarity",
+        "year": 2025
+      },
+      "https://openalex.org/W4241783026": {
+        "title": "Textual Similarity by Neural Networks",
+        "year": 2020
+      },
+      "https://openalex.org/W4318305084": {
+        "title": "A New Look on Diffusion Times for Score-based Generative Models",
+        "year": 2022
+      },
+      "https://openalex.org/W7202206203": {
+        "title": "Unsure but Certain: Uncovering the Representation-Confidence Gap in Diffusion Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4321065599": {
+        "title": "Similarity Measures Based on Multi-knowledge Integration",
+        "year": 2022
+      },
+      "https://openalex.org/W7225617041": {
+        "title": "An Explainable Text Similarity Detection System using Document Fingerprinting and Longest Common Subsequence Verification",
+        "year": 2026
+      },
+      "https://openalex.org/W1959608418": {
+        "title": "Auto-Encoding Variational Bayes",
+        "year": 2013
+      },
+      "https://openalex.org/W1821462560": {
+        "title": "Distilling the Knowledge in a Neural Network",
+        "year": 2015
+      },
+      "https://openalex.org/W1945616565": {
+        "title": "Explaining and Harnessing Adversarial Examples",
+        "year": 2014
+      },
+      "https://openalex.org/W1673923490": {
+        "title": "Intriguing properties of neural networks",
+        "year": 2013
+      },
+      "https://openalex.org/W2605350416": {
+        "title": "Neural Collaborative Filtering",
+        "year": 2017
+      },
+      "https://openalex.org/W1909320841": {
+        "title": "Stochastic Backpropagation and Approximate Inference in Deep Generative Models",
+        "year": 2014
+      },
+      "https://openalex.org/W2283196293": {
+        "title": "Knowledge Graph Embedding by Translating on Hyperplanes",
+        "year": 2014
+      },
+      "https://openalex.org/W2184957013": {
+        "title": "Learning Entity and Relation Embeddings for Knowledge Graph Completion",
+        "year": 2015
+      },
+      "https://openalex.org/W1583912456": {
+        "title": "NICE: Non-linear Independent Components Estimation",
+        "year": 2014
+      },
+      "https://openalex.org/W1505878979": {
+        "title": "Estimation of Non-Normalized Statistical Models by Score Matching",
+        "year": 2005
+      },
+      "https://openalex.org/W2250342289": {
+        "title": "Knowledge Graph Embedding via Dynamic Mapping Matrix",
+        "year": 2015
+      },
+      "https://openalex.org/W2509893387": {
+        "title": "Collaborative Knowledge Base Embedding for Recommender Systems",
+        "year": 2016
+      },
+      "https://openalex.org/W1991111872": {
+        "title": "Reverse-time diffusion equation models",
+        "year": 1982
+      },
+      "https://openalex.org/W2010187764": {
+        "title": "Personalized entity recommendation: a heterogeneous information network approach",
+        "year": 2014
+      },
+      "https://openalex.org/W1942295288": {
+        "title": "Cross-Architecture Bug Search in Binary Executables",
+        "year": 2015
+      },
+      "https://openalex.org/W1552154247": {
+        "title": "The Eigenvalues of Mega-dimensional Matrices",
+        "year": 1989
+      },
+      "https://openalex.org/W1985205072": {
+        "title": "Software plagiarism detection: a graph-based approach",
+        "year": 2013
+      },
+      "https://openalex.org/W1976892921": {
+        "title": "Measurements of program similarity in identical task environments",
+        "year": 1984
+      },
+      "https://openalex.org/W2262100906": {
+        "title": "Diffusion-like recommendation with enhanced similarity of objects",
+        "year": 2016
+      },
+      "https://openalex.org/W7133206742": {
+        "title": "Unifying GANs and Score-Based Diffusion as Generative Particle Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4405627739": {
+        "title": "DiffSim: Taming Diffusion Models for Evaluating Visual Similarity",
+        "year": 2025
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": true,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T04:00:31.596065+00:00",
+      "step": "retrieve",
+      "message": "0 papers from arXiv",
+      "query": "Is there uses similarity scores check knowledge diffusion models",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:00:34.100320+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "Is there uses similarity scores check knowledge diffusion models",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:00:36.961493+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Is there a paper that uses similarity scores to check knowledge in diffusion models",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:01:04.125698+00:00",
+      "step": "rank",
+      "message": "Ranked 60 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:01:06.014190+00:00",
+      "step": "citations",
+      "message": "Explored 18 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T04:01:12.749623+00:00",
+      "step": "rank",
+      "message": "Ranked 60 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:01:12.759235+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T04:01:16.345203+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T04:01:22.939056+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T04:01:28.047629+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T04:01:31.294867+00:00",
+      "step": "repair",
+      "message": "Targeted a criterion with no supported match: Is there a paper that uses similarity scores to check knowledge in diffusion models",
+      "query": "Is there uses similarity scores check knowledge diffusion models Is there a paper that uses similarity scores to check knowledge in diffusion models",
+      "candidates": 40
+    },
+    {
+      "at": "2026-12-05T04:01:33.562599+00:00",
+      "step": "rank",
+      "message": "Ranked 62 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:01:33.572111+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T04:01:36.858636+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T04:01:40.303439+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T04:01:44.951899+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T04:01:44.981665+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T04:01:44.998182+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 77.58
+    }
+  ],
+  "feedback": {},
+  "task_id": "litsearch-378",
+  "elapsed_seconds": 78.22
+}

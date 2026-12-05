@@ -1,0 +1,666 @@
+{
+  "retrieval": {
+    "asta": {
+      "n": 6,
+      "hits": 6,
+      "mrr": 0.8888888888888888,
+      "mrr_bootstrap_95": [
+        0.6667,
+        1.0
+      ],
+      "timing_basis": "PaperTrail client wall time; Asta interface research timer; Scholar not comparable and omitted"
+    },
+    "scholar": {
+      "n": 6,
+      "hits": 6,
+      "mrr": 1.0,
+      "mrr_bootstrap_95": [
+        1.0,
+        1.0
+      ],
+      "timing_basis": "PaperTrail client wall time; Asta interface research timer; Scholar not comparable and omitted"
+    },
+    "papertrail": {
+      "n": 6,
+      "hits": 5,
+      "mrr": 0.625,
+      "mrr_bootstrap_95": [
+        0.2917,
+        0.9167
+      ],
+      "timing_basis": "PaperTrail client wall time; Asta interface research timer; Scholar not comparable and omitted"
+    }
+  },
+  "unscorable_missing_gold_titles": [],
+  "paired_mrr_differences": {
+    "asta": {
+      "n": 6,
+      "mrr_difference": -0.2638888888888889,
+      "bootstrap_95": [
+        -0.7083,
+        0.1944
+      ]
+    },
+    "scholar": {
+      "n": 6,
+      "mrr_difference": -0.375,
+      "bootstrap_95": [
+        -0.7083,
+        -0.0833
+      ]
+    }
+  },
+  "retrieval_rows": [
+    {
+      "system": "asta",
+      "task_id": "lora",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "LoRA: Low-Rank Adaptation of Large Language Models"
+      ],
+      "status": "observed",
+      "seconds": 31
+    },
+    {
+      "system": "asta",
+      "task_id": "dpo",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "A General Theoretical Paradigm to Understand Learning from Human Preferences",
+        "Direct Language Model Alignment from Online AI Feedback",
+        "Statistical Rejection Sampling Improves Preference Optimization",
+        "Provably Robust DPO: Aligning Language Models with Noisy Feedback",
+        "Direct Preference Optimization with an Offset",
+        "Beyond One-Preference-Fits-All Alignment: Multi-Objective Direct Preference Optimization",
+        "LiPO: Listwise Preference Optimization through Learning-to-Rank",
+        "Cal-DPO: Calibrated Direct Preference Optimization for Language Model Alignment",
+        "Direct Preference-based Policy Optimization without Reward Modeling"
+      ],
+      "status": "observed",
+      "seconds": 55
+    },
+    {
+      "system": "asta",
+      "task_id": "rag",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 0.3333333333333333,
+      "top10": [
+        "A Comprehensive Survey of Hallucination Mitigation Techniques in Large Language Models",
+        "Few-shot Learning with Retrieval Augmented Language Models",
+        "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "KILT: a Benchmark for Knowledge Intensive Language Tasks",
+        "Towards a Unified Framework for Reference Retrieval and Related Work Generation",
+        "Leveraging the Domain Adaptation of Retrieval Augmented Generation Models for Question Answering and Reducing Hallucination",
+        "ExpertRAG: Efficient RAG with Mixture of Experts - Optimizing Context Retrieval for Adaptive LLM Responses",
+        "VERAFI: Verified Agentic Financial Intelligence through Neurosymbolic Policy Generation",
+        "Enhancing Scientific Literature Chatbots with Retrieval-Augmented Generation: A Performance Evaluation of Vector and Graph-Based Systems",
+        "Adapting Knowledge for Few-Shot Table-to-Text Generation"
+      ],
+      "status": "observed",
+      "seconds": 52
+    },
+    {
+      "system": "asta",
+      "task_id": "alphafold",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Highly accurate protein structure prediction with AlphaFold"
+      ],
+      "status": "observed",
+      "seconds": 36
+    },
+    {
+      "system": "asta",
+      "task_id": "rrf",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Reciprocal rank fusion outperforms condorcet and individual rank learning methods"
+      ],
+      "status": "observed",
+      "seconds": 29
+    },
+    {
+      "system": "asta",
+      "task_id": "dropout",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Dropout: a simple way to prevent neural networks from overfitting"
+      ],
+      "status": "observed",
+      "seconds": 34
+    },
+    {
+      "system": "scholar",
+      "task_id": "lora",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Lora: Low-rank adaptation of large language models",
+        "Low-rank adaptation for foundation models: A comprehensive review",
+        "Lora-xs: Low-rank adaptation with extremely small number of parameters",
+        "DyLoRA: Parameter-efficient tuning of pre-trained models using dynamic search-free low-rank adaptation",
+        "The expressive power of low-rank adaptation",
+        "Nora: Nested low-rank adaptation for efficient fine-tuning large models",
+        "La-LoRA: Parameter-efficient fine-tuning with layer-wise adaptive low-rank adaptation",
+        "Aflora: Adaptive freezing of low rank adaptation in parameter efficient fine-tuning of large models",
+        "Autolora: Automatically tuning matrix ranks in low-rank adaptation based on meta learning",
+        "Lora+: Efficient low rank adaptation of large models"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "scholar",
+      "task_id": "dpo",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Direct preference optimization: Your language model is secretly a reward model",
+        "A survey of direct preference optimization",
+        "Direct preference-based policy optimization without reward modeling",
+        "Aligning large vision-language models by deep reinforcement learning and direct preference optimization",
+        "Explicit preference optimization: No need for an implicit reward model",
+        "Direct preference optimization with an offset",
+        "Robust preference optimization through reward model distillation",
+        "Reward Guided Direct Preference Optimization",
+        "Disentangling length from quality in direct preference optimization",
+        "Alphadpo: Adaptive reward margin for direct preference optimization"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "scholar",
+      "task_id": "rag",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Retrieval-augmented generation for knowledge-intensive nlp tasks"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "scholar",
+      "task_id": "alphafold",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Highly accurate protein structure prediction with AlphaFold",
+        "Applying and improving AlphaFold at CASP14",
+        "High\u2010accuracy protein structure prediction in CASP14",
+        "Critical assessment of methods of protein structure prediction (CASP)\u2014Round XIV",
+        "Topology evaluation of models for difficult targets in the 14th round of the critical assessment of protein structure prediction (CASP14)",
+        "The breakthrough in protein structure prediction",
+        "Assessment of prediction methods for protein structures determined by NMR in CASP14: Impact of AlphaFold2",
+        "Progress at protein structure prediction, as seen in CASP15",
+        "From CASP13 to the Nobel Prize: deepMind's AlphaFold journey in revolutionizing protein structure prediction and beyond",
+        "Critical assessment of methods of protein structure prediction (CASP)\u2014Round XV"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "scholar",
+      "task_id": "rrf",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Reciprocal rank fusion outperforms condorcet and individual rank learning methods",
+        "A Survey on Rank Aggregation.",
+        "Risk-reward trade-offs in rank fusion",
+        "Learning to rank by aggregating expert preferences",
+        "Learning to rank academic experts",
+        "NovaSearch at TREC 2013 Federated Web Search Track: Experiments with rank fusion.",
+        "When Rerankers Work Together: Better and Faster Reranking without Joint Training",
+        "Revisiting condorcet fusion",
+        "Rank-Level Fusion of Multiple Biological Characteristics in Markov Chain",
+        "Analyzing Fusion Methods Using the Condorcet Rule"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "scholar",
+      "task_id": "dropout",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Dropout: a simple way to prevent neural networks from overfitting",
+        "A review on dropout regularization approaches for deep neural networks within the scholarly domain",
+        "Stacked denoising autoencoder and dropout together to prevent overfitting in deep neural network",
+        "Dropout reduces underfitting",
+        "An overview of overfitting and its solutions",
+        "Mechanism of overfitting avoidance techniques for training deep neural networks.",
+        "Improving neural networks with dropout",
+        "A study on dropout techniques to reduce overfitting in deep neural networks",
+        "Neuron-specific dropout: A deterministic regularization technique to prevent neural networks from overfitting & reduce dependence on large training samples",
+        "Weight dropout for preventing neural networks from overfitting"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "papertrail",
+      "task_id": "lora",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "LoRA: Low-Rank Adaptation of Large Language Models",
+        "Low-Rank Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models",
+        "TLoRA: Task-aware Low Rank Adaptation of Large Language Models",
+        "SALR: Sparsity-Aware Low-Rank Representation for Efficient Fine-Tuning of Large Language Models",
+        "Energy-Efficient Training of Large Language Models Through Sparse Attention and Low-Rank Adaptation (LoRA-S)",
+        "NoRA: Nested Low-Rank Adaptation for Efficient Fine-Tuning Large Models",
+        "LaMDA: Large Model Fine-Tuning via Spectrally Decomposed Low-Dimensional Adaptation",
+        "DyLoRA: Parameter-Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low-Rank Adaptation",
+        "VeRA: Vector-based Random Matrix Adaptation",
+        "Sparse Low-rank Adaptation of Pre-trained Language Models"
+      ],
+      "status": "complete",
+      "seconds": 102.56
+    },
+    {
+      "system": "papertrail",
+      "task_id": "dpo",
+      "hit_at_10": 0,
+      "target_recall_at_10": 0.0,
+      "mrr_at_10": 0,
+      "top10": [
+        "Direct Preference Optimization with an Offset",
+        "ICPL: Few-shot In-context Preference Learning via LLMs",
+        "Direct Nash Optimization: Teaching Language Models to Self-Improve with General Preferences",
+        "Direct Preference Optimization of Video Large Multimodal Models from Language Model Reward",
+        "Self-Play Preference Optimization for Language Model Alignment",
+        "A density estimation perspective on learning from pairwise human preferences",
+        "Active Preference Learning for Large Language Models",
+        "BiasDPO: Mitigating Bias in Language Models through Direct Preference Optimization",
+        "FedPDPO: Federated Personalized Direct Preference Optimization for Large Language Model Alignment",
+        "Sample Efficient Preference Alignment in LLMs via Active Exploration"
+      ],
+      "status": "complete",
+      "seconds": 131.97
+    },
+    {
+      "system": "papertrail",
+      "task_id": "rag",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "The Web Is Your Oyster - Knowledge-Intensive NLP against a Very Large Web Corpus",
+        "An Efficient Memory-Augmented Transformer for Knowledge-Intensive NLP Tasks",
+        "TegTok: Augmenting Text Generation via Task-specific and Open-world Knowledge",
+        "Knowledge Infused Decoding",
+        "Using Local Knowledge Graph Construction to Scale Seq2Seq Models to Multi-Document Inputs",
+        "Learning to generate one-sentence biographies from Wikidata",
+        "Evidentiality-guided Generation for Knowledge-Intensive NLP Tasks",
+        "Proactive Sequence Generator via Knowledge Acquisition",
+        "Generate rather than Retrieve: Large Language Models are Strong Context Generators"
+      ],
+      "status": "complete",
+      "seconds": 94.11
+    },
+    {
+      "system": "papertrail",
+      "task_id": "alphafold",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 0.25,
+      "top10": [
+        "Applying and improving AlphaFold at CASP14",
+        "From CASP13 to the Nobel Prize: DeepMind\u2019s AlphaFold Journey in Revolutionizing Protein Structure Prediction and Beyond",
+        "AlphaFold 2: Why It Works and Its Implications for Understanding the Relationships of Protein Sequence, Structure, and Function",
+        "Highly accurate protein structure prediction with AlphaFold",
+        "Protein structure prediction by AlphaFold 2: are attention and symmetries all you need?",
+        "Cover Image, Volume 89, Issue 12",
+        "Topology evaluation of models for difficult targets in the 14th round of the critical assessment of protein structure prediction (CASP14)",
+        "Protein Structure Prediction until CASP15",
+        "AlphaFold2 in Molecular Discovery",
+        "Evaluation of Deep Neural Network ProSPr for Accurate Protein Distance Predictions on CASP14 Targets"
+      ],
+      "status": "complete",
+      "seconds": 80.45
+    },
+    {
+      "system": "papertrail",
+      "task_id": "rrf",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 0.5,
+      "top10": [
+        "\u041c\u041e\u0414\u0418\u0424\u0406\u041a\u0410\u0426\u0406\u042f \u041c\u0415\u0422\u041e\u0414\u0423 RECIPROCAL RANK FUSION \u0414\u041b\u042f \u041f\u041e\u041b\u0406\u041f\u0428\u0415\u041d\u041d\u042f \u0420\u0415\u0417\u0423\u041b\u042c\u0422\u0410\u0422\u0406\u0412 \u0413\u0406\u0411\u0420\u0418\u0414\u041d\u041e\u0413\u041e \u041f\u041e\u0428\u0423\u041a\u0423 \u0423 \u0406\u041d\u0424\u041e\u0420\u041c\u0410\u0426\u0406\u0419\u041d\u0418\u0425 \u0421\u0418\u0421\u0422\u0415\u041c\u0410\u0425 \u0417 \u0412\u0415\u041a\u0422\u041e\u0420\u041d\u0418\u041c\u0418 \u0411\u0410\u0417\u0410\u041c\u0418 \u0414\u0410\u041d\u0418\u0425",
+        "Reciprocal rank fusion outperforms condorcet and individual rank learning methods",
+        "Reciprocal Rank Fusion Based Hybrid Dense\u2013Sparse Information Retrieval on Code-Mixed Banglish Social Media Text",
+        "The 1/k Ceiling in Reciprocal Rank Fusion: A Zero-Overlap Test for Hybrid Retrieval",
+        "Beyond Uniform RRF: Query-Adaptive Weighting for Rank Fusion",
+        "Inverse square rank fusion for multimodal search",
+        "Risk-Reward Trade-offs in Rank Fusion",
+        "Comparing Rank and Score Combination Methods for Data Fusion in Information Retrieval",
+        "DS4DH at TREC Health Misinformation 2021: Multi-Dimensional Ranking Models with Transfer Learning and Rank Fusion",
+        "A rank fusion approach based on score distributions for prioritizing relevance assessments in information retrieval evaluation"
+      ],
+      "status": "complete",
+      "seconds": 64.05
+    },
+    {
+      "system": "papertrail",
+      "task_id": "dropout",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Dropout: a simple way to prevent neural networks from overfitting",
+        "Dropout: An Effective Approach to Prevent Neural Networks from Overfitting",
+        "Dropout- A Detailed Survey",
+        "Dropout with Tabu Strategy for Regularizing Deep Neural Networks",
+        "Improving Neural Networks with Dropout",
+        "Neuron-Specific Dropout: A Deterministic Regularization Technique to Prevent Neural Networks from Overfitting & Reduce Dependence on Large Training Samples",
+        "A Survey on Prevention of Overfitting in Convolution Neural Networks Using Machine Learning Techniques",
+        "Integrating Dropout Regularization Technique at Different Layers to Improve the Performance of Neural Networks",
+        "An Analysis of the Regularization Between L2 and Dropout in Single Hidden Layer Neural Network",
+        "Almost Sure Convergence of Dropout Algorithms for Neural Networks"
+      ],
+      "status": "complete",
+      "seconds": 42.12
+    }
+  ],
+  "audit": {
+    "abstract": {
+      "correct": 10,
+      "total": 20,
+      "confident_checks": 6,
+      "confident_errors": 0,
+      "correct_abstentions": 4
+    },
+    "pdf": {
+      "correct": 20,
+      "total": 20,
+      "confident_checks": 16,
+      "confident_errors": 0,
+      "correct_abstentions": 4
+    },
+    "accuracy_gain": 0.5,
+    "cluster_bootstrap_95": [
+      0.3,
+      0.7
+    ],
+    "clusters": 4,
+    "newly_resolved": 10,
+    "limitation": "Four familiar papers and agent-authored constructed labels; estimates are exploratory and do not prove human time savings, generalization, or superiority over Asta."
+  },
+  "audit_rows": [
+    {
+      "arxiv_id": "1706.03762",
+      "criterion_id": "c1",
+      "expected": "supported",
+      "abstract": "supported",
+      "pdf": "supported",
+      "abstract_correct": true,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        1
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "1706.03762",
+      "criterion_id": "c2",
+      "expected": "supported",
+      "abstract": "uncertain",
+      "pdf": "supported",
+      "abstract_correct": false,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        7
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "1706.03762",
+      "criterion_id": "c3",
+      "expected": "supported",
+      "abstract": "uncertain",
+      "pdf": "supported",
+      "abstract_correct": false,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        7
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "1706.03762",
+      "criterion_id": "c4",
+      "expected": "contradicted",
+      "abstract": "contradicted",
+      "pdf": "contradicted",
+      "abstract_correct": true,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        1
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "1706.03762",
+      "criterion_id": "c5",
+      "expected": "uncertain",
+      "abstract": "uncertain",
+      "pdf": "uncertain",
+      "abstract_correct": true,
+      "pdf_correct": true,
+      "pdf_source_pages": [],
+      "pdf_quote_checked": null
+    },
+    {
+      "arxiv_id": "2005.11401",
+      "criterion_id": "c1",
+      "expected": "supported",
+      "abstract": "uncertain",
+      "pdf": "supported",
+      "abstract_correct": false,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        4
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "2005.11401",
+      "criterion_id": "c2",
+      "expected": "supported",
+      "abstract": "uncertain",
+      "pdf": "supported",
+      "abstract_correct": false,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        4
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "2005.11401",
+      "criterion_id": "c3",
+      "expected": "supported",
+      "abstract": "uncertain",
+      "pdf": "supported",
+      "abstract_correct": false,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        4
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "2005.11401",
+      "criterion_id": "c4",
+      "expected": "contradicted",
+      "abstract": "uncertain",
+      "pdf": "contradicted",
+      "abstract_correct": false,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        4
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "2005.11401",
+      "criterion_id": "c5",
+      "expected": "uncertain",
+      "abstract": "uncertain",
+      "pdf": "uncertain",
+      "abstract_correct": true,
+      "pdf_correct": true,
+      "pdf_source_pages": [],
+      "pdf_quote_checked": null
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "criterion_id": "c1",
+      "expected": "supported",
+      "abstract": "supported",
+      "pdf": "supported",
+      "abstract_correct": true,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        1
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "criterion_id": "c2",
+      "expected": "supported",
+      "abstract": "uncertain",
+      "pdf": "supported",
+      "abstract_correct": false,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        5
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "criterion_id": "c3",
+      "expected": "supported",
+      "abstract": "supported",
+      "pdf": "supported",
+      "abstract_correct": true,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        1
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "criterion_id": "c4",
+      "expected": "contradicted",
+      "abstract": "contradicted",
+      "pdf": "contradicted",
+      "abstract_correct": true,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        1
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "criterion_id": "c5",
+      "expected": "uncertain",
+      "abstract": "uncertain",
+      "pdf": "uncertain",
+      "abstract_correct": true,
+      "pdf_correct": true,
+      "pdf_source_pages": [],
+      "pdf_quote_checked": null
+    },
+    {
+      "arxiv_id": "2305.18290",
+      "criterion_id": "c1",
+      "expected": "supported",
+      "abstract": "uncertain",
+      "pdf": "supported",
+      "abstract_correct": false,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        2
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "2305.18290",
+      "criterion_id": "c2",
+      "expected": "supported",
+      "abstract": "uncertain",
+      "pdf": "supported",
+      "abstract_correct": false,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        7
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "2305.18290",
+      "criterion_id": "c3",
+      "expected": "supported",
+      "abstract": "uncertain",
+      "pdf": "supported",
+      "abstract_correct": false,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        9
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "2305.18290",
+      "criterion_id": "c4",
+      "expected": "contradicted",
+      "abstract": "contradicted",
+      "pdf": "contradicted",
+      "abstract_correct": true,
+      "pdf_correct": true,
+      "pdf_source_pages": [
+        1
+      ],
+      "pdf_quote_checked": true
+    },
+    {
+      "arxiv_id": "2305.18290",
+      "criterion_id": "c5",
+      "expected": "uncertain",
+      "abstract": "uncertain",
+      "pdf": "uncertain",
+      "abstract_correct": true,
+      "pdf_correct": true,
+      "pdf_source_pages": [],
+      "pdf_quote_checked": null
+    }
+  ]
+}

@@ -1,0 +1,3326 @@
+{
+  "id": "1a19ed0b-36a0-4a9d-b3f0-d7f6f56a2d61",
+  "created_at": "2026-12-05T03:59:24.181717+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+      "queries": [
+        "few-shot slot tagging micro-F1 evaluation",
+        "slot filling few-shot learning episode averaging"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "evaluates few-shot slot tagging model performance"
+        },
+        {
+          "id": "c2",
+          "text": "averages micro-F1 scores across different test episodes"
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "gemini-2.5-flash"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W3035044482",
+        "title": "Few-shot Slot Tagging with Collapsed Dependency Transfer and Label-enhanced Task-adaptive Projection Network",
+        "doi": "https://doi.org/10.18653/v1/2020.acl-main.128",
+        "year": 2020,
+        "abstract": "In this paper, we explore the slot tagging with only a few labeled support sentences (a.k.a. few-shot). Few-shot slot tagging faces a unique challenge compared to the other fewshot classification problems as it calls for modeling the dependencies between labels. But it is hard to apply previously learned label dependencies to an unseen domain, due to the discrepancy of label sets. To tackle this, we introduce a collapsed dependency transfer mechanism into the conditional random field (CRF) to transfer abstract label dependency patterns as transition scores. In the few-shot setting, the emission score of CRF can be calculated as a word’s similarity to the representation of each label. To calculate such similarity, we propose a Label-enhanced Task-Adaptive Projection Network (L-TapNet) based on the state-of-the-art few-shot classification model – TapNet, by leveraging label name semantics in representing labels. Experimental results show that our model significantly outperforms the strongest few-shot learning baseline by 14.64 F1 scores in the one-shot setting.",
+        "authors": [
+          "Yutai Hou",
+          "Wanxiang Che",
+          "Yongkui Lai",
+          "Zhihan Zhou",
+          "Yijia Liu",
+          "Han Liu",
+          "Ting Liu"
+        ],
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "citations": 233,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2020.acl-main.128",
+        "pdf_url": "https://www.aclweb.org/anthology/2020.acl-main.128.pdf",
+        "references": [
+          "https://openalex.org/W648947103",
+          "https://openalex.org/W1940872118",
+          "https://openalex.org/W1975244201",
+          "https://openalex.org/W2103076621",
+          "https://openalex.org/W2115733720",
+          "https://openalex.org/W2131726681",
+          "https://openalex.org/W2131774270",
+          "https://openalex.org/W2133774033",
+          "https://openalex.org/W2142384583",
+          "https://openalex.org/W2144578941",
+          "https://openalex.org/W2144656844",
+          "https://openalex.org/W2147880316",
+          "https://openalex.org/W2170240176",
+          "https://openalex.org/W2194321275",
+          "https://openalex.org/W2250539671",
+          "https://openalex.org/W2299976354",
+          "https://openalex.org/W2407905223",
+          "https://openalex.org/W2418403507",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2562335618",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2735585661",
+          "https://openalex.org/W2740215900",
+          "https://openalex.org/W2760505947",
+          "https://openalex.org/W2768228940",
+          "https://openalex.org/W2793556064",
+          "https://openalex.org/W2798812533",
+          "https://openalex.org/W2799010330",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2810809989",
+          "https://openalex.org/W2889273139",
+          "https://openalex.org/W2891051852",
+          "https://openalex.org/W2903300472",
+          "https://openalex.org/W2904415434",
+          "https://openalex.org/W2913896648",
+          "https://openalex.org/W2946584829",
+          "https://openalex.org/W2948171095",
+          "https://openalex.org/W2949176913",
+          "https://openalex.org/W2951615109",
+          "https://openalex.org/W2962902328"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "keyword: slot filling few-shot learning episode averaging",
+          "coverage repair: averages micro-F1 scores across different test episodes"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "Few-shot slot tagging with Collapsed Dependency Transfer and Label-enhanced Task-adaptive Projection Network",
+            "quote_verified": true,
+            "reason": "The title explicitly indicates the evaluation of few-shot slot tagging model performance."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.045342987701528156,
+        "aliases": [
+          "https://openalex.org/W3035044482"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.68035,
+        "score": 2.68035
+      },
+      {
+        "id": "https://openalex.org/W3087547404",
+        "title": "Vector Projection Network for Few-shot Slot Tagging in Natural Language Understanding",
+        "doi": "https://doi.org/10.48550/arxiv.2009.09568",
+        "year": 2020,
+        "abstract": "Few-shot slot tagging becomes appealing for rapid domain transfer and adaptation, motivated by the tremendous development of conversational dialogue systems. In this paper, we propose a vector projection network for few-shot slot tagging, which exploits projections of contextual word embeddings on each target label vector as word-label similarities. Essentially, this approach is equivalent to a normalized linear model with an adaptive bias. The contrastive experiment demonstrates that our proposed vector projection based similarity metric can significantly surpass other variants. Specifically, in the five-shot setting on benchmarks SNIPS and NER, our method outperforms the strongest few-shot learning baseline by $6.30$ and $13.79$ points on F$_1$ score, respectively. Our code will be released at https://github.com/sz128/few_shot_slot_tagging_and_NER.",
+        "authors": [
+          "Su Zhu",
+          "Ruisheng Cao",
+          "Lu Chen",
+          "Kai Yu"
+        ],
+        "venue": "arXiv",
+        "citations": 9,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2009.09568",
+        "pdf_url": "https://arxiv.org/pdf/2009.09568",
+        "references": [
+          "https://openalex.org/W2076440176",
+          "https://openalex.org/W2103076621",
+          "https://openalex.org/W2115733720",
+          "https://openalex.org/W2129999749",
+          "https://openalex.org/W2137871902",
+          "https://openalex.org/W2144499799",
+          "https://openalex.org/W2144578941",
+          "https://openalex.org/W2153962611",
+          "https://openalex.org/W2299976354",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2562335618",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2604763608",
+          "https://openalex.org/W2735585661",
+          "https://openalex.org/W2760505947",
+          "https://openalex.org/W2768228940",
+          "https://openalex.org/W2787501667",
+          "https://openalex.org/W2793556064",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2803672301",
+          "https://openalex.org/W2904415434",
+          "https://openalex.org/W2946584829",
+          "https://openalex.org/W2948974578",
+          "https://openalex.org/W2962902328",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963974889",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2964316912",
+          "https://openalex.org/W2971013448",
+          "https://openalex.org/W2971048662",
+          "https://openalex.org/W3035044482"
+        ],
+        "arxiv_id": "2009.09568",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "keyword: slot filling few-shot learning episode averaging",
+          "coverage repair: averages micro-F1 scores across different test episodes"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "Vector Projection Network for Few-shot Slot Tagging in Natural Language Understanding",
+            "quote_verified": true,
+            "reason": "The title explicitly refers to few-shot slot tagging."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03890452366062122,
+        "aliases": [
+          "https://openalex.org/W3087547404"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.51811,
+        "score": 2.51811
+      },
+      {
+        "id": "https://openalex.org/W4392637216",
+        "title": "MCML: A Novel Memory-based Contrastive Meta-Learning Method for Few Shot Slot Tagging",
+        "doi": "https://doi.org/10.18653/v1/2023.ijcnlp-main.5",
+        "year": 2023,
+        "abstract": "Meta-learning is widely used for few-shot slot tagging in task of few-shot learning. The performance of existing methods is, however, seriously affected by sample forgetting issue, where the model forgets the historically learned meta-training tasks while solely relying on support sets when adapting to new tasks. To overcome this predicament, we propose the Memory-based Contrastive Meta-Learning (aka, MCML) method, including learn-from-the-memory and adaption-from-thememory modules, which bridge the distribution gap between training episodes and between training and testing respectively. Specifically, the former uses an explicit memory bank to keep track of the label representations of previously trained episodes, with a contrastive constraint between the label representations in the current episode with the historical ones stored in the memory. In addition, the adaption-frommemory mechanism is introduced to learn more accurate and robust representations based on the shift between the same labels embedded in the testing episodes and memory. Experimental results show that the MCML outperforms several state-of-the-art methods on both SNIPS and NER datasets and demonstrates strong scalability with consistent improvement when the number of shots gets more.",
+        "authors": [
+          "Hongru Wang",
+          "Zezhong Wang",
+          "Wai-Chung Kwan",
+          "Kam‐Fai Wong"
+        ],
+        "venue": "International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)",
+        "citations": 13,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2023.ijcnlp-main.5",
+        "pdf_url": "https://aclanthology.org/2023.ijcnlp-main.5.pdf",
+        "references": [
+          "https://openalex.org/W648947103",
+          "https://openalex.org/W2103076621",
+          "https://openalex.org/W2115733720",
+          "https://openalex.org/W2144578941",
+          "https://openalex.org/W2299976354",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2583010282",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2735585661",
+          "https://openalex.org/W2760505947",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2889273139",
+          "https://openalex.org/W2903996579",
+          "https://openalex.org/W2904415434",
+          "https://openalex.org/W2917128112",
+          "https://openalex.org/W2945973131",
+          "https://openalex.org/W2949176913",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963680240",
+          "https://openalex.org/W2963943197",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2974885182",
+          "https://openalex.org/W2975674317",
+          "https://openalex.org/W3015606043",
+          "https://openalex.org/W3034238471",
+          "https://openalex.org/W3034445880",
+          "https://openalex.org/W3035044482",
+          "https://openalex.org/W3035524453",
+          "https://openalex.org/W3087547404",
+          "https://openalex.org/W3115673813",
+          "https://openalex.org/W3117234969",
+          "https://openalex.org/W3118557513",
+          "https://openalex.org/W3123025241",
+          "https://openalex.org/W3199812647"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "keyword: slot filling few-shot learning episode averaging",
+          "semantic: slot filling few-shot learning episode averaging",
+          "coverage repair: averages micro-F1 scores across different test episodes"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "MCML: A Novel Memory-based Contrastive Meta-Learning Method for Few Shot Slot Tagging",
+            "quote_verified": true,
+            "reason": "The title explicitly references few-shot slot tagging."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.05397361336971601,
+        "aliases": [
+          "https://openalex.org/W4392637216"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.43743,
+        "score": 2.43743
+      },
+      {
+        "id": "https://openalex.org/W4224903953",
+        "title": "Inverse is Better! Fast and Accurate Prompt for Few-shot Slot Tagging",
+        "doi": "https://doi.org/10.18653/v1/2022.findings-acl.53",
+        "year": 2022,
+        "abstract": "Prompting methods recently achieve impressive success in few-shot learning. These methods modify input samples with prompt sentence pieces, and decode label tokens to map samples to corresponding labels. However, such a paradigm is very inefficient for the task of slot tagging. Since slot tagging samples are multiple consecutive words in a sentence, the prompting methods have to enumerate all n-grams token spans to find all the possible slots, which greatly slows down the prediction. To tackle this, we introduce an inverse paradigm for prompting. Different from the classic prompts mapping tokens to labels, we reversely predict slot values given slot types. Such inverse prompting only requires a one-turn prediction for each slot type and greatly speeds up the prediction. Besides, we propose a novel Iterative Prediction Strategy, from which the model learns to refine predictions by considering the relations between different slot types. We find, somewhat surprisingly, the proposed method not only predicts faster but also significantly improves the effect (improve over 6.1 F1-scores on 10-shot setting) and achieves new state-of-the-art performance.",
+        "authors": [
+          "Yutai Hou",
+          "Cheng Chen",
+          "Xianzhen Luo",
+          "Bohan Li",
+          "Wanxiang Che"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "citations": 32,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2022.findings-acl.53",
+        "pdf_url": "https://aclanthology.org/2022.findings-acl.53.pdf",
+        "references": [
+          "https://openalex.org/W2012273848",
+          "https://openalex.org/W2131774270",
+          "https://openalex.org/W2250539671",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2904415434",
+          "https://openalex.org/W2953014395",
+          "https://openalex.org/W2962902328",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2991382858",
+          "https://openalex.org/W3002104146",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3034861927",
+          "https://openalex.org/W3034942609",
+          "https://openalex.org/W3035044482",
+          "https://openalex.org/W3080986129",
+          "https://openalex.org/W3085177480",
+          "https://openalex.org/W3093755178",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3105470358",
+          "https://openalex.org/W3117587092",
+          "https://openalex.org/W3132736064",
+          "https://openalex.org/W3138368906",
+          "https://openalex.org/W3139080614",
+          "https://openalex.org/W3167277949",
+          "https://openalex.org/W3173777717",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3175225269",
+          "https://openalex.org/W3175327592",
+          "https://openalex.org/W3176489198",
+          "https://openalex.org/W3176733230",
+          "https://openalex.org/W3213299364",
+          "https://openalex.org/W4297234531",
+          "https://openalex.org/W4308900200",
+          "https://openalex.org/W4309811444"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "keyword: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "Inverse is Better! Fast and Accurate Prompt for Few-shot Slot Tagging",
+            "quote_verified": true,
+            "reason": "The title explicitly indicates few-shot slot tagging."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.02871794871794872,
+        "aliases": [
+          "https://openalex.org/W4224903953"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.22636,
+        "score": 2.22636
+      },
+      {
+        "id": "https://openalex.org/W2398943999",
+        "title": "Shrinkage based features for slot tagging with conditional random fields",
+        "doi": "https://doi.org/10.21437/interspeech.2014-66",
+        "year": 2014,
+        "abstract": "In this paper we propose a set of class-based features that are generated in an unsupservised fashion to improve slot tagging with Conditional Random Fields (CRFs). The feature generation is based on the idea behind shrinkage based language models, where shrinking the sum of parameter magnitudes in an exponential model tends to improve performance. We use these features with CRFs and show that they consistently improve the slot tagging performance against baselines on several natural language understanding tasks. Since the proposed features are generated in an unsupervised manner without significant computational overhead, the improvements in performance comes for free and we expect that the same features may result in gains in other tagging tasks.",
+        "authors": [
+          "Ruhi Sarikaya",
+          "Aslı Çelikyılmaz",
+          "Anoop Deoras",
+          "Minwoo Jeong"
+        ],
+        "venue": "Interspeech (USB)",
+        "citations": 14,
+        "open_access": false,
+        "url": "https://doi.org/10.21437/interspeech.2014-66",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W94354135",
+          "https://openalex.org/W114517082",
+          "https://openalex.org/W117849194",
+          "https://openalex.org/W122584218",
+          "https://openalex.org/W1974515274",
+          "https://openalex.org/W1986147089",
+          "https://openalex.org/W2050971845",
+          "https://openalex.org/W2074818733",
+          "https://openalex.org/W2106347453",
+          "https://openalex.org/W2121227244",
+          "https://openalex.org/W2130917146",
+          "https://openalex.org/W2147880316",
+          "https://openalex.org/W2158139315",
+          "https://openalex.org/W2160842254",
+          "https://openalex.org/W2165874743",
+          "https://openalex.org/W2395389931",
+          "https://openalex.org/W2400801499",
+          "https://openalex.org/W2405554160",
+          "https://openalex.org/W2527815538"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.0125,
+        "aliases": [
+          "https://openalex.org/W2398943999"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.20777,
+        "score": 2.20777
+      },
+      {
+        "id": "https://openalex.org/W3035568869",
+        "title": "Learning to Tag OOV Tokens by Integrating Contextual Representation and Background Knowledge",
+        "doi": "https://doi.org/10.18653/v1/2020.acl-main.58",
+        "year": 2020,
+        "abstract": "Neural-based context-aware models for slot tagging have achieved state-of-the-art performance. However, the presence of OOV(out-of-vocab) words significantly degrades the performance of neural-based models, especially in a few-shot scenario. In this paper, we propose a novel knowledge-enhanced slot tagging model to integrate contextual representation of input text and the large-scale lexical background knowledge. Besides, we use multi-level graph attention to explicitly model lexical relations. The experiments show that our proposed knowledge integration mechanism achieves consistent improvements across settings with different sizes of training data on two public benchmark datasets.",
+        "authors": [
+          "Keqing He",
+          "Yuanmeng Yan",
+          "Weiran Xu"
+        ],
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "citations": 28,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2020.acl-main.58",
+        "pdf_url": "https://www.aclweb.org/anthology/2020.acl-main.58.pdf",
+        "references": [
+          "https://openalex.org/W1533230146",
+          "https://openalex.org/W2081580037",
+          "https://openalex.org/W2097550833",
+          "https://openalex.org/W2137871902",
+          "https://openalex.org/W2525778437",
+          "https://openalex.org/W2741075451",
+          "https://openalex.org/W2757497100",
+          "https://openalex.org/W2803392141",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2946615199",
+          "https://openalex.org/W2949176913",
+          "https://openalex.org/W2951561177",
+          "https://openalex.org/W2963066655",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963974889",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2964313990",
+          "https://openalex.org/W3006485553"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "especially in a few-shot scenario. In this paper, we propose a novel knowledge-enhanced slot tagging model",
+            "quote_verified": true,
+            "reason": "The paper explicitly proposes a model for slot tagging in a few-shot scenario."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013513513513513514,
+        "aliases": [
+          "https://openalex.org/W3035568869"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.18971,
+        "score": 2.18971
+      },
+      {
+        "id": "https://openalex.org/W3176733230",
+        "title": "Frustratingly Simple Few-Shot Slot Tagging",
+        "doi": "https://doi.org/10.18653/v1/2021.findings-acl.88",
+        "year": 2021,
+        "abstract": "We propose a simple and effective few-shot model for slot tagging. Recent work shows that it is promising to extend standard fewshot classification methods to sequence labeling with CRF-specific augmentations. Such methods show strengths in encoding slot name semantics and slot dependencies. However, we find these strengths can be obtained by a much simpler method, which casts slot tagging into machine reading comprehension (MRC). We fine-tune a standard BERT-based MRC model with a mixture of source domain and (few-shot) target domain data. Such simple method outperforms state-of-the-art methods by a large margin on the SNIPS dataset.",
+        "authors": [
+          "Jianqiang Ma",
+          "Zeyu Yan",
+          "Chang Li",
+          "Yang Zhang"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "citations": 25,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.findings-acl.88",
+        "pdf_url": "https://aclanthology.org/2021.findings-acl.88.pdf",
+        "references": [
+          "https://openalex.org/W2131774270",
+          "https://openalex.org/W2250539671",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2551396370",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2624677889",
+          "https://openalex.org/W2799010330",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2809324505",
+          "https://openalex.org/W2904415434",
+          "https://openalex.org/W2949176913",
+          "https://openalex.org/W2949922292",
+          "https://openalex.org/W2963066655",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2963974889",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2971013448",
+          "https://openalex.org/W2971048662",
+          "https://openalex.org/W2971167298",
+          "https://openalex.org/W3034238471",
+          "https://openalex.org/W3034797437",
+          "https://openalex.org/W3034928924",
+          "https://openalex.org/W3035625205"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "keyword: slot filling few-shot learning episode averaging",
+          "coverage repair: averages micro-F1 scores across different test episodes"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We propose a simple and effective few-shot model for slot tagging.",
+            "quote_verified": true,
+            "reason": "The paper proposes a few-shot model for slot tagging."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.04536505445183319,
+        "aliases": [
+          "https://openalex.org/W3176733230"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.18594,
+        "score": 2.18594
+      },
+      {
+        "id": "https://openalex.org/W3200787399",
+        "title": "CONTaiNER: Few-Shot Named Entity Recognition via Contrastive Learning",
+        "doi": "https://doi.org/10.18653/v1/2022.acl-long.439",
+        "year": 2022,
+        "abstract": "Named Entity Recognition (NER) in Few-Shot setting is imperative for entity tagging in low resource domains. Existing approaches only learn class-specific semantic features and intermediate representations from source domains. This affects generalizability to unseen target domains, resulting in suboptimal performances. To this end, we present CONTaiNER, a novel contrastive learning technique that optimizes the inter-token distribution distance for Few-Shot NER. Instead of optimizing class-specific attributes, CONTaiNER optimizes a generalized objective of differentiating between token categories based on their Gaussian-distributed embeddings. This effectively alleviates overfitting issues originating from training domains. Our experiments in several traditional test domains (OntoNotes, CoNLL’03, WNUT ‘17, GUM) and a new large scale Few-Shot NER dataset (Few-NERD) demonstrate that on average, CONTaiNER outperforms previous methods by 3%-13% absolute F1 points while showing consistent performance trends, even in challenging scenarios where previous approaches could not achieve appreciable performance.",
+        "authors": [
+          "Sarkar Snigdha Sarathi Das",
+          "Arzoo Katiyar",
+          "Rebecca J. Passonneau",
+          "Rui Zhang"
+        ],
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "citations": 273,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2022.acl-long.439",
+        "pdf_url": "https://aclanthology.org/2022.acl-long.439.pdf",
+        "references": [
+          "https://openalex.org/W1940872118",
+          "https://openalex.org/W2115733720",
+          "https://openalex.org/W2127265454",
+          "https://openalex.org/W2138621090",
+          "https://openalex.org/W2144796873",
+          "https://openalex.org/W2147880316",
+          "https://openalex.org/W2190333735",
+          "https://openalex.org/W2299976354",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2750912449",
+          "https://openalex.org/W2760505947",
+          "https://openalex.org/W2771035597",
+          "https://openalex.org/W2775747321",
+          "https://openalex.org/W2787560479",
+          "https://openalex.org/W2798991696",
+          "https://openalex.org/W2799174950",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2904415434",
+          "https://openalex.org/W2949240516",
+          "https://openalex.org/W2952732525",
+          "https://openalex.org/W2953014395",
+          "https://openalex.org/W2962902328",
+          "https://openalex.org/W2963777632",
+          "https://openalex.org/W2975576859",
+          "https://openalex.org/W2979579363",
+          "https://openalex.org/W2986604550",
+          "https://openalex.org/W2994536315",
+          "https://openalex.org/W2995322030",
+          "https://openalex.org/W2998388430",
+          "https://openalex.org/W3005680577",
+          "https://openalex.org/W3018378048",
+          "https://openalex.org/W3034978746",
+          "https://openalex.org/W3035044482",
+          "https://openalex.org/W3105470358",
+          "https://openalex.org/W3117587092",
+          "https://openalex.org/W3165374601",
+          "https://openalex.org/W3176489198",
+          "https://openalex.org/W3177312484",
+          "https://openalex.org/W3177350810"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: few-shot slot tagging micro-F1 evaluation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W3200787399"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.08682,
+        "score": 2.08682
+      },
+      {
+        "id": "https://openalex.org/W2972200677",
+        "title": "Few-Shot Sequence Labeling with Label Dependency Transfer and Pair-wise Embedding",
+        "doi": "https://doi.org/10.48550/arxiv.1906.08711",
+        "year": 2019,
+        "abstract": "While few-shot classification has been widely explored with similarity based methods, few-shot sequence labeling poses a unique challenge as it also calls for modeling the label dependencies. To consider both the item similarity and label dependency, we propose to leverage the conditional random fields (CRFs) in few-shot sequence labeling. It calculates emission score with similarity based methods and obtains transition score with a specially designed transfer mechanism. When applying CRF in the few-shot scenarios, the discrepancy of label sets among different domains makes it hard to use the label dependency learned in prior domains. To tackle this, we introduce the dependency transfer mechanism that transfers abstract label transition patterns. In addition, the similarity methods rely on the high quality sample representation, which is challenging for sequence labeling, because sense of a word is different when measuring its similarity to words in different sentences. To remedy this, we take advantage of recent contextual embedding technique, and further propose a pair-wise embedder. It provides additional certainty for word sense by embedding query and support sentence pairwisely. Experimental results on slot tagging and named entity recognition show that our model significantly outperforms the strongest few-shot learning baseline by 11.76 (21.2%) and 12.18 (97.7%) F1 scores respectively in the one-shot setting.",
+        "authors": [
+          "Yutai Hou",
+          "Zhihan Zhou",
+          "Yijia Liu",
+          "Wang, Ning",
+          "Wanxiang Che",
+          "Han Liu",
+          "Ting Liu"
+        ],
+        "venue": "arXiv",
+        "citations": 19,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.1906.08711",
+        "pdf_url": "https://arxiv.org/pdf/1906.08711",
+        "references": [
+          "https://openalex.org/W1940872118",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2103076621",
+          "https://openalex.org/W2115733720",
+          "https://openalex.org/W2133774033",
+          "https://openalex.org/W2142384583",
+          "https://openalex.org/W2144656844",
+          "https://openalex.org/W2147800946",
+          "https://openalex.org/W2147880316",
+          "https://openalex.org/W2194321275",
+          "https://openalex.org/W2250539671",
+          "https://openalex.org/W2299976354",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2604986524",
+          "https://openalex.org/W2740215900",
+          "https://openalex.org/W2760505947",
+          "https://openalex.org/W2768228940",
+          "https://openalex.org/W2787560479",
+          "https://openalex.org/W2793556064",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2803672301",
+          "https://openalex.org/W2805752625",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2904415434",
+          "https://openalex.org/W2952732525",
+          "https://openalex.org/W2962902328",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2964316912",
+          "https://openalex.org/W7099269733"
+        ],
+        "arxiv_id": "1906.08711",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "Experimental results on slot tagging and named entity recognition show that our model significantly outperforms the strongest few-shot learning baseline",
+            "quote_verified": true,
+            "reason": "The paper evaluates few-shot models including on slot tagging."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.01282051282051282,
+        "aliases": [
+          "https://openalex.org/W2972200677"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.08372,
+        "score": 2.08372
+      },
+      {
+        "id": "https://openalex.org/W3133967552",
+        "title": "Few-shot Learning for Slot Tagging with Attentive Relational Network",
+        "doi": "https://doi.org/10.18653/v1/2021.eacl-main.134",
+        "year": 2021,
+        "abstract": "Metric-based learning is a well-known family of methods for few-shot learning, especially in computer vision. Recently, they have been used in many natural language processing applications but not for slot tagging. In this paper, we explore metric-based learning methods in the slot tagging task and propose a novel metric-based learning architecture - Attentive Relational Network. Our proposed method extends relation networks, making them more suitable for natural language processing applications in general, by leveraging pretrained contextual embeddings such as ELMO and BERT and by using attention mechanism. The results on SNIPS data show that our proposed method outperforms other state of the art metric-based learning methods.",
+        "authors": [
+          "Cennet Oguz",
+          "Ngoc Thang Vu"
+        ],
+        "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+        "citations": 12,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.eacl-main.134",
+        "pdf_url": "https://aclanthology.org/2021.eacl-main.134.pdf",
+        "references": [
+          "https://openalex.org/W2115733720",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2313437166",
+          "https://openalex.org/W2397579082",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2525778437",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2735585661",
+          "https://openalex.org/W2742039423",
+          "https://openalex.org/W2753160622",
+          "https://openalex.org/W2768228940",
+          "https://openalex.org/W2780932362",
+          "https://openalex.org/W2787560479",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2888541716",
+          "https://openalex.org/W2889273139",
+          "https://openalex.org/W2889577585",
+          "https://openalex.org/W2905471643",
+          "https://openalex.org/W2908854766",
+          "https://openalex.org/W2911906319",
+          "https://openalex.org/W2921156067",
+          "https://openalex.org/W2946584829",
+          "https://openalex.org/W2949176913",
+          "https://openalex.org/W2953111196",
+          "https://openalex.org/W2953244799",
+          "https://openalex.org/W2953337107",
+          "https://openalex.org/W2962775474",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963369167",
+          "https://openalex.org/W2964117975",
+          "https://openalex.org/W2964214126",
+          "https://openalex.org/W2970678056",
+          "https://openalex.org/W2971048662",
+          "https://openalex.org/W3035044482",
+          "https://openalex.org/W3099910554"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "keyword: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "Few-shot Learning for Slot Tagging with Attentive Relational Network",
+            "quote_verified": true,
+            "reason": "The paper evaluates few-shot learning for slot tagging."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.028404512489927477,
+        "aliases": [
+          "https://openalex.org/W3133967552"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.07408,
+        "score": 2.07408
+      },
+      {
+        "id": "https://openalex.org/W4382202579",
+        "title": "A Domain-Transfer Meta Task Design Paradigm for Few-Shot Slot Tagging",
+        "doi": "https://doi.org/10.1609/aaai.v37i11.26626",
+        "year": 2023,
+        "abstract": "Few-shot slot tagging is an important task in dialogue systems and attracts much attention of researchers. Most previous few-shot slot tagging methods utilize meta-learning procedure for training and strive to construct a large number of different meta tasks to simulate the testing situation of insufficient data. However, there is a widespread phenomenon of overlap slot between two domains in slot tagging. Traditional meta tasks ignore this special phenomenon and cannot simulate such realistic few-shot slot tagging scenarios. It violates the basic principle of meta-learning which the meta task is consistent with the real testing task, leading to historical information forgetting problem. In this paper, we introduce a novel domain-transfer meta task design paradigm to tackle this problem. We distribute a basic domain to each target domain based on the coincidence degree of slot labels between these two domains. Unlike classic meta tasks which only rely on small samples of target domain, our meta tasks aim to correctly infer the class of target domain query samples based on both abundant data in basic domain and scarce data in target domain. To accomplish our meta task, we propose a Task Adaptation Network to effectively transfer the historical information from the basic domain to the target domain. We carry out sufficient experiments on the benchmark slot tagging dataset SNIPS and the name entity recognition dataset NER. Results demonstrate that our proposed model outperforms previous methods and achieves the state-of-the-art performance.",
+        "authors": [
+          "Fengyi Yang",
+          "Xi Zhou",
+          "Yating Yang",
+          "Bo Ma",
+          "Rui Dong",
+          "Abibulla Atawulla"
+        ],
+        "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.1609/aaai.v37i11.26626",
+        "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/26626/26398",
+        "references": [
+          "https://openalex.org/W2103076621",
+          "https://openalex.org/W2129999749",
+          "https://openalex.org/W2144578941",
+          "https://openalex.org/W2299976354",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2604763608",
+          "https://openalex.org/W2760505947",
+          "https://openalex.org/W2768228940",
+          "https://openalex.org/W2798836702",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2904415434",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W3035044482",
+          "https://openalex.org/W3087547404",
+          "https://openalex.org/W3174017448",
+          "https://openalex.org/W3193951315",
+          "https://openalex.org/W4214564633",
+          "https://openalex.org/W4224903953",
+          "https://openalex.org/W4224923214",
+          "https://openalex.org/W4392637216"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "keyword: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.023669467787114845,
+        "aliases": [
+          "https://openalex.org/W4382202579"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.06186,
+        "score": 2.06186
+      },
+      {
+        "id": "https://openalex.org/W2805752625",
+        "title": "Bag of Experts Architectures for Model Reuse in Conversational Language Understanding",
+        "doi": "https://doi.org/10.18653/v1/n18-3019",
+        "year": 2018,
+        "abstract": "Slot tagging, the task of detecting entities in input user utterances, is a key component of natural language understanding systems for personal digital assistants. Since each new domain requires a different set of slots, the annotation costs for labeling data for training slot tagging models increases rapidly as the number of domains grow. To tackle this, we describe Bag of Experts (BoE) architectures for model reuse for both LSTM and CRF based models. Extensive experimentation over a dataset of 10 domains drawn from data relevant to our commercial personal digital assistant shows that our BoE models outperform the baseline models with a statistically significant average margin of 5.06% in absolute F1-score when training with 2000 instances per domain, and achieve an even higher improvement of 12.16% when only 25% of the training data is used.",
+        "authors": [
+          "Rahul Kumar Jha",
+          "Alex Marin",
+          "Suvamsh Shivaprasad",
+          "Imed Zitouni"
+        ],
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "citations": 24,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/n18-3019",
+        "pdf_url": "https://www.aclweb.org/anthology/N18-3019.pdf",
+        "references": [
+          "https://openalex.org/W1940872118",
+          "https://openalex.org/W2068956824",
+          "https://openalex.org/W2093973850",
+          "https://openalex.org/W2115829091",
+          "https://openalex.org/W2131148434",
+          "https://openalex.org/W2147880316",
+          "https://openalex.org/W2158108973",
+          "https://openalex.org/W2189149111",
+          "https://openalex.org/W2252070015",
+          "https://openalex.org/W2395389931",
+          "https://openalex.org/W2400801499",
+          "https://openalex.org/W2403246281",
+          "https://openalex.org/W2403841285",
+          "https://openalex.org/W2461583636",
+          "https://openalex.org/W2534870421",
+          "https://openalex.org/W2540485556",
+          "https://openalex.org/W2562335618",
+          "https://openalex.org/W2735585661",
+          "https://openalex.org/W2741239878",
+          "https://openalex.org/W2742039423",
+          "https://openalex.org/W2748594250",
+          "https://openalex.org/W2962775474",
+          "https://openalex.org/W2962902328",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W3146885639"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W2805752625"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.01041,
+        "score": 2.01041
+      },
+      {
+        "id": "https://openalex.org/W3167277949",
+        "title": "Few-shot Intent Classification and Slot Filling with Retrieved Examples",
+        "doi": "https://doi.org/10.18653/v1/2021.naacl-main.59",
+        "year": 2021,
+        "abstract": "Few-shot learning arises in important practical scenarios, such as when a natural language understanding system needs to learn new semantic labels for an emerging, resource-scarce domain. In this paper, we explore retrieval-based methods for intent classification and slot filling tasks in few-shot settings. Retrieval-based methods make predictions based on labeled examples in the retrieval index that are similar to the input, and thus can adapt to new domains simply by changing the index without having to retrain the model. However, it is non-trivial to apply such methods on tasks with a complex label space like slot filling. To this end, we propose a span-level retrieval method that learns similar contextualized representations for spans with the same label via a novel batch-softmax objective. At inference time, we use the labels of the retrieved spans to construct the final structure with the highest aggregated score. Our method outperforms previous systems in various few-shot settings on the CLINC and SNIPS benchmarks.",
+        "authors": [
+          "Dian Yu",
+          "Luheng He",
+          "Yuan Zhang",
+          "Xinya Du",
+          "Panupong Pasupat",
+          "Qi Li"
+        ],
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "citations": 76,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.naacl-main.59",
+        "pdf_url": "https://aclanthology.org/2021.naacl-main.59.pdf",
+        "references": [
+          "https://openalex.org/W203385986",
+          "https://openalex.org/W1940872118",
+          "https://openalex.org/W2096733369",
+          "https://openalex.org/W2130556178",
+          "https://openalex.org/W2142384583",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2604763608",
+          "https://openalex.org/W2787501667",
+          "https://openalex.org/W2787560479",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2904415434",
+          "https://openalex.org/W2919053476",
+          "https://openalex.org/W2940154139",
+          "https://openalex.org/W2945475330",
+          "https://openalex.org/W2946584829",
+          "https://openalex.org/W2953014395",
+          "https://openalex.org/W2962753370",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963829526",
+          "https://openalex.org/W2964316912",
+          "https://openalex.org/W2965538726",
+          "https://openalex.org/W2969574947",
+          "https://openalex.org/W2971013448",
+          "https://openalex.org/W2971048662",
+          "https://openalex.org/W2971351151",
+          "https://openalex.org/W2971418622",
+          "https://openalex.org/W2973870197",
+          "https://openalex.org/W2986604550",
+          "https://openalex.org/W2988841832",
+          "https://openalex.org/W3007490808",
+          "https://openalex.org/W3007672467",
+          "https://openalex.org/W3019346556",
+          "https://openalex.org/W3022089060",
+          "https://openalex.org/W3033318674",
+          "https://openalex.org/W3035044482",
+          "https://openalex.org/W3080986129",
+          "https://openalex.org/W3091905774",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3103753619"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "keyword: slot filling few-shot learning episode averaging",
+          "semantic: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.04719183163029505,
+        "aliases": [
+          "https://openalex.org/W3167277949"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.99874,
+        "score": 1.99874
+      },
+      {
+        "id": "https://openalex.org/W3199812647",
+        "title": "Prior Omission of Dissimilar Source Domain(s) for Cost-Effective Few-Shot Learning",
+        "doi": "https://doi.org/10.48550/arxiv.2109.05234",
+        "year": 2021,
+        "abstract": "Few-shot slot tagging is an emerging research topic in the field of Natural Language Understanding (NLU). With sufficient annotated data from source domains, the key challenge is how to train and adapt the model to another target domain which only has few labels. Conventional few-shot approaches use all the data from the source domains without considering inter-domain relations and implicitly assume each sample in the domain contributes equally. However, our experiments show that the data distribution bias among different domains will significantly affect the adaption performance. Moreover, transferring knowledge from dissimilar domains will even introduce some extra noises so that affect the performance of models. To tackle this problem, we propose an effective similarity-based method to select data from the source domains. In addition, we propose a Shared-Private Network (SP-Net) for the few-shot slot tagging task. The words from the same class would have some shared features. We extract those shared features from the limited annotated data on the target domain and merge them together as the label embedding to help us predict other unlabelled data on the target domain. The experiment shows that our method outperforms the state-of-the-art approaches with fewer source data. The result also proves that some training data from dissimilar sources are redundant and even negative for the adaption.",
+        "authors": [
+          "Zezhong Wang",
+          "Hongru Wang",
+          "Kwan Wai Chung",
+          "Jia Zhu",
+          "Gabriel Pui Cheong Fung",
+          "Kam‐Fai Wong"
+        ],
+        "venue": "arXiv",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2109.05234",
+        "pdf_url": "https://arxiv.org/pdf/2109.05234",
+        "references": [
+          "https://openalex.org/W648947103",
+          "https://openalex.org/W1965667542",
+          "https://openalex.org/W1978394996",
+          "https://openalex.org/W2034603029",
+          "https://openalex.org/W2465650118",
+          "https://openalex.org/W2562335618",
+          "https://openalex.org/W2567576169",
+          "https://openalex.org/W2587265250",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2735585661",
+          "https://openalex.org/W2753160622",
+          "https://openalex.org/W2787035179",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2929208326",
+          "https://openalex.org/W2946584829",
+          "https://openalex.org/W2949176913",
+          "https://openalex.org/W2962897020",
+          "https://openalex.org/W2963943606",
+          "https://openalex.org/W2971339032",
+          "https://openalex.org/W2973004186",
+          "https://openalex.org/W2980113592",
+          "https://openalex.org/W2995322030",
+          "https://openalex.org/W3005680577",
+          "https://openalex.org/W3017961061",
+          "https://openalex.org/W3034238471",
+          "https://openalex.org/W3035044482",
+          "https://openalex.org/W3087547404",
+          "https://openalex.org/W4392637216",
+          "https://openalex.org/W7097474599"
+        ],
+        "arxiv_id": "2109.05234",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "keyword: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.022233201581027668,
+        "aliases": [
+          "https://openalex.org/W3199812647"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.9794,
+        "score": 1.9794
+      },
+      {
+        "id": "https://openalex.org/W4383604682",
+        "title": "Evaluating the Evaluators: Are Current Few-Shot Learning Benchmarks Fit for Purpose?",
+        "doi": "https://doi.org/10.48550/arxiv.2307.02732",
+        "year": 2023,
+        "abstract": "Numerous benchmarks for Few-Shot Learning have been proposed in the last decade. However all of these benchmarks focus on performance averaged over many tasks, and the question of how to reliably evaluate and tune models trained for individual tasks in this regime has not been addressed. This paper presents the first investigation into task-level evaluation -- a fundamental step when deploying a model. We measure the accuracy of performance estimators in the few-shot setting, consider strategies for model selection, and examine the reasons for the failure of evaluators usually thought of as being robust. We conclude that cross-validation with a low number of folds is the best choice for directly estimating the performance of a model, whereas using bootstrapping or cross validation with a large number of folds is better for model selection purposes. Overall, we find that existing benchmarks for few-shot learning are not designed in such a way that one can get a reliable picture of how effectively methods can be used on individual tasks.",
+        "authors": [
+          "Luísa Shimabucoro",
+          "Timothy M. Hospedales",
+          "Henry Gouk"
+        ],
+        "venue": "arXiv",
+        "citations": 5,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2307.02732",
+        "pdf_url": "https://arxiv.org/pdf/2307.02732",
+        "references": [
+          "https://openalex.org/W2112081648",
+          "https://openalex.org/W2194321275",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2604763608",
+          "https://openalex.org/W2753160622",
+          "https://openalex.org/W2803895400",
+          "https://openalex.org/W2892490014",
+          "https://openalex.org/W2911906319",
+          "https://openalex.org/W2919053476",
+          "https://openalex.org/W2919115771",
+          "https://openalex.org/W2971715690",
+          "https://openalex.org/W3015606043",
+          "https://openalex.org/W3034942609",
+          "https://openalex.org/W3201023763",
+          "https://openalex.org/W3210009341",
+          "https://openalex.org/W4223430324",
+          "https://openalex.org/W4226205323",
+          "https://openalex.org/W7133245059"
+        ],
+        "arxiv_id": "2307.02732",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "coverage repair: averages micro-F1 scores across different test episodes"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.025124843945068663,
+        "aliases": [
+          "https://openalex.org/W4383604682"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.95052,
+        "score": 1.95052
+      },
+      {
+        "id": "https://openalex.org/W7115433132",
+        "title": "Evaluating the Evaluators: Are Validation Methods for Few-Shot Learning Fit for Purpose?",
+        "doi": null,
+        "year": 2024,
+        "abstract": "Numerous benchmarks for Few-Shot Learning have been proposed in the last decade. However all of these benchmarks focus on performance averaged over many tasks, and the question of how to reliably evaluate and tune models trained for individual few-shot tasks has not been addressed. This paper presents the first investigation into task-level validation---a fundamental step when deploying a model. We measure the accuracy of performance estimators in the few-shot setting, consider strategies for model selection, and examine the reasons for the failure of evaluators usually thought of as being robust. We conclude that cross-validation with a low number of folds is the best choice for directly estimating the performance of a model, whereas using bootstrapping or cross validation with a large number of folds is better for model selection purposes. Overall, we find that with current methods, benchmarks, and validation strategies, one can not get a reliable picture of how effectively methods perform on individual tasks. However, we find that existing methods already provide enough information to enable selection of few-shot learners on a task-level basis.",
+        "authors": [
+          "Luísa Shimabucoro",
+          "Ruchika Chavhan",
+          "Timothy Hospedales",
+          "Henry Gouk"
+        ],
+        "venue": "Transactions on machine learning research",
+        "citations": 4,
+        "open_access": true,
+        "url": "https://openreview.net/pdf?id=dKKY2mDEnD",
+        "pdf_url": "https://openreview.net/pdf?id=dKKY2mDEnD",
+        "references": [
+          "https://openalex.org/W2112081648",
+          "https://openalex.org/W2194321275",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2604763608",
+          "https://openalex.org/W2753160622",
+          "https://openalex.org/W2787035179",
+          "https://openalex.org/W2803895400",
+          "https://openalex.org/W2892490014",
+          "https://openalex.org/W2919115771",
+          "https://openalex.org/W3015606043",
+          "https://openalex.org/W3034942609",
+          "https://openalex.org/W3119806474",
+          "https://openalex.org/W3135367836",
+          "https://openalex.org/W4223430324",
+          "https://openalex.org/W4226205323",
+          "https://openalex.org/W7133245059"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "coverage repair: averages micro-F1 scores across different test episodes"
+        ],
+        "criteria": [],
+        "rrf": 0.022658227848101266,
+        "aliases": [
+          "https://openalex.org/W7115433132"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.94489,
+        "score": 1.94489
+      },
+      {
+        "id": "https://openalex.org/W3117925982",
+        "title": "Contrastive Zero-Shot Learning for Cross-Domain Slot Filling with Adversarial Attack",
+        "doi": "https://doi.org/10.18653/v1/2020.coling-main.126",
+        "year": 2020,
+        "abstract": "Zero-shot slot filling has widely arisen to cope with data scarcity in target domains. However, previous approaches often ignore constraints between slot value representation and related slot description representation in the latent space and lack enough model robustness. In this paper, we propose a Contrastive Zero-Shot Learning with Adversarial Attack (CZSL-Adv) method for the cross-domain slot filling. The contrastive loss aims to map slot value contextual representations to the corresponding slot description representations. And we introduce an adversarial attack training strategy to improve model robustness. Experimental results show that our model significantly outperforms state-of-the-art baselines under both zero-shot and few-shot settings.",
+        "authors": [
+          "Keqing He",
+          "Jinchao Zhang",
+          "Yuanmeng Yan",
+          "Weiran Xu",
+          "Cheng Niu",
+          "Jie Zhou"
+        ],
+        "venue": "International Conference on Computational Linguistics",
+        "citations": 48,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2020.coling-main.126",
+        "pdf_url": "https://www.aclweb.org/anthology/2020.coling-main.126.pdf",
+        "references": [
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2556096924",
+          "https://openalex.org/W2735585661",
+          "https://openalex.org/W2740582239",
+          "https://openalex.org/W2803392141",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2889273139",
+          "https://openalex.org/W2946531303",
+          "https://openalex.org/W2949176913",
+          "https://openalex.org/W2949517790",
+          "https://openalex.org/W2963066655",
+          "https://openalex.org/W2963974889",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W3005680577",
+          "https://openalex.org/W3006485553",
+          "https://openalex.org/W3023027202",
+          "https://openalex.org/W3035524453",
+          "https://openalex.org/W3035568869",
+          "https://openalex.org/W3037747687",
+          "https://openalex.org/W3089672066"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [],
+        "rrf": 0.014925373134328358,
+        "aliases": [
+          "https://openalex.org/W3117925982"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.9143,
+        "score": 1.9143
+      },
+      {
+        "id": "https://openalex.org/W3176277937",
+        "title": "Discovering Dialogue Slots with Weak Supervision",
+        "doi": "https://doi.org/10.18653/v1/2021.acl-long.189",
+        "year": 2021,
+        "abstract": "Task-oriented dialogue systems typically require manual annotation of dialogue slots in training data, which is costly to obtain. We propose a method that eliminates this requirement: We use weak supervision from existing linguistic annotation models to identify potential slot candidates, then automatically identify domain-relevant slots by using clustering algorithms. Furthermore, we use the resulting slot annotation to train a neural-network-based tagger that is able to perform slot tagging with no human intervention. This tagger is trained solely on the outputs of our method and thus does not rely on any labeled data. Our model demonstrates state-of-the-art performance in slot tagging without labeled training data on four different dialogue domains. Moreover, we find that slot annotations discovered by our model significantly improve the performance of an end-to-end dialogue response generation model, compared to using no slot annotation at all.",
+        "authors": [
+          "Vojtěch Hudeček",
+          "Ondřej Dušek",
+          "Zhou Yu"
+        ],
+        "venue": null,
+        "citations": 30,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.acl-long.189",
+        "pdf_url": "https://aclanthology.org/2021.acl-long.189.pdf",
+        "references": [
+          "https://openalex.org/W1525595230",
+          "https://openalex.org/W1975244201",
+          "https://openalex.org/W1986992377",
+          "https://openalex.org/W1987863801",
+          "https://openalex.org/W1989996186",
+          "https://openalex.org/W2002382481",
+          "https://openalex.org/W2045372110",
+          "https://openalex.org/W2061397531",
+          "https://openalex.org/W2064418625",
+          "https://openalex.org/W2066018628",
+          "https://openalex.org/W2068547472",
+          "https://openalex.org/W2077302143",
+          "https://openalex.org/W2251235149",
+          "https://openalex.org/W2294685269",
+          "https://openalex.org/W2296283641",
+          "https://openalex.org/W2407905223",
+          "https://openalex.org/W2432549722",
+          "https://openalex.org/W2493916176",
+          "https://openalex.org/W2728192282",
+          "https://openalex.org/W2735585661",
+          "https://openalex.org/W2798914047",
+          "https://openalex.org/W2803392141",
+          "https://openalex.org/W2889448364",
+          "https://openalex.org/W2889636191",
+          "https://openalex.org/W2891732163",
+          "https://openalex.org/W2916898195",
+          "https://openalex.org/W2949176913",
+          "https://openalex.org/W2950662536",
+          "https://openalex.org/W2962934384",
+          "https://openalex.org/W2963206148",
+          "https://openalex.org/W2963797754",
+          "https://openalex.org/W2992914527",
+          "https://openalex.org/W3034238471",
+          "https://openalex.org/W3034861927"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?"
+        ],
+        "criteria": [],
+        "rrf": 0.013157894736842105,
+        "aliases": [
+          "https://openalex.org/W3176277937"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.91126,
+        "score": 1.91126
+      },
+      {
+        "id": "https://openalex.org/W2187647469",
+        "title": "Stanford's Distantly Supervised Slot Filling Systems for KBP 2014",
+        "doi": null,
+        "year": 2014,
+        "abstract": "We describe Stanford’s entry in the TACKBP 2014 Slot Filling challenge. We submitted two broad approaches to Slot Filling, both strongly based on the ideas of distant supervision: one built on the DeepDive framework (Niu et al., 2012), and another based on the multi-instance multilabel relation extractor of Surdeanu et al. (2012). In addition, we evaluate the impact of learned and hard-coded patterns on performance for slot filling, and the impact of the partial annotations described in Angeli et al. (2014).",
+        "authors": [
+          "Gabor Angeli",
+          "Sonal Gupta",
+          "Christopher D. Manning",
+          "Julie Tibshirani",
+          "Jean Y. Wu",
+          "Sen Wu"
+        ],
+        "venue": null,
+        "citations": 11,
+        "open_access": false,
+        "url": "http://nlp.stanford.edu/pubs/kbp2014-slotfilling.pdf",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W174427690",
+          "https://openalex.org/W1435924991",
+          "https://openalex.org/W1514707997",
+          "https://openalex.org/W1788418780",
+          "https://openalex.org/W1942925359",
+          "https://openalex.org/W1977970897",
+          "https://openalex.org/W2052569640",
+          "https://openalex.org/W2068737686",
+          "https://openalex.org/W2079299255",
+          "https://openalex.org/W2107598941",
+          "https://openalex.org/W2123442489",
+          "https://openalex.org/W2125972432",
+          "https://openalex.org/W2135209143",
+          "https://openalex.org/W2138243089",
+          "https://openalex.org/W2251405440",
+          "https://openalex.org/W2251847161"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "semantic: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [],
+        "rrf": 0.020970575318401408,
+        "aliases": [
+          "https://openalex.org/W2187647469"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.88615,
+        "score": 1.88615
+      },
+      {
+        "id": "https://openalex.org/W3093755178",
+        "title": "ConVEx: Data-Efficient and Few-Shot Slot Labeling",
+        "doi": "https://doi.org/10.18653/v1/2021.naacl-main.264",
+        "year": 2021,
+        "abstract": "We propose ConVEx (Conversational Value Extractor), an efficient pretraining and fine-tuning neural approach for slot-labeling dialog tasks. Instead of relying on more general pretraining objectives from prior work (e.g., language modeling, response selection), ConVEx’s pretraining objective, a novel pairwise cloze task using Reddit data, is well aligned with its intended usage on sequence labeling tasks. This enables learning domain-specific slot labelers by simply fine-tuning decoding layers of the pretrained general-purpose sequence labeling model, while the majority of the pretrained model’s parameters are kept frozen. We report state-of-the-art performance of ConVEx across a range of diverse domains and data sets for dialog slot-labeling, with the largest gains in the most challenging, few-shot setups. We believe that ConVEx’s reduced pretraining times (i.e., only 18 hours on 12 GPUs) and cost, along with its efficient fine-tuning and strong performance, promise wider portability and scalability for data-efficient sequence-labeling tasks in general.",
+        "authors": [
+          "Matthew Henderson",
+          "Ivan Vulić"
+        ],
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "citations": 44,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.naacl-main.264",
+        "pdf_url": "https://aclanthology.org/2021.naacl-main.264.pdf",
+        "references": [
+          "https://openalex.org/W6908809",
+          "https://openalex.org/W648947103",
+          "https://openalex.org/W1577202350",
+          "https://openalex.org/W1602011256",
+          "https://openalex.org/W2129999749",
+          "https://openalex.org/W2251058040",
+          "https://openalex.org/W2251355666",
+          "https://openalex.org/W2413533759",
+          "https://openalex.org/W2518108298",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2611029872",
+          "https://openalex.org/W2793348910",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2891177506",
+          "https://openalex.org/W2891732163",
+          "https://openalex.org/W2899663614",
+          "https://openalex.org/W2904415434",
+          "https://openalex.org/W2915295540",
+          "https://openalex.org/W2946584829",
+          "https://openalex.org/W2948223045",
+          "https://openalex.org/W2950813464",
+          "https://openalex.org/W2952267213",
+          "https://openalex.org/W2953958347",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2969574947",
+          "https://openalex.org/W2972437240",
+          "https://openalex.org/W2972738865",
+          "https://openalex.org/W2973004186",
+          "https://openalex.org/W2983040767",
+          "https://openalex.org/W2988299267",
+          "https://openalex.org/W3012396850",
+          "https://openalex.org/W3017465475",
+          "https://openalex.org/W3019346556",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3032816972",
+          "https://openalex.org/W3034861927",
+          "https://openalex.org/W3035044482",
+          "https://openalex.org/W3037854022"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W3093755178"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.85697,
+        "score": 1.85697
+      },
+      {
+        "id": "https://openalex.org/W3105470358",
+        "title": "Simple and Effective Few-Shot Named Entity Recognition with Structured Nearest Neighbor Learning",
+        "doi": "https://doi.org/10.18653/v1/2020.emnlp-main.516",
+        "year": 2020,
+        "abstract": "We present a simple few-shot named entity recognition (NER) system based on nearest neighbor learning and structured inference. Our system uses a supervised NER model trained on the source domain, as a feature extractor. Across several test domains, we show that a nearest neighbor classifier in this feature-space is far more effective than the standard meta-learning approaches. We further propose a cheap but effective method to capture the label dependencies between entity tags without expensive CRF training. We show that our method of combining structured decoding with nearest neighbor learning achieves state-of-the-art performance on standard few-shot NER evaluation tasks, improving F1 scores by 6% to 16% absolute points over prior meta-learning based systems.",
+        "authors": [
+          "Yi Yang",
+          "Arzoo Katiyar"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 310,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2020.emnlp-main.516",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2142384583",
+          "https://openalex.org/W2144578941",
+          "https://openalex.org/W2147880316",
+          "https://openalex.org/W2187089797",
+          "https://openalex.org/W2190333735",
+          "https://openalex.org/W2250539671",
+          "https://openalex.org/W2296283641",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2760505947",
+          "https://openalex.org/W2808393080",
+          "https://openalex.org/W2888541716",
+          "https://openalex.org/W2901331771",
+          "https://openalex.org/W2904415434",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963777632",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2964316912",
+          "https://openalex.org/W2971048662",
+          "https://openalex.org/W2986604550",
+          "https://openalex.org/W2995322030",
+          "https://openalex.org/W3035044482"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: few-shot slot tagging micro-F1 evaluation"
+        ],
+        "criteria": [],
+        "rrf": 0.014492753623188406,
+        "aliases": [
+          "https://openalex.org/W3105470358"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.8219,
+        "score": 1.8219
+      },
+      {
+        "id": "https://openalex.org/W3209573585",
+        "title": "An Explicit-Joint and Supervised-Contrastive Learning Framework for Few-Shot Intent Classification and Slot Filling",
+        "doi": "https://doi.org/10.18653/v1/2021.findings-emnlp.167",
+        "year": 2021,
+        "abstract": "Intent classification (IC) and slot filling (SF) are critical building blocks in task-oriented dialogue systems. These two tasks are closely-related and can flourish each other. Since only a few utterances can be utilized for identifying fast-emerging new intents and slots, data scarcity issue often occurs when implementing IC and SF. However, few IC/SF models perform well when the number of training samples per class is quite small. In this paper, we propose a novel explicit-joint and supervised-contrastive learning framework for few-shot intent classification and slot filling. Its highlights are as follows. (i) The model extracts intent and slot representations via bidirectional interactions, and extends prototypical network to achieve explicit-joint learning, which guarantees that IC and SF tasks can mutually reinforce each other. (ii) The model integrates with supervised contrastive learning, which ensures that samples from same class are pulled together and samples from different classes are pushed apart. In addition, the model follows a not common but practical way to construct the episode, which gets rid of the traditional setting with fixed way and shot, and allows for unbalanced datasets. Extensive experiments on three public datasets show that our model can achieve promising performance.",
+        "authors": [
+          "Han Liu",
+          "Feng Zhang",
+          "Xiaotong Zhang",
+          "Siyang Zhao",
+          "Xianchao Zhang"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+        "citations": 24,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.findings-emnlp.167",
+        "pdf_url": "https://aclanthology.org/2021.findings-emnlp.167.pdf",
+        "references": [
+          "https://openalex.org/W2077302143",
+          "https://openalex.org/W2094472029",
+          "https://openalex.org/W2115733720",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2604763608",
+          "https://openalex.org/W2753160622",
+          "https://openalex.org/W2802455203",
+          "https://openalex.org/W2803392141",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2808912095",
+          "https://openalex.org/W2892248135",
+          "https://openalex.org/W2919053476",
+          "https://openalex.org/W2959164934",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963974889",
+          "https://openalex.org/W2964316912",
+          "https://openalex.org/W2970254524",
+          "https://openalex.org/W2970400306",
+          "https://openalex.org/W2971167298",
+          "https://openalex.org/W2989855043",
+          "https://openalex.org/W2990230185",
+          "https://openalex.org/W2995322030",
+          "https://openalex.org/W2996976377",
+          "https://openalex.org/W3005680577",
+          "https://openalex.org/W3019346556",
+          "https://openalex.org/W3034445880",
+          "https://openalex.org/W3034942609",
+          "https://openalex.org/W3035044482",
+          "https://openalex.org/W3035371495",
+          "https://openalex.org/W3035531117",
+          "https://openalex.org/W3046213497",
+          "https://openalex.org/W3096565276",
+          "https://openalex.org/W3122866338",
+          "https://openalex.org/W3124405554",
+          "https://openalex.org/W3161463965",
+          "https://openalex.org/W3167277949"
+        ],
+        "arxiv_id": "2110.13691",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "keyword: slot filling few-shot learning episode averaging",
+          "semantic: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [],
+        "rrf": 0.08050737792673276,
+        "aliases": [
+          "https://openalex.org/W3209573585",
+          "https://openalex.org/W3213912353"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.81515,
+        "score": 1.81515
+      },
+      {
+        "id": "https://openalex.org/W3203903618",
+        "title": "Bridge to Target Domain by Prototypical Contrastive Learning and Label Confusion: Re-explore Zero-Shot Learning for Slot Filling",
+        "doi": "https://doi.org/10.18653/v1/2021.emnlp-main.746",
+        "year": 2021,
+        "abstract": "Zero-shot cross-domain slot filling alleviates the data dependence in the case of data scarcity in the target domain, which has aroused extensive research. However, as most of the existing methods do not achieve effective knowledge transfer to the target domain, they just fit the distribution of the seen slot and show poor performance on unseen slot in the target domain. To solve this, we propose a novel approach based on prototypical contrastive learning with a dynamic label confusion strategy for zero-shot slot filling. The prototypical contrastive learning aims to reconstruct the semantic constraints of labels, and we introduce the label confusion strategy to establish the label dependence between the source domains and the target domain on-the-fly. Experimental results show that our model achieves significant improvement on the unseen slots, while also set new state-of-the-arts on slot filling task.",
+        "authors": [
+          "Liwen Wang",
+          "Xuefeng Li",
+          "Jiachi Liu",
+          "Keqing He",
+          "Yuanmeng Yan",
+          "Weiran Xu"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 38,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.emnlp-main.746",
+        "pdf_url": "https://aclanthology.org/2021.emnlp-main.746.pdf",
+        "references": [
+          "https://openalex.org/W2296283641",
+          "https://openalex.org/W2735585661",
+          "https://openalex.org/W2803392141",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2889273139",
+          "https://openalex.org/W2949176913",
+          "https://openalex.org/W2963066655",
+          "https://openalex.org/W2963974889",
+          "https://openalex.org/W3022061250",
+          "https://openalex.org/W3034238471",
+          "https://openalex.org/W3035568869",
+          "https://openalex.org/W3036984428",
+          "https://openalex.org/W3037747687",
+          "https://openalex.org/W3089672066",
+          "https://openalex.org/W3098800734",
+          "https://openalex.org/W3099757670",
+          "https://openalex.org/W3099910554",
+          "https://openalex.org/W3113328489",
+          "https://openalex.org/W3117925982",
+          "https://openalex.org/W3149860822",
+          "https://openalex.org/W3171676064"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [],
+        "rrf": 0.014492753623188406,
+        "aliases": [
+          "https://openalex.org/W3203903618"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.79475,
+        "score": 1.79475
+      },
+      {
+        "id": "https://openalex.org/W4285309821",
+        "title": "Why only Micro-F1? Class Weighting of Measures for Relation Classification",
+        "doi": "https://doi.org/10.18653/v1/2022.nlppower-1.4",
+        "year": 2022,
+        "abstract": "Relation classification models are conventionally evaluated using only a single measure, e.g., micro-F1, macro-F1 or AUC. In this work, we analyze weighting schemes, such as micro and macro, for imbalanced datasets. We introduce a framework for weighting schemes, where existing schemes are extremes, and two new intermediate schemes. We show that reporting results of different weighting schemes better highlights strengths and weaknesses of a model.",
+        "authors": [
+          "David Harbecke",
+          "Yuxuan Chen",
+          "Leonhard Hennig",
+          "Christoph Alt"
+        ],
+        "venue": null,
+        "citations": 52,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2022.nlppower-1.4",
+        "pdf_url": "https://aclanthology.org/2022.nlppower-1.4.pdf",
+        "references": [
+          "https://openalex.org/W1556779599",
+          "https://openalex.org/W1604644367",
+          "https://openalex.org/W2015452969",
+          "https://openalex.org/W2020545564",
+          "https://openalex.org/W2092126505",
+          "https://openalex.org/W2094728533",
+          "https://openalex.org/W2099779943",
+          "https://openalex.org/W2101234009",
+          "https://openalex.org/W2103076621",
+          "https://openalex.org/W2132679783",
+          "https://openalex.org/W2144578941",
+          "https://openalex.org/W2155069789",
+          "https://openalex.org/W2170505850",
+          "https://openalex.org/W2279376656",
+          "https://openalex.org/W2490420619",
+          "https://openalex.org/W2759211898",
+          "https://openalex.org/W2798362442",
+          "https://openalex.org/W2948131150",
+          "https://openalex.org/W2949568611",
+          "https://openalex.org/W2951911250",
+          "https://openalex.org/W2952120674",
+          "https://openalex.org/W2952179106",
+          "https://openalex.org/W2952944718",
+          "https://openalex.org/W2963777632",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2973834065",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W2989195993",
+          "https://openalex.org/W2997591727",
+          "https://openalex.org/W3020979945",
+          "https://openalex.org/W3034224415",
+          "https://openalex.org/W3034328552",
+          "https://openalex.org/W3090079961",
+          "https://openalex.org/W3104492344",
+          "https://openalex.org/W3120219822",
+          "https://openalex.org/W3135934234",
+          "https://openalex.org/W3165625396",
+          "https://openalex.org/W3172076499",
+          "https://openalex.org/W3176762756",
+          "https://openalex.org/W3178814223"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: few-shot slot tagging micro-F1 evaluation",
+          "coverage repair: averages micro-F1 scores across different test episodes"
+        ],
+        "criteria": [],
+        "rrf": 0.028371628371628373,
+        "aliases": [
+          "https://openalex.org/W4285309821"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.78745,
+        "score": 1.78745
+      },
+      {
+        "id": "https://openalex.org/W3145342879",
+        "title": "Meta Learning to Classify Intent and Slot Labels with Noisy Few Shot Examples",
+        "doi": "https://doi.org/10.1109/slt48900.2021.9383489",
+        "year": 2021,
+        "abstract": "Recently deep learning has dominated many machine learning areas, including spoken language understanding (SLU). However, deep learning models are notorious for being data-hungry, and the heavily optimized models are usually sensitive to the quality of the training examples provided and the consistency between training and inference conditions. To improve the performance of SLU models on tasks with noisy and low training resources, we propose a new SLU benchmarking task: few-shot robust SLU, where SLU comprises two core problems, intent classification (IC) and slot labeling (SL). We establish the task by defining few-shot splits on three public IC/SL datasets, ATIS, SNIPS, and TOP, and adding two types of natural noises (adaptation example missing/replacing and modality mismatch) to the splits. We further propose a novel noise-robust few-shot SLU model based on prototypical networks. We show the model consistently outperforms the conventional fine-tuning baseline and another popular meta-learning method, Model-Agnostic Meta-Learning (MAML), in terms of achieving better IC accuracy and SL F1, and yielding smaller performance variation when noises are present.",
+        "authors": [
+          "Shang-Wen Daniel Li",
+          "Jason Krone",
+          "Shuyan Dong",
+          "Yi Zhang",
+          "Yaser Al-Onaizan"
+        ],
+        "venue": "IEEE Spoken Language Technology Workshop (SLT)",
+        "citations": 9,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/slt48900.2021.9383489",
+        "pdf_url": "https://arxiv.org/pdf/2012.07516",
+        "references": [
+          "https://openalex.org/W55328212",
+          "https://openalex.org/W1971034924",
+          "https://openalex.org/W2007261869",
+          "https://openalex.org/W2024632416",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2077302143",
+          "https://openalex.org/W2137871902",
+          "https://openalex.org/W2149980590",
+          "https://openalex.org/W2189256702",
+          "https://openalex.org/W2250539671",
+          "https://openalex.org/W2250729966",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2511962886",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2604763608",
+          "https://openalex.org/W2604986524",
+          "https://openalex.org/W2767026327",
+          "https://openalex.org/W2771236725",
+          "https://openalex.org/W2787560479",
+          "https://openalex.org/W2802390314",
+          "https://openalex.org/W2802455203",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2805328873",
+          "https://openalex.org/W2891539192",
+          "https://openalex.org/W2892248135",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2898856000",
+          "https://openalex.org/W2917128112",
+          "https://openalex.org/W2937331945",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W3006901707",
+          "https://openalex.org/W3019346556",
+          "https://openalex.org/W3041561163",
+          "https://openalex.org/W3094984148",
+          "https://openalex.org/W3096249532",
+          "https://openalex.org/W3098598562",
+          "https://openalex.org/W3161223924"
+        ],
+        "arxiv_id": "2012.07516",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "keyword: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [],
+        "rrf": 0.025383141762452106,
+        "aliases": [
+          "https://openalex.org/W3145342879"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.76338,
+        "score": 1.76338
+      },
+      {
+        "id": "https://openalex.org/W4393156950",
+        "title": "Decoupling Representation and Knowledge for Few-Shot Intent Classification and Slot Filling",
+        "doi": "https://doi.org/10.1609/aaai.v38i16.29775",
+        "year": 2024,
+        "abstract": "Few-shot intent classification and slot filling are important but challenging tasks due to the scarcity of finely labeled data. Therefore, current works first train a model on source domains with sufficiently labeled data, and then transfer the model to target domains where only rarely labeled data is available. However, experience transferring as a whole usually suffers from gaps that exist among source domains and target domains. For instance, transferring domain-specific-knowledge-related experience is difficult. To tackle this problem, we propose a new method that explicitly decouples the transferring of general-semantic-representation-related experience and the domain-specific-knowledge-related experience. Specifically, for domain-specific-knowledge-related experience, we design two modules to capture intent-slot relation and slot-slot relation respectively. Extensive experiments on Snips and FewJoint datasets show that our method achieves state-of-the-art performance. The method improves the joint accuracy metric from 27.72% to 42.20% in the 1-shot setting, and from 46.54% to 60.79% in the 5-shot setting.",
+        "authors": [
+          "Jie Han",
+          "Yixiong Zou",
+          "Haozhao Wang",
+          "Jun Wang",
+          "Wei Liu",
+          "Yao Wu",
+          "Tao Zhang",
+          "Ruixuan Li"
+        ],
+        "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "citations": 8,
+        "open_access": true,
+        "url": "https://doi.org/10.1609/aaai.v38i16.29775",
+        "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/29775/31336",
+        "references": [
+          "https://openalex.org/W2147880316",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2604763608",
+          "https://openalex.org/W2740215900",
+          "https://openalex.org/W2798812533",
+          "https://openalex.org/W2803392141",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2804945011",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2917128112",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963943197",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2971167298",
+          "https://openalex.org/W3019346556",
+          "https://openalex.org/W3034238471",
+          "https://openalex.org/W3035044482",
+          "https://openalex.org/W3084603072",
+          "https://openalex.org/W3085177480",
+          "https://openalex.org/W3087547404",
+          "https://openalex.org/W3122866338",
+          "https://openalex.org/W3128632573",
+          "https://openalex.org/W3161463965",
+          "https://openalex.org/W3173777717",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3175327592",
+          "https://openalex.org/W3176733230",
+          "https://openalex.org/W3188188945",
+          "https://openalex.org/W3200127966",
+          "https://openalex.org/W3200208898",
+          "https://openalex.org/W3209573585",
+          "https://openalex.org/W3213852610",
+          "https://openalex.org/W4285119160",
+          "https://openalex.org/W4296604031",
+          "https://openalex.org/W4311728224",
+          "https://openalex.org/W4385567179",
+          "https://openalex.org/W4385823351",
+          "https://openalex.org/W4386566634",
+          "https://openalex.org/W4386576671",
+          "https://openalex.org/W4389523957"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "keyword: slot filling few-shot learning episode averaging",
+          "semantic: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [],
+        "rrf": 0.038738271787765635,
+        "aliases": [
+          "https://openalex.org/W4393156950"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.76313,
+        "score": 1.76313
+      },
+      {
+        "id": "https://openalex.org/W3175327592",
+        "title": "Learning to Bridge Metric Spaces: Few-shot Joint Learning of Intent Detection and Slot Filling",
+        "doi": "https://doi.org/10.18653/v1/2021.findings-acl.282",
+        "year": 2021,
+        "abstract": "In this paper, we investigate few-shot joint learning for dialogue language understanding. Most existing few-shot models learn a single task each time with only a few examples. However, dialogue language understanding contains two closely related tasks, i.e., intent detection and slot filling, and often benefits from jointly learning the two tasks. This calls for new few-shot learning techniques that are able to capture task relations from only a few examples and jointly learn multiple tasks. To achieve this, we propose a similarity-based few-shot learning scheme, named Contrastive Prototype Merging network (ConProm), that learns to bridge metric spaces of intent and slot on data-rich domains, and then adapt the bridged metric space to specific few-shot domain. Experiments on two public datasets, Snips and FewJoint, show that our model significantly outperforms the strong baselines in one and five shots settings.",
+        "authors": [
+          "Yutai Hou",
+          "Yongkui Lai",
+          "Cheng Chen",
+          "Wanxiang Che",
+          "Ting Liu"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "citations": 20,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.findings-acl.282",
+        "pdf_url": "https://aclanthology.org/2021.findings-acl.282.pdf",
+        "references": [
+          "https://openalex.org/W1975244201",
+          "https://openalex.org/W2133564696",
+          "https://openalex.org/W2144656844",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2604763608",
+          "https://openalex.org/W2740215900",
+          "https://openalex.org/W2793556064",
+          "https://openalex.org/W2798812533",
+          "https://openalex.org/W2799010330",
+          "https://openalex.org/W2803392141",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2804945011",
+          "https://openalex.org/W2810809989",
+          "https://openalex.org/W2891533927",
+          "https://openalex.org/W2903300472",
+          "https://openalex.org/W2917128112",
+          "https://openalex.org/W2946085385",
+          "https://openalex.org/W2946584829",
+          "https://openalex.org/W2949176913",
+          "https://openalex.org/W2951615109",
+          "https://openalex.org/W2963033987",
+          "https://openalex.org/W2963066655",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2964071174",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2964316912",
+          "https://openalex.org/W2970450228",
+          "https://openalex.org/W2971013448",
+          "https://openalex.org/W2971048662",
+          "https://openalex.org/W2971136144",
+          "https://openalex.org/W2971142670",
+          "https://openalex.org/W2971167298",
+          "https://openalex.org/W2995322030",
+          "https://openalex.org/W2997591266",
+          "https://openalex.org/W3019346556",
+          "https://openalex.org/W3028836324",
+          "https://openalex.org/W3034238471",
+          "https://openalex.org/W3035044482",
+          "https://openalex.org/W3046213497"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: slot filling few-shot learning episode averaging",
+          "semantic: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [],
+        "rrf": 0.02871794871794872,
+        "aliases": [
+          "https://openalex.org/W3175327592"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.75699,
+        "score": 1.75699
+      },
+      {
+        "id": "https://openalex.org/W3136045925",
+        "title": "Multilingual Code-Switching for Zero-Shot Cross-Lingual Intent Prediction and Slot Filling",
+        "doi": "https://doi.org/10.18653/v1/2021.mrl-1.18",
+        "year": 2021,
+        "abstract": "Predicting user intent and detecting the corresponding slots from text are two key problems in Natural Language Understanding (NLU). Since annotated datasets are only available for a handful of languages, our work focuses particularly on a zero-shot scenario where the target language is unseen during training. In the context of zero-shot learning, this task is typically approached using representations from pre-trained multilingual language models such as mBERT or by fine-tuning on data automatically translated into the target language. We propose a novel method which augments monolingual source data using multilingual code-switching via random translations, to enhance generalizability of large multilingual language models when fine-tuning them for downstream tasks. Experiments on the MultiATIS++ benchmark show that our method leads to an average improvement of +4.2% in accuracy for the intent task and +1.8% in F1 for the slot-filling task over the state-of-the-art across 8 typologically diverse languages. We also study the impact of code-switching into different families of languages on downstream performance. Furthermore, we present an application of our method for crisis informatics using a new human-annotated tweet dataset of slot filling in English and Haitian Creole, collected during the Haiti earthquake.",
+        "authors": [
+          "Jitin Krishnan",
+          "Antonios Anastasopoulos",
+          "Hemant Purohit",
+          "Huzefa Rangwala"
+        ],
+        "venue": "Workshop on Multilingual Representation Learning (MRL)",
+        "citations": 52,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.mrl-1.18",
+        "pdf_url": "https://aclanthology.org/2021.mrl-1.18.pdf",
+        "references": [
+          "https://openalex.org/W1536721795",
+          "https://openalex.org/W1623072288",
+          "https://openalex.org/W2016630033",
+          "https://openalex.org/W2026445738",
+          "https://openalex.org/W2091671846",
+          "https://openalex.org/W2148708890",
+          "https://openalex.org/W2161044106",
+          "https://openalex.org/W2167660864",
+          "https://openalex.org/W2250389961",
+          "https://openalex.org/W2250904672",
+          "https://openalex.org/W2292438726",
+          "https://openalex.org/W2493916176",
+          "https://openalex.org/W2514249165",
+          "https://openalex.org/W2525778437",
+          "https://openalex.org/W2596142952",
+          "https://openalex.org/W2734693922",
+          "https://openalex.org/W2762484717",
+          "https://openalex.org/W2791169651",
+          "https://openalex.org/W2803392141",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2837448265",
+          "https://openalex.org/W2885323099",
+          "https://openalex.org/W2885675223",
+          "https://openalex.org/W2885940157",
+          "https://openalex.org/W2886829407",
+          "https://openalex.org/W2889191148",
+          "https://openalex.org/W2889487253",
+          "https://openalex.org/W2889775767",
+          "https://openalex.org/W2891844856",
+          "https://openalex.org/W2898856000",
+          "https://openalex.org/W2914019777",
+          "https://openalex.org/W2917128112",
+          "https://openalex.org/W2930368483",
+          "https://openalex.org/W2952629768",
+          "https://openalex.org/W2952638691",
+          "https://openalex.org/W2953109491",
+          "https://openalex.org/W2962707464",
+          "https://openalex.org/W2962920413",
+          "https://openalex.org/W2963066655",
+          "https://openalex.org/W2963341956"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: few-shot slot tagging micro-F1 evaluation"
+        ],
+        "criteria": [],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://openalex.org/W3136045925"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.73744,
+        "score": 1.73744
+      },
+      {
+        "id": "https://openalex.org/W7103877280",
+        "title": "Microsaccade-benchmark",
+        "doi": "https://doi.org/10.57967/hf/6870",
+        "year": 2025,
+        "abstract": "",
+        "authors": [
+          "Waseem Shariff",
+          "Timothy Hanley",
+          "Maciej Stec",
+          "Hossein Javidnia",
+          "Peter Corcoran"
+        ],
+        "venue": "Hugging Face",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.57967/hf/6870",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "coverage repair: averages micro-F1 scores across different test episodes"
+        ],
+        "criteria": [],
+        "rrf": 0.02484567901234568,
+        "aliases": [
+          "https://openalex.org/W7103877280",
+          "https://openalex.org/W7103878448"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.72853,
+        "score": 1.72853
+      },
+      {
+        "id": "https://openalex.org/W3019346556",
+        "title": "Learning to Classify Intents and Slot Labels Given a Handful of Examples",
+        "doi": "https://doi.org/10.18653/v1/2020.nlp4convai-1.12",
+        "year": 2020,
+        "abstract": "Intent classification (IC) and slot filling (SF) are core components in most goal-oriented dialogue systems. Current IC/SF models perform poorly when the number of training examples per class is small. We propose a new few-shot learning task, few-shot IC/SF, to study and improve the performance of IC and SF models on classes not seen at training time in ultra low resource scenarios. We establish a few-shot IC/SF benchmark by defining few-shot splits for three public IC/SF datasets, ATIS, TOP, and Snips. We show that two popular few-shot learning algorithms, model agnostic meta learning (MAML) and prototypical networks, outperform a fine-tuning baseline on this benchmark. Prototypical networks achieves significant gains in IC performance on the ATIS and TOP datasets, while both prototypical networks and MAML outperform the baseline with respect to SF on all three datasets. In addition, we demonstrate that joint training as well as the use of pre-trained language models, ELMo and BERT in our case, are complementary to these few-shot learning methods and yield further gains.",
+        "authors": [
+          "Jason Krone",
+          "Yi Zhang",
+          "Mona Diab"
+        ],
+        "venue": "Workshop on NLP for Conversational AI (NLP4ConvAI)",
+        "citations": 59,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2020.nlp4convai-1.12",
+        "pdf_url": "https://www.aclweb.org/anthology/2020.nlp4convai-1.12.pdf",
+        "references": [
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2077302143",
+          "https://openalex.org/W2167839676",
+          "https://openalex.org/W2250539671",
+          "https://openalex.org/W2432717477",
+          "https://openalex.org/W2472819217",
+          "https://openalex.org/W2473329891",
+          "https://openalex.org/W2583010282",
+          "https://openalex.org/W2601450892",
+          "https://openalex.org/W2604763608",
+          "https://openalex.org/W2753160622",
+          "https://openalex.org/W2787501667",
+          "https://openalex.org/W2787560479",
+          "https://openalex.org/W2793978524",
+          "https://openalex.org/W2802455203",
+          "https://openalex.org/W2803392141",
+          "https://openalex.org/W2803609229",
+          "https://openalex.org/W2892248135",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2904415434",
+          "https://openalex.org/W2919053476",
+          "https://openalex.org/W2921156067",
+          "https://openalex.org/W2921848006",
+          "https://openalex.org/W2949137610",
+          "https://openalex.org/W2959164934",
+          "https://openalex.org/W2963777632",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2964316912",
+          "https://openalex.org/W2971078254",
+          "https://openalex.org/W2972200677",
+          "https://openalex.org/W2975576859",
+          "https://openalex.org/W3091905774"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+          "keyword: slot filling few-shot learning episode averaging"
+        ],
+        "criteria": [],
+        "rrf": 0.028665028665028666,
+        "aliases": [
+          "https://openalex.org/W3019346556"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.70281,
+        "score": 1.70281
+      }
+    ],
+    "usage": {
+      "api_calls": 8,
+      "cache_hits": 0,
+      "llm_calls": 4,
+      "models_used": [
+        "gemini-2.5-flash"
+      ]
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [
+      {
+        "id": "c2",
+        "text": "averages micro-F1 scores across different test episodes"
+      }
+    ],
+    "repaired": true,
+    "warnings": [
+      "Hosted analysis unavailable (gemini-3.6-flash: temporarily cooling down; gemini-2.5-flash: HTTP 503)",
+      "Hosted analysis unavailable (gemini-3.6-flash: temporarily cooling down; gemini-2.5-flash: temporarily cooling down)"
+    ],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W3087547404",
+        "target": "https://openalex.org/W3035044482"
+      },
+      {
+        "source": "https://openalex.org/W4392637216",
+        "target": "https://openalex.org/W3035044482"
+      },
+      {
+        "source": "https://openalex.org/W4392637216",
+        "target": "https://openalex.org/W3087547404"
+      },
+      {
+        "source": "https://openalex.org/W4392637216",
+        "target": "https://openalex.org/W3199812647"
+      },
+      {
+        "source": "https://openalex.org/W4224903953",
+        "target": "https://openalex.org/W3035044482"
+      },
+      {
+        "source": "https://openalex.org/W4224903953",
+        "target": "https://openalex.org/W3093755178"
+      },
+      {
+        "source": "https://openalex.org/W4224903953",
+        "target": "https://openalex.org/W3105470358"
+      },
+      {
+        "source": "https://openalex.org/W4224903953",
+        "target": "https://openalex.org/W3167277949"
+      },
+      {
+        "source": "https://openalex.org/W4224903953",
+        "target": "https://openalex.org/W3175327592"
+      },
+      {
+        "source": "https://openalex.org/W4224903953",
+        "target": "https://openalex.org/W3176733230"
+      },
+      {
+        "source": "https://openalex.org/W3200787399",
+        "target": "https://openalex.org/W3035044482"
+      },
+      {
+        "source": "https://openalex.org/W3200787399",
+        "target": "https://openalex.org/W3105470358"
+      },
+      {
+        "source": "https://openalex.org/W2972200677",
+        "target": "https://openalex.org/W2805752625"
+      },
+      {
+        "source": "https://openalex.org/W3133967552",
+        "target": "https://openalex.org/W3035044482"
+      },
+      {
+        "source": "https://openalex.org/W4382202579",
+        "target": "https://openalex.org/W3035044482"
+      },
+      {
+        "source": "https://openalex.org/W4382202579",
+        "target": "https://openalex.org/W3087547404"
+      },
+      {
+        "source": "https://openalex.org/W4382202579",
+        "target": "https://openalex.org/W4224903953"
+      },
+      {
+        "source": "https://openalex.org/W4382202579",
+        "target": "https://openalex.org/W4392637216"
+      },
+      {
+        "source": "https://openalex.org/W3167277949",
+        "target": "https://openalex.org/W3019346556"
+      },
+      {
+        "source": "https://openalex.org/W3167277949",
+        "target": "https://openalex.org/W3035044482"
+      },
+      {
+        "source": "https://openalex.org/W3199812647",
+        "target": "https://openalex.org/W3035044482"
+      },
+      {
+        "source": "https://openalex.org/W3199812647",
+        "target": "https://openalex.org/W3087547404"
+      },
+      {
+        "source": "https://openalex.org/W3199812647",
+        "target": "https://openalex.org/W4392637216"
+      },
+      {
+        "source": "https://openalex.org/W3117925982",
+        "target": "https://openalex.org/W3035568869"
+      },
+      {
+        "source": "https://openalex.org/W3093755178",
+        "target": "https://openalex.org/W3019346556"
+      },
+      {
+        "source": "https://openalex.org/W3093755178",
+        "target": "https://openalex.org/W3035044482"
+      },
+      {
+        "source": "https://openalex.org/W3105470358",
+        "target": "https://openalex.org/W3035044482"
+      },
+      {
+        "source": "https://openalex.org/W3209573585",
+        "target": "https://openalex.org/W3019346556"
+      },
+      {
+        "source": "https://openalex.org/W3209573585",
+        "target": "https://openalex.org/W3035044482"
+      },
+      {
+        "source": "https://openalex.org/W3209573585",
+        "target": "https://openalex.org/W3167277949"
+      },
+      {
+        "source": "https://openalex.org/W3203903618",
+        "target": "https://openalex.org/W3035568869"
+      },
+      {
+        "source": "https://openalex.org/W3203903618",
+        "target": "https://openalex.org/W3117925982"
+      },
+      {
+        "source": "https://openalex.org/W3145342879",
+        "target": "https://openalex.org/W3019346556"
+      },
+      {
+        "source": "https://openalex.org/W4393156950",
+        "target": "https://openalex.org/W3019346556"
+      },
+      {
+        "source": "https://openalex.org/W4393156950",
+        "target": "https://openalex.org/W3035044482"
+      },
+      {
+        "source": "https://openalex.org/W4393156950",
+        "target": "https://openalex.org/W3087547404"
+      },
+      {
+        "source": "https://openalex.org/W4393156950",
+        "target": "https://openalex.org/W3175327592"
+      },
+      {
+        "source": "https://openalex.org/W4393156950",
+        "target": "https://openalex.org/W3176733230"
+      },
+      {
+        "source": "https://openalex.org/W4393156950",
+        "target": "https://openalex.org/W3209573585"
+      },
+      {
+        "source": "https://openalex.org/W3175327592",
+        "target": "https://openalex.org/W3019346556"
+      },
+      {
+        "source": "https://openalex.org/W3175327592",
+        "target": "https://openalex.org/W3035044482"
+      },
+      {
+        "source": "https://openalex.org/W3019346556",
+        "target": "https://openalex.org/W2972200677"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W3035044482",
+        "https://openalex.org/W3176733230",
+        "https://openalex.org/W3123025241",
+        "https://openalex.org/W3207474960",
+        "https://openalex.org/W4224903953",
+        "https://openalex.org/W3019346556",
+        "https://openalex.org/W3167277949",
+        "https://openalex.org/W3177413495",
+        "https://openalex.org/W3091806974",
+        "https://openalex.org/W2805752625",
+        "https://openalex.org/W4392637216",
+        "https://openalex.org/W3087547404",
+        "https://openalex.org/W3133967552",
+        "https://openalex.org/W3035568869",
+        "https://openalex.org/W3209573585",
+        "https://openalex.org/W3176277937",
+        "https://openalex.org/W4307097934",
+        "https://openalex.org/W2972200677",
+        "https://openalex.org/W7131810486",
+        "https://openalex.org/W2398943999",
+        "https://openalex.org/W2465650118",
+        "https://openalex.org/W3200127966",
+        "https://openalex.org/W4393156950",
+        "https://openalex.org/W4319778765",
+        "https://openalex.org/W4382202579",
+        "https://openalex.org/W4287887692",
+        "https://openalex.org/W3145342879",
+        "https://openalex.org/W4404787910",
+        "https://openalex.org/W4383604682",
+        "https://openalex.org/W4212981014",
+        "https://openalex.org/W3133492279",
+        "https://openalex.org/W3199812647",
+        "https://openalex.org/W3213912353",
+        "https://openalex.org/W3200208898",
+        "https://openalex.org/W4386566807",
+        "https://openalex.org/W3029243069",
+        "https://openalex.org/W4392405663",
+        "https://openalex.org/W4281262025",
+        "https://openalex.org/W2187647469",
+        "https://openalex.org/W7115433132"
+      ],
+      "rrf": [
+        "https://openalex.org/W3207474960",
+        "https://openalex.org/W3209573585",
+        "https://openalex.org/W3167277949",
+        "https://openalex.org/W7131810486",
+        "https://openalex.org/W3091806974",
+        "https://openalex.org/W4392637216",
+        "https://openalex.org/W4393156950",
+        "https://openalex.org/W4287887692",
+        "https://openalex.org/W3123025241",
+        "https://openalex.org/W3176733230",
+        "https://openalex.org/W3176134652",
+        "https://openalex.org/W3035044482",
+        "https://openalex.org/W4224903953",
+        "https://openalex.org/W3175327592",
+        "https://openalex.org/W3019346556",
+        "https://openalex.org/W3133967552",
+        "https://openalex.org/W3177413495",
+        "https://openalex.org/W3200208898",
+        "https://openalex.org/W3087547404",
+        "https://openalex.org/W4224095956",
+        "https://openalex.org/W3145342879",
+        "https://openalex.org/W4382202579",
+        "https://openalex.org/W3199812647",
+        "https://openalex.org/W4385570582",
+        "https://openalex.org/W2187647469",
+        "https://openalex.org/W2432717477",
+        "https://openalex.org/W3136045925",
+        "https://openalex.org/W2949176913",
+        "https://openalex.org/W1940872118",
+        "https://openalex.org/W2144578941",
+        "https://openalex.org/W2798968609",
+        "https://openalex.org/W2115733720",
+        "https://openalex.org/W3177312484",
+        "https://openalex.org/W2971146255",
+        "https://openalex.org/W2144499799",
+        "https://openalex.org/W4385573491",
+        "https://openalex.org/W3155000020",
+        "https://openalex.org/W2129999749",
+        "https://openalex.org/W3117925982",
+        "https://openalex.org/W1975244201",
+        "https://openalex.org/W2137871902",
+        "https://openalex.org/W3105470358",
+        "https://openalex.org/W4388037272",
+        "https://openalex.org/W3203903618",
+        "https://openalex.org/W2103076621",
+        "https://openalex.org/W3200787399",
+        "https://openalex.org/W2805752625",
+        "https://openalex.org/W3093755178",
+        "https://openalex.org/W2299976354",
+        "https://openalex.org/W3122866338",
+        "https://openalex.org/W3173569225",
+        "https://openalex.org/W2131726681",
+        "https://openalex.org/W4221152731",
+        "https://openalex.org/W2990683930",
+        "https://openalex.org/W648947103",
+        "https://openalex.org/W4385572307",
+        "https://openalex.org/W3191229722",
+        "https://openalex.org/W2076440176",
+        "https://openalex.org/W4404295145",
+        "https://openalex.org/W3035568869",
+        "https://openalex.org/W3176277937",
+        "https://openalex.org/W2972200677",
+        "https://openalex.org/W2398943999"
+      ],
+      "rerank": [
+        "https://openalex.org/W3035044482",
+        "https://openalex.org/W3087547404",
+        "https://openalex.org/W4392637216",
+        "https://openalex.org/W4224903953",
+        "https://openalex.org/W2398943999",
+        "https://openalex.org/W3035568869",
+        "https://openalex.org/W3176733230",
+        "https://openalex.org/W3200787399",
+        "https://openalex.org/W2972200677",
+        "https://openalex.org/W3133967552",
+        "https://openalex.org/W4382202579",
+        "https://openalex.org/W2805752625",
+        "https://openalex.org/W3167277949",
+        "https://openalex.org/W4385572307",
+        "https://openalex.org/W3199812647",
+        "https://openalex.org/W3117925982",
+        "https://openalex.org/W3176277937",
+        "https://openalex.org/W2187647469",
+        "https://openalex.org/W3093755178",
+        "https://openalex.org/W3105470358",
+        "https://openalex.org/W3209573585",
+        "https://openalex.org/W3203903618",
+        "https://openalex.org/W3145342879",
+        "https://openalex.org/W4393156950",
+        "https://openalex.org/W3175327592",
+        "https://openalex.org/W3136045925",
+        "https://openalex.org/W3019346556",
+        "https://openalex.org/W7131810486",
+        "https://openalex.org/W4287887692",
+        "https://openalex.org/W3177413495",
+        "https://openalex.org/W3207474960",
+        "https://openalex.org/W2949176913",
+        "https://openalex.org/W3200208898",
+        "https://openalex.org/W2798968609",
+        "https://openalex.org/W3123025241",
+        "https://openalex.org/W2137871902",
+        "https://openalex.org/W3176134652",
+        "https://openalex.org/W2990683930",
+        "https://openalex.org/W4385573491",
+        "https://openalex.org/W2076440176",
+        "https://openalex.org/W3122866338",
+        "https://openalex.org/W3155000020",
+        "https://openalex.org/W4221152731",
+        "https://openalex.org/W3091806974",
+        "https://openalex.org/W2971146255",
+        "https://openalex.org/W2432717477",
+        "https://openalex.org/W4404295145",
+        "https://openalex.org/W3191229722",
+        "https://openalex.org/W3173569225",
+        "https://openalex.org/W4224095956",
+        "https://openalex.org/W4388037272",
+        "https://openalex.org/W3177312484",
+        "https://openalex.org/W2129999749",
+        "https://openalex.org/W1940872118",
+        "https://openalex.org/W2115733720",
+        "https://openalex.org/W2103076621",
+        "https://openalex.org/W2131726681",
+        "https://openalex.org/W2144578941",
+        "https://openalex.org/W2144499799",
+        "https://openalex.org/W4385570582",
+        "https://openalex.org/W648947103",
+        "https://openalex.org/W1975244201",
+        "https://openalex.org/W2299976354"
+      ]
+    },
+    "candidate_index": {
+      "https://openalex.org/W7131810486": {
+        "title": "ILLUMINER: Instruction-tuned Large Language Models as Few-shot Intent Classifier and Slot Filler",
+        "year": 2024
+      },
+      "https://openalex.org/W3136045925": {
+        "title": "Multilingual Code-Switching for Zero-Shot Cross-Lingual Intent Prediction and Slot Filling",
+        "year": 2021
+      },
+      "https://openalex.org/W3207474960": {
+        "title": "An Enhanced Span-based Decomposition Method for Few-Shot Sequence Labeling",
+        "year": 2022
+      },
+      "https://openalex.org/W4393248245": {
+        "title": "ILLUMINER: Instruction-tuned Large Language Models as Few-shot Intent Classifier and Slot Filler",
+        "year": 2024
+      },
+      "https://openalex.org/W3177312484": {
+        "title": "Few-NERD: A Few-shot Named Entity Recognition Dataset",
+        "year": 2021
+      },
+      "https://openalex.org/W4385573491": {
+        "title": "Zero-Shot Cross-Lingual Sequence Tagging as Seq2Seq Generation for Joint Intent Classification and Slot Filling",
+        "year": 2022
+      },
+      "https://openalex.org/W3176134652": {
+        "title": "QA-Driven Zero-shot Slot Filling with Weak Supervision Pretraining",
+        "year": 2021
+      },
+      "https://openalex.org/W4307097934": {
+        "title": "An Enhanced Span-based Decomposition Method for Few-Shot Sequence Labeling",
+        "year": 2021
+      },
+      "https://openalex.org/W3105470358": {
+        "title": "Simple and Effective Few-Shot Named Entity Recognition with Structured Nearest Neighbor Learning",
+        "year": 2020
+      },
+      "https://openalex.org/W3200787399": {
+        "title": "CONTaiNER: Few-Shot Named Entity Recognition via Contrastive Learning",
+        "year": 2022
+      },
+      "https://openalex.org/W3122866338": {
+        "title": "A Survey of Joint Intent Detection and Slot Filling Models in Natural Language Understanding",
+        "year": 2022
+      },
+      "https://openalex.org/W4221152731": {
+        "title": "Label Semantics for Few Shot Named Entity Recognition",
+        "year": 2022
+      },
+      "https://openalex.org/W4385572307": {
+        "title": "Prompt-Based Metric Learning for Few-Shot NER",
+        "year": 2023
+      },
+      "https://openalex.org/W4404295145": {
+        "title": "Few-Shot Name Entity Recognition on StackOverflow",
+        "year": 2024
+      },
+      "https://openalex.org/W3175844213": {
+        "title": "Intent Classification and Slot Filling for Privacy Policies",
+        "year": 2021
+      },
+      "https://openalex.org/W4224095956": {
+        "title": "Decomposed Meta-Learning for Few-Shot Named Entity Recognition",
+        "year": 2022
+      },
+      "https://openalex.org/W4285309821": {
+        "title": "Why only Micro-F1? Class Weighting of Measures for Relation Classification",
+        "year": 2022
+      },
+      "https://openalex.org/W3091806974": {
+        "title": "Few-shot Learning for Multi-label Intent Detection",
+        "year": 2021
+      },
+      "https://openalex.org/W4288727348": {
+        "title": "A Survey of Intent Classification and Slot-Filling Datasets for Task-Oriented Dialog",
+        "year": 2022
+      },
+      "https://openalex.org/W3049346316": {
+        "title": "Language Models as Few-Shot Learner for Task-Oriented Dialogue Systems",
+        "year": 2020
+      },
+      "https://openalex.org/W3177413495": {
+        "title": "Few-Shot Event Detection with Prototypical Amortized Conditional Random Field",
+        "year": 2021
+      },
+      "https://openalex.org/W3213216060": {
+        "title": "Neuralizing Regular Expressions for Slot Filling",
+        "year": 2021
+      },
+      "https://openalex.org/W4389520264": {
+        "title": "Large Language Model Is Not a Good Few-shot Information Extractor, but a Good Reranker for Hard Samples!",
+        "year": 2023
+      },
+      "https://openalex.org/W3186405834": {
+        "title": "Meta-Learning for Few-Shot Named Entity Recognition",
+        "year": 2021
+      },
+      "https://openalex.org/W4221148939": {
+        "title": "Few-shot Named Entity Recognition with Self-describing Networks",
+        "year": 2022
+      },
+      "https://openalex.org/W4396673725": {
+        "title": "RT: a Retrieving and Chain-of-Thought framework for few-shot medical named entity recognition",
+        "year": 2024
+      },
+      "https://openalex.org/W4284714522": {
+        "title": "Relation-Guided Few-Shot Relational Triple Extraction",
+        "year": 2022
+      },
+      "https://openalex.org/W4401327682": {
+        "title": "Knowledge-aware audio-grounded generative slot filling for limited annotated data",
+        "year": 2024
+      },
+      "https://openalex.org/W4385571676": {
+        "title": "Few-shot Event Detection: An Empirical Study and a Unified View",
+        "year": 2023
+      },
+      "https://openalex.org/W3213528294": {
+        "title": "Few-Shot Emotion Recognition in Conversation with Sequential Prototypical Networks",
+        "year": 2021
+      },
+      "https://openalex.org/W4385570582": {
+        "title": "Few-Shot Document-Level Event Argument Extraction",
+        "year": 2023
+      },
+      "https://openalex.org/W4389518918": {
+        "title": "Type-Aware Decomposed Framework for Few-Shot Named Entity Recognition",
+        "year": 2023
+      },
+      "https://openalex.org/W4409060531": {
+        "title": "Advancing Few-Shot Named Entity Recognition with Large Language Model",
+        "year": 2025
+      },
+      "https://openalex.org/W4413127732": {
+        "title": "A Survey of Multi-Label Text Classification Under Few-Shot Scenarios",
+        "year": 2025
+      },
+      "https://openalex.org/W4403113340": {
+        "title": "Learning to explain is a good biomedical few-shot learner",
+        "year": 2024
+      },
+      "https://openalex.org/W4385571496": {
+        "title": "Focusing, Bridging and Prompting for Few-shot Nested Named Entity Recognition",
+        "year": 2023
+      },
+      "https://openalex.org/W4401042466": {
+        "title": "Few-TK: A Dataset for Few-shot Scientific Typed Keyphrase Recognition",
+        "year": 2024
+      },
+      "https://openalex.org/W4321524373": {
+        "title": "ChatIE: Zero-Shot Information Extraction via Chatting with ChatGPT",
+        "year": 2023
+      },
+      "https://openalex.org/W4404781630": {
+        "title": "Few-shot clinical entity recognition in English, French and Spanish: masked language models outperform generative model prompting",
+        "year": 2024
+      },
+      "https://openalex.org/W7140309378": {
+        "title": "A Slot-Aware Semantic Signaling Framework for Multi-intent Classification",
+        "year": 2026
+      },
+      "https://openalex.org/W3035044482": {
+        "title": "Few-shot Slot Tagging with Collapsed Dependency Transfer and Label-enhanced Task-adaptive Projection Network",
+        "year": 2020
+      },
+      "https://openalex.org/W3176733230": {
+        "title": "Frustratingly Simple Few-Shot Slot Tagging",
+        "year": 2021
+      },
+      "https://openalex.org/W3123025241": {
+        "title": "MELR: Meta-Learning via Modeling Episode-Level Relationships for Few-Shot Learning",
+        "year": 2021
+      },
+      "https://openalex.org/W4224903953": {
+        "title": "Inverse is Better! Fast and Accurate Prompt for Few-shot Slot Tagging",
+        "year": 2022
+      },
+      "https://openalex.org/W3019346556": {
+        "title": "Learning to Classify Intents and Slot Labels Given a Handful of Examples",
+        "year": 2020
+      },
+      "https://openalex.org/W3167277949": {
+        "title": "Few-shot Intent Classification and Slot Filling with Retrieved Examples",
+        "year": 2021
+      },
+      "https://openalex.org/W2805752625": {
+        "title": "Bag of Experts Architectures for Model Reuse in Conversational Language Understanding",
+        "year": 2018
+      },
+      "https://openalex.org/W4392637216": {
+        "title": "MCML: A Novel Memory-based Contrastive Meta-Learning Method for Few Shot Slot Tagging",
+        "year": 2023
+      },
+      "https://openalex.org/W3087547404": {
+        "title": "Vector Projection Network for Few-shot Slot Tagging in Natural Language Understanding",
+        "year": 2020
+      },
+      "https://openalex.org/W3133967552": {
+        "title": "Few-shot Learning for Slot Tagging with Attentive Relational Network",
+        "year": 2021
+      },
+      "https://openalex.org/W3035568869": {
+        "title": "Learning to Tag OOV Tokens by Integrating Contextual Representation and Background Knowledge",
+        "year": 2020
+      },
+      "https://openalex.org/W3209573585": {
+        "title": "An Explicit-Joint and Supervised-Contrastive Learning Framework for Few-Shot Intent Classification and Slot Filling",
+        "year": 2021
+      },
+      "https://openalex.org/W3176277937": {
+        "title": "Discovering Dialogue Slots with Weak Supervision",
+        "year": 2021
+      },
+      "https://openalex.org/W2972200677": {
+        "title": "Few-Shot Sequence Labeling with Label Dependency Transfer and Pair-wise Embedding",
+        "year": 2019
+      },
+      "https://openalex.org/W2398943999": {
+        "title": "Shrinkage based features for slot tagging with conditional random fields",
+        "year": 2014
+      },
+      "https://openalex.org/W2465650118": {
+        "title": "Recurrent Support Vector Machines For Slot Tagging In Spoken Language Understanding",
+        "year": 2016
+      },
+      "https://openalex.org/W3200127966": {
+        "title": "DCEN: A Decoupled Context Enhanced Network For Few-shot Slot Tagging",
+        "year": 2021
+      },
+      "https://openalex.org/W4393156950": {
+        "title": "Decoupling Representation and Knowledge for Few-Shot Intent Classification and Slot Filling",
+        "year": 2024
+      },
+      "https://openalex.org/W4319778765": {
+        "title": "Automatic Metric Search for Few-Shot Learning",
+        "year": 2023
+      },
+      "https://openalex.org/W4382202579": {
+        "title": "A Domain-Transfer Meta Task Design Paradigm for Few-Shot Slot Tagging",
+        "year": 2023
+      },
+      "https://openalex.org/W4287887692": {
+        "title": "Strategies to Improve Few-shot Learning for Intent Classification and Slot-Filling",
+        "year": 2022
+      },
+      "https://openalex.org/W3145342879": {
+        "title": "Meta Learning to Classify Intent and Slot Labels with Noisy Few Shot Examples",
+        "year": 2021
+      },
+      "https://openalex.org/W4404787910": {
+        "title": "Advancing Text Classification: A Systematic Review of Few-Shot Learning Approaches",
+        "year": 2024
+      },
+      "https://openalex.org/W4383604682": {
+        "title": "Evaluating the Evaluators: Are Current Few-Shot Learning Benchmarks Fit for Purpose?",
+        "year": 2023
+      },
+      "https://openalex.org/W4212981014": {
+        "title": "SNIP-FSL: Finding task-specific lottery jackpots for few-shot learning",
+        "year": 2022
+      },
+      "https://openalex.org/W3133492279": {
+        "title": "From context-aware to knowledge-aware: Boosting OOV tokens recognition in slot tagging with background knowledge",
+        "year": 2021
+      },
+      "https://openalex.org/W3199812647": {
+        "title": "Prior Omission of Dissimilar Source Domain(s) for Cost-Effective Few-Shot Learning",
+        "year": 2021
+      },
+      "https://openalex.org/W3213912353": {
+        "title": "An Explicit-Joint and Supervised-Contrastive Learning Framework for Few-Shot Intent Classification and Slot Filling",
+        "year": 2021
+      },
+      "https://openalex.org/W3200208898": {
+        "title": "Semi-Supervised Few-Shot Intent Classification and Slot Filling",
+        "year": 2021
+      },
+      "https://openalex.org/W4386566807": {
+        "title": "The Devil is in the Details: On Models and Training Regimes for Few-Shot Intent Classification",
+        "year": 2023
+      },
+      "https://openalex.org/W3029243069": {
+        "title": "Data selection and semi-supervised slot tagging for artificial intelligent agents",
+        "year": 2019
+      },
+      "https://openalex.org/W4392405663": {
+        "title": "Decomposed Meta-Learning for Few-Shot Sequence Labeling",
+        "year": 2024
+      },
+      "https://openalex.org/W4281262025": {
+        "title": "Enhancing Slot Tagging with Intent Features for Task Oriented Natural Language Understanding using BERT",
+        "year": 2022
+      },
+      "https://openalex.org/W2187647469": {
+        "title": "Stanford's Distantly Supervised Slot Filling Systems for KBP 2014",
+        "year": 2014
+      },
+      "https://openalex.org/W7115433132": {
+        "title": "Evaluating the Evaluators: Are Validation Methods for Few-Shot Learning Fit for Purpose?",
+        "year": 2024
+      },
+      "https://openalex.org/W3175327592": {
+        "title": "Learning to Bridge Metric Spaces: Few-shot Joint Learning of Intent Detection and Slot Filling",
+        "year": 2021
+      },
+      "https://openalex.org/W4388037272": {
+        "title": "A survey on few-shot class-incremental learning",
+        "year": 2023
+      },
+      "https://openalex.org/W3093755178": {
+        "title": "ConVEx: Data-Efficient and Few-Shot Slot Labeling",
+        "year": 2021
+      },
+      "https://openalex.org/W4285802758": {
+        "title": "FewJoint: few-shot learning for joint dialogue understanding",
+        "year": 2022
+      },
+      "https://openalex.org/W4285206788": {
+        "title": "Knowledge Distillation Meets Few-Shot Learning: An Approach for Few-Shot Intent Classification Within and Across Domains",
+        "year": 2022
+      },
+      "https://openalex.org/W3084603072": {
+        "title": "FewJoint: A Few-shot Learning Benchmark for Joint Language Understanding",
+        "year": 2020
+      },
+      "https://openalex.org/W2995322030": {
+        "title": "Few-shot Text Classification with Distributional Signatures",
+        "year": 2020
+      },
+      "https://openalex.org/W4385571765": {
+        "title": "Exploring Zero and Few-shot Techniques for Intent Classification",
+        "year": 2023
+      },
+      "https://openalex.org/W4283736757": {
+        "title": "Label-enhanced Prototypical Network with Contrastive Learning for Multi-label Few-shot Aspect Category Detection",
+        "year": 2022
+      },
+      "https://openalex.org/W4287887137": {
+        "title": "Few-Shot Document-Level Relation Extraction",
+        "year": 2022
+      },
+      "https://openalex.org/W3187984992": {
+        "title": "Revisiting Few-shot Relation Classification: Evaluation Data and Classification Schemes",
+        "year": 2021
+      },
+      "https://openalex.org/W3023037848": {
+        "title": "MICK: A Meta-Learning Framework for Few-shot Relation Classification with Small Training Data",
+        "year": 2020
+      },
+      "https://openalex.org/W4391464124": {
+        "title": "Metric-Free Learning Network with Dual Relations Propagation for Few-Shot Aspect Category Sentiment Analysis",
+        "year": 2024
+      },
+      "https://openalex.org/W4404781738": {
+        "title": "A Coarse-to-Fine Prototype Learning Approach for Multi-Label Few-Shot Intent Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4296360039": {
+        "title": "Cloze-Style Data Augmentation for Few-Shot Intent Recognition",
+        "year": 2022
+      },
+      "https://openalex.org/W4385573984": {
+        "title": "Better Few-Shot Relation Extraction with Label Prompt Dropout",
+        "year": 2022
+      },
+      "https://openalex.org/W4389518859": {
+        "title": "Always the Best Fit: Adaptive Domain Gap Filling from Causal Perspective for Few-Shot Relation Extraction",
+        "year": 2023
+      },
+      "https://openalex.org/W4416249978": {
+        "title": "Hybrid Multi-stage Decoding for Few-shot NER with Entity-aware Contrastive Learning",
+        "year": 2025
+      },
+      "https://openalex.org/W4313887030": {
+        "title": "Few-shot Named Entity Recognition with Joint Token and Sentence Awareness",
+        "year": 2023
+      },
+      "https://openalex.org/W2949176913": {
+        "title": "Robust Zero-Shot Cross-Domain Slot Filling with Example Values",
+        "year": 2019
+      },
+      "https://openalex.org/W2798968609": {
+        "title": "Improving Slot Filling in Spoken Language Understanding with Joint Pointer and Attention",
+        "year": 2018
+      },
+      "https://openalex.org/W2971146255": {
+        "title": "A Progressive Model to Enable Continual Learning for Semantic Slot Filling",
+        "year": 2019
+      },
+      "https://openalex.org/W3155000020": {
+        "title": "Linguistically-Enriched and Context-AwareZero-shot Slot Filling",
+        "year": 2021
+      },
+      "https://openalex.org/W3117925982": {
+        "title": "Contrastive Zero-Shot Learning for Cross-Domain Slot Filling with Adversarial Attack",
+        "year": 2020
+      },
+      "https://openalex.org/W3203903618": {
+        "title": "Bridge to Target Domain by Prototypical Contrastive Learning and Label Confusion: Re-explore Zero-Shot Learning for Slot Filling",
+        "year": 2021
+      },
+      "https://openalex.org/W3173569225": {
+        "title": "C2C-GenDA: Cluster-to-Cluster Generation for Data Augmentation of Slot Filling",
+        "year": 2021
+      },
+      "https://openalex.org/W2990683930": {
+        "title": "Mixed Setting Training Methods for Incremental Slot-Filling Tasks",
+        "year": 2019
+      },
+      "https://openalex.org/W3191229722": {
+        "title": "Uniform Sampling over Episode Difficulty",
+        "year": 2021
+      },
+      "https://openalex.org/W4382202738": {
+        "title": "Zero-Shot Slot Filling with Slot-Prefix Prompting and Attention Relationship Descriptor",
+        "year": 2023
+      },
+      "https://openalex.org/W3170781705": {
+        "title": "Demonstration-Conditioned Reinforcement Learning for Few-Shot Imitation",
+        "year": 2021
+      },
+      "https://openalex.org/W2294771137": {
+        "title": "JHUAPL TAC-KBP2013 Slot Filler Validation System",
+        "year": 2013
+      },
+      "https://openalex.org/W2913896648": {
+        "title": "Utterance Generation With Variational Auto-Encoder for Slot Filling in Spoken Language Understanding",
+        "year": 2019
+      },
+      "https://openalex.org/W4389518731": {
+        "title": "Adaptive End-to-End Metric Learning for Zero-Shot Cross-Domain Slot Filling",
+        "year": 2023
+      },
+      "https://openalex.org/W2183360139": {
+        "title": "New York University 2012 System for KBP Slot Filling",
+        "year": 2012
+      },
+      "https://openalex.org/W4293167432": {
+        "title": "PSSAT: A Perturbed Semantic Structure Awareness Transferring Method for Perturbation-Robust Slot Filling",
+        "year": 2022
+      },
+      "https://openalex.org/W4287887868": {
+        "title": "AISFG: Abundant Information Slot Filling Generator",
+        "year": 2022
+      },
+      "https://openalex.org/W4389523989": {
+        "title": "HierarchicalContrast: A Coarse-to-Fine Contrastive Learning Framework for Cross-Domain Zero-Shot Slot Filling",
+        "year": 2023
+      },
+      "https://openalex.org/W2997798714": {
+        "title": "Slot Filling Using En-Training",
+        "year": 2019
+      },
+      "https://openalex.org/W4221154429": {
+        "title": "mcBERT: Momentum Contrastive Learning with BERT for Zero-Shot Slot Filling",
+        "year": 2022
+      },
+      "https://openalex.org/W7117896021": {
+        "title": "Diversified Prompting Strategy for Improving Slot Filling With Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4375869140": {
+        "title": "SIAST: A Slot Imbalance-Aware Self-Training Scheme for Semi-Supervised Slot Filling",
+        "year": 2023
+      },
+      "https://openalex.org/W4406204531": {
+        "title": "Aggregated f -average neural network applied to few-shot class incremental learning",
+        "year": 2025
+      },
+      "https://openalex.org/W2976740954": {
+        "title": "Deep Multi-task Learning with Cross Connected Layer for Slot Filling",
+        "year": 2019
+      },
+      "https://openalex.org/W4399695329": {
+        "title": "An Approach to Build Zero-Shot Slot-Filling System for Industry-Grade Conversational Assistants",
+        "year": 2024
+      },
+      "https://openalex.org/W7242548707": {
+        "title": "Smoothing Slot Attention Iterations and Recurrences",
+        "year": 2026
+      },
+      "https://openalex.org/W3099910554": {
+        "title": "A Two-stage Model for Slot Filling in Low-resource Settings: Domain-agnostic Non-slot Reduction and Pretrained Contextual Embeddings",
+        "year": 2020
+      },
+      "https://openalex.org/W2523791822": {
+        "title": "Empirical Evaluation of an Average Reward Learning Method Handling Simultaneous Learning Episodes in a Dynamic Environment with Emerging Tasks",
+        "year": 2010
+      },
+      "https://openalex.org/W4361189023": {
+        "title": "Toward Open-domain Slot Filling via Self-supervised Co-training",
+        "year": 2023
+      },
+      "https://openalex.org/W2995632717": {
+        "title": "Slow Thinking Enables Task-Uncertain Lifelong and Sequential Few-Shot Learning",
+        "year": 2019
+      },
+      "https://openalex.org/W2432717477": {
+        "title": "Matching Networks for One Shot Learning",
+        "year": 2016
+      },
+      "https://openalex.org/W1940872118": {
+        "title": "Bidirectional LSTM-CRF Models for Sequence Tagging",
+        "year": 2015
+      },
+      "https://openalex.org/W2144578941": {
+        "title": "Introduction to the CoNLL-2003 shared task: language-independent named entity recognition",
+        "year": 2003
+      },
+      "https://openalex.org/W2115733720": {
+        "title": "One-shot learning of object categories",
+        "year": 2006
+      },
+      "https://openalex.org/W2144499799": {
+        "title": "Supervised Sequence Labelling with Recurrent Neural Networks",
+        "year": 2012
+      },
+      "https://openalex.org/W2129999749": {
+        "title": "An Introduction to Conditional Random Fields",
+        "year": 2012
+      },
+      "https://openalex.org/W1975244201": {
+        "title": "POMDP-Based Statistical Spoken Dialog Systems: A Review",
+        "year": 2013
+      },
+      "https://openalex.org/W2137871902": {
+        "title": "Using Recurrent Neural Networks for Slot Filling in Spoken Language Understanding",
+        "year": 2014
+      },
+      "https://openalex.org/W2103076621": {
+        "title": "Towards Robust Linguistic Analysis using OntoNotes",
+        "year": 2013
+      },
+      "https://openalex.org/W2299976354": {
+        "title": "The GUM corpus: creating multilayer resources in the classroom",
+        "year": 2016
+      },
+      "https://openalex.org/W2131726681": {
+        "title": "Paraphrase-Driven Learning for Open Question Answering",
+        "year": 2013
+      },
+      "https://openalex.org/W648947103": {
+        "title": "Spoken Language Understanding: Systems for Extracting Semantic Information from Speech",
+        "year": 2011
+      },
+      "https://openalex.org/W2076440176": {
+        "title": "Recurrent conditional random field for language understanding",
+        "year": 2014
+      },
+      "https://openalex.org/W7103877280": {
+        "title": "Microsaccade-benchmark",
+        "year": 2025
+      },
+      "https://openalex.org/W2989195993": {
+        "title": "Macro F1 and Macro F1",
+        "year": 2019
+      },
+      "https://openalex.org/W3187743275": {
+        "title": "Confidence interval for micro-averaged F1 and macro-averaged F1 scores",
+        "year": 2021
+      },
+      "https://openalex.org/W4281913048": {
+        "title": "Meta-MMFNet: Meta-learning-based Multi-model Fusion Network for Micro-expression Recognition",
+        "year": 2023
+      },
+      "https://openalex.org/W2215432479": {
+        "title": "A Bayesian Hierarchical Model for Comparing Average F1 Scores",
+        "year": 2015
+      },
+      "https://openalex.org/W2769949010": {
+        "title": "Sliding Window Based Micro-expression Spotting: A Benchmark",
+        "year": 2017
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": true,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T03:59:25.063895+00:00",
+      "step": "retrieve",
+      "message": "0 papers from arXiv",
+      "query": "few-shot slot tagging micro-F1 evaluation",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:59:27.644833+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "few-shot slot tagging micro-F1 evaluation",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:59:30.443460+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:59:32.363649+00:00",
+      "step": "retrieve",
+      "message": "0 papers from arXiv",
+      "query": "slot filling few-shot learning episode averaging",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:59:35.552234+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "slot filling few-shot learning episode averaging",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:59:38.410667+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "slot filling few-shot learning episode averaging",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:00:01.330220+00:00",
+      "step": "rank",
+      "message": "Ranked 60 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:00:03.259268+00:00",
+      "step": "citations",
+      "message": "Explored 13 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T04:00:07.314558+00:00",
+      "step": "rank",
+      "message": "Ranked 63 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:00:07.324714+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T04:00:16.332298+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T04:00:20.030474+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T04:00:22.509022+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T04:00:24.953681+00:00",
+      "step": "repair",
+      "message": "Targeted a criterion with no supported match: averages micro-F1 scores across different test episodes",
+      "query": "few-shot slot tagging micro-F1 evaluation averages micro-F1 scores across different test episodes",
+      "candidates": 40
+    },
+    {
+      "at": "2026-12-05T04:00:27.249341+00:00",
+      "step": "rank",
+      "message": "Ranked 64 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:00:27.263501+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T04:00:27.274021+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T04:00:27.295852+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T04:00:27.308434+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    }
+  ],
+  "feedback": {},
+  "task_id": "litsearch-112",
+  "elapsed_seconds": 69.73
+}

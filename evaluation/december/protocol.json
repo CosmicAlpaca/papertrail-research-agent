@@ -1,0 +1,91 @@
+{
+  "frozen_at": "2026-12-05T03:37:42.371211+00:00",
+  "selection": "Six researcher-authored known-item diagnostic tasks, plus two constraint case studies. Selected before new runs. Not random or representative; familiar papers can create ceiling effects. GNN case reuses a development topic and is not held out.",
+  "systems": [
+    "PaperTrail diligent default",
+    "Asta Find papers default",
+    "Google Scholar expert keyword + explicit year filters when specified"
+  ],
+  "cutoff": 10,
+  "metrics": [
+    "Known-target Hit@10 and reciprocal rank for first six only",
+    "Paired differences and bootstrap intervals over six queries",
+    "End-to-end wall time and completion/failure",
+    "Constraint cases qualitative; no precision or nDCG without pooled independent judgments"
+  ],
+  "rules": [
+    "No query tuning after results",
+    "One initial search per system per task; preserve errors and initial results",
+    "Scholar receives expert keyword query, not an artificially weak natural-language-only baseline",
+    "Capture ten paper-list titles, not narrative citations, for Asta",
+    "PaperTrail plan receives original question and never receives gold titles",
+    "Record model identity and unavailable stages",
+    "No claim of overall system superiority or independent human evaluation"
+  ],
+  "tasks": [
+    {
+      "id": "lora",
+      "question": "Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?",
+      "scholar_query": "LoRA low rank adaptation frozen pretrained weights",
+      "gold_titles": [
+        "LoRA: Low-Rank Adaptation of Large Language Models"
+      ]
+    },
+    {
+      "id": "dpo",
+      "question": "Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?",
+      "scholar_query": "direct preference optimization without reward model reinforcement learning",
+      "gold_titles": [
+        "Direct Preference Optimization: Your Language Model is Secretly a Reward Model"
+      ]
+    },
+    {
+      "id": "rag",
+      "question": "Find the paper combining a pretrained sequence-to-sequence generator with a dense Wikipedia index for knowledge-intensive NLP tasks.",
+      "scholar_query": "retrieval augmented generation knowledge intensive NLP tasks Wikipedia",
+      "gold_titles": [
+        "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+      ]
+    },
+    {
+      "id": "alphafold",
+      "question": "Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+      "scholar_query": "AlphaFold CASP14 highly accurate protein structure prediction",
+      "gold_titles": [
+        "Highly accurate protein structure prediction with AlphaFold"
+      ]
+    },
+    {
+      "id": "rrf",
+      "question": "Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+      "scholar_query": "reciprocal rank fusion Condorcet individual rank learning",
+      "gold_titles": [
+        "Reciprocal Rank Fusion outperforms Condorcet and individual Rank Learning Methods"
+      ]
+    },
+    {
+      "id": "dropout",
+      "question": "Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+      "scholar_query": "dropout simple way prevent neural networks overfitting",
+      "gold_titles": [
+        "Dropout: A Simple Way to Prevent Neural Networks from Overfitting"
+      ]
+    },
+    {
+      "id": "constraints-gnn",
+      "question": "Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+      "scholar_query": "graph neural network explanation real world datasets",
+      "gold_titles": [],
+      "year_from": 2018,
+      "year_to": 2024
+    },
+    {
+      "id": "constraints-rag",
+      "question": "Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA.",
+      "scholar_query": "retrieval augmented generation Natural Questions TriviaQA",
+      "gold_titles": [],
+      "year_from": 2020,
+      "year_to": 2024
+    }
+  ]
+}

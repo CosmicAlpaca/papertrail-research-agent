@@ -1,0 +1,44 @@
+PAPERTRAIL - FIVE-MINUTE SPEAKING SCRIPT
+
+Matched to PaperTrail-Feature-Tour.mp4 (05:00). The MP4 is silent.
+Read the paragraphs aloud; timestamps and section names are cues, not spoken text.
+Aim for a clear conversational pace with short pauses while evidence opens.
+
+[00:00 - 00:25] Introduction and themes
+
+This is PaperTrail, my response to the Paper Finder Agent brief. I studied Asta and Google Scholar, built a deployed search and reading service, and evaluated an eligibility audit. The aim is to help researchers make source-backed reading decisions. The interface provides clear day and night themes.
+
+[00:25 - 00:58] Search and evidence
+
+I start with a research question in ordinary language. Gemini turns that question into search phrases and inclusion criteria. The backend searches OpenAlex and arXiv, combines duplicate records, and uses a local GTE ModernBERT model to rerank candidates. A bounded LangGraph workflow can explore citations and perform one repair search. Each paper exposes the evidence for its criteria, so I can inspect why it was selected.
+
+[00:58 - 01:40] Selection, connections and exports
+
+I select the papers I want to compare. The system keeps supported requirements, explicit counter-evidence, and missing information separate. That matters because different papers can each satisfy one requirement without any single paper satisfying the whole question. The connections view follows actual citations between returned papers. Source filters help narrow the reading list, and I can export the results as BibTeX, CSV or JSON. These are real retrieved records, with their provenance retained for later review.
+
+[01:40 - 02:22] Page-cited comparison
+
+Here I compare PGM-Explainer with GNNExplainer. The analysis explains the methods in plain English, then examines datasets, evaluation choices and limitations. I can expand a quotation and open the PDF at its cited page. Available arXiv PDFs supply selected page excerpts; other records use clearly labelled abstracts. The backend checks that each quotation exists in the cited source. That checks attribution, while the interpretation still needs scientific judgment. It also avoids presenting an abstract summary as full-paper reading.
+
+[02:22 - 03:03] Refinement and research workflow
+
+I can refine the question, criteria, dates and access filters, then return to saved research later. The same workflow works on a smaller screen. The live comparison used fixed questions and a strong expert-keyword Scholar baseline. Scholar led on the six familiar targets. On seven scorable LitSearch queries, PaperTrail and Asta each found four targets in the first ten; Scholar found three. Those mixed, small-sample results are preserved in the report rather than presented as an overall win.
+
+[03:03 - 03:45] Bring your own PDFs
+
+The reading room lets me bring downloaded PDFs into the same workflow. I can select stored papers without uploading them again, then ask a specific question. In this example, I ask how retrieval-augmented generation combines its retriever and generator. The answer explains the approach, evaluation evidence and caveats, with expandable source passages. PDF access is private to the workspace. When I request analysis, selected excerpts go to the configured hosted model; the database and deployment remain under my account's control.
+
+[03:45 - 04:10] Eligibility audit
+
+The main extension is the eligibility audit. I specify the hard requirements and inspect what the source pages establish. Natural Questions and TriviaQA are supported. A frozen-generator requirement conflicts with the paper's fine-tuning procedure. Training energy remains uncertain because the selected evidence does not establish it. Missing information is never automatically treated as contradiction.
+
+[04:10 - 04:43] Saved decisions and controls
+
+I can export the audit and reopen it with its criteria and page references intact. The search-goal control is explicit: an automatic ranking switch helped familiar examples but regressed on harder queries, so I rejected automatic switching. This preserves user control. The contribution is a retained, reviewable eligibility decision, building on earlier cited-generation and claim-verification work. The evidence remains accessible on mobile as well.
+
+[04:43 - 05:00] Measured benefit and close
+
+Across twenty constructed checks on four papers, PDF reading resolved ten additional checks and preserved four correct abstentions. The labels were agent-authored, so this is preliminary evidence. The report, public code and preserved results make the work reviewable.
+
+Pronunciation cues (not spoken): arXiv = "archive"; OpenAlex = "Open Alex"; LoRA = "low-rah".
+The report contains the full protocols, uncertainty intervals and limitations.

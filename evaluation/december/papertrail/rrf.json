@@ -1,0 +1,2716 @@
+{
+  "id": "130f0940-7fd4-4efe-9746-1a7405bf929a",
+  "created_at": "2026-12-05T03:48:49.681132+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+      "queries": [
+        "reciprocal rank fusion information retrieval"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "introduces reciprocal rank fusion"
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "gemini-2.5-flash"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W4414478138",
+        "title": "МОДИФІКАЦІЯ МЕТОДУ RECIPROCAL RANK FUSION ДЛЯ ПОЛІПШЕННЯ РЕЗУЛЬТАТІВ ГІБРИДНОГО ПОШУКУ У ІНФОРМАЦІЙНИХ СИСТЕМАХ З ВЕКТОРНИМИ БАЗАМИ ДАНИХ",
+        "doi": "https://doi.org/10.32689/maup.it.2025.2.2",
+        "year": 2025,
+        "abstract": "Метою даної роботи є удосконалення методу Reciprocal Rank Fusion (RRF) для підвищення точності об’єднання результатів гібридного пошуку в інформаційних системах, що використовують векторні бази даних. Гібридний пошук передбачає інтеграцію результатів, отриманих за допомогою різних стратегій пошуку – лексичних, семантичних, візуальних тощо. Однак традиційна формула RRF не враховує ступінь релевантності документів, що може призводити до ситуацій, коли низько релевантні результати однієї пошукової стратегії впливають на високо релевантні результати іншої. У результаті відбувається зміщення бажаного порядку документів у фінальному списку результатів. Методологія дослідження ґрунтується на аналізі оцінок релевантності, отриманих у процесі лексичного та семантичного пошуку. Запропоновано підхід до класифікації результатів за групами релевантності на основі поетапної деградації початкового запиту. Далі запропоновано модифіковану формулу RRF, в якій ранги документів коригуються з урахуванням групи релевантності через експоненціальну функцію. Це дозволяє зменшити вплив результатів, що мають низьку релевантність, на документи з високою відповідністю. Для експериментальної перевірки було використано датасет MS MARCO, що містить реальні пошукові запити й ручні оцінки релевантності. Порівняння класичного та модифікованого RRF здійснювалося за метрикою MRR@10.Наукова новизна роботи полягає у використанні динамічного, контекстно-залежного підходу до формування груп релевантності без необхідності в повторних зверненнях до бази даних чи індексації даних. Запропоноване рішення обмежується лише текстом запиту, що забезпечує його ефективність і не вимагає відносно великих обчислювальних витрат. На відміну від існуючих модифікацій RRF, запропонований підхід дозволяє гнучко адаптувати ваги ранжування на основі семантичного та лексичного динамічного аналізу. Висновки дослідження підтверджують, що запропонована модифікація методу RRF покращує позицію релевантного документа у результатах гібридного пошуку. Модифікований метод демонструє вищу метрику MRR@10 (0.1880 проти 0.1718 у класичному RRF), що свідчить про зменшення негативного впливу нерелевантних результатів.",
+        "authors": [
+          "Микола БІЛИЙ",
+          "Євген КРИЛОВ"
+        ],
+        "venue": "INFORMATION TECHNOLOGY AND SOCIETY",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.32689/maup.it.2025.2.2",
+        "pdf_url": "https://journals.maup.com.ua/index.php/it/article/download/4899/5223",
+        "references": [
+          "https://openalex.org/W2056918764",
+          "https://openalex.org/W2148972377",
+          "https://openalex.org/W2593864460",
+          "https://openalex.org/W2951534261",
+          "https://openalex.org/W2969322340",
+          "https://openalex.org/W3091207065",
+          "https://openalex.org/W4230765542",
+          "https://openalex.org/W4252076394",
+          "https://openalex.org/W4377138005",
+          "https://openalex.org/W4412376871",
+          "https://openalex.org/W4412888902"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.024086021505376344,
+        "aliases": [
+          "https://openalex.org/W4414478138"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.38752,
+        "score": 2.38752
+      },
+      {
+        "id": "https://openalex.org/W2148972377",
+        "title": "Reciprocal rank fusion outperforms condorcet and individual rank learning methods",
+        "doi": "https://doi.org/10.1145/1571941.1572114",
+        "year": 2009,
+        "abstract": "Reciprocal Rank Fusion (RRF), a simple method for combining the document rankings from multiple IR systems, consistently yields better results than any individual system, and better results than the standard method Condorcet Fuse. This result is demonstrated by using RRF to combine the results of several TREC experiments, and to build a meta-learner that ranks the LETOR 3 dataset better than any previously reported method",
+        "authors": [
+          "Gordon V. Cormack",
+          "Charles L. A. Clarke",
+          "Stefan Büttcher"
+        ],
+        "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+        "citations": 2190,
+        "open_access": false,
+        "url": "https://doi.org/10.1145/1571941.1572114",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2047221353",
+          "https://openalex.org/W2108862644",
+          "https://openalex.org/W2142537246",
+          "https://openalex.org/W2146081744"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "citation neighbors of top-ranked papers",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.047712258380229994,
+        "aliases": [
+          "https://openalex.org/W2148972377"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.17397,
+        "score": 2.17397
+      },
+      {
+        "id": "https://openalex.org/W7239527363",
+        "title": "Reciprocal Rank Fusion Based Hybrid Dense–Sparse Information Retrieval on Code-Mixed Banglish Social Media Text",
+        "doi": null,
+        "year": 2026,
+        "abstract": "Social media platforms generate vast amounts of code-mixed text, such as Banglish (Bengali-English), which poses unique challenges for information retrieval due to spelling variations, transliterations, and informal usage. Traditional sparse retrieval methods like BM25 fail to fully capture semantic meaning, while dense embedding models such as Sentence Transformers may overlook lexical matches. In this work, we propose a hybrid retrieval framework that integrates BM25 and a triplet-tuned Sentence Transformer model using Reciprocal Rank Fusion (RRF). Our approach leverages the complementary strengths of sparse and dense retrieval, ensuring robust performance on noisy Banglish social media data. We evaluate our system on the FIRE 2025 code-mixed information retrieval shared task, achieving 6th place with a MAP score of 0.123, NDCG score of 0.376, P@5 of 0.293, and P@10 of 0.21. The results demonstrate that RRF fusion significantly improves retrieval effectiveness compared to standalone methods, making it a promising strategy for code-mixed information retrieval.",
+        "authors": [
+          "Burhanuddin Merchant",
+          "Ashwaq Khazi",
+          "Sheetal S. Sonawane"
+        ],
+        "venue": "CEUR Workshop Proceedings",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://ceur-ws.org/Vol-4173/T3-7.pdf",
+        "pdf_url": "https://ceur-ws.org/Vol-4173/T3-7.pdf",
+        "references": [
+          "https://openalex.org/W1490627662",
+          "https://openalex.org/W2023111600",
+          "https://openalex.org/W2069870183",
+          "https://openalex.org/W2086511124",
+          "https://openalex.org/W2101196063",
+          "https://openalex.org/W2117829666",
+          "https://openalex.org/W2148972377",
+          "https://openalex.org/W2165612380",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2648699835",
+          "https://openalex.org/W2769280657",
+          "https://openalex.org/W2928484296",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963400212",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2970641574",
+          "https://openalex.org/W2983040767",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3019003205",
+          "https://openalex.org/W3021397474",
+          "https://openalex.org/W3023437581",
+          "https://openalex.org/W3099919888",
+          "https://openalex.org/W3154280800",
+          "https://openalex.org/W3208821253",
+          "https://openalex.org/W4206765718",
+          "https://openalex.org/W4213009331",
+          "https://openalex.org/W4243435191",
+          "https://openalex.org/W4252076394",
+          "https://openalex.org/W4285255685",
+          "https://openalex.org/W4382240721",
+          "https://openalex.org/W4412638213",
+          "https://openalex.org/W7054915730",
+          "https://openalex.org/W7122703058"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: reciprocal rank fusion information retrieval"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.01639344262295082,
+        "aliases": [
+          "https://openalex.org/W7239527363"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.06138,
+        "score": 2.06138
+      },
+      {
+        "id": "https://openalex.org/W7221645575",
+        "title": "The 1/k Ceiling in Reciprocal Rank Fusion: A Zero-Overlap Test for Hybrid Retrieval",
+        "doi": "https://doi.org/10.5281/zenodo.23331138",
+        "year": 2026,
+        "abstract": "Hybrid search runs a keyword retriever and a dense retriever over the same corpus and fuses their ranked lists, often with reciprocal rank fusion (RRF). If the keyword retriever silently returns nothing, the fused list still looks full, because the dense retriever fills it. This paper shows that, at per-retriever depth K ≤ k, the maximum fused score reveals whether the two lists shared any document. With ranks starting at zero, RRF gives a document 1/(k+r) from each retriever that ranks it at position r. With per-retriever depth K ≤ k, a document returned by two retrievers always scores above 1/k, and a document returned by one scores at most 1/k. So a result list whose maximum fused score is 1/k, a list at the ceiling, contains no document that both retrievers returned. The test measures overlap, not health: two nonempty lists that share nothing produce the same ceiling as an empty list, and per-retriever row counts tell the two cases apart. I describe a production system whose keyword query builder quoted every token of an SQLite FTS5 query, which FTS5 reads as an AND over all of them. Replayed on ten real queries, the builder returned nothing for every conversational one, and the fused list was at the ceiling on all ten. On six BEIR collections with three encoders, across 22 362 hybrid query runs at K = 100 > k = 60, the buggy builder returns nothing for 50.8 to 98.0% of queries on five collections, and the ceiling missed none of those empty lists, as the derivation requires with two retrievers and a dense list that was never empty. Across both builders, the fused list was also at the ceiling in 174 query runs where the keyword list was nonempty but shared nothing with the dense list, mostly short lists on the larger corpora, and in two runs under the repaired builder where the lists shared one document at deep ranks, the case K > k leaves open. On the sixth collection, ArguAna, each query is itself a corpus document, so the buggy keyword list is never empty and almost never relevant, and the ceiling never appears. Repairing the keyword retriever raises overlap in every collection-encoder pair. At nDCG@10 the repaired hybrid beats the dense retriever alone in 5 of 18 pairs and loses to it in 13; two of the gains and five of the losses are significant under a paired randomization test with Holm's correction. Code, results, per-query diagnostics and this paper's source are at https://github.com/TheBenMeadows/dead-retriever. Version 2 (2026-11-03) rewrites version 1 (2026-10-12) from the top: the fusion property first, the incident as one section, six BEIR collections and three encoders instead of two and two, paired significance tests, a corrected evaluation protocol, and a new title. Code, result files, per-query diagnostics, the review records and the audit script that checks every number in the text against the result files are in the linked repository. Version 3 corrects two citation descriptions (Chen et al. 2022, Kamphuis et al. 2020) and the statements of which result files come from the Kaggle runs and which production figures are recorded in the repository; no result, table or conclusion changes.",
+        "authors": [
+          "Benjamin Meadows"
+        ],
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.5281/zenodo.23331138",
+        "pdf_url": "https://zenodo.org/records/24321005/files/rrf-1k-ceiling.pdf",
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: reciprocal rank fusion information retrieval",
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03805505324492666,
+        "aliases": [
+          "https://openalex.org/W7221645575"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.9588,
+        "score": 1.9588
+      },
+      {
+        "id": "https://openalex.org/W7169719754",
+        "title": "Beyond Uniform RRF: Query-Adaptive Weighting for Rank Fusion",
+        "doi": "https://doi.org/10.5281/zenodo.21445962",
+        "year": 2026,
+        "abstract": "Reciprocal Rank Fusion (RRF) is the dominant method for combining multiple retrieval systems, yet standard RRF assigns uniform weights to all retrievers regardless of query characteristics. We propose Adaptive RRF, a lightweight extension that derives per-query retriever weights by scoring a small pilot set of top-ranked documents with a cross-encoder. By scoring as few as 10 documents per retriever (30 total cross-encoder inferences), Adaptive RRF estimates retriever quality for each query and computes weighted fusion scores accordingly. We evaluate on 8 BEIR benchmark datasets spanning 4,176 system-query evaluations. Adaptive RRF significantly outperforms uniform RRF on all 5 discriminative datasets (p < 0.01, paired t-test), achieving a macro-averaged NDCG@10 of 0.6233 versus 0.6032 for uniform RRF—a +3.3% relative improvement. Notably, per-query adaptive weighting surpasses even globally-optimal oracle-weighted RRF (+0.0083 NDCG@10), demonstrating the value of query-level weight adaptation. The pilot mechanism adds negligible compute overhead (30 inferences versus the 100-1000 typical of full reranking) while correctly identifying retriever quality differentials with Pearson correlations of r = 0.27 - 0.54.",
+        "authors": [
+          "Reyan Reyan Adil",
+          "Devesh Vinodbhai Tripathi, Devesh Tripathi, Devesh V. Tripathi",
+          "John Zhang"
+        ],
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.5281/zenodo.21445962",
+        "pdf_url": "https://zenodo.org/records/21445963/files/adaptive_final_for_submission.pdf",
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.023735955056179776,
+        "aliases": [
+          "https://openalex.org/W7169719754"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.95775,
+        "score": 1.95775
+      },
+      {
+        "id": "https://openalex.org/W2056918764",
+        "title": "Inverse square rank fusion for multimodal search",
+        "doi": "https://doi.org/10.1109/cbmi.2014.6849825",
+        "year": 2014,
+        "abstract": "Rank fusion is the task of combining multiple ranked document lists (ranks) into a single ranked list. It is a late fusion approach designed to improve the rankings produced by individual systems. Rank fusion techniques have been applied throughout multiple domains: e.g. combining results from multiple retrieval functions, or multimodal search where several feature spaces are common. In this paper, we present the Inverse Square Rank fusion method family, a set of novel fully unsupervised rank fusion methods based on quadratic decay and on logarithmic document frequency normalization. Our experiments created with standard Information Retrieval datasets (image and text fusion) and image datasets (image features fusion), show that ISR outperforms existing rank fusion algorithms. Thus, the proposed technique has comparable or better performance than existing state-of-the-art approaches, while maintaining a low computational complexity and avoiding the need for document scores or training data.",
+        "authors": [
+          "André Mourão",
+          "Flávio Martins",
+          "João Magalhães"
+        ],
+        "venue": "International Workshop on Content-Based Multimedia Indexing (CBMI)",
+        "citations": 14,
+        "open_access": false,
+        "url": "https://doi.org/10.1109/cbmi.2014.6849825",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W186258178",
+          "https://openalex.org/W1970461679",
+          "https://openalex.org/W1988686126",
+          "https://openalex.org/W2042024605",
+          "https://openalex.org/W2056714990",
+          "https://openalex.org/W2060494110",
+          "https://openalex.org/W2087696423",
+          "https://openalex.org/W2108862644",
+          "https://openalex.org/W2142537246",
+          "https://openalex.org/W2146081744",
+          "https://openalex.org/W2148972377",
+          "https://openalex.org/W2170907675"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.027242401779095628,
+        "aliases": [
+          "https://openalex.org/W2056918764"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.95152,
+        "score": 1.95152
+      },
+      {
+        "id": "https://openalex.org/W2772833636",
+        "title": "Risk-Reward Trade-offs in Rank Fusion",
+        "doi": "https://doi.org/10.1145/3166072.3166084",
+        "year": 2017,
+        "abstract": "Rank fusion is a powerful technique that merges multiple system runs to produce a single top-k list that often has much higher effectiveness than any single system can produce. Recently, there has been renewed interest in rank fusion in the IR community as these techniques can also be combined with query variations to produce highly effective runs. In this work, we comprehensively evaluate several state-of-the-art fusion algorithms in the context of risk. Like many re-ranking algorithms, there is a risk-reward trade-off in rank fusion, where improving the retrieval effectiveness for most queries often comes at the expense of others. Since system performance is usually compared using only aggregate scores for an evaluation metric, the risk is potentially obscured. In this work, we explore the use of the risk-based evaluation metrics over deep and shallow evaluation goals, and show that the risk-reward payoff in keyword queries can in fact be significantly improved when careful combinations of system and query variations are fused into a single run.",
+        "authors": [
+          "Rodger Benham",
+          "J. Shane Culpepper"
+        ],
+        "venue": "Australasian Document Computing Symposium",
+        "citations": 47,
+        "open_access": false,
+        "url": "https://doi.org/10.1145/3166072.3166084",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1509167927",
+          "https://openalex.org/W1968927634",
+          "https://openalex.org/W1981901557",
+          "https://openalex.org/W1999892400",
+          "https://openalex.org/W2001537781",
+          "https://openalex.org/W2006996936",
+          "https://openalex.org/W2013372570",
+          "https://openalex.org/W2021581601",
+          "https://openalex.org/W2032039936",
+          "https://openalex.org/W2034173707",
+          "https://openalex.org/W2042024605",
+          "https://openalex.org/W2056918764",
+          "https://openalex.org/W2078396654",
+          "https://openalex.org/W2084457609",
+          "https://openalex.org/W2087051999",
+          "https://openalex.org/W2091723491",
+          "https://openalex.org/W2105056934",
+          "https://openalex.org/W2140897975",
+          "https://openalex.org/W2141527331",
+          "https://openalex.org/W2146081744",
+          "https://openalex.org/W2148972377",
+          "https://openalex.org/W2340394573",
+          "https://openalex.org/W2388783363",
+          "https://openalex.org/W2469056188",
+          "https://openalex.org/W2531355666",
+          "https://openalex.org/W2740121459",
+          "https://openalex.org/W2740692915",
+          "https://openalex.org/W2741632195",
+          "https://openalex.org/W7045525106",
+          "https://openalex.org/W7096606677"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.029437229437229435,
+        "aliases": [
+          "https://openalex.org/W2772833636"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.93139,
+        "score": 1.93139
+      },
+      {
+        "id": "https://openalex.org/W2042024605",
+        "title": "Comparing Rank and Score Combination Methods for Data Fusion in Information Retrieval",
+        "doi": "https://doi.org/10.1007/s10791-005-6994-4",
+        "year": 2005,
+        "abstract": "",
+        "authors": [
+          "D. Frank Hsu",
+          "Isak Taksa"
+        ],
+        "venue": "Information Retrieval",
+        "citations": 204,
+        "open_access": true,
+        "url": "https://doi.org/10.1007/s10791-005-6994-4",
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10791-005-6994-4.pdf",
+        "references": [
+          "https://openalex.org/W1497277222",
+          "https://openalex.org/W1589359552",
+          "https://openalex.org/W1605696684",
+          "https://openalex.org/W1967907280",
+          "https://openalex.org/W2002128263",
+          "https://openalex.org/W2051834357",
+          "https://openalex.org/W2060494110",
+          "https://openalex.org/W2064895159",
+          "https://openalex.org/W2073913493",
+          "https://openalex.org/W2084457609",
+          "https://openalex.org/W2087447526",
+          "https://openalex.org/W2091723491",
+          "https://openalex.org/W2131915922",
+          "https://openalex.org/W2149176780",
+          "https://openalex.org/W2164568552",
+          "https://openalex.org/W2167674671",
+          "https://openalex.org/W2170907675",
+          "https://openalex.org/W2171413796",
+          "https://openalex.org/W4256046779"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03225806451612903,
+        "aliases": [
+          "https://openalex.org/W2042024605"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.86486,
+        "score": 1.86486
+      },
+      {
+        "id": "https://arxiv.org/abs/2202.06771",
+        "arxiv_id": "2202.06771",
+        "title": "DS4DH at TREC Health Misinformation 2021: Multi-Dimensional Ranking Models with Transfer Learning and Rank Fusion",
+        "abstract": "This paper describes the work of the Data Science for Digital Health (DS4DH) group at the TREC Health Misinformation Track 2021. The TREC Health Misinformation track focused on the development of retrieval methods that provide relevant, correct and credible information for health related searches on the Web. In our methodology, we used a two-step ranking approach that includes i) a standard retrieval phase, based on BM25 model, and ii) a re-ranking phase, with a pipeline of models focused on the usefulness, supportiveness and credibility dimensions of the retrieved documents. To estimate the usefulness, we classified the initial rank list using pre-trained language models based on the transformers architecture fine-tuned on the MS MARCO corpus. To assess the supportiveness, we utilized BERT-based models fine-tuned on scientific and Wikipedia corpora. Finally, to evaluate the credibility of the documents, we employed a random forest model trained on the Microsoft Credibility dataset combined with a list of credible sites. The resulting ranked lists were then combined using the Reciprocal Rank Fusion algorithm to obtain the final list of useful, supporting and credible documents. Our approach achieved competitive results, being top-2 in the compatibility measurement for the automatic runs. Our findings suggest that integrating automatic ranking models created for each information quality dimension with transfer learning can increase the effectiveness of health-related information retrieval.",
+        "year": 2022,
+        "published": "2022-02-14T14:43:20Z",
+        "authors": [
+          "Boya Zhang",
+          "Nona Naderi",
+          "Fernando Jaume-Santero",
+          "Douglas Teodoro"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2202.06771",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2202.06771",
+        "pdf_url": "https://arxiv.org/pdf/2202.06771",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W132707840",
+          "https://openalex.org/W2148972377",
+          "https://openalex.org/W2164498220",
+          "https://openalex.org/W2395039075",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2890179025",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2970771982",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2996035354",
+          "https://openalex.org/W3017961061",
+          "https://openalex.org/W3023035014",
+          "https://openalex.org/W3064953855",
+          "https://openalex.org/W3189818462",
+          "https://openalex.org/W4252076394"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: reciprocal rank fusion information retrieval",
+          "keyword: reciprocal rank fusion information retrieval"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.024288588674906582,
+        "aliases": [
+          "https://arxiv.org/abs/2202.06771",
+          "https://openalex.org/W4221146613"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.86193,
+        "score": 1.86193
+      },
+      {
+        "id": "https://openalex.org/W2604291697",
+        "title": "A rank fusion approach based on score distributions for prioritizing relevance assessments in information retrieval evaluation",
+        "doi": "https://doi.org/10.1016/j.inffus.2017.04.001",
+        "year": 2017,
+        "abstract": "",
+        "authors": [
+          "David E. Losada",
+          "Javier Parapar",
+          "Álvaro Barreiro"
+        ],
+        "venue": "Information Fusion",
+        "citations": 26,
+        "open_access": false,
+        "url": "https://doi.org/10.1016/j.inffus.2017.04.001",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W91653947",
+          "https://openalex.org/W136459426",
+          "https://openalex.org/W201283683",
+          "https://openalex.org/W1554394657",
+          "https://openalex.org/W1877442813",
+          "https://openalex.org/W1968927634",
+          "https://openalex.org/W1983595289",
+          "https://openalex.org/W1985514943",
+          "https://openalex.org/W1988686126",
+          "https://openalex.org/W1992874888",
+          "https://openalex.org/W1995819710",
+          "https://openalex.org/W1998498767",
+          "https://openalex.org/W2009954908",
+          "https://openalex.org/W2010181950",
+          "https://openalex.org/W2022995284",
+          "https://openalex.org/W2027827699",
+          "https://openalex.org/W2049633694",
+          "https://openalex.org/W2051834357",
+          "https://openalex.org/W2057495142",
+          "https://openalex.org/W2062576652",
+          "https://openalex.org/W2064900984",
+          "https://openalex.org/W2068038499",
+          "https://openalex.org/W2071849745",
+          "https://openalex.org/W2073913493",
+          "https://openalex.org/W2081983182",
+          "https://openalex.org/W2086064354",
+          "https://openalex.org/W2089161782",
+          "https://openalex.org/W2097670688",
+          "https://openalex.org/W2104679989",
+          "https://openalex.org/W2111772229",
+          "https://openalex.org/W2124504084",
+          "https://openalex.org/W2132572278",
+          "https://openalex.org/W2141175968",
+          "https://openalex.org/W2145790509",
+          "https://openalex.org/W2153233136",
+          "https://openalex.org/W2159414447",
+          "https://openalex.org/W2160061184",
+          "https://openalex.org/W2408365773",
+          "https://openalex.org/W2500119194",
+          "https://openalex.org/W2512274741"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.027799227799227798,
+        "aliases": [
+          "https://openalex.org/W2604291697"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.85878,
+        "score": 1.85878
+      },
+      {
+        "id": "https://openalex.org/W7223021592",
+        "title": "Comparing BM25, Multilingual-E5, and Reciprocal Rank Fusion for Retrieval-Augmented Generation",
+        "doi": "https://doi.org/10.30871/jaic.v10i5.14174",
+        "year": 2026,
+        "abstract": "Retrieval-Augmented Generation (RAG) incorporates externally retrieved information as contextual knowledge to improve the quality of responses generated by language models. However, a RAG system's effectiveness depends heavily on the retrieval method's ability to identify and rank relevant documents. This study compares BM25, Multilingual-E5, and a hybrid approach based on Reciprocal Rank Fusion (RRF) using a product and service catalog corpus consisting of 145 documents and 40 benchmark queries. The evaluation was conducted in two stages: retrieval performance was assessed using Hit@1, Hit@3, Hit@5, and MRR@5, while RAG answer quality was evaluated using Faithfulness, Answer Relevancy, and Answer Accuracy. The results show that BM25 achieved the highest Hit@1 score (0.775) and MRR@5 (0.8279), whereas Multilingual-E5 achieved the highest Hit@5 score (0.950). For answer quality, Multilingual-E5 obtained the highest Faithfulness score (0.9667), while the hybrid RRF approach achieved the highest Answer Relevancy score (0.8451); both achieved an Answer Accuracy score (0.7938). Statistical tests revealed no significant differences among the retrieval methods. Answer Relevancy and Answer Accuracy were descriptively lower when the target document was absent from the Top-5 context, whereas the target's exact position within ranks 1-5 showed no significant correlation with answer quality. A context-size robustness analysis further showed descriptive improvements in Answer Relevancy and Answer Accuracy from Top-1 to Top-3 and Top-5, although none of the nine context-size effects remained statistically significant after Holm correction. Under a criterion emphasizing Top-5 target coverage and downstream answer quality, Multilingual-E5 showed a favorable operational profile under the evaluated configuration.",
+        "authors": [
+          "M. Sulthan Mahir Fadha",
+          "Yunita Ardila",
+          "Noor Wahyudi"
+        ],
+        "venue": "Journal of Applied Informatics and Computing",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.30871/jaic.v10i5.14174",
+        "pdf_url": "https://jurnal.polibatam.ac.id/index.php/JAIC/article/download/14174/4024",
+        "references": [
+          "https://openalex.org/W2121044470",
+          "https://openalex.org/W2148972377",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W4252076394",
+          "https://openalex.org/W4310923309",
+          "https://openalex.org/W4391709827",
+          "https://openalex.org/W4393147129",
+          "https://openalex.org/W4401778192",
+          "https://openalex.org/W4402854593",
+          "https://openalex.org/W4411630045",
+          "https://openalex.org/W7054915730",
+          "https://openalex.org/W7083578892",
+          "https://openalex.org/W7114889968",
+          "https://openalex.org/W7118085507",
+          "https://openalex.org/W7125832510",
+          "https://openalex.org/W7164908464",
+          "https://openalex.org/W7220374104"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: reciprocal rank fusion information retrieval"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W7223021592"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.85283,
+        "score": 1.85283
+      },
+      {
+        "id": "https://openalex.org/W2031888594",
+        "title": "Web metasearch: rank vs. score based rank aggregation methods",
+        "doi": "https://doi.org/10.1145/952532.952698",
+        "year": 2003,
+        "abstract": "Given a set of rankings, the task of ranking fusion is the problem of combining these lists in such a way to optimize the performance of the combination. The ranking fusion problem is encountered in many situations and, e.g., metasearch is a prominent one. It deals with the problem of combining the result lists returned by multiple search engines in response to a given query, where each item in a result list is ordered with respect to a search engine and a relevance score. Several ranking fusion methods have been proposed in the literature. They can be classified based on whether: (i) they rely on the rank; (ii) they rely on the score; and (iii) they require training data or not. Our paper will make the following contributions: (i) we will report experimental results for the Markov chain rank based methods, for which no large experimental tests have yet been made; (ii) while it is believed that the rank based method, named Borda Count, is competitive with score based methods, we will show that this is not true for metasearch; and (iii) we will show that Markov chain based methods compete with score based methods. This is especially important in the context of metasearch as scores are usually not available from the search engines.",
+        "authors": [
+          "Maria Elena Renda",
+          "Umberto Straccia"
+        ],
+        "venue": "ACM Symposium on Applied Computing",
+        "citations": 217,
+        "open_access": false,
+        "url": "https://doi.org/10.1145/952532.952698",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W34395446",
+          "https://openalex.org/W1500229497",
+          "https://openalex.org/W1956559956",
+          "https://openalex.org/W1976959760",
+          "https://openalex.org/W1980094776",
+          "https://openalex.org/W1988686126",
+          "https://openalex.org/W2048948009",
+          "https://openalex.org/W2051834357",
+          "https://openalex.org/W2060494110",
+          "https://openalex.org/W2066636486",
+          "https://openalex.org/W2097670688",
+          "https://openalex.org/W2170907675",
+          "https://openalex.org/W4255459561"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://openalex.org/W2031888594"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.84446,
+        "score": 1.84446
+      },
+      {
+        "id": "https://openalex.org/W4417163435",
+        "title": "Subset selection based fusion for biomedical information retrieval tasks",
+        "doi": "https://doi.org/10.1186/s12859-025-06313-y",
+        "year": 2025,
+        "abstract": "To improve the effectiveness and efficiency of biomedical information retrieval by proposing ranking-based methods for selecting an optimal subset of retrieval systems for data fusion, we propose three ranking-based subset selection methods SFS (Sequential Forward Search), D&P (Diversity & Performance), and P&D (Performance & Diversity). These methods were applied in combination with the Reciprocal Rank Fusion technique. Experiments were conducted on four medical datasets from TREC, using between 62 and 125 candidate retrieval systems, and selecting up to 15 for fusion. The proposed subset selection methods significantly improved retrieval performance. Fusing the selected systems using RRF yielded improvements ranging from 10% to over 60% compared to the best individual retrieval system across the datasets. They also outperform the state-of-the-art technology by a large margin. In summary, our subset selection approach offers a practical and cost-efficient solution for biomedical information retrieval, achieving substantial performance gains while reducing computational overhead.",
+        "authors": [
+          "Jiahui Sun",
+          "Shengli Wu",
+          "Xiang‐Jun Shen",
+          "Chris Nugent",
+          "Hu Lu"
+        ],
+        "venue": "BMC Bioinformatics",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.1186/s12859-025-06313-y",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W61098458",
+          "https://openalex.org/W1522427141",
+          "https://openalex.org/W1988686126",
+          "https://openalex.org/W2001537781",
+          "https://openalex.org/W2025604321",
+          "https://openalex.org/W2078480876",
+          "https://openalex.org/W2141211365",
+          "https://openalex.org/W2148972377",
+          "https://openalex.org/W2160298956",
+          "https://openalex.org/W2170907675",
+          "https://openalex.org/W2175347238",
+          "https://openalex.org/W2442575023",
+          "https://openalex.org/W2548954835",
+          "https://openalex.org/W2803363200",
+          "https://openalex.org/W2887689483",
+          "https://openalex.org/W2911489562",
+          "https://openalex.org/W2973105206",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2999622169",
+          "https://openalex.org/W3003185440",
+          "https://openalex.org/W3042203253",
+          "https://openalex.org/W3093560533",
+          "https://openalex.org/W3114962450",
+          "https://openalex.org/W3200098776",
+          "https://openalex.org/W4236127247",
+          "https://openalex.org/W4283786460",
+          "https://openalex.org/W4298007934",
+          "https://openalex.org/W4313164418",
+          "https://openalex.org/W4360770793",
+          "https://openalex.org/W4376116550",
+          "https://openalex.org/W4387078920",
+          "https://openalex.org/W4387171785",
+          "https://openalex.org/W4387316167",
+          "https://openalex.org/W4388409299",
+          "https://openalex.org/W4390966230",
+          "https://openalex.org/W4401905933",
+          "https://openalex.org/W4404468094",
+          "https://openalex.org/W4409177398",
+          "https://openalex.org/W4409183431",
+          "https://openalex.org/W4410299568"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: reciprocal rank fusion information retrieval"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014925373134328358,
+        "aliases": [
+          "https://openalex.org/W4417163435"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.82726,
+        "score": 1.82726
+      },
+      {
+        "id": "https://openalex.org/W2000300218",
+        "title": "An outranking approach for rank aggregation in information retrieval",
+        "doi": "https://doi.org/10.1145/1277741.1277843",
+        "year": 2007,
+        "abstract": "Research in Information Retrieval usually shows performanceimprovement when many sources of evidence are combined to produce a ranking of documents (e.g., texts, pictures, sounds, etc.). In this paper, we focus on the rank aggregation problem, also called data fusion problem, where rankings of documents, searched into the same collection and provided by multiple methods, are combined in order to produce a new ranking. In this context, we propose a rank aggregation method within a multiple criteria framework using aggregation mechanisms based on decision rules identifying positive and negative reasons for judging whether a document should get a better rank than another. We show that the proposed method deals well with the Information Retrieval distinctive features. Experimental results are reported showing that the suggested method performs better than the well-known CombSUM and CombMNZ operators.",
+        "authors": [
+          "Mohamed Farah",
+          "Daniel Vanderpooten"
+        ],
+        "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+        "citations": 132,
+        "open_access": false,
+        "url": "https://doi.org/10.1145/1277741.1277843",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1660390307",
+          "https://openalex.org/W1828923541",
+          "https://openalex.org/W1978604688",
+          "https://openalex.org/W2000016084",
+          "https://openalex.org/W2015076781",
+          "https://openalex.org/W2020919487",
+          "https://openalex.org/W2029911720",
+          "https://openalex.org/W2031888594",
+          "https://openalex.org/W2051834357",
+          "https://openalex.org/W2060494110",
+          "https://openalex.org/W2078396654",
+          "https://openalex.org/W2083624225",
+          "https://openalex.org/W2084457609",
+          "https://openalex.org/W2112492518",
+          "https://openalex.org/W2150107436",
+          "https://openalex.org/W2157985249",
+          "https://openalex.org/W2170907675",
+          "https://openalex.org/W2294485633",
+          "https://openalex.org/W4244833938",
+          "https://openalex.org/W4254968782",
+          "https://openalex.org/W4255459561",
+          "https://openalex.org/W4256046779",
+          "https://openalex.org/W7099337311"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.031009615384615385,
+        "aliases": [
+          "https://openalex.org/W2000300218"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.74698,
+        "score": 1.74698
+      },
+      {
+        "id": "https://arxiv.org/abs/2610.30612",
+        "arxiv_id": "2610.30612",
+        "title": "The Fusion Tax: A Diagnostic Analysis of When Hybrid Retrieval Hurts",
+        "abstract": "Hybrid retrieval, which fuses a sparse lexical retriever with a dense neural one, is widely recommended in the software documentation surveyed in September 2026, usually with reciprocal rank fusion (RRF), on the strength of aggregate gains. We ask what fusion costs on individual queries, treating \"do not fuse\" as a first-class outcome, in the setting in which hybrid retrieval is deployed: a standard Anserini BM25, five dense encoders spanning 22M-596M parameters and three model generations, a learned-sparse (SPLADE) alternative, and a cross-encoder second stage, on seven BEIR datasets and three fusion functions. Even the best method, dense-weighted score interpolation, ranks relevant documents below the better of its two components on 13-48% of queries and below the deployable dense-only retriever on 8-21% (14-48% and 11-25% at a weight selected under leave-one-corpus-out validation), while beating dense-only in aggregate on every corpus with the primary encoder; the downside is significant under loss-averse risk-sensitive evaluation on six of the seven corpora. We call this loss the fusion tax. It is mostly a ranking effect that preserves recall in aggregate, it is most likely on the queries that only one retriever covers, and it persists across the encoder ladder and the SPLADE substitution. RRF carries the higher tax wherever the dense retriever is clearly stronger and only beats dense-only where the two components are balanced. Fusion failure is weakly predictable within a corpus but transfers unreliably across corpora, because the features that predict it change sign with the sparse-dense balance. A cross-encoder recovers part of the tax only where it is itself reliable. We distill these findings into guidance that keys the fusion decision to the measured sparse-dense balance of the target corpus.",
+        "year": 2026,
+        "published": "2026-10-22T02:24:08Z",
+        "authors": [
+          "Aaditya Chauhan",
+          "Arun Agarwal"
+        ],
+        "doi": "https://doi.org/10.1109/ACCESS.2026.3743502",
+        "venue": "IEEE Access, vol. 14, pp. 159620-159637, 2026",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2610.30612",
+        "pdf_url": "https://arxiv.org/pdf/2610.30612",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: reciprocal rank fusion information retrieval"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://arxiv.org/abs/2610.30612"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 1.74619,
+        "score": 1.74619
+      },
+      {
+        "id": "https://openalex.org/W4306760285",
+        "title": "Exploiting hierarchical dependence structures for unsupervised rank fusion in information retrieval",
+        "doi": "https://doi.org/10.1007/s10844-022-00751-3",
+        "year": 2022,
+        "abstract": "",
+        "authors": [
+          "Jorge Hermosillo",
+          "Eliseo Morales-Gonzalez",
+          "Francis C. Fernández-Reyes",
+          "Manuel Montes-y-Gómez",
+          "Jorge Fuentes-Pacheco",
+          "Juan Manuel Rendón-Mancha"
+        ],
+        "venue": "Journal of Intelligent Information Systems",
+        "citations": 4,
+        "open_access": true,
+        "url": "https://doi.org/10.1007/s10844-022-00751-3",
+        "pdf_url": "https://arxiv.org/pdf/2208.05574",
+        "references": [
+          "https://openalex.org/W136459426",
+          "https://openalex.org/W1964236997",
+          "https://openalex.org/W1978419122",
+          "https://openalex.org/W1995819710",
+          "https://openalex.org/W2001537781",
+          "https://openalex.org/W2005372678",
+          "https://openalex.org/W2028699459",
+          "https://openalex.org/W2040210266",
+          "https://openalex.org/W2042024605",
+          "https://openalex.org/W2056918764",
+          "https://openalex.org/W2056975304",
+          "https://openalex.org/W2078396654",
+          "https://openalex.org/W2132299896",
+          "https://openalex.org/W2141211365",
+          "https://openalex.org/W2148972377",
+          "https://openalex.org/W2161801946",
+          "https://openalex.org/W2162585472",
+          "https://openalex.org/W2170907675",
+          "https://openalex.org/W2490080850",
+          "https://openalex.org/W2507039649",
+          "https://openalex.org/W2604291697",
+          "https://openalex.org/W2725049817",
+          "https://openalex.org/W2740121459",
+          "https://openalex.org/W2907233437",
+          "https://openalex.org/W3034912391",
+          "https://openalex.org/W3095333108",
+          "https://openalex.org/W3154755316",
+          "https://openalex.org/W4213009331",
+          "https://openalex.org/W4234829730",
+          "https://openalex.org/W4240913316"
+        ],
+        "arxiv_id": "2208.05574",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: reciprocal rank fusion information retrieval",
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [],
+        "rrf": 0.03782827920758955,
+        "aliases": [
+          "https://openalex.org/W4306760285"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.71626,
+        "score": 1.71626
+      },
+      {
+        "id": "https://arxiv.org/abs/2602.23530",
+        "arxiv_id": "2602.23530",
+        "title": "Unified Ranking Across Retrieval Channels: A Large-Scale E-Commerce Approach",
+        "abstract": "Large-scale e-commerce search and recommendation systems rely on multiple specialized retrieval channels to surface diverse products, each optimized for a distinct objective. A key challenge is merging candidates from these heterogeneous channels into a single ranked list under strict latency constraints while optimizing business KPIs such as user conversion. Static rank-fusion methods such as Reciprocal Rank Fusion (RRF) and Weighted Interleaving use the same fusion behavior across queries, limiting their ability to adapt to context or model interactions among channel signals. We reformulate multi-channel fusion as a channel-aware learning-to-rank problem and propose a unified ranking model trained on a scalar, funnel-weighted graded-relevance label that combines clicks, add-to-carts, and purchases. The model incorporates channel-specific scores together with recent aggregate query-item behavior to capture near-term population demand. The evaluated channel set combines conventional relevance retrieval with query-conditioned, recommendation-oriented channels emphasizing newness, trending demand, regional relevance, and seasonality. A randomized online experiment shows a 2.85% increase in user conversion over the deployed weighted-interleaving control. The model achieves a p95 reranking-stage latency below 50 ms and has been deployed on Target.com.",
+        "year": 2026,
+        "published": "2026-02-26T22:26:59Z",
+        "authors": [
+          "Aditya Gaydhani",
+          "Guangyue Xu",
+          "Dhanush Kamath",
+          "Ankit Singh",
+          "Alex Fengjie Li"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2602.23530",
+        "pdf_url": "https://arxiv.org/pdf/2602.23530",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: reciprocal rank fusion information retrieval"
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://arxiv.org/abs/2602.23530"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 1.7121,
+        "score": 1.7121
+      },
+      {
+        "id": "https://arxiv.org/abs/2610.20122",
+        "arxiv_id": "2610.20122",
+        "title": "XViewRank: Overlap-Conditioned Score Fusion for LLM-Augmented Sparse Retrieval",
+        "abstract": "Large language models can reduce vocabulary mismatch in sparse retrieval by generating alternative views of a query. Once these views are searched independently, however, their ranked lists may be complementary, redundant, or affected by query drift, making fixed fusion suboptimal. We present XViewRank, a lightweight retrieval-side method for conditionally fusing BM25 results from an original query, a hypothesis view, and a step-back view. For each pooled candidate, XViewRank retains three normalized BM25 scores and three query-level overlaps between the retrieved result sets. A small nonlinear scorer uses the overlaps as context that changes how the view-specific scores are interpreted, without jointly encoding query and passage text. Under a matched-input protocol, XViewRank improves nDCG@10 and MAP numerically over reciprocal rank fusion on both TREC DL 2019 and 2020, with a statistically significant MAP gain on DL19. Additional analyses show that the clearest benefit occurs when the view rankings have low agreement, while the evidence on DL20 is weaker. The results support overlap-conditioned score fusion as a compact retrieval-side alternative to fixed fusion, while also delimiting where its advantage is empirically established.",
+        "year": 2026,
+        "published": "2026-10-14T12:44:51Z",
+        "authors": [
+          "Xinxuan Lv",
+          "Minghan Li",
+          "Guodong Zhou"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2610.20122",
+        "pdf_url": "https://arxiv.org/pdf/2610.20122",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: reciprocal rank fusion information retrieval"
+        ],
+        "criteria": [],
+        "rrf": 0.015151515151515152,
+        "aliases": [
+          "https://arxiv.org/abs/2610.20122"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 1.71206,
+        "score": 1.71206
+      },
+      {
+        "id": "https://openalex.org/W4378510338",
+        "title": "Fusion-in-T5: Unifying Document Ranking Signals for Improved Information Retrieval",
+        "doi": "https://doi.org/10.48550/arxiv.2305.14685",
+        "year": 2023,
+        "abstract": "Common document ranking pipelines in search systems are cascade systems that involve multiple ranking layers to integrate different information step-by-step. In this paper, we propose a novel re-ranker Fusion-in-T5 (FiT5), which integrates text matching information, ranking features, and global document information into one single unified model via templated-based input and global attention. Experiments on passage ranking benchmarks MS MARCO and TREC DL show that FiT5, as one single model, significantly improves ranking performance over complex cascade pipelines. Analysis finds that through attention fusion, FiT5 jointly utilizes various forms of ranking information via gradually attending to related documents and ranking features, and improves the detection of subtle nuances. Our code is open-sourced at https://github.com/OpenMatch/FiT5.",
+        "authors": [
+          "Yu Shi",
+          "Chenghao Fan",
+          "Chenyan Xiong",
+          "David Jin",
+          "Zhiyuan Liu",
+          "Zhenghao Liu"
+        ],
+        "venue": "arXiv",
+        "citations": 2,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2305.14685",
+        "pdf_url": "https://arxiv.org/pdf/2305.14685",
+        "references": [
+          "https://openalex.org/W1990589796",
+          "https://openalex.org/W1993692165",
+          "https://openalex.org/W2137670231",
+          "https://openalex.org/W2143331230",
+          "https://openalex.org/W2148972377",
+          "https://openalex.org/W2149427297",
+          "https://openalex.org/W2170907675",
+          "https://openalex.org/W2558203065",
+          "https://openalex.org/W2611099133",
+          "https://openalex.org/W2648699835",
+          "https://openalex.org/W2783640434",
+          "https://openalex.org/W2909544278",
+          "https://openalex.org/W2938224028",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982596739",
+          "https://openalex.org/W3003186568",
+          "https://openalex.org/W3004203025",
+          "https://openalex.org/W3013372641",
+          "https://openalex.org/W3016482365",
+          "https://openalex.org/W3017018726",
+          "https://openalex.org/W3034654340",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3100107515",
+          "https://openalex.org/W3102378333",
+          "https://openalex.org/W3118668786",
+          "https://openalex.org/W3118831779",
+          "https://openalex.org/W3130740619",
+          "https://openalex.org/W3134665270",
+          "https://openalex.org/W3175111331",
+          "https://openalex.org/W3175910938",
+          "https://openalex.org/W3188983256",
+          "https://openalex.org/W3210968241",
+          "https://openalex.org/W3213719910",
+          "https://openalex.org/W4221164176",
+          "https://openalex.org/W4281476061",
+          "https://openalex.org/W4315481736"
+        ],
+        "arxiv_id": "2305.14685",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [],
+        "rrf": 0.020638297872340425,
+        "aliases": [
+          "https://openalex.org/W4378510338"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.6974,
+        "score": 1.6974
+      },
+      {
+        "id": "https://arxiv.org/abs/2603.02153",
+        "arxiv_id": "2603.02153",
+        "title": "Scaling Retrieval Augmented Generation with RAG Fusion: Lessons from an Industry Deployment",
+        "abstract": "Retrieval-Augmented Generation (RAG) systems commonly adopt retrieval fusion techniques such as multi-query retrieval and reciprocal rank fusion (RRF) to increase document recall, under the assumption that higher recall leads to better answer quality. While these methods show consistent gains in isolated retrieval benchmarks, their effectiveness under realistic production constraints remains underexplored. In this work, we evaluate retrieval fusion in a production-style RAG pipeline operating over an enterprise knowledge base, with fixed retrieval depth, re-ranking budgets, and latency constraints. Across multiple fusion configurations, we find that retrieval fusion does increase raw recall, but these gains are largely neutralized after re-ranking and truncation. In our setting, fusion variants fail to outperform single-query baselines on KB-level Top-$k$ accuracy, with Hit@10 decreasing from $0.51$ to $0.48$ in several configurations. Moreover, fusion introduces additional latency overhead due to query rewriting and larger candidate sets, without corresponding improvements in downstream effectiveness. Our analysis suggests that recall-oriented fusion techniques exhibit diminishing returns once realistic re-ranking limits and context budgets are applied. We conclude that retrieval-level improvements do not reliably translate into end-to-end gains in production RAG systems, and argue for evaluation frameworks that jointly consider retrieval quality, system efficiency, and downstream impact.",
+        "year": 2026,
+        "published": "2026-03-02T18:15:09Z",
+        "authors": [
+          "Luigi Medrano",
+          "Arush Verma",
+          "Mukul Chhabra"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2603.02153",
+        "pdf_url": "https://arxiv.org/pdf/2603.02153",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: reciprocal rank fusion information retrieval"
+        ],
+        "criteria": [],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://arxiv.org/abs/2603.02153"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 1.64553,
+        "score": 1.64553
+      },
+      {
+        "id": "https://openalex.org/W2827607445",
+        "title": "A Formal Account of Effectiveness Evaluation and Ranking Fusion",
+        "doi": "https://doi.org/10.1145/3234944.3234958",
+        "year": 2018,
+        "abstract": "This paper proposes a theoretical framework which models the information provided by retrieval systems in terms of Information Theory. The proposed framework allows to formalize: (i) system effectiveness as an information theoretic similarity between system outputs and human assessments, and (ii) ranking fusion as an information quantity measure. As a result, the proposed effectiveness metric improves popular metrics in terms of formal constraints. In addition, our empirical experiments suggest that it captures quality aspects from traditional metrics, while the reverse is not true. Our work also advances the understanding of theoretical foundations of the empirically known phenomenon of effectiveness increase when combining retrieval system outputs in an unsupervised manner.",
+        "authors": [
+          "Enrique Amigó",
+          "Fernando Giner",
+          "Stefano Mizzaro",
+          "Damiano Spina"
+        ],
+        "venue": "ACM SIGIR International Conference on Theory of Information Retrieval (ICTIR)",
+        "citations": 6,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3234944.3234958",
+        "pdf_url": "https://arxiv.org/pdf/1807.04317",
+        "references": [
+          "https://openalex.org/W60779023",
+          "https://openalex.org/W1968927634",
+          "https://openalex.org/W1983595289",
+          "https://openalex.org/W1986289464",
+          "https://openalex.org/W1991650749",
+          "https://openalex.org/W1995875735",
+          "https://openalex.org/W1997603580",
+          "https://openalex.org/W2007671364",
+          "https://openalex.org/W2017687874",
+          "https://openalex.org/W2038324731",
+          "https://openalex.org/W2051442094",
+          "https://openalex.org/W2063853488",
+          "https://openalex.org/W2065702061",
+          "https://openalex.org/W2069870183",
+          "https://openalex.org/W2082055394",
+          "https://openalex.org/W2084044465",
+          "https://openalex.org/W2086511124",
+          "https://openalex.org/W2096781379",
+          "https://openalex.org/W2104679989",
+          "https://openalex.org/W2113640060",
+          "https://openalex.org/W2128073546",
+          "https://openalex.org/W2135293965",
+          "https://openalex.org/W2146081744",
+          "https://openalex.org/W2152096275",
+          "https://openalex.org/W2406470551",
+          "https://openalex.org/W2513946593",
+          "https://openalex.org/W2539107637",
+          "https://openalex.org/W2604920557",
+          "https://openalex.org/W2804290038",
+          "https://openalex.org/W4300410021",
+          "https://openalex.org/W4301347335",
+          "https://openalex.org/W7001192717"
+        ],
+        "arxiv_id": "1807.04317",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [],
+        "rrf": 0.02197802197802198,
+        "aliases": [
+          "https://openalex.org/W2827607445"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.63262,
+        "score": 1.63262
+      },
+      {
+        "id": "https://openalex.org/W2146081744",
+        "title": "Condorcet fusion for improved retrieval",
+        "doi": "https://doi.org/10.1145/584792.584881",
+        "year": 2002,
+        "abstract": "We present a new algorithm for improving retrieval results by combining document ranking functions: Condorcet-fuse. Beginning with one of the two major classes of voting procedures from Social Choice Theory, the Condorcet procedure, we apply a graph-theoretic analysis that yields a sorting-based algorithm that is elegant, efficient, and effective. The algorithm performs very well on TREC data, often outperforming existing metasearch algorithms whether or not relevance scores and training data is available. Condorcet-fuse significantly outperforms Borda-fuse, the analogous representative from the other major class of voting algorithms.",
+        "authors": [
+          "Mark Montague",
+          "Javed Alexander Aslam"
+        ],
+        "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+        "citations": 337,
+        "open_access": false,
+        "url": "https://doi.org/10.1145/584792.584881",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W31622492",
+          "https://openalex.org/W34395446",
+          "https://openalex.org/W37839303",
+          "https://openalex.org/W96336972",
+          "https://openalex.org/W1497277222",
+          "https://openalex.org/W1512188579",
+          "https://openalex.org/W1522427141",
+          "https://openalex.org/W1988643039",
+          "https://openalex.org/W1988686126",
+          "https://openalex.org/W2010034309",
+          "https://openalex.org/W2022516751",
+          "https://openalex.org/W2038542535",
+          "https://openalex.org/W2040539380",
+          "https://openalex.org/W2060494110",
+          "https://openalex.org/W2078396654",
+          "https://openalex.org/W2084044465",
+          "https://openalex.org/W2128166836",
+          "https://openalex.org/W2152096275",
+          "https://openalex.org/W2170907675",
+          "https://openalex.org/W2294485633",
+          "https://openalex.org/W2315464424",
+          "https://openalex.org/W2500104667",
+          "https://openalex.org/W2738227713",
+          "https://openalex.org/W4205989039",
+          "https://openalex.org/W4243921606",
+          "https://openalex.org/W4254968782",
+          "https://openalex.org/W6947884894",
+          "https://openalex.org/W7098502463"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "citation neighbors of top-ranked papers"
+        ],
+        "criteria": [],
+        "rrf": 0.02976190476190476,
+        "aliases": [
+          "https://openalex.org/W2146081744"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.63041,
+        "score": 1.63041
+      },
+      {
+        "id": "https://openalex.org/W3121818148",
+        "title": "On the Evaluation of Data Fusion for Information Retrieval",
+        "doi": "https://doi.org/10.1145/3441501.3441506",
+        "year": 2020,
+        "abstract": "Data Fusion combines document rankings from multiple systems into one, in order to improve retrieval effectiveness. Many approaches to this task have been proposed in the literature, and these have been evaluated in various ways. This paper examines a number of such evaluations, to extract commonalities between approaches. Some drawbacks of the prevailing evaluation strategies are then identified, and suggestions made for more appropriate evaluation of data fusion.",
+        "authors": [
+          "David Lillis"
+        ],
+        "venue": "Forum for Information Retrieval Evaluation",
+        "citations": 12,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3441501.3441506",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1997294963",
+          "https://openalex.org/W2000300218",
+          "https://openalex.org/W2023296430",
+          "https://openalex.org/W2023625500",
+          "https://openalex.org/W2043102839",
+          "https://openalex.org/W2049208190",
+          "https://openalex.org/W2056975304",
+          "https://openalex.org/W2078480876",
+          "https://openalex.org/W2088663495",
+          "https://openalex.org/W2097670688",
+          "https://openalex.org/W2141211365",
+          "https://openalex.org/W2148972377",
+          "https://openalex.org/W2170907675",
+          "https://openalex.org/W2782475981",
+          "https://openalex.org/W2788152782",
+          "https://openalex.org/W3098365847",
+          "https://openalex.org/W3150942237"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: reciprocal rank fusion information retrieval",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [],
+        "rrf": 0.022073984232868403,
+        "aliases": [
+          "https://openalex.org/W3121818148"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.61496,
+        "score": 1.61496
+      },
+      {
+        "id": "https://openalex.org/W2104679989",
+        "title": "Automatic ranking of information retrieval systems using data fusion",
+        "doi": "https://doi.org/10.1016/j.ipm.2005.03.023",
+        "year": 2005,
+        "abstract": "",
+        "authors": [
+          "Rabia Nuray",
+          "Fazlı Can"
+        ],
+        "venue": "Information Processing & Management",
+        "citations": 208,
+        "open_access": true,
+        "url": "https://doi.org/10.1016/j.ipm.2005.03.023",
+        "pdf_url": "https://repository.bilkent.edu.tr/bitstreams/c5e01467-4563-4d6f-b9f9-913d9d07cd97/download",
+        "references": [
+          "https://openalex.org/W1550771877",
+          "https://openalex.org/W1554394657",
+          "https://openalex.org/W1607102895",
+          "https://openalex.org/W1983595289",
+          "https://openalex.org/W1988686126",
+          "https://openalex.org/W2026826085",
+          "https://openalex.org/W2051834357",
+          "https://openalex.org/W2060487963",
+          "https://openalex.org/W2075893676",
+          "https://openalex.org/W2078396654",
+          "https://openalex.org/W2079168273",
+          "https://openalex.org/W2082158392",
+          "https://openalex.org/W2082468510",
+          "https://openalex.org/W2100240666",
+          "https://openalex.org/W2106547083",
+          "https://openalex.org/W2120308175",
+          "https://openalex.org/W2125125501",
+          "https://openalex.org/W2126437275",
+          "https://openalex.org/W2143079043",
+          "https://openalex.org/W2144200917",
+          "https://openalex.org/W2146081744",
+          "https://openalex.org/W2151664495",
+          "https://openalex.org/W2152096275",
+          "https://openalex.org/W3032580959",
+          "https://openalex.org/W3045425252",
+          "https://openalex.org/W3150942237",
+          "https://openalex.org/W4233760227",
+          "https://openalex.org/W4300295720",
+          "https://openalex.org/W7046675443"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: reciprocal rank fusion information retrieval",
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [],
+        "rrf": 0.04384504384504384,
+        "aliases": [
+          "https://openalex.org/W2104679989"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.61478,
+        "score": 1.61478
+      },
+      {
+        "id": "https://openalex.org/W7160753979",
+        "title": "Hybrid Sparse-Neural Fusion for Passage Retrieval",
+        "doi": "https://doi.org/10.5281/zenodo.20114043",
+        "year": 2025,
+        "abstract": "This paper presents the DUTH team’s participation in the TREC 2025 RAGTIME Multilingual Information Retrieval task. It studies a lightweight hybrid retrieval pipeline that combines BM25-based sparse retrieval with transformer-based cross-encoder re-ranking and Reciprocal Rank Fusion, emphasizing efficiency, interpretability, robustness, and reproducibility in multilingual passage retrieval.",
+        "authors": [
+          "Arampatzis, Georgios",
+          "Avi Arampatzis"
+        ],
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "citations": 4,
+        "open_access": true,
+        "url": "https://doi.org/10.5281/zenodo.20114043",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: reciprocal rank fusion information retrieval"
+        ],
+        "criteria": [],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://openalex.org/W7160753979"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.59986,
+        "score": 1.59986
+      },
+      {
+        "id": "https://openalex.org/W2019641348",
+        "title": "A probabilistic solution to the selection and fusion problem in distributed information retrieval",
+        "doi": "https://doi.org/10.1145/312624.312685",
+        "year": 1999,
+        "abstract": "A model for optimal information retrieval over a distributed document collection is described and experimentally evaluated. The fusion of retrieval results corresponding to document subcollections is performed according to the Probability Ranking Principle. Part of the model is a selection criterion for effectively limiting the ranking process to a subset of subcollections. 1 Introduction An information retrieval (IR) system is a tool for searching information in a collection of documents that satisfies a user's information need. In order to use an IR system, the user has to formulate his or her information need; the resulting query is then taken by the system to rank the documents according to an estimate of their probabilities of being relevant to the user's information need. For this purpose, a corresponding ranking method is called with the query. It assigns retrieval status values (RSVs) to the documents. A document's RSV determines the position of the document in the ranked lis...",
+        "authors": [
+          "Christoph Baumgarten"
+        ],
+        "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+        "citations": 78,
+        "open_access": false,
+        "url": "https://doi.org/10.1145/312624.312685",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W195364088",
+          "https://openalex.org/W1556553226",
+          "https://openalex.org/W1965647483",
+          "https://openalex.org/W1974147361",
+          "https://openalex.org/W2034739942",
+          "https://openalex.org/W2048045485",
+          "https://openalex.org/W2059344928",
+          "https://openalex.org/W2090420954",
+          "https://openalex.org/W2098162425",
+          "https://openalex.org/W4213024863",
+          "https://openalex.org/W4236592647",
+          "https://openalex.org/W4255459561"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [],
+        "rrf": 0.02919863597612958,
+        "aliases": [
+          "https://openalex.org/W2019641348"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.58982,
+        "score": 1.58982
+      },
+      {
+        "id": "https://openalex.org/W2001533486",
+        "title": "Modelling rank-probability of relevance relationship in resultant document list for data fusion",
+        "doi": "https://doi.org/10.1109/icacte.2010.5579069",
+        "year": 2010,
+        "abstract": "In this paper we present a new data fusion method in information retrieval, which uses ranking information of resultant documents. Our method is based on the modelling of rank-probability of relevance of documents in resultant document list using logarithmic models. The proposed method is more effective than other data fusion methods which also use ranking information, and is as effective as some data fusion methods which rely on reliable scoring information.",
+        "authors": [
+          "Shengli Wu",
+          "Yaxin Bi",
+          "Xiaoqin Zeng"
+        ],
+        "venue": "International Conference on Advanced Computer Theory and Engineering",
+        "citations": 1,
+        "open_access": false,
+        "url": "https://doi.org/10.1109/icacte.2010.5579069",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1967907280",
+          "https://openalex.org/W1988686126",
+          "https://openalex.org/W2001537781",
+          "https://openalex.org/W2015076781",
+          "https://openalex.org/W2031888594",
+          "https://openalex.org/W2034267313",
+          "https://openalex.org/W2049208190",
+          "https://openalex.org/W2051834357",
+          "https://openalex.org/W2056029990",
+          "https://openalex.org/W2060494110",
+          "https://openalex.org/W2078875869",
+          "https://openalex.org/W2084457609",
+          "https://openalex.org/W2097670688",
+          "https://openalex.org/W2131915922",
+          "https://openalex.org/W2137670231",
+          "https://openalex.org/W2146081744",
+          "https://openalex.org/W4233760227",
+          "https://openalex.org/W4240877005"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [],
+        "rrf": 0.02454080096356519,
+        "aliases": [
+          "https://openalex.org/W2001533486"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.585,
+        "score": 1.585
+      },
+      {
+        "id": "https://openalex.org/W2159529648",
+        "title": "Combining Multiple Retrieval Systems Using Combinatorial Fusion Analysis and Rank-Score Characteristic Function",
+        "doi": "https://doi.org/10.1109/cse.2011.71",
+        "year": 2011,
+        "abstract": "Combining the resulting lists of multiple information retrieval (IR) systems has been known to outperform, in many cases, the best of the individual systems. However, it remains a challenging question to know what combination method to use and in what conditions the combination system can perform better than its individual systems. In this paper, we use an information fusion paradigm: Combinatorial Fusion Analysis (CFA) to study these issues. We take the TREC dataset as our experiment data and use the rank-score characteristic (RSC) function to measure the cognitive diversity between different individual systems. Results from our experiment demonstrate that: 1) combined system can improve performance only if the individual systems have relative good performance and are diverse, 2) there is no guarantee that the combined system performs better when more individual systems are added, and 3) rank combination is better than score combination in majority of the cases when the diversity between two individual systems measured by the RSC function is large enough.",
+        "authors": [
+          "Hongzhi Liu",
+          "Zhonghai Wu",
+          "D. Frank Hsu"
+        ],
+        "venue": "IEEE International Conference on Computational Science and Engineering (CSE)",
+        "citations": 1,
+        "open_access": false,
+        "url": "https://doi.org/10.1109/cse.2011.71",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W173282631",
+          "https://openalex.org/W299870200",
+          "https://openalex.org/W1479936519",
+          "https://openalex.org/W1507114614",
+          "https://openalex.org/W1509991416",
+          "https://openalex.org/W1510014438",
+          "https://openalex.org/W1988686126",
+          "https://openalex.org/W2020553602",
+          "https://openalex.org/W2030686695",
+          "https://openalex.org/W2042024605",
+          "https://openalex.org/W2080982083",
+          "https://openalex.org/W2091723491",
+          "https://openalex.org/W2106643549",
+          "https://openalex.org/W2125887389",
+          "https://openalex.org/W2131874821",
+          "https://openalex.org/W2146081744",
+          "https://openalex.org/W2167055186",
+          "https://openalex.org/W2477850881",
+          "https://openalex.org/W2487087946",
+          "https://openalex.org/W2738227713",
+          "https://openalex.org/W7020387653"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+          "coverage repair: introduces reciprocal rank fusion"
+        ],
+        "criteria": [],
+        "rrf": 0.020620748299319726,
+        "aliases": [
+          "https://openalex.org/W2159529648"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.58441,
+        "score": 1.58441
+      },
+      {
+        "id": "https://arxiv.org/abs/2609.02913",
+        "arxiv_id": "2609.02913",
+        "title": "CHSR-RRF: A curriculum-gated hybrid retrieval framework with reciprocal rank fusion and leakage-aware benchmarking for educational RAG",
+        "abstract": "Retrieval-augmented generation (RAG) is increasingly used in educational question answering, but standard retrievers optimize topical relevance without enforcing curriculum validity. In school settings, a passage can be relevant yet inappropriate if it comes from the wrong subject, level, or examination context; we call this failure mode curriculum leakage. We present CHSR-RRF, a curriculum-gated hybrid retrieval framework that applies metadata constraints before retrieval, then combines sparse and dense search with reciprocal rank fusion and deterministic reranking. We also introduce CERB, a 126-case benchmark for curriculum-constrained retrieval with hierarchy-aware relevance labels and explicit leakage annotations. On a 61-case pilot, pre-retrieval gating reduces leakage by 4.6x ($p<0.001$) while preserving ranked recall, whereas applying the same constraints after retrieval collapses recall and exact-scope success to zero ($p=0.039$). A full-benchmark lower-bound analysis further shows that many remaining failures arise from corpus and metadata gaps rather than retrieval design alone. These results show that retrieval in structured educational domains should be treated as constrained selection, with validity enforced when the candidate pool is formed rather than after ranking.",
+        "year": 2026,
+        "published": "2026-07-14T04:50:17Z",
+        "authors": [
+          "Terence Ateya",
+          "Zavier Ndum Ndum",
+          "Jicheng Fu",
+          "Kelly Tendongkeng"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2609.02913",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2609.02913",
+        "pdf_url": "https://arxiv.org/pdf/2609.02913",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W2148972377",
+          "https://openalex.org/W2156037541",
+          "https://openalex.org/W2339255380",
+          "https://openalex.org/W2741307002",
+          "https://openalex.org/W2909544278",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2922386288",
+          "https://openalex.org/W2951534261",
+          "https://openalex.org/W2981863007",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3021397474",
+          "https://openalex.org/W3027879771",
+          "https://openalex.org/W3033317208",
+          "https://openalex.org/W3083182073",
+          "https://openalex.org/W3100107515",
+          "https://openalex.org/W3118668786",
+          "https://openalex.org/W3153794000",
+          "https://openalex.org/W3154280800",
+          "https://openalex.org/W3185146124",
+          "https://openalex.org/W3217305727",
+          "https://openalex.org/W4233907442",
+          "https://openalex.org/W4310923309",
+          "https://openalex.org/W4320813768",
+          "https://openalex.org/W4323655724",
+          "https://openalex.org/W4377138005",
+          "https://openalex.org/W4381546750",
+          "https://openalex.org/W4385571271",
+          "https://openalex.org/W4386576685",
+          "https://openalex.org/W4387800173",
+          "https://openalex.org/W4388778348",
+          "https://openalex.org/W4389518805",
+          "https://openalex.org/W4389518953",
+          "https://openalex.org/W4389523765",
+          "https://openalex.org/W4389984066",
+          "https://openalex.org/W4390985631",
+          "https://openalex.org/W4391463108",
+          "https://openalex.org/W4393147129",
+          "https://openalex.org/W4396821196",
+          "https://openalex.org/W4400531953",
+          "https://openalex.org/W4401042753"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: reciprocal rank fusion information retrieval",
+          "keyword: reciprocal rank fusion information retrieval"
+        ],
+        "criteria": [],
+        "rrf": 0.0287391216352965,
+        "aliases": [
+          "https://arxiv.org/abs/2609.02913",
+          "https://openalex.org/W7208739582"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.57609,
+        "score": 1.57609
+      },
+      {
+        "id": "https://arxiv.org/abs/2503.20698",
+        "arxiv_id": "2503.20698",
+        "title": "MMMORRF: Multimodal Multilingual Modularized Reciprocal Rank Fusion",
+        "abstract": "Videos inherently contain multiple modalities, including visual events, text overlays, sounds, and speech, all of which are important for retrieval. However, state-of-the-art multimodal language models like VAST and LanguageBind are built on vision-language models (VLMs), and thus overly prioritize visual signals. Retrieval benchmarks further reinforce this bias by focusing on visual queries and neglecting other modalities. We create a search system MMMORRF that extracts text and features from both visual and audio modalities and integrates them with a novel modality-aware weighted reciprocal rank fusion. MMMORRF is both effective and efficient, demonstrating practicality in searching videos based on users' information needs instead of visual descriptive queries. We evaluate MMMORRF on MultiVENT 2.0 and TVR, two multimodal benchmarks designed for more targeted information needs, and find that it improves nDCG@20 by 81% over leading multimodal encoders and 37% over single-modality retrieval, demonstrating the value of integrating diverse modalities.",
+        "year": 2025,
+        "published": "2025-03-26T16:28:04Z",
+        "authors": [
+          "Saron Samuel",
+          "Dan DeGenaro",
+          "Jimena Guallar-Blasco",
+          "Kate Sanders",
+          "Oluwaseun Eisape",
+          "Tanner Spendlove",
+          "Arun Reddy",
+          "Alexander Martin",
+          "Andrew Yates",
+          "Eugene Yang",
+          "Cameron Carpenter",
+          "David Etter",
+          "Efsun Kayi",
+          "Matthew Wiesner",
+          "Kenton Murray",
+          "Reno Kriz"
+        ],
+        "doi": "https://doi.org/10.1145/3726302.3730157",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2503.20698",
+        "pdf_url": "https://arxiv.org/pdf/2503.20698",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W2032395777",
+          "https://openalex.org/W2148972377",
+          "https://openalex.org/W2182102841",
+          "https://openalex.org/W2425121537",
+          "https://openalex.org/W2476034201",
+          "https://openalex.org/W2951534261",
+          "https://openalex.org/W2998621280",
+          "https://openalex.org/W3104862079",
+          "https://openalex.org/W3135367836",
+          "https://openalex.org/W3150558292",
+          "https://openalex.org/W3176799298",
+          "https://openalex.org/W4214922754",
+          "https://openalex.org/W4224983763",
+          "https://openalex.org/W4225727172",
+          "https://openalex.org/W4226112939",
+          "https://openalex.org/W4295990387",
+          "https://openalex.org/W4311000453",
+          "https://openalex.org/W4327644092",
+          "https://openalex.org/W4367060421",
+          "https://openalex.org/W4383605233",
+          "https://openalex.org/W4384705126",
+          "https://openalex.org/W4385990891",
+          "https://openalex.org/W4386072365",
+          "https://openalex.org/W4387389147",
+          "https://openalex.org/W4390873312",
+          "https://openalex.org/W4392869958",
+          "https://openalex.org/W4394838713",
+          "https://openalex.org/W4396812194",
+          "https://openalex.org/W4401172514",
+          "https://openalex.org/W4402670332",
+          "https://openalex.org/W4402917047",
+          "https://openalex.org/W4403511263",
+          "https://openalex.org/W4404724811",
+          "https://openalex.org/W4409366588",
+          "https://openalex.org/W4413147612",
+          "https://openalex.org/W4415124086",
+          "https://openalex.org/W7098479867",
+          "https://openalex.org/W7133188694",
+          "https://openalex.org/W7133208734",
+          "https://openalex.org/W7133218155"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: reciprocal rank fusion information retrieval",
+          "keyword: reciprocal rank fusion information retrieval"
+        ],
+        "criteria": [],
+        "rrf": 0.031754032258064516,
+        "aliases": [
+          "https://arxiv.org/abs/2503.20698",
+          "https://openalex.org/W4412376871"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.55789,
+        "score": 1.55789
+      }
+    ],
+    "usage": {
+      "api_calls": 5,
+      "cache_hits": 0,
+      "llm_calls": 1
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [
+      {
+        "id": "c1",
+        "text": "introduces reciprocal rank fusion"
+      }
+    ],
+    "repaired": true,
+    "warnings": [
+      "Hosted analysis unavailable (gemini-3.6-flash: HTTP 429; gemini-2.5-flash: temporarily cooling down)",
+      "Hosted analysis unavailable (gemini-3.6-flash: temporarily cooling down; gemini-2.5-flash: temporarily cooling down)"
+    ],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W4414478138",
+        "target": "https://openalex.org/W2056918764"
+      },
+      {
+        "source": "https://openalex.org/W4414478138",
+        "target": "https://openalex.org/W2148972377"
+      },
+      {
+        "source": "https://openalex.org/W4414478138",
+        "target": "https://arxiv.org/abs/2503.20698"
+      },
+      {
+        "source": "https://openalex.org/W2148972377",
+        "target": "https://openalex.org/W2146081744"
+      },
+      {
+        "source": "https://openalex.org/W7239527363",
+        "target": "https://openalex.org/W2148972377"
+      },
+      {
+        "source": "https://openalex.org/W2056918764",
+        "target": "https://openalex.org/W2042024605"
+      },
+      {
+        "source": "https://openalex.org/W2056918764",
+        "target": "https://openalex.org/W2146081744"
+      },
+      {
+        "source": "https://openalex.org/W2056918764",
+        "target": "https://openalex.org/W2148972377"
+      },
+      {
+        "source": "https://openalex.org/W2772833636",
+        "target": "https://openalex.org/W2042024605"
+      },
+      {
+        "source": "https://openalex.org/W2772833636",
+        "target": "https://openalex.org/W2056918764"
+      },
+      {
+        "source": "https://openalex.org/W2772833636",
+        "target": "https://openalex.org/W2146081744"
+      },
+      {
+        "source": "https://openalex.org/W2772833636",
+        "target": "https://openalex.org/W2148972377"
+      },
+      {
+        "source": "https://arxiv.org/abs/2202.06771",
+        "target": "https://openalex.org/W2148972377"
+      },
+      {
+        "source": "https://openalex.org/W2604291697",
+        "target": "https://openalex.org/W2104679989"
+      },
+      {
+        "source": "https://openalex.org/W7223021592",
+        "target": "https://openalex.org/W2148972377"
+      },
+      {
+        "source": "https://openalex.org/W4417163435",
+        "target": "https://openalex.org/W2148972377"
+      },
+      {
+        "source": "https://openalex.org/W2000300218",
+        "target": "https://openalex.org/W2031888594"
+      },
+      {
+        "source": "https://openalex.org/W4306760285",
+        "target": "https://openalex.org/W2042024605"
+      },
+      {
+        "source": "https://openalex.org/W4306760285",
+        "target": "https://openalex.org/W2056918764"
+      },
+      {
+        "source": "https://openalex.org/W4306760285",
+        "target": "https://openalex.org/W2148972377"
+      },
+      {
+        "source": "https://openalex.org/W4306760285",
+        "target": "https://openalex.org/W2604291697"
+      },
+      {
+        "source": "https://openalex.org/W4378510338",
+        "target": "https://openalex.org/W2148972377"
+      },
+      {
+        "source": "https://openalex.org/W2827607445",
+        "target": "https://openalex.org/W2104679989"
+      },
+      {
+        "source": "https://openalex.org/W2827607445",
+        "target": "https://openalex.org/W2146081744"
+      },
+      {
+        "source": "https://openalex.org/W3121818148",
+        "target": "https://openalex.org/W2000300218"
+      },
+      {
+        "source": "https://openalex.org/W3121818148",
+        "target": "https://openalex.org/W2148972377"
+      },
+      {
+        "source": "https://openalex.org/W2104679989",
+        "target": "https://openalex.org/W2146081744"
+      },
+      {
+        "source": "https://openalex.org/W2001533486",
+        "target": "https://openalex.org/W2031888594"
+      },
+      {
+        "source": "https://openalex.org/W2001533486",
+        "target": "https://openalex.org/W2146081744"
+      },
+      {
+        "source": "https://openalex.org/W2159529648",
+        "target": "https://openalex.org/W2042024605"
+      },
+      {
+        "source": "https://openalex.org/W2159529648",
+        "target": "https://openalex.org/W2146081744"
+      },
+      {
+        "source": "https://arxiv.org/abs/2609.02913",
+        "target": "https://openalex.org/W2148972377"
+      },
+      {
+        "source": "https://arxiv.org/abs/2503.20698",
+        "target": "https://openalex.org/W2148972377"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W2148972377",
+        "https://openalex.org/W2042024605",
+        "https://openalex.org/W2146081744",
+        "https://openalex.org/W2031888594",
+        "https://openalex.org/W2000300218",
+        "https://openalex.org/W2104679989",
+        "https://openalex.org/W182456511",
+        "https://openalex.org/W1877442813",
+        "https://openalex.org/W2019641348",
+        "https://openalex.org/W2772833636",
+        "https://openalex.org/W2119207355",
+        "https://openalex.org/W2023296430",
+        "https://openalex.org/W4253137046",
+        "https://openalex.org/W2604291697",
+        "https://openalex.org/W2400993360",
+        "https://openalex.org/W2056918764",
+        "https://openalex.org/W2910630904",
+        "https://openalex.org/W2112846270",
+        "https://openalex.org/W4251820444",
+        "https://openalex.org/W1998850041",
+        "https://openalex.org/W2105504520",
+        "https://openalex.org/W2001533486",
+        "https://openalex.org/W2916227945",
+        "https://openalex.org/W2915898599",
+        "https://openalex.org/W188260465",
+        "https://openalex.org/W138279173",
+        "https://openalex.org/W4306760285",
+        "https://openalex.org/W3197993601",
+        "https://openalex.org/W7169719754",
+        "https://openalex.org/W7221645575",
+        "https://openalex.org/W2827607445",
+        "https://openalex.org/W59760198",
+        "https://openalex.org/W4414478138",
+        "https://openalex.org/W4378510338",
+        "https://openalex.org/W124777298",
+        "https://openalex.org/W7131785093",
+        "https://openalex.org/W2043787824",
+        "https://openalex.org/W2159529648",
+        "https://openalex.org/W1512859543",
+        "https://openalex.org/W3096252815"
+      ],
+      "rrf": [
+        "https://arxiv.org/abs/2402.03367",
+        "https://arxiv.org/abs/2503.20698",
+        "https://openalex.org/W2148972377",
+        "https://arxiv.org/abs/2210.11934",
+        "https://arxiv.org/abs/2506.04760",
+        "https://openalex.org/W2146081744",
+        "https://arxiv.org/abs/2609.02913",
+        "https://openalex.org/W2104679989",
+        "https://openalex.org/W7221645575",
+        "https://arxiv.org/abs/2409.13699",
+        "https://openalex.org/W4306760285",
+        "https://arxiv.org/abs/2312.05708",
+        "https://arxiv.org/abs/2202.06771",
+        "https://openalex.org/W7239527363",
+        "https://openalex.org/W3027879771",
+        "https://openalex.org/W7166555160",
+        "https://openalex.org/W2042024605",
+        "https://openalex.org/W4252076394",
+        "https://openalex.org/W2101196063",
+        "https://arxiv.org/abs/2603.02153",
+        "https://openalex.org/W2031888594",
+        "https://openalex.org/W2069870183",
+        "https://openalex.org/W7223021592",
+        "https://openalex.org/W2000300218",
+        "https://openalex.org/W2047221353",
+        "https://arxiv.org/abs/2610.20122",
+        "https://openalex.org/W2108862644",
+        "https://openalex.org/W4417163435",
+        "https://openalex.org/W182456511",
+        "https://arxiv.org/abs/2610.30612",
+        "https://openalex.org/W7160753979",
+        "https://openalex.org/W1877442813",
+        "https://openalex.org/W2086511124",
+        "https://openalex.org/W4298007934",
+        "https://openalex.org/W2019641348",
+        "https://openalex.org/W2142537246",
+        "https://arxiv.org/abs/2602.23530",
+        "https://openalex.org/W2772833636",
+        "https://openalex.org/W2117829666",
+        "https://openalex.org/W4413757641",
+        "https://openalex.org/W2119207355",
+        "https://arxiv.org/abs/2609.38473",
+        "https://openalex.org/W2023296430",
+        "https://arxiv.org/abs/2609.01617",
+        "https://openalex.org/W7239635804",
+        "https://openalex.org/W4253137046",
+        "https://openalex.org/W2023111600",
+        "https://arxiv.org/abs/2301.06056",
+        "https://openalex.org/W2604291697",
+        "https://openalex.org/W4400265884",
+        "https://openalex.org/W7234267913",
+        "https://openalex.org/W2400993360",
+        "https://openalex.org/W3022373106",
+        "https://arxiv.org/abs/2509.15588",
+        "https://openalex.org/W7236273806",
+        "https://openalex.org/W2056918764",
+        "https://openalex.org/W1490627662",
+        "https://arxiv.org/abs/2005.02230",
+        "https://openalex.org/W4411119991",
+        "https://openalex.org/W2910630904",
+        "https://openalex.org/W2112846270",
+        "https://openalex.org/W4251820444",
+        "https://openalex.org/W1998850041"
+      ],
+      "rerank": [
+        "https://openalex.org/W2148972377",
+        "https://openalex.org/W7239527363",
+        "https://openalex.org/W7221645575",
+        "https://openalex.org/W7234267913",
+        "https://openalex.org/W2056918764",
+        "https://openalex.org/W2772833636",
+        "https://openalex.org/W7239635804",
+        "https://openalex.org/W2042024605",
+        "https://arxiv.org/abs/2202.06771",
+        "https://openalex.org/W2604291697",
+        "https://openalex.org/W7223021592",
+        "https://openalex.org/W2031888594",
+        "https://arxiv.org/abs/2609.01617",
+        "https://openalex.org/W4417163435",
+        "https://openalex.org/W7236273806",
+        "https://openalex.org/W2000300218",
+        "https://arxiv.org/abs/2610.30612",
+        "https://arxiv.org/abs/2005.02230",
+        "https://openalex.org/W4411119991",
+        "https://openalex.org/W4306760285",
+        "https://arxiv.org/abs/2602.23530",
+        "https://arxiv.org/abs/2610.20122",
+        "https://arxiv.org/abs/2603.02153",
+        "https://openalex.org/W2146081744",
+        "https://openalex.org/W2104679989",
+        "https://openalex.org/W7160753979",
+        "https://openalex.org/W2019641348",
+        "https://openalex.org/W1490627662",
+        "https://arxiv.org/abs/2609.02913",
+        "https://arxiv.org/abs/2503.20698",
+        "https://arxiv.org/abs/2506.04760",
+        "https://openalex.org/W4413757641",
+        "https://openalex.org/W4253137046",
+        "https://openalex.org/W2023296430",
+        "https://arxiv.org/abs/2210.11934",
+        "https://openalex.org/W2119207355",
+        "https://arxiv.org/abs/2402.03367",
+        "https://openalex.org/W2910630904",
+        "https://openalex.org/W4298007934",
+        "https://arxiv.org/abs/2609.38473",
+        "https://openalex.org/W2108862644",
+        "https://openalex.org/W4252076394",
+        "https://openalex.org/W2400993360",
+        "https://arxiv.org/abs/2509.15588",
+        "https://openalex.org/W7166555160",
+        "https://openalex.org/W2112846270",
+        "https://arxiv.org/abs/2301.06056",
+        "https://openalex.org/W2142537246",
+        "https://openalex.org/W4251820444",
+        "https://openalex.org/W1877442813",
+        "https://arxiv.org/abs/2312.05708",
+        "https://arxiv.org/abs/2409.13699",
+        "https://openalex.org/W182456511",
+        "https://openalex.org/W1998850041",
+        "https://openalex.org/W2047221353",
+        "https://openalex.org/W3022373106",
+        "https://openalex.org/W2101196063",
+        "https://openalex.org/W2069870183",
+        "https://openalex.org/W2086511124",
+        "https://openalex.org/W4400265884",
+        "https://openalex.org/W3027879771",
+        "https://openalex.org/W2117829666",
+        "https://openalex.org/W2023111600"
+      ]
+    },
+    "candidate_index": {
+      "https://arxiv.org/abs/2609.02913": {
+        "title": "CHSR-RRF: A curriculum-gated hybrid retrieval framework with reciprocal rank fusion and leakage-aware benchmarking for educational RAG",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2503.20698": {
+        "title": "MMMORRF: Multimodal Multilingual Modularized Reciprocal Rank Fusion",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2506.04760": {
+        "title": "Exp4Fuse: A Rank Fusion Framework for Enhanced Sparse Retrieval using Large Language Model-based Query Expansion",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2603.02153": {
+        "title": "Scaling Retrieval Augmented Generation with RAG Fusion: Lessons from an Industry Deployment",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2402.03367": {
+        "title": "RAG-Fusion: a New Take on Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2610.20122": {
+        "title": "XViewRank: Overlap-Conditioned Score Fusion for LLM-Augmented Sparse Retrieval",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2210.11934": {
+        "title": "An Analysis of Fusion Functions for Hybrid Retrieval",
+        "year": 2022
+      },
+      "https://arxiv.org/abs/2610.30612": {
+        "title": "The Fusion Tax: A Diagnostic Analysis of When Hybrid Retrieval Hurts",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2409.13699": {
+        "title": "Vietnamese Legal Information Retrieval in Question-Answering System",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2602.23530": {
+        "title": "Unified Ranking Across Retrieval Channels: A Large-Scale E-Commerce Approach",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2202.06771": {
+        "title": "DS4DH at TREC Health Misinformation 2021: Multi-Dimensional Ranking Models with Transfer Learning and Rank Fusion",
+        "year": 2022
+      },
+      "https://arxiv.org/abs/2609.38473": {
+        "title": "Re-ranking and Late Interaction Drive Retrieval Quality: A Controlled Comparison of RAG Strategies for Scientific Question Answering",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2609.01617": {
+        "title": "Hybrid Retrieval-Augmented Generation with Knowledge Graph Expansion, RRF Fusion, and Per-Chunk Grounded Evaluation for Enterprise Document Search",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2301.06056": {
+        "title": "Improving Noise Robustness for Spoken Content Retrieval using Semi-supervised ASR and N-best Transcripts for BERT-based Ranking Models",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2312.05708": {
+        "title": "Context Tuning for Retrieval Augmented Generation",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2509.15588": {
+        "title": "CFDA & CLIP at TREC iKAT 2025: Enhancing Personalized Conversational Search via Query Reformulation and Rank Fusion",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2005.02230": {
+        "title": "Multi-Stage Conversational Passage Retrieval: An Approach to Fusing Term Importance Estimation and Neural Query Rewriting",
+        "year": 2020
+      },
+      "https://arxiv.org/abs/2608.02112": {
+        "title": "Do Static Embeddings Add Value to Hybrid Dutch Retrieval?",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/1707.04680": {
+        "title": "Early MFCC And HPCP Fusion for Robust Cover Song Identification",
+        "year": 2017
+      },
+      "https://arxiv.org/abs/2201.01614": {
+        "title": "PARM: A Paragraph Aggregation Retrieval Model for Dense Document-to-Document Retrieval",
+        "year": 2022
+      },
+      "https://arxiv.org/abs/2609.23307": {
+        "title": "Semantic Candidate-Job Matching: A Comparative Evaluation of Dense Embedding Models in Hybrid Retrieval",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2607.24799": {
+        "title": "Multimodal Hybrid Retrieval-Augmented Generation for Scientific Document Understanding using Open-Source SLMs",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2604.15484": {
+        "title": "vstash: Local-First Hybrid Retrieval with Adaptive Fusion for LLM Agents",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2508.00679": {
+        "title": "Segment First, Retrieve Better: Realistic Legal Search via Rhetorical Role-Based Queries",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2610.32608": {
+        "title": "UAE GovTrust Scope Filtering Gains and Routing Failures in Bilingual Public Service Retrieval",
+        "year": 2026
+      },
+      "https://openalex.org/W7239527363": {
+        "title": "Reciprocal Rank Fusion Based Hybrid Dense–Sparse Information Retrieval on Code-Mixed Banglish Social Media Text",
+        "year": 2026
+      },
+      "https://openalex.org/W7166555160": {
+        "title": "Sparse-Dense Fusion with Reciprocal Rank Fusion for HallucinationMitigated Clinical Knowledge Retrieval",
+        "year": 2026
+      },
+      "https://openalex.org/W4391631359": {
+        "title": "Rag-Fusion: A New Take on Retrieval Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4412376871": {
+        "title": "MMMORRF: Multimodal Multilingual MOdularized Reciprocal Rank Fusion",
+        "year": 2025
+      },
+      "https://openalex.org/W7223021592": {
+        "title": "Comparing BM25, Multilingual-E5, and Reciprocal Rank Fusion for Retrieval-Augmented Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W4377138005": {
+        "title": "An Analysis of Fusion Functions for Hybrid Retrieval",
+        "year": 2023
+      },
+      "https://openalex.org/W4417163435": {
+        "title": "Subset selection based fusion for biomedical information retrieval tasks",
+        "year": 2025
+      },
+      "https://openalex.org/W7160753979": {
+        "title": "Hybrid Sparse-Neural Fusion for Passage Retrieval",
+        "year": 2025
+      },
+      "https://openalex.org/W4298007934": {
+        "title": "Clustering-based fusion for medical information retrieval",
+        "year": 2022
+      },
+      "https://openalex.org/W7221645575": {
+        "title": "The 1/k Ceiling in Reciprocal Rank Fusion: A Zero-Overlap Test for Hybrid Retrieval",
+        "year": 2026
+      },
+      "https://openalex.org/W4413757641": {
+        "title": "Exploiting Query Reformulation and Reciprocal Rank Fusion in Math-Aware Search Engines",
+        "year": 2025
+      },
+      "https://openalex.org/W4412888902": {
+        "title": "Exp4Fuse: A Rank Fusion Framework for Enhanced Sparse Retrieval using Large Language Model-based Query Expansion",
+        "year": 2025
+      },
+      "https://openalex.org/W7239635804": {
+        "title": "A Multi-Model Lexical Fusion Approach for English–Bengali Code-Mixed Information Retrieval",
+        "year": 2026
+      },
+      "https://openalex.org/W4306760285": {
+        "title": "Exploiting hierarchical dependence structures for unsupervised rank fusion in information retrieval",
+        "year": 2022
+      },
+      "https://openalex.org/W7234267913": {
+        "title": "Granularity Reciprocal Rank Fusion: Fusing Multiple Chunk Granularities for Robust Retrieval-Augmented Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W7236273806": {
+        "title": "When a Reranking Bonus Becomes a Language Filter: Score-Scale Mismatch in Reciprocal Rank Fusion for Multilingual RAG",
+        "year": 2026
+      },
+      "https://openalex.org/W4411119991": {
+        "title": "MMLF: Multi-query Multi-passage Late Fusion Retrieval",
+        "year": 2025
+      },
+      "https://openalex.org/W2104679989": {
+        "title": "Automatic ranking of information retrieval systems using data fusion",
+        "year": 2005
+      },
+      "https://openalex.org/W7168089841": {
+        "title": "Evaluasi Hybrid Retrieval Berbasis Reciprocal Rank Fusion untuk Pencarian Informasi pada Dokumen Peraturan Daerah",
+        "year": 2026
+      },
+      "https://openalex.org/W7239676182": {
+        "title": "Model Fusion for Bridging Linguistic Variability in Bengali-English Code-Mixed Information Retrieval",
+        "year": 2026
+      },
+      "https://openalex.org/W7208739582": {
+        "title": "CHSR-RRF: A curriculum-gated hybrid retrieval framework with reciprocal rank fusion and leakage-aware benchmarking for educational RAG",
+        "year": 2026
+      },
+      "https://openalex.org/W7221846923": {
+        "title": "Hybrid Retrieval and Dynamic-Rank LoRA Optimization for Legal Question Answering",
+        "year": 2026
+      },
+      "https://openalex.org/W1827396465": {
+        "title": "Fusion and diversification in information retrieval",
+        "year": 2014
+      },
+      "https://openalex.org/W4411069627": {
+        "title": "Cost-effective data fusion in information retrieval",
+        "year": 2025
+      },
+      "https://openalex.org/W4415430955": {
+        "title": "RAG on Multimodal Databases: Orchestrating Textual, Vector, and Graph-based Retrieval",
+        "year": 2025
+      },
+      "https://openalex.org/W7167165144": {
+        "title": "Improving Information Retrieval in Swedish Clinical Documentation : A Comparison of Semantic, Lexical and Hybrid Retrieval",
+        "year": 2026
+      },
+      "https://openalex.org/W7164741418": {
+        "title": "Reciprocal Rank Fusion for Robust Hybrid Search Across SemEval-2026 Domains",
+        "year": 2026
+      },
+      "https://openalex.org/W1820015093": {
+        "title": "Query Specific Fusion for Image Retrieval",
+        "year": 2012
+      },
+      "https://openalex.org/W7167368363": {
+        "title": "Analisis Perbandingan Metode Information Retrieval (IR) Pada Implementasi Pencarian Ayat Al-Qur’an",
+        "year": 2026
+      },
+      "https://openalex.org/W4414014501": {
+        "title": "Large Language Models for Information Retrieval: A Survey",
+        "year": 2025
+      },
+      "https://openalex.org/W7126416899": {
+        "title": "Context Tuning for Retrieval Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W7123319356": {
+        "title": "A COMPARATIVE STUDY OF INFORMATION RETRIEVAL MODELS: BM25 VERSUS HYBRID RETRIEVAL ON THE CRANFIELD COLLECTION",
+        "year": 2026
+      },
+      "https://openalex.org/W4415524678": {
+        "title": "Open-Vocabulary Product Discovery via Fusion Based Visual Retrieval in E-Commerce",
+        "year": 2025
+      },
+      "https://openalex.org/W4403752234": {
+        "title": "Vietnamese Legal Information Retrieval in Question-Answering System",
+        "year": 2024
+      },
+      "https://openalex.org/W7236940355": {
+        "title": "Design and Development of an AI-Based Retrieval System for Norwegian Legal Information Retrieval Using Lovdata",
+        "year": 2026
+      },
+      "https://openalex.org/W7150214139": {
+        "title": "Hybrid GraphRAG for Cross-Lingual Legal Citation Retrieval: A Multi-Signal Fusion Approach for Swiss Legal Information Systems",
+        "year": 2026
+      },
+      "https://openalex.org/W3121818148": {
+        "title": "On the Evaluation of Data Fusion for Information Retrieval",
+        "year": 2020
+      },
+      "https://openalex.org/W4221146613": {
+        "title": "DS4DH at TREC Health Misinformation 2021: Multi-Dimensional Ranking Models with Transfer Learning and Rank Fusion",
+        "year": 2022
+      },
+      "https://openalex.org/W7238760268": {
+        "title": "Advanced Retrieval",
+        "year": 2026
+      },
+      "https://openalex.org/W2564180335": {
+        "title": "Fusion-based information retrieval",
+        "year": 2016
+      },
+      "https://openalex.org/W2148972377": {
+        "title": "Reciprocal rank fusion outperforms condorcet and individual rank learning methods",
+        "year": 2009
+      },
+      "https://openalex.org/W2042024605": {
+        "title": "Comparing Rank and Score Combination Methods for Data Fusion in Information Retrieval",
+        "year": 2005
+      },
+      "https://openalex.org/W2146081744": {
+        "title": "Condorcet fusion for improved retrieval",
+        "year": 2002
+      },
+      "https://openalex.org/W2031888594": {
+        "title": "Web metasearch: rank vs. score based rank aggregation methods",
+        "year": 2003
+      },
+      "https://openalex.org/W2000300218": {
+        "title": "An outranking approach for rank aggregation in information retrieval",
+        "year": 2007
+      },
+      "https://openalex.org/W182456511": {
+        "title": "Rank Aggregation: Together We're Strong",
+        "year": 2009
+      },
+      "https://openalex.org/W1877442813": {
+        "title": "An Unsupervised Learning Algorithm for Rank Aggregation",
+        "year": 2007
+      },
+      "https://openalex.org/W2019641348": {
+        "title": "A probabilistic solution to the selection and fusion problem in distributed information retrieval",
+        "year": 1999
+      },
+      "https://openalex.org/W2772833636": {
+        "title": "Risk-Reward Trade-offs in Rank Fusion",
+        "year": 2017
+      },
+      "https://openalex.org/W2119207355": {
+        "title": "Learning a ranking from pairwise preferences",
+        "year": 2006
+      },
+      "https://openalex.org/W2023296430": {
+        "title": "Learning to select rankers",
+        "year": 2010
+      },
+      "https://openalex.org/W4253137046": {
+        "title": "iRANK: A rank‐learn‐combine framework for unsupervised ensemble ranking",
+        "year": 2010
+      },
+      "https://openalex.org/W2604291697": {
+        "title": "A rank fusion approach based on score distributions for prioritizing relevance assessments in information retrieval evaluation",
+        "year": 2017
+      },
+      "https://openalex.org/W2400993360": {
+        "title": "NovaSearch at TREC 2013 Federated Web Search Track: Experiments with rank fusion.",
+        "year": 2013
+      },
+      "https://openalex.org/W2056918764": {
+        "title": "Inverse square rank fusion for multimodal search",
+        "year": 2014
+      },
+      "https://openalex.org/W2910630904": {
+        "title": "Unsupervised graph-based rank aggregation for improved retrieval",
+        "year": 2019
+      },
+      "https://openalex.org/W2112846270": {
+        "title": "Ranked feature fusion models for ad hoc retrieval",
+        "year": 2008
+      },
+      "https://openalex.org/W4251820444": {
+        "title": "Authority and ranking effects in data fusion",
+        "year": 2007
+      },
+      "https://openalex.org/W1998850041": {
+        "title": "Learning to rank with document ranks and scores",
+        "year": 2010
+      },
+      "https://openalex.org/W2105504520": {
+        "title": "Combination of Multiple Retrieval Systems Using Rank-Score Function and Cognitive Diversity",
+        "year": 2012
+      },
+      "https://openalex.org/W2001533486": {
+        "title": "Modelling rank-probability of relevance relationship in resultant document list for data fusion",
+        "year": 2010
+      },
+      "https://openalex.org/W2916227945": {
+        "title": "Learning to rank for information retrieval (LR4IR 2008)",
+        "year": 2008
+      },
+      "https://openalex.org/W2915898599": {
+        "title": "Learning to rank for information retrieval (LR4IR 2009)",
+        "year": 2009
+      },
+      "https://openalex.org/W188260465": {
+        "title": "A Fuzzy Rank-Based Late Fusion Method for Image Retrieval",
+        "year": 2012
+      },
+      "https://openalex.org/W138279173": {
+        "title": "A Framework for Unsupervised Rank Aggregation",
+        "year": 2008
+      },
+      "https://openalex.org/W3197993601": {
+        "title": "IMS-UNIPD @ CLEF eHealth Task 2: Reciprocal Ranking Fusion in CHS.",
+        "year": 2021
+      },
+      "https://openalex.org/W7169719754": {
+        "title": "Beyond Uniform RRF: Query-Adaptive Weighting for Rank Fusion",
+        "year": 2026
+      },
+      "https://openalex.org/W2827607445": {
+        "title": "A Formal Account of Effectiveness Evaluation and Ranking Fusion",
+        "year": 2018
+      },
+      "https://openalex.org/W59760198": {
+        "title": "Rank Fusion Algorithms for Metasearch Based on Voting Model",
+        "year": 2007
+      },
+      "https://openalex.org/W4414478138": {
+        "title": "МОДИФІКАЦІЯ МЕТОДУ RECIPROCAL RANK FUSION ДЛЯ ПОЛІПШЕННЯ РЕЗУЛЬТАТІВ ГІБРИДНОГО ПОШУКУ У ІНФОРМАЦІЙНИХ СИСТЕМАХ З ВЕКТОРНИМИ БАЗАМИ ДАНИХ",
+        "year": 2025
+      },
+      "https://openalex.org/W4378510338": {
+        "title": "Fusion-in-T5: Unifying Document Ranking Signals for Improved Information Retrieval",
+        "year": 2023
+      },
+      "https://openalex.org/W124777298": {
+        "title": "Ranking-Based Fusion",
+        "year": 2012
+      },
+      "https://openalex.org/W7131785093": {
+        "title": "Fusion-in-T5: Unifying Variant Signals for Simple and Effective Document Ranking with Attention Fusion",
+        "year": 2024
+      },
+      "https://openalex.org/W2043787824": {
+        "title": "iRANK: an interactive ranking framework and its application in query-focused summarization",
+        "year": 2009
+      },
+      "https://openalex.org/W2159529648": {
+        "title": "Combining Multiple Retrieval Systems Using Combinatorial Fusion Analysis and Rank-Score Characteristic Function",
+        "year": 2011
+      },
+      "https://openalex.org/W1512859543": {
+        "title": "A Formal Model for Data Fusion",
+        "year": 2002
+      },
+      "https://openalex.org/W3096252815": {
+        "title": "A Study on Reciprocal Ranking Fusion in Consumer Health Search. IMS UniPD ad CLEF eHealth 2020 Task 2.",
+        "year": 2020
+      },
+      "https://openalex.org/W3027879771": {
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "year": 2020
+      },
+      "https://openalex.org/W4252076394": {
+        "title": "The Probabilistic Relevance Framework: BM25 and Beyond",
+        "year": 2009
+      },
+      "https://openalex.org/W2101196063": {
+        "title": "What is Twitter, a social network or a news media?",
+        "year": 2010
+      },
+      "https://openalex.org/W2069870183": {
+        "title": "Cumulated gain-based evaluation of IR techniques",
+        "year": 2002
+      },
+      "https://openalex.org/W2047221353": {
+        "title": "Optimizing search engines using clickthrough data",
+        "year": 2002
+      },
+      "https://openalex.org/W2108862644": {
+        "title": "Learning to rank: from pairwise approach to listwise approach",
+        "year": 2007
+      },
+      "https://openalex.org/W2086511124": {
+        "title": "The TREC-8 Question Answering Track Report",
+        "year": 1999
+      },
+      "https://openalex.org/W2142537246": {
+        "title": "AdaRank: a boosting algorithm for information retrieval",
+        "year": 2007
+      },
+      "https://openalex.org/W2117829666": {
+        "title": "A survey on the use of relevance feedback for information access systems",
+        "year": 2003
+      },
+      "https://openalex.org/W2023111600": {
+        "title": "Information search and retrieval in microblogs",
+        "year": 2011
+      },
+      "https://openalex.org/W4400265884": {
+        "title": "Implementasi Metode Rapid Application Development Pada Aplikasi Sistem Informasi Monitoring Santri Berbasis Website",
+        "year": 2024
+      },
+      "https://openalex.org/W3022373106": {
+        "title": "Complementing Lexical Retrieval with Semantic Residual Embedding",
+        "year": 2020
+      },
+      "https://openalex.org/W1490627662": {
+        "title": "A Comparative Study of Query and Document Translation for Cross-Language Information Retrieval",
+        "year": 1998
+      },
+      "https://openalex.org/W2128166836": {
+        "title": "Learning collection fusion strategies",
+        "year": 1995
+      },
+      "https://openalex.org/W2091723491": {
+        "title": "Predicting the effectiveness of na�ve data fusion on the basis of system characteristics",
+        "year": 2000
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": true,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T03:48:50.829172+00:00",
+      "step": "retrieve",
+      "message": "25 papers from arXiv",
+      "query": "reciprocal rank fusion information retrieval",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:48:53.158659+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "reciprocal rank fusion information retrieval",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:48:56.267812+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Which paper introduced reciprocal rank fusion for combining information retrieval rankings?",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:49:28.000803+00:00",
+      "step": "rank",
+      "message": "Ranked 60 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:49:29.926244+00:00",
+      "step": "citations",
+      "message": "Explored 16 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T03:49:36.831695+00:00",
+      "step": "rank",
+      "message": "Ranked 63 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:49:36.844214+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:49:37.419671+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:49:37.433711+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:49:37.445225+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:49:40.927433+00:00",
+      "step": "repair",
+      "message": "Targeted a criterion with no supported match: introduces reciprocal rank fusion",
+      "query": "reciprocal rank fusion information retrieval introduces reciprocal rank fusion",
+      "candidates": 40
+    },
+    {
+      "at": "2026-12-05T03:49:46.173180+00:00",
+      "step": "rank",
+      "message": "Ranked 64 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:49:46.184467+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:49:46.195987+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:49:46.207022+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:49:46.219533+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:49:46.245084+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T03:49:46.268123+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 56.56
+    }
+  ],
+  "feedback": {},
+  "task_id": "rrf",
+  "elapsed_seconds": 64.05
+}

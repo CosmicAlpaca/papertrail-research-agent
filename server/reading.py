@@ -41,6 +41,18 @@ def select_passages(paper,question,document,budget=48000):
     return sorted(selected,key=lambda x:x['page'])
 
 def read_paper(paper,question):
+    if paper.get('document_id'):
+        # Only server-owned run records may refer to uploads; ownership is also
+        # checked at the request boundary before scheduling a reading job.
+        from server.db import Session, Document
+        with Session() as db:
+            document=db.get(Document,paper['document_id'])
+            if not document:raise ValueError('Document not available')
+            passages=select_passages(paper,question,document.extracted)
+            return {'paper_id':paper['id'],'title':paper['title'],'url':paper['url'],
+                'pdf_url':paper['url'],'basis':'Uploaded PDF excerpts',
+                'pages_total':document.extracted['pages_total'],'pages_read':document.extracted['pages_read'],
+                'context_pages':[p['page'] for p in passages],'passages':passages}
     aid=arxiv.paper_arxiv_id(paper)
     if aid:
         key='arxiv:pdf-text:v1:'+aid

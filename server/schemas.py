@@ -13,6 +13,7 @@ class Plan(BaseModel):
     year_to: int | None = Field(default=None, ge=1800, le=2100)
     open_access: bool = False
     mode: Literal['fast', 'diligent'] = 'diligent'
+    intent: Literal['known_item','discovery'] = 'discovery'
     planner: str = 'rules'
 
     @model_validator(mode='after')

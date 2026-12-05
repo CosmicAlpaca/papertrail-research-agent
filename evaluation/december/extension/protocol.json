@@ -1,0 +1,105 @@
+{
+  "frozen_at": "2026-12-05T03:55:23.867926+00:00",
+  "selection": "8 quality=2 specificity=1 queries sampled without replacement from official LitSearch rows >=100, seed20261205. Excludes the November first100 development slice. Gold titles from the official corpus_clean metadata. Expert keyword queries written from questions before comparator results. No result-driven tuning. This is an inspected implementation evaluation sample, not a representative scientific search benchmark.",
+  "source": "https://huggingface.co/datasets/princeton-nlp/LitSearch",
+  "query_parquet_sha256": "38cdbe4a6b7a7f5776d08055bfbf6e4511000aa2a523866592b4bb273388b914",
+  "cutoff": 10,
+  "tasks": [
+    {
+      "id": "litsearch-109",
+      "question": "Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?",
+      "scholar_query": "language model automatic prompt generation task input output",
+      "gold_titles": [
+        "Making Pre-trained Language Models Better Few-shot Learners"
+      ],
+      "gold_corpusids": [
+        229923710
+      ],
+      "query_set": "inline_nonacl"
+    },
+    {
+      "id": "litsearch-111",
+      "question": "Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?",
+      "scholar_query": "clinical text multiple input sources modular recurrent neural networks",
+      "gold_titles": [
+        ""
+      ],
+      "gold_corpusids": [
+        235097235
+      ],
+      "query_set": "inline_nonacl"
+    },
+    {
+      "id": "litsearch-112",
+      "question": "Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+      "scholar_query": "few shot slot tagging episodic micro F1",
+      "gold_titles": [
+        "Inverse is Better! Fast and Accurate Prompt for Few-shot Slot Tagging"
+      ],
+      "gold_corpusids": [
+        247939641
+      ],
+      "query_set": "inline_nonacl"
+    },
+    {
+      "id": "litsearch-378",
+      "question": "Is there a paper that uses similarity scores to check knowledge in diffusion models",
+      "scholar_query": "diffusion models knowledge similarity scores",
+      "gold_titles": [
+        "Multilingual Conceptual Coverage in Text-to-Image Models"
+      ],
+      "gold_corpusids": [
+        259063887
+      ],
+      "query_set": "manual_acl"
+    },
+    {
+      "id": "litsearch-387",
+      "question": "Is there any paper leverages knowledge distillation of language models for textual out-of-distribution detection or anomaly detection?",
+      "scholar_query": "knowledge distillation language models out of distribution anomaly detection",
+      "gold_titles": [
+        "Multi-Level Knowledge Distillation for Out-of-Distribution Detection in Text"
+      ],
+      "gold_corpusids": [
+        253734483
+      ],
+      "query_set": "manual_acl"
+    },
+    {
+      "id": "litsearch-512",
+      "question": "Are there sequential learning guarantees for configuring a linear system solver under a distributional assumption on the systems' target vectors?",
+      "scholar_query": "learning configure linear system solver distribution right hand sides sequential",
+      "gold_titles": [
+        "LEARNING TO RELAX: SETTING SOLVER PARAMETERS ACROSS A SEQUENCE OF LINEAR SYSTEM INSTANCES"
+      ],
+      "gold_corpusids": [
+        263609239
+      ],
+      "query_set": "manual_iclr"
+    },
+    {
+      "id": "litsearch-519",
+      "question": "Is there a paper that takes a mixed machine learning and solver based approach to code translation?",
+      "scholar_query": "code translation machine learning solver",
+      "gold_titles": [
+        "GUESS & SKETCH: LANGUAGE MODEL GUIDED TRANSPILATION"
+      ],
+      "gold_corpusids": [
+        262828485
+      ],
+      "query_set": "manual_iclr"
+    },
+    {
+      "id": "litsearch-579",
+      "question": "Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+      "scholar_query": "transformer relational reasoning gradient descent theoretical learning",
+      "gold_titles": [
+        "When can transformers reason with abstract symbols?"
+      ],
+      "gold_corpusids": [
+        264147017
+      ],
+      "query_set": "manual_iclr"
+    }
+  ]
+}

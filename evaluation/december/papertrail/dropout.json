@@ -1,0 +1,2658 @@
+{
+  "id": "aa95ae4f-11ca-4aa8-9c62-75d9cd89dd45",
+  "created_at": "2026-12-05T03:49:46.854639+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+      "queries": [
+        "introducing dropout as randomly dropping neural-network units during training prevent overfitting"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "reviewable rule-based plan; hosted model unavailable"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W2095705004",
+        "title": "Dropout: a simple way to prevent neural networks from overfitting",
+        "doi": null,
+        "year": 2014,
+        "abstract": "Deep neural nets with a large number of parameters are very powerful machine learning systems. However, overfitting is a serious problem in such networks. Large networks are also slow to use, making it difficult to deal with overfitting by combining the predictions of many different large neural nets at test time. Dropout is a technique for addressing this problem. The key idea is to randomly drop units (along with their connections) from the neural network during training. This prevents units from co-adapting too much. During training, dropout samples from an exponential number of different “thinned ” networks. At test time, it is easy to approximate the effect of averaging the predictions of all these thinned networks by simply using a single unthinned network that has smaller weights. This significantly reduces overfitting and gives major improvements over other regularization methods. We show that dropout improves the performance of neural networks on supervised learning tasks in vision, speech recognition, document classification and computational biology, obtaining state-of-the-art results on many benchmark data sets.",
+        "authors": [
+          "Nitish Srivastava",
+          "Geoffrey E. Hinton",
+          "Alex Krizhevsky",
+          "Ilya Sutskever",
+          "Ruslan Salakhutdinov"
+        ],
+        "venue": "Journal of Machine Learning Research",
+        "citations": 52304,
+        "open_access": true,
+        "url": "https://jmlr.csail.mit.edu/papers/volume15/srivastava14a/srivastava14a.pdf",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W35527955",
+          "https://openalex.org/W137106866",
+          "https://openalex.org/W189596042",
+          "https://openalex.org/W1492459858",
+          "https://openalex.org/W1567512734",
+          "https://openalex.org/W1907282891",
+          "https://openalex.org/W1993882792",
+          "https://openalex.org/W2025768430",
+          "https://openalex.org/W2053229256",
+          "https://openalex.org/W2085040216",
+          "https://openalex.org/W2096873754",
+          "https://openalex.org/W2100495367",
+          "https://openalex.org/W2103359087",
+          "https://openalex.org/W2114296159",
+          "https://openalex.org/W2114733238",
+          "https://openalex.org/W2116456623",
+          "https://openalex.org/W2131241448",
+          "https://openalex.org/W2135046866",
+          "https://openalex.org/W2136922672",
+          "https://openalex.org/W2145094598",
+          "https://openalex.org/W2147800946",
+          "https://openalex.org/W2150717117",
+          "https://openalex.org/W2152722485",
+          "https://openalex.org/W2156297475",
+          "https://openalex.org/W2158542502",
+          "https://openalex.org/W2546302380",
+          "https://openalex.org/W2611675901",
+          "https://openalex.org/W2971788173",
+          "https://openalex.org/W3147600416"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "citation neighbors of top-ranked papers",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.04918032786885246,
+        "aliases": [
+          "https://openalex.org/W2095705004"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 3.3609,
+        "score": 3.3609
+      },
+      {
+        "id": "https://openalex.org/W4407143300",
+        "title": "Dropout: An Effective Approach to Prevent Neural Networks from Overfitting",
+        "doi": "https://doi.org/10.9734/ajrcos/2025/v18i2569",
+        "year": 2025,
+        "abstract": "Overfitting remains a significant challenge in training neural networks, often leading to poor generalization on unseen data. Dropout has emerged as a powerful regularization technique to mitigate overfitting by randomly deactivating neurons during training, thereby preventing co-adaptation of features and encouraging diverse representations. This paper explores the theoretical foundations and practical implementations of dropout across various neural network architectures, including Convolutional Neural Networks (CNNs) and Recurrent Neural Networks (RNNs). Through empirical analysis on benchmark datasets such as CIFAR-10, MNIST, and others, dropout is shown to improve model robustness and accuracy significantly. The study also compares dropout with alternative regularization methods, such as weight constraints and batch normalization, highlighting its effectiveness in diverse scenarios. Despite its success, dropout's performance is influenced by hyperparameter tuning and dataset characteristics. The paper concludes by discussing limitations, such as computational overhead, and proposes directions for optimizing dropout for specific applications, including dynamic dropout rates and hybrid regularization techniques.",
+        "authors": [
+          "Shahwan Younis Ali",
+          "Hajar Maseeh Yasin"
+        ],
+        "venue": "Asian Journal of Research in Computer Science",
+        "citations": 22,
+        "open_access": true,
+        "url": "https://doi.org/10.9734/ajrcos/2025/v18i2569",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.025978407557354925,
+        "aliases": [
+          "https://openalex.org/W4407143300"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 3.20398,
+        "score": 3.20398
+      },
+      {
+        "id": "https://openalex.org/W3185970101",
+        "title": "Dropout- A Detailed Survey",
+        "doi": "https://doi.org/10.22214/ijraset.2021.36499",
+        "year": 2021,
+        "abstract": "Deep Neural Networks are very complex and have large number of parameters. Shortlisting the parameters that influence the model prediction is not possible as each has equal significance. These neural nets have powerful learning skills can model training data well enough. However, in most of these conditions, the models are over-fitting. Combining predictions from large neural nets where neurons are co-dependent alters the performance of the model. Dropout addresses the problem of overfitting and slow convergence in deep neural nets. The core concept of dropout technique is to randomly drop units and their connections from the neural network during training phase. This prevents units from co-adapting and thus improving the performance. The central mechanism behind dropout is to take a large model that overfits easily and repeatedly sample and train smaller sub-models from it. This paper provides an introduction to dropout, the history behind its design and various dropout methods.",
+        "authors": [
+          "Sakshi S Lad"
+        ],
+        "venue": "International Journal for Research in Applied Science and Engineering Technology",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.22214/ijraset.2021.36499",
+        "pdf_url": "https://doi.org/10.22214/ijraset.2021.36499",
+        "references": [
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2292443655",
+          "https://openalex.org/W2294567968",
+          "https://openalex.org/W2943008967",
+          "https://openalex.org/W2947644971",
+          "https://openalex.org/W2962734882",
+          "https://openalex.org/W2972663527",
+          "https://openalex.org/W3043144604",
+          "https://openalex.org/W3081527592"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.02485334979932078,
+        "aliases": [
+          "https://openalex.org/W3185970101"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 3.03098,
+        "score": 3.03098
+      },
+      {
+        "id": "https://openalex.org/W2969404624",
+        "title": "Dropout with Tabu Strategy for Regularizing Deep Neural Networks",
+        "doi": "https://doi.org/10.1093/comjnl/bxz062",
+        "year": 2019,
+        "abstract": "Dropout has been proven to be an effective technique for regularizing and preventing the co-adaptation of neurons in deep neural networks (DNN). It randomly drops units with a probability of p during the training stage of DNN to avoid overfitting. The working mechanism of dropout can be interpreted as approximately and exponentially combining many different neural network architectures efficiently, leading to a powerful ensemble. In this work, we propose a novel diversification strategy for dropout, which aims at generating more different neural network architectures in less numbers of iterations. The dropped units in the last forward propagation will be marked. Then the selected units for dropping in the current forward propagation will be retained if they have been marked in the last forward propagation, i.e., we only mark the units from the last forward propagation. We call this new regularization scheme Tabu dropout, whose significance lies in that it does not have extra parameters compared with the standard dropout strategy and is computationally efficient as well. Experiments conducted on four public datasets show that Tabu dropout improves the performance of the standard dropout, yielding better generalization capability.",
+        "authors": [
+          "Zongjie Ma",
+          "Abdul Sattar",
+          "Jun Wei Zhou",
+          "Qingliang Chen",
+          "Kaile Su"
+        ],
+        "venue": "The Computer Journal",
+        "citations": 8,
+        "open_access": true,
+        "url": "https://doi.org/10.1093/comjnl/bxz062",
+        "pdf_url": "https://arxiv.org/pdf/1808.09907",
+        "references": [
+          "https://openalex.org/W4919037",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W1936750108",
+          "https://openalex.org/W2015861736",
+          "https://openalex.org/W2076063813",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2104670598",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2112796928",
+          "https://openalex.org/W2117130368",
+          "https://openalex.org/W2136836265",
+          "https://openalex.org/W2147800946",
+          "https://openalex.org/W2156297475",
+          "https://openalex.org/W2160660594",
+          "https://openalex.org/W2163605009",
+          "https://openalex.org/W2171928131",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2409027918",
+          "https://openalex.org/W2610880400",
+          "https://openalex.org/W2624413595",
+          "https://openalex.org/W2750384547",
+          "https://openalex.org/W2797372563",
+          "https://openalex.org/W2800112096",
+          "https://openalex.org/W2899771611",
+          "https://openalex.org/W2919115771",
+          "https://openalex.org/W3118608800",
+          "https://openalex.org/W4205947740",
+          "https://openalex.org/W4231090517",
+          "https://openalex.org/W4239072543",
+          "https://openalex.org/W4246598646",
+          "https://openalex.org/W7099244549",
+          "https://openalex.org/W7237396817"
+        ],
+        "arxiv_id": "1808.09907",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: introducing dropout as randomly dropping neural-network units during training prevent overfitting",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.022574508560558024,
+        "aliases": [
+          "https://openalex.org/W2969404624"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.91447,
+        "score": 2.91447
+      },
+      {
+        "id": "https://openalex.org/W2183112036",
+        "title": "Improving Neural Networks with Dropout",
+        "doi": null,
+        "year": 2013,
+        "abstract": "Deep neural nets with a huge number of parameters are very powerful machine learning systems. However, overfitting is a serious problem in such networks. Large networks are also slow to use, making it difficult to deal with overfitting by combining many different large neural nets at test time. Dropout is a technique for addressing this problem. The key idea is to randomly drop units (along with their connections) from a neural network during training. This prevents the units from co-adapting too much. Dropping units creates thinned networks during training. The number of possible thinned networks is exponential in the number of units in the network. At test time all possible thinned networks are combined using an approximate model averaging procedure. Dropout training followed by this approximate model combination significantly reduces overfitting and gives major improvements over other regularization methods. In this work, we describe models that improve the performance of neural networks using dropout, often obtaining state-of-the-art results on benchmark datasets.",
+        "authors": [
+          "Nitish Srivastava"
+        ],
+        "venue": null,
+        "citations": 274,
+        "open_access": false,
+        "url": "http://www.cs.toronto.edu/~nitish/msc_thesis.pdf",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W137106866",
+          "https://openalex.org/W154472438",
+          "https://openalex.org/W189596042",
+          "https://openalex.org/W1492459858",
+          "https://openalex.org/W1524333225",
+          "https://openalex.org/W1567512734",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W1981613567",
+          "https://openalex.org/W1993882792",
+          "https://openalex.org/W2025768430",
+          "https://openalex.org/W2096873754",
+          "https://openalex.org/W2100495367",
+          "https://openalex.org/W2103359087",
+          "https://openalex.org/W2114296159",
+          "https://openalex.org/W2114733238",
+          "https://openalex.org/W2116456623",
+          "https://openalex.org/W2119862467",
+          "https://openalex.org/W2135046866",
+          "https://openalex.org/W2136922672",
+          "https://openalex.org/W2145094598",
+          "https://openalex.org/W2150717117",
+          "https://openalex.org/W2156163116",
+          "https://openalex.org/W2158542502",
+          "https://openalex.org/W2163605009",
+          "https://openalex.org/W2170942078",
+          "https://openalex.org/W2184188583",
+          "https://openalex.org/W2335728318",
+          "https://openalex.org/W2557865186",
+          "https://openalex.org/W2971788173"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03225806451612903,
+        "aliases": [
+          "https://openalex.org/W2183112036"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.889,
+        "score": 2.889
+      },
+      {
+        "id": "https://openalex.org/W4221155911",
+        "title": "Neuron-Specific Dropout: A Deterministic Regularization Technique to Prevent Neural Networks from Overfitting & Reduce Dependence on Large Training Samples",
+        "doi": "https://doi.org/10.48550/arxiv.2201.06938",
+        "year": 2022,
+        "abstract": "In order to develop complex relationships between their inputs and outputs, deep neural networks train and adjust large number of parameters. To make these networks work at high accuracy, vast amounts of data are needed. Sometimes, however, the quantity of data needed is not present or obtainable for training. Neuron-specific dropout (NSDropout) is a tool to address this problem. NSDropout looks at both the training pass, and validation pass, of a layer in a model. By comparing the average values produced by each neuron for each class in a data set, the network is able to drop targeted units. The layer is able to predict what features, or noise, the model is looking at during testing that isn't present when looking at samples from validation. Unlike dropout, the \"thinned\" networks cannot be \"unthinned\" for testing. Neuron-specific dropout has proved to achieve similar, if not better, testing accuracy with far less data than traditional methods including dropout and other regularization methods. Experimentation has shown that neuron-specific dropout reduces the chance of a network overfitting and reduces the need for large training samples on supervised learning tasks in image recognition, all while producing best-in-class results.",
+        "authors": [
+          "Joshua Shunk"
+        ],
+        "venue": "arXiv",
+        "citations": 3,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2201.06938",
+        "pdf_url": "https://arxiv.org/pdf/2201.06938",
+        "references": [
+          "https://openalex.org/W35527955",
+          "https://openalex.org/W137106866",
+          "https://openalex.org/W1991597792",
+          "https://openalex.org/W2025768430",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2096873754",
+          "https://openalex.org/W2114296159",
+          "https://openalex.org/W2137234026",
+          "https://openalex.org/W2156163116",
+          "https://openalex.org/W2158542502",
+          "https://openalex.org/W2163605009",
+          "https://openalex.org/W2546302380",
+          "https://openalex.org/W2611675901",
+          "https://openalex.org/W3206660593",
+          "https://openalex.org/W7039724051",
+          "https://openalex.org/W7099244549"
+        ],
+        "arxiv_id": "2201.06938",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: introducing dropout as randomly dropping neural-network units during training prevent overfitting",
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03668730650154799,
+        "aliases": [
+          "https://openalex.org/W4221155911"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.8594,
+        "score": 2.8594
+      },
+      {
+        "id": "https://openalex.org/W2940751747",
+        "title": "A Survey on Prevention of Overfitting in Convolution Neural Networks Using Machine Learning Techniques",
+        "doi": "https://doi.org/10.14419/ijet.v7i2.32.15399",
+        "year": 2018,
+        "abstract": "Deep neural nets with a vast quantity of parameters are very effective machine getting to know structures. However, overfitting is an extreme problem in such networks. Massive networks are also sluggish to use, making it difficult to cope with overfitting by combining the predictions of many distinct large neural nets at test time. Dropout is a method for addressing this problem. The important thing concept is to randomly drop units (at the side of their connections) from the neural network for the duration of education. This prevents units from co-adapting an excessive amount of. during schooling, dropout samples from an exponential quantity of various \"thinned\" networks. At take a look at the time, it is simple to precise the impact of averaging the predictions of plenty of these thinned networks through in reality using a single unthinned network that has smaller weights. This considerably minimize overfitting and provides fundamental enhancements over other regularization techniques. We show that dropout enhance the overall performance of neural networks on manage gaining knowledge of obligations in imaginative and prescient, speech reputation, document type and computational biology, acquiring today's effects on many benchmark facts sets.",
+        "authors": [
+          "M.R.Narasinga Rao",
+          "V. V. R. Prasad",
+          "P. Sai Ravi Teja",
+          "Md Zindavali",
+          "O Phanindra Reddy"
+        ],
+        "venue": "International Journal of Engineering & Technology",
+        "citations": 46,
+        "open_access": true,
+        "url": "https://doi.org/10.14419/ijet.v7i2.32.15399",
+        "pdf_url": "https://www.sciencepubco.com/index.php/ijet/article/download/15399/6386",
+        "references": [
+          "https://openalex.org/W1677409904",
+          "https://openalex.org/W1998399571",
+          "https://openalex.org/W1999632197",
+          "https://openalex.org/W2047177732",
+          "https://openalex.org/W2092993939",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2104569262",
+          "https://openalex.org/W2108949035",
+          "https://openalex.org/W2110798204",
+          "https://openalex.org/W2132424367",
+          "https://openalex.org/W2152417180",
+          "https://openalex.org/W2161969291",
+          "https://openalex.org/W2162931300",
+          "https://openalex.org/W4231109964",
+          "https://openalex.org/W7095473128"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: introducing dropout as randomly dropping neural-network units during training prevent overfitting",
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03973385769160417,
+        "aliases": [
+          "https://openalex.org/W2940751747"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.85057,
+        "score": 2.85057
+      },
+      {
+        "id": "https://openalex.org/W4368274933",
+        "title": "Integrating Dropout Regularization Technique at Different Layers to Improve the Performance of Neural Networks",
+        "doi": "https://doi.org/10.14569/ijacsa.2023.0140478",
+        "year": 2023,
+        "abstract": "In many facial expression recognition models it is necessary to prevent overfitting to check no units (neurons) depend on each other. Therefore, dropout regularization can be applied to ignore few nodes randomly while processing the remaining neurons. Hence, dropout helps dealing with overfitting and predicts the desired results with more accuracy at different layers of the neural network like ‘visible’, ‘hidden’ and ‘convolutional’ layers. In neural networks there are layers like dense, fully connected, convolutional and recurrent (LSTM- long short term memory). It is possible to embed the dropout layer with any of these layers. Model drops the units randomly from the neural network, meaning model removes its connection from other units. Many researchers found dropout regularization a most powerful technique in machine learning and deep learning. Dropping few units (neurons) randomly and processing the remaining units can be considered in two phases like forward and backward pass (stages). Once the model drops few units randomly and select ‘n’ from the remaining units it is obvious that weight of the units could change during processing. It must be noted that updated weight doesn’t reflect on the dropped units. Dropping and stepping-in few units seem to be very good process as those units which step-in will represent the network. It is assumed to have maximum chance for the stepped-in units to have less dependency and model gives better results with higher accuracy.",
+        "authors": [
+          "B. H. Pansambal",
+          "A. B. Nandgaokar"
+        ],
+        "venue": "International Journal of Advanced Computer Science and Applications",
+        "citations": 11,
+        "open_access": true,
+        "url": "https://doi.org/10.14569/ijacsa.2023.0140478",
+        "pdf_url": "https://thesai.org/Downloads/Volume14No4/Paper_78-Integrating_Dropout_Regularization_Technique_at_Different_Layers.pdf",
+        "references": [
+          "https://openalex.org/W2794521347",
+          "https://openalex.org/W2911463544",
+          "https://openalex.org/W2916690307",
+          "https://openalex.org/W2944537106",
+          "https://openalex.org/W2950753428",
+          "https://openalex.org/W2950965506",
+          "https://openalex.org/W2966935339",
+          "https://openalex.org/W3003981334",
+          "https://openalex.org/W3020496054",
+          "https://openalex.org/W3033437480",
+          "https://openalex.org/W3036975059",
+          "https://openalex.org/W3047499479",
+          "https://openalex.org/W3082834267",
+          "https://openalex.org/W3088824323",
+          "https://openalex.org/W3091937440",
+          "https://openalex.org/W3114081512",
+          "https://openalex.org/W3120208420",
+          "https://openalex.org/W3126576784",
+          "https://openalex.org/W3158022345",
+          "https://openalex.org/W3158894669",
+          "https://openalex.org/W3160847796",
+          "https://openalex.org/W4283372217",
+          "https://openalex.org/W4283686996",
+          "https://openalex.org/W4283713195",
+          "https://openalex.org/W4285280284",
+          "https://openalex.org/W4300235528",
+          "https://openalex.org/W4307883119"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.022352647352647352,
+        "aliases": [
+          "https://openalex.org/W4368274933"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.80587,
+        "score": 2.80587
+      },
+      {
+        "id": "https://openalex.org/W2597357081",
+        "title": "An Analysis of the Regularization Between L2 and Dropout in Single Hidden Layer Neural Network",
+        "doi": "https://doi.org/10.1109/isms.2016.14",
+        "year": 2016,
+        "abstract": "In supervised learning, one of the motivations and intuitions behind the design of the learning algorithm is to prevent an overfitting. Overfitting usually occurs when a learning model is excessively complex, especially when having too many parameters to adjust. A typical approach to alleviate this problem is to introduce a form of the penalty term in the objective function, which is called regularization, for preventing the network parameters from growing too large. Another proposed strategy known as dropout is introduced to prevent co-adaptation on each training data by randomly dropping some units out during the training process. In this paper, an analysis of different regularization techniques between L2-norm and dropout in a single hidden layer neural networks are investigated on the MNIST dataset. In our experiment, both regularization methods are applied to the single hidden layer neural network with various scales of network complexity. The results show that dropout is more effective than L2-norm for complex networks i.e., containing large numbers of hidden neurons. The results of this study are helpful to design the neural networks with suitable choice of regularization.",
+        "authors": [
+          "Ekachai Phaisangittisagul"
+        ],
+        "venue": "International Conference on Intelligent Systems, Modelling and Simulation",
+        "citations": 171,
+        "open_access": false,
+        "url": "https://doi.org/10.1109/isms.2016.14",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1498436455",
+          "https://openalex.org/W1991418450",
+          "https://openalex.org/W2025768430",
+          "https://openalex.org/W2057853719",
+          "https://openalex.org/W2100495367",
+          "https://openalex.org/W2111406701",
+          "https://openalex.org/W2114733238",
+          "https://openalex.org/W2124136621",
+          "https://openalex.org/W2137902180",
+          "https://openalex.org/W2145094598",
+          "https://openalex.org/W2145249131",
+          "https://openalex.org/W2152722485",
+          "https://openalex.org/W2294567968",
+          "https://openalex.org/W2912934387",
+          "https://openalex.org/W2971788173"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: introducing dropout as randomly dropping neural-network units during training prevent overfitting"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.01639344262295082,
+        "aliases": [
+          "https://openalex.org/W2597357081"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.74582,
+        "score": 2.74582
+      },
+      {
+        "id": "https://openalex.org/W3005406397",
+        "title": "Almost Sure Convergence of Dropout Algorithms for Neural Networks",
+        "doi": "https://doi.org/10.48550/arxiv.2002.02247",
+        "year": 2020,
+        "abstract": "We investigate the convergence and convergence rate of stochastic training algorithms for Neural Networks (NNs) that have been inspired by Dropout (Hinton et al., 2012). With the goal of avoiding overfitting during training of NNs, dropout algorithms consist in practice of multiplying the weight matrices of a NN componentwise by independently drawn random matrices with $\\{0, 1 \\}$-valued entries during each iteration of Stochastic Gradient Descent (SGD). This paper presents a probability theoretical proof that for fully-connected NNs with differentiable, polynomially bounded activation functions, if we project the weights onto a compact set when using a dropout algorithm, then the weights of the NN converge to a unique stationary point of a projected system of Ordinary Differential Equations (ODEs). After this general convergence guarantee, we go on to investigate the convergence rate of dropout. Firstly, we obtain generic sample complexity bounds for finding $ε$-stationary points of smooth nonconvex functions using SGD with dropout that explicitly depend on the dropout probability. Secondly, we obtain an upper bound on the rate of convergence of Gradient Descent (GD) on the limiting ODEs of dropout algorithms for NNs with the shape of arborescences of arbitrary depth and with linear activation functions. The latter bound shows that for an algorithm such as Dropout or Dropconnect (Wan et al., 2013), the convergence rate can be impaired exponentially by the depth of the arborescence. In contrast, we experimentally observe no such dependence for wide NNs with just a few dropout layers. We also provide a heuristic argument for this observation. Our results suggest that there is a change of scale of the effect of the dropout probability in the convergence rate that depends on the relative size of the width of the NN compared to its depth.",
+        "authors": [
+          "Albert Senen–Cerda",
+          "Jaron Sanders"
+        ],
+        "venue": "arXiv",
+        "citations": 13,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2002.02247",
+        "pdf_url": "https://arxiv.org/pdf/2002.02247",
+        "references": [
+          "https://openalex.org/W4919037",
+          "https://openalex.org/W1591801644",
+          "https://openalex.org/W1720114023",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W1938106698",
+          "https://openalex.org/W1941445455",
+          "https://openalex.org/W1974672421",
+          "https://openalex.org/W1987937363",
+          "https://openalex.org/W1994616650",
+          "https://openalex.org/W2009797711",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2136836265",
+          "https://openalex.org/W2152722485",
+          "https://openalex.org/W2164370980",
+          "https://openalex.org/W2192240806",
+          "https://openalex.org/W2256348663",
+          "https://openalex.org/W2294567968",
+          "https://openalex.org/W2300605907",
+          "https://openalex.org/W2316420424",
+          "https://openalex.org/W2436219157",
+          "https://openalex.org/W2573360526",
+          "https://openalex.org/W2582745083",
+          "https://openalex.org/W2594107056",
+          "https://openalex.org/W2746314669",
+          "https://openalex.org/W2766111679",
+          "https://openalex.org/W2785619321",
+          "https://openalex.org/W2788909682",
+          "https://openalex.org/W2803183915",
+          "https://openalex.org/W2806887204",
+          "https://openalex.org/W2809090039",
+          "https://openalex.org/W2891857315",
+          "https://openalex.org/W2894972989",
+          "https://openalex.org/W2946790101",
+          "https://openalex.org/W2963248893",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2981407587",
+          "https://openalex.org/W2982678416",
+          "https://openalex.org/W3007325053",
+          "https://openalex.org/W3040861360",
+          "https://openalex.org/W3090971396"
+        ],
+        "arxiv_id": "2002.02247",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.023558758314855877,
+        "aliases": [
+          "https://openalex.org/W3005406397"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.70289,
+        "score": 2.70289
+      },
+      {
+        "id": "https://openalex.org/W3163011088",
+        "title": "A Dropout Optimization Algorithm for Preventing Overfitting in Machine Learning",
+        "doi": null,
+        "year": 2019,
+        "abstract": "",
+        "authors": [
+          "Yun Zhang",
+          "Lan Li",
+          "Haodong Wang"
+        ],
+        "venue": null,
+        "citations": 2,
+        "open_access": false,
+        "url": "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202002290476161609",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.02353266888150609,
+        "aliases": [
+          "https://openalex.org/W3163011088"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.69592,
+        "score": 2.69592
+      },
+      {
+        "id": "https://openalex.org/W3180689527",
+        "title": "Weight Dropout for Preventing Neural Networks from Overfitting",
+        "doi": "https://doi.org/10.1109/icot51877.2020.9468799",
+        "year": 2020,
+        "abstract": "This paper briefly introduces an enhanced neural network regularization method, so called weight dropout, in order to prevent deep neural networks from overfitting. In suggested method, the fully connected layer jointly used with weight dropout is a collection of layers in which the weights between nodes are dropped randomly on the process of training. To accomplish the desired regularization method, we propose a building blocks with our weight dropout mask and CNN. The performance of proposed method has been compared with other previous methods in the domain of image classification and segmentation for the evaluation purpose. The results show that the proposed method gives successful performance accuracies in several datasets.",
+        "authors": [
+          "Karshiev Sanjar",
+          "Abdul Rehman",
+          "Anand Paul",
+          "Jeonghong Kim"
+        ],
+        "venue": "International Conference on Orange Technology (ICOT)",
+        "citations": 44,
+        "open_access": false,
+        "url": "https://doi.org/10.1109/icot51877.2020.9468799",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1907282891",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2163605009",
+          "https://openalex.org/W2300605907",
+          "https://openalex.org/W2409027918",
+          "https://openalex.org/W2743945814",
+          "https://openalex.org/W2746314669",
+          "https://openalex.org/W2962734882",
+          "https://openalex.org/W3032676645"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013333333333333334,
+        "aliases": [
+          "https://openalex.org/W3180689527"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.6932,
+        "score": 2.6932
+      },
+      {
+        "id": "https://openalex.org/W1904365287",
+        "title": "Improving neural networks by preventing co-adaptation of feature detectors",
+        "doi": "https://doi.org/10.48550/arxiv.1207.0580",
+        "year": 2012,
+        "abstract": "When a large feedforward neural network is trained on a small training set, it typically performs poorly on held-out test data. This \"overfitting\" is greatly reduced by randomly omitting half of the feature detectors on each training case. This prevents complex co-adaptations in which a feature detector is only helpful in the context of several other specific feature detectors. Instead, each neuron learns to detect a feature that is generally helpful for producing the correct answer given the combinatorially large variety of internal contexts in which it must operate. Random \"dropout\" gives big improvements on many benchmark tasks and sets new records for speech and object recognition.",
+        "authors": [
+          "Geoffrey E. Hinton",
+          "Nitish Srivastava",
+          "Alex Krizhevsky",
+          "Ilya Sutskever",
+          "Ruslan Salakhutdinov"
+        ],
+        "venue": "arXiv",
+        "citations": 9585,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.1207.0580",
+        "pdf_url": "https://arxiv.org/pdf/1207.0580",
+        "references": [
+          "https://openalex.org/W1498436455",
+          "https://openalex.org/W1567512734",
+          "https://openalex.org/W1993882792",
+          "https://openalex.org/W2100495367",
+          "https://openalex.org/W2112796928",
+          "https://openalex.org/W2116064496",
+          "https://openalex.org/W2125725328",
+          "https://openalex.org/W2132424367",
+          "https://openalex.org/W2150884987",
+          "https://openalex.org/W2911964244",
+          "https://openalex.org/W2912934387"
+        ],
+        "arxiv_id": "1207.0580",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.031746031746031744,
+        "aliases": [
+          "https://openalex.org/W1904365287"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.67628,
+        "score": 2.67628
+      },
+      {
+        "id": "https://openalex.org/W3110700750",
+        "title": "A Study on Dropout Techniques to Reduce Overfitting in Deep Neural Networks",
+        "doi": "https://doi.org/10.1007/978-981-15-9309-3_20",
+        "year": 2020,
+        "abstract": "",
+        "authors": [
+          "Hyun-il Lim"
+        ],
+        "venue": "Lecture notes in electrical engineering",
+        "citations": 48,
+        "open_access": false,
+        "url": "https://doi.org/10.1007/978-981-15-9309-3_20",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1503398984",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2294567968",
+          "https://openalex.org/W2912626019",
+          "https://openalex.org/W2943008967"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.02797339593114241,
+        "aliases": [
+          "https://openalex.org/W3110700750"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.67265,
+        "score": 2.67265
+      },
+      {
+        "id": "https://openalex.org/W2164370980",
+        "title": "The dropout learning algorithm",
+        "doi": "https://doi.org/10.1016/j.artint.2014.02.004",
+        "year": 2014,
+        "abstract": "Dropout is a recently introduced algorithm for training neural network by randomly dropping units during training to prevent their co-adaptation. A mathematical analysis of some of the static and dynamic properties of dropout is provided using Bernoulli gating variables, general enough to accommodate dropout on units or connections, and with variable rates. The framework allows a complete analysis of the ensemble averaging properties of dropout in linear networks, which is useful to understand the non-linear case. The ensemble averaging properties of dropout in non-linear logistic networks result from three fundamental equations: (1) the approximation of the expectations of logistic functions by normalized geometric means, for which bounds and estimates are derived; (2) the algebraic equality between normalized geometric means of logistic functions with the logistic of the means, which mathematically characterizes logistic functions; and (3) the linearity of the means with respect to sums, as well as products of independent variables. The results are also extended to other classes of transfer functions, including rectified linear functions. Approximation errors tend to cancel each other and do not accumulate. Dropout can also be connected to stochastic neurons and used to predict firing rates, and to backpropagation by viewing the backward propagation as ensemble averaging in a dropout linear network. Moreover, the convergence properties of dropout can be understood in terms of stochastic gradient descent. Finally, for the regularization properties of dropout, the expectation of the dropout gradient is the gradient of the corresponding approximation ensemble, regularized by an adaptive weight decay term with a propensity for self-consistent variance minimization and sparse representations.",
+        "authors": [
+          "Pierre Baldi",
+          "Peter Sadowski"
+        ],
+        "venue": "Artificial Intelligence",
+        "citations": 420,
+        "open_access": true,
+        "url": "https://doi.org/10.1016/j.artint.2014.02.004",
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0004370214000216/pdf",
+        "references": [
+          "https://openalex.org/W1498436455",
+          "https://openalex.org/W1989926363",
+          "https://openalex.org/W1991418450",
+          "https://openalex.org/W1993212026",
+          "https://openalex.org/W2016760105",
+          "https://openalex.org/W2020763684",
+          "https://openalex.org/W2021627736",
+          "https://openalex.org/W2025768430",
+          "https://openalex.org/W2031018323",
+          "https://openalex.org/W2042208472",
+          "https://openalex.org/W2044378217",
+          "https://openalex.org/W2057853719",
+          "https://openalex.org/W2071243106",
+          "https://openalex.org/W2078626246",
+          "https://openalex.org/W2084954202",
+          "https://openalex.org/W2105848238",
+          "https://openalex.org/W2111406701",
+          "https://openalex.org/W2123169012",
+          "https://openalex.org/W2124136621",
+          "https://openalex.org/W2136836265",
+          "https://openalex.org/W2137902180",
+          "https://openalex.org/W2145249131",
+          "https://openalex.org/W2152722485",
+          "https://openalex.org/W2158542502",
+          "https://openalex.org/W2294567968",
+          "https://openalex.org/W2318678222",
+          "https://openalex.org/W2418465650",
+          "https://openalex.org/W2486824498",
+          "https://openalex.org/W2899702797",
+          "https://openalex.org/W2912934387",
+          "https://openalex.org/W2962756232",
+          "https://openalex.org/W4237640996",
+          "https://openalex.org/W4251385712",
+          "https://openalex.org/W7011823038"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.030536130536130537,
+        "aliases": [
+          "https://openalex.org/W2164370980"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.61575,
+        "score": 2.61575
+      },
+      {
+        "id": "https://openalex.org/W4410455491",
+        "title": "Effects and results of dropout layer in reducing overfitting with convolutional Neural Networks (CNN)",
+        "doi": "https://doi.org/10.30574/wjaets.2024.13.2.0584",
+        "year": 2024,
+        "abstract": "Convolutional Neural Networks (CNNs) have proved to be more precise for most computer vision tasks like image classification, object detection, and facial recognition. In the process, though, CNNs are susceptible to overfitting, particularly where the model complexity is high but the training data are few. Overfitting diminishes the generalizability potential of a model to new data, and deep learning consequently demands regularization techniques. One of the most powerful and widely used regularization methods is dropout, in which a random set of neurons is dropped at each training iteration. It prevents neurons from co-adapting too strongly to specific features in the training data, making the network more robust and generalizable. Here, we empirically validate the effect of the dropout layers used in the CNN model scenario. Particular interest to us is obtaining the dynamics of model training, generalization, and performance about changes in the dropout rate. Experimental and model comparisons are performed using standard image classification datasets under various dropout settings. In all our experiments, results indicate that models trained with dropout are achieved at the cost of reduced overfitting, enhanced validation accuracy, and better generalization over novel data. The findings highlight the need to apply dropout in CNN architecture, particularly when dealing with small datasets. Our contribution highlights the trade-off in choosing an optimal dropout rate since high or low rates can lead to underfitting or insufficient regularization. Lastly, the current study reiterates the application of dropout as a leading method for enhancing the performance and stability of deep learning models in computer vision applications.",
+        "authors": [
+          "Olivia Harris",
+          "Michael Andrews"
+        ],
+        "venue": "World Journal of Advanced Engineering Technology and Sciences",
+        "citations": 19,
+        "open_access": true,
+        "url": "https://doi.org/10.30574/wjaets.2024.13.2.0584",
+        "pdf_url": "https://wjaets.com/sites/default/files/WJAETS-2024-0584.pdf",
+        "references": [
+          "https://openalex.org/W435157458",
+          "https://openalex.org/W2045049630",
+          "https://openalex.org/W2172852798",
+          "https://openalex.org/W2578877523",
+          "https://openalex.org/W2622826443",
+          "https://openalex.org/W2751596245",
+          "https://openalex.org/W2756359217",
+          "https://openalex.org/W2793022090",
+          "https://openalex.org/W2794022343",
+          "https://openalex.org/W2941458981",
+          "https://openalex.org/W2943515156",
+          "https://openalex.org/W2954996726",
+          "https://openalex.org/W2964295005",
+          "https://openalex.org/W2986507176",
+          "https://openalex.org/W2993464084",
+          "https://openalex.org/W3011628670",
+          "https://openalex.org/W3020873385",
+          "https://openalex.org/W3021125242",
+          "https://openalex.org/W3030913545",
+          "https://openalex.org/W3033185959",
+          "https://openalex.org/W3134983137",
+          "https://openalex.org/W3164527999",
+          "https://openalex.org/W3193305930",
+          "https://openalex.org/W3206357498",
+          "https://openalex.org/W3207830738",
+          "https://openalex.org/W3214744085",
+          "https://openalex.org/W3215531961",
+          "https://openalex.org/W4220738400",
+          "https://openalex.org/W4225597912",
+          "https://openalex.org/W4226323522",
+          "https://openalex.org/W4294326309",
+          "https://openalex.org/W4297123685",
+          "https://openalex.org/W4309110047",
+          "https://openalex.org/W4315785181",
+          "https://openalex.org/W4316464941",
+          "https://openalex.org/W4320062400",
+          "https://openalex.org/W4321497407",
+          "https://openalex.org/W4322631263",
+          "https://openalex.org/W4378574344",
+          "https://openalex.org/W4385069050"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: introducing dropout as randomly dropping neural-network units during training prevent overfitting"
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W4410455491"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.61157,
+        "score": 2.61157
+      },
+      {
+        "id": "https://openalex.org/W4413861696",
+        "title": "Dropout and Its Role in Neural Networking",
+        "doi": "https://doi.org/10.1007/978-981-96-5955-5_9",
+        "year": 2025,
+        "abstract": "",
+        "authors": [
+          "Sandeep Mukherji",
+          "Saurabh Singh Tomar",
+          "Sharad Nigam",
+          "Sachin Kumar Sonker",
+          "Shesh Kumar"
+        ],
+        "venue": "Lecture notes in networks and systems",
+        "citations": 0,
+        "open_access": false,
+        "url": "https://doi.org/10.1007/978-981-96-5955-5_9",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W137106866",
+          "https://openalex.org/W1898843043",
+          "https://openalex.org/W1993882792",
+          "https://openalex.org/W2053229256",
+          "https://openalex.org/W2103359087",
+          "https://openalex.org/W2114004090",
+          "https://openalex.org/W2114733238",
+          "https://openalex.org/W2156163116",
+          "https://openalex.org/W2156297475",
+          "https://openalex.org/W2611675901",
+          "https://openalex.org/W2910757970",
+          "https://openalex.org/W2922073769",
+          "https://openalex.org/W2950863887",
+          "https://openalex.org/W2955338161",
+          "https://openalex.org/W2988024101",
+          "https://openalex.org/W3115410759",
+          "https://openalex.org/W3116286104",
+          "https://openalex.org/W3180963268",
+          "https://openalex.org/W3206298081",
+          "https://openalex.org/W4207051106"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [],
+        "rrf": 0.022730207929742993,
+        "aliases": [
+          "https://openalex.org/W4413861696"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.51479,
+        "score": 2.51479
+      },
+      {
+        "id": "https://openalex.org/W2524501917",
+        "title": "Selective Dropout for Deep Neural Networks",
+        "doi": "https://doi.org/10.1007/978-3-319-46675-0_57",
+        "year": 2016,
+        "abstract": "",
+        "authors": [
+          "Erik Barrow",
+          "Mark Eastwood",
+          "Chrisina Jayne"
+        ],
+        "venue": "Lecture notes in computer science",
+        "citations": 10,
+        "open_access": true,
+        "url": "https://doi.org/10.1007/978-3-319-46675-0_57",
+        "pdf_url": "https://rgu-repository.worktribe.com/file/246564/1/BARROW%202016%20Selective%20dropout%20for%20deep%20neural%20networks",
+        "references": [
+          "https://openalex.org/W4919037",
+          "https://openalex.org/W1935978687",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2097533491",
+          "https://openalex.org/W2112796928",
+          "https://openalex.org/W2117539524",
+          "https://openalex.org/W2136836265",
+          "https://openalex.org/W2136922672",
+          "https://openalex.org/W3147600416"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [],
+        "rrf": 0.0251661918328585,
+        "aliases": [
+          "https://openalex.org/W2524501917"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.50537,
+        "score": 2.50537
+      },
+      {
+        "id": "https://openalex.org/W2479750863",
+        "title": "Shakeout: A New Regularized Deep Neural Network Training Scheme",
+        "doi": "https://doi.org/10.1609/aaai.v30i1.10202",
+        "year": 2016,
+        "abstract": "Recent years have witnessed the success of deep neural networks in dealing with a plenty of practical problems. The invention of effective training techniques largely contributes to this success. The so-called \"Dropout\" training scheme is one of the most powerful tool to reduce over-fitting. From the statistic point of view, Dropout works by implicitly imposing an L2 regularizer on the weights. In this paper, we present a new training scheme: Shakeout. Instead of randomly discarding units as Dropout does at the training stage, our method randomly chooses to enhance or inverse the contributions of each unit to the next layer. We show that our scheme leads to a combination of L1 regularization and L2 regularization imposed on the weights, which has been proved effective by the Elastic Net models in practice. We have empirically evaluated the Shakeout scheme and demonstrated that sparse network weights are obtained via Shakeout training. Our classification experiments on real-life image datasets MNIST and CIFAR-10 show that Shakeout deals with over-fitting effectively.",
+        "authors": [
+          "Guoliang Kang",
+          "Jun Li",
+          "Dacheng Tao"
+        ],
+        "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "citations": 54,
+        "open_access": true,
+        "url": "https://doi.org/10.1609/aaai.v30i1.10202",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1485147275",
+          "https://openalex.org/W1498436455",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W2025768430",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2100341991",
+          "https://openalex.org/W2105464873",
+          "https://openalex.org/W2111406701",
+          "https://openalex.org/W2112737239",
+          "https://openalex.org/W2112796928",
+          "https://openalex.org/W2122825543",
+          "https://openalex.org/W2135046866",
+          "https://openalex.org/W2136922672",
+          "https://openalex.org/W2145094598",
+          "https://openalex.org/W2155893237",
+          "https://openalex.org/W2163922914",
+          "https://openalex.org/W2950179405",
+          "https://openalex.org/W2997183031",
+          "https://openalex.org/W3147600416",
+          "https://openalex.org/W4231109964",
+          "https://openalex.org/W4394642372"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [],
+        "rrf": 0.0136986301369863,
+        "aliases": [
+          "https://openalex.org/W2479750863"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.50341,
+        "score": 2.50341
+      },
+      {
+        "id": "https://openalex.org/W4323076646",
+        "title": "Dropout Reduces Underfitting",
+        "doi": "https://doi.org/10.48550/arxiv.2303.01500",
+        "year": 2023,
+        "abstract": "Introduced by Hinton et al. in 2012, dropout has stood the test of time as a regularizer for preventing overfitting in neural networks. In this study, we demonstrate that dropout can also mitigate underfitting when used at the start of training. During the early phase, we find dropout reduces the directional variance of gradients across mini-batches and helps align the mini-batch gradients with the entire dataset's gradient. This helps counteract the stochasticity of SGD and limit the influence of individual batches on model training. Our findings lead us to a solution for improving performance in underfitting models - early dropout: dropout is applied only during the initial phases of training, and turned off afterwards. Models equipped with early dropout achieve lower final training loss compared to their counterparts without dropout. Additionally, we explore a symmetric technique for regularizing overfitting models - late dropout, where dropout is not used in the early iterations and is only activated later in training. Experiments on ImageNet and various vision tasks demonstrate that our methods consistently improve generalization accuracy. Our results encourage more research on understanding regularization in deep learning and our methods can be useful tools for future neural network training, especially in the era of large data. Code is available at https://github.com/facebookresearch/dropout.",
+        "authors": [
+          "Zhuang Liu",
+          "Zhiqiu Xu",
+          "Jin, Joseph",
+          "Zhiqiang Shen",
+          "Trevor Darrell"
+        ],
+        "venue": "International Conference on Machine Learning",
+        "citations": 75,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2303.01500",
+        "pdf_url": "https://proceedings.mlr.press/v202/liu23aq/liu23aq.pdf",
+        "references": [
+          "https://openalex.org/W4919037",
+          "https://openalex.org/W12634471",
+          "https://openalex.org/W35527955",
+          "https://openalex.org/W582134693",
+          "https://openalex.org/W1826234144",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W1936750108",
+          "https://openalex.org/W1979482308",
+          "https://openalex.org/W2086161653",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2097117768",
+          "https://openalex.org/W2107438106",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2118858186",
+          "https://openalex.org/W2135046866",
+          "https://openalex.org/W2136836265",
+          "https://openalex.org/W2179352600",
+          "https://openalex.org/W2183341477",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2331143823",
+          "https://openalex.org/W2408279554",
+          "https://openalex.org/W2507296351",
+          "https://openalex.org/W2533598788",
+          "https://openalex.org/W2582745083",
+          "https://openalex.org/W2606520630",
+          "https://openalex.org/W2622263826",
+          "https://openalex.org/W2736941579",
+          "https://openalex.org/W2746314669",
+          "https://openalex.org/W2765407302",
+          "https://openalex.org/W2797527871",
+          "https://openalex.org/W2884822772",
+          "https://openalex.org/W2890166761",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2902617128",
+          "https://openalex.org/W2905631704",
+          "https://openalex.org/W2943008967",
+          "https://openalex.org/W2947644971",
+          "https://openalex.org/W2950141105",
+          "https://openalex.org/W2950581693",
+          "https://openalex.org/W2953937638"
+        ],
+        "arxiv_id": "2303.01500",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [],
+        "rrf": 0.02877846790890269,
+        "aliases": [
+          "https://openalex.org/W4323076646"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.47761,
+        "score": 2.47761
+      },
+      {
+        "id": "https://openalex.org/W2934810769",
+        "title": "Effective and Efficient Dropout for Deep Convolutional Neural Networks",
+        "doi": "https://doi.org/10.48550/arxiv.1904.03392",
+        "year": 2019,
+        "abstract": "Convolutional Neural networks (CNNs) based applications have become ubiquitous, where proper regularization is greatly needed. To prevent large neural network models from overfitting, dropout has been widely used as an efficient regularization technique in practice. However, many recent works show that the standard dropout is ineffective or even detrimental to the training of CNNs. In this paper, we revisit this issue and examine various dropout variants in an attempt to improve existing dropout-based regularization techniques for CNNs. We attribute the failure of standard dropout to the conflict between the stochasticity of dropout and its following Batch Normalization (BN), and propose to reduce the conflict by placing dropout operations right before the convolutional operation instead of BN, or totally address this issue by replacing BN with Group Normalization (GN). We further introduce a structurally more suited dropout variant Drop-Conv2d, which provides more efficient and effective regularization for deep CNNs. These dropout variants can be readily integrated into the building blocks of CNNs and implemented in existing deep learning platforms. Extensive experiments on benchmark datasets including CIFAR, SVHN and ImageNet are conducted to compare the existing building blocks and the proposed ones with dropout training. Results show that our building blocks improve over state-of-the-art CNNs significantly, which is mainly due to the better regularization and implicit model ensemble effect.",
+        "authors": [
+          "Shaofeng Cai",
+          "Yao Shu",
+          "Gang Chen",
+          "Beng Chin Ooi",
+          "Wang, Wei",
+          "Meihui Zhang"
+        ],
+        "venue": "arXiv",
+        "citations": 110,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.1904.03392",
+        "pdf_url": "https://arxiv.org/pdf/1904.03392",
+        "references": [
+          "https://openalex.org/W4919037",
+          "https://openalex.org/W1849277567",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W1936750108",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2097117768",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2294567968",
+          "https://openalex.org/W2302255633",
+          "https://openalex.org/W2331143823",
+          "https://openalex.org/W2549139847",
+          "https://openalex.org/W2573360526",
+          "https://openalex.org/W2597852078",
+          "https://openalex.org/W2612445135",
+          "https://openalex.org/W2746314669",
+          "https://openalex.org/W2752782242",
+          "https://openalex.org/W2795783309",
+          "https://openalex.org/W2798768860",
+          "https://openalex.org/W2890166761",
+          "https://openalex.org/W2928790192",
+          "https://openalex.org/W2962734576",
+          "https://openalex.org/W2963410064",
+          "https://openalex.org/W2963446712",
+          "https://openalex.org/W2963975324",
+          "https://openalex.org/W2964137095",
+          "https://openalex.org/W3029016840",
+          "https://openalex.org/W3147600416"
+        ],
+        "arxiv_id": "1904.03392",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: introducing dropout as randomly dropping neural-network units during training prevent overfitting"
+        ],
+        "criteria": [],
+        "rrf": 0.014492753623188406,
+        "aliases": [
+          "https://openalex.org/W2934810769"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.44176,
+        "score": 2.44176
+      },
+      {
+        "id": "https://openalex.org/W4414728064",
+        "title": "Analytic theory of dropout regularization",
+        "doi": "https://doi.org/10.1103/jmdx-x3gr",
+        "year": 2025,
+        "abstract": "Dropout is a regularization technique widely used in training artificial neural networks to mitigate overfitting. It consists of dynamically deactivating subsets of the network during training to promote more robust representations. Despite its widespread adoption, dropout rates are often selected heuristically, and theoretical explanations of its success remain sparse. Here we analytically study dropout in two-layer neural networks trained with online stochastic gradient descent. In the high-dimensional limit, we derive a set of ordinary differential equations that fully characterize the evolution of the network during training and capture the effects of dropout. We obtain a number of exact results describing the generalization error and the optimal dropout probability at short, intermediate, and long training times. Our analysis shows that dropout reduces detrimental correlations between hidden nodes and mitigates the impact of label noise and that the optimal dropout probability increases with the level of noise in the data. Our results are validated by extensive numerical simulations.",
+        "authors": [
+          "Francesco Mori",
+          "Francesca Mignacco"
+        ],
+        "venue": "Physical review. E",
+        "citations": 12,
+        "open_access": true,
+        "url": "https://doi.org/10.1103/jmdx-x3gr",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W4919037",
+          "https://openalex.org/W1650706190",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W1969891152",
+          "https://openalex.org/W1995842804",
+          "https://openalex.org/W2037985840",
+          "https://openalex.org/W2042318263",
+          "https://openalex.org/W2066424095",
+          "https://openalex.org/W2090614046",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2152722485",
+          "https://openalex.org/W2766016303",
+          "https://openalex.org/W2786968269",
+          "https://openalex.org/W2803183915",
+          "https://openalex.org/W2804900785",
+          "https://openalex.org/W2921657843",
+          "https://openalex.org/W2981298641",
+          "https://openalex.org/W2994588524",
+          "https://openalex.org/W2996271040",
+          "https://openalex.org/W4280505899",
+          "https://openalex.org/W4384666235",
+          "https://openalex.org/W4391128820",
+          "https://openalex.org/W4413173709",
+          "https://openalex.org/W7236520136",
+          "https://openalex.org/W7237382197",
+          "https://openalex.org/W7237385310",
+          "https://openalex.org/W7237389260"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [],
+        "rrf": 0.023284147827264113,
+        "aliases": [
+          "https://openalex.org/W4414728064"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.41183,
+        "score": 2.41183
+      },
+      {
+        "id": "https://openalex.org/W2294567968",
+        "title": "Understanding Dropout",
+        "doi": null,
+        "year": 2013,
+        "abstract": "Dropout is a relatively new algorithm for training neural networks which relies on stochastically dropping out'' neurons during training in order to avoid the co-adaptation of feature detectors. We introduce a general formalism for studying dropout on either units or connections, with arbitrary probability values, and use it to analyze the averaging and regularizing properties of dropout in both linear and non-linear networks. For deep neural networks, the averaging properties of dropout are characterized by three recursive equations, including the approximation of expectations by normalized weighted geometric means. We provide estimates and bounds for these approximations and corroborate the results with simulations. We also show in simple cases how dropout performs stochastic gradient descent on a regularized error function.\"",
+        "authors": [
+          "Pierre Baldi",
+          "Peter Sadowski"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 673,
+        "open_access": true,
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2013/hash/71f6278d140af599e06ad9bf1ba03cb0-Abstract.html",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2013/file/71f6278d140af599e06ad9bf1ba03cb0-Paper.pdf",
+        "references": [
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W2021627736",
+          "https://openalex.org/W2042208472",
+          "https://openalex.org/W2164370980",
+          "https://openalex.org/W2318678222",
+          "https://openalex.org/W2497446532",
+          "https://openalex.org/W4237640996",
+          "https://openalex.org/W4254303765"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: introducing dropout as randomly dropping neural-network units during training prevent overfitting",
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "citation neighbors of top-ranked papers",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [],
+        "rrf": 0.05716093117408907,
+        "aliases": [
+          "https://openalex.org/W2294567968"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.36338,
+        "score": 2.36338
+      },
+      {
+        "id": "https://openalex.org/W629369108",
+        "title": "A comparison of dropout and weight decay for regularizing deep neural networks",
+        "doi": null,
+        "year": 2014,
+        "abstract": "In recent years, deep neural networks have become the state-of-the art in many machine learning domains. Despite many advances, these networks are still extremely prone to overfit. In neural networks, a main cause of overfit is coadaptation of neurons which allows noise in the data to be interpreted as meaningful features. Dropout is a technique to mitigate coadaptation of neurons, and thus stymie overfit. In this paper, we present data that suggests dropout is not always universally applicable. In particular, we show that dropout is useful when the ratio of network complexity to training data is very high, otherwise traditional weight decay is more effective.",
+        "authors": [
+          "Thomas Grant Slatton"
+        ],
+        "venue": "Journal of the Arkansas Academy of Science",
+        "citations": 8,
+        "open_access": true,
+        "url": "https://scholarworks.uark.edu/csceuht/29",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1592902649",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W2136922672",
+          "https://openalex.org/W2144513243",
+          "https://openalex.org/W2156297475",
+          "https://openalex.org/W2163321856",
+          "https://openalex.org/W2163605009",
+          "https://openalex.org/W2167555312",
+          "https://openalex.org/W2183112036"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [],
+        "rrf": 0.02127659574468085,
+        "aliases": [
+          "https://openalex.org/W629369108"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.31523,
+        "score": 2.31523
+      },
+      {
+        "id": "https://openalex.org/W2292443655",
+        "title": "RNNDROP: A novel dropout for RNNS in ASR",
+        "doi": "https://doi.org/10.1109/asru.2015.7404775",
+        "year": 2015,
+        "abstract": "Recently, recurrent neural networks (RNN) have achieved the state-of-the-art performance in several applications that deal with temporal data, e.g., speech recognition, handwriting recognition and machine translation. While the ability of handling long-term dependency in data is the key for the success of RNN, combating over-fitting in training the models is a critical issue for achieving the cutting-edge performance particularly when the depth and size of the network increase. To that end, there have been some attempts to apply the dropout, a popular regularization scheme for the feed-forward neural networks, to RNNs, but they do not perform as well as other regularization scheme such as weight noise injection. In this paper, we propose rnnDrop, a novel variant of the dropout tailored for RNNs. Unlike the existing methods where dropout is applied only to the non-recurrent connections, the proposed method applies dropout to the recurrent connections as well in such a way that RNNs generalize well. Our experiments show that rnnDrop is a better regularization method than others including weight noise injection. Namely, when deep bidirectional long short-term memory (LSTM) RNNs were trained with rnnDrop as acoustic models for phoneme and speech recognition, they significantly outperformed the current state-of-the-arts; we achieved the phoneme error rate of 16.29% on the TIMIT core test set for phoneme recognition and the word error rate of 5.53% on the Wall Street Journal (WSJ) dataset, dev93, for speech recognition, which are the best reported results on both of the datasets.",
+        "authors": [
+          "Taesup Moon",
+          "Heeyoul Choi",
+          "Hoshik Lee",
+          "Inchul Song"
+        ],
+        "venue": "IEEE Workshop on Automatic Speech Recognition and Understanding (ASRU)",
+        "citations": 126,
+        "open_access": false,
+        "url": "https://doi.org/10.1109/asru.2015.7404775",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W35527955",
+          "https://openalex.org/W179875071",
+          "https://openalex.org/W950853366",
+          "https://openalex.org/W1514535095",
+          "https://openalex.org/W1524333225",
+          "https://openalex.org/W1608367484",
+          "https://openalex.org/W1779452081",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W1987937363",
+          "https://openalex.org/W2005708641",
+          "https://openalex.org/W2020683423",
+          "https://openalex.org/W2036242736",
+          "https://openalex.org/W2062227835",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2076063813",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2107878631",
+          "https://openalex.org/W2114016253",
+          "https://openalex.org/W2122585011",
+          "https://openalex.org/W2143612262",
+          "https://openalex.org/W2160815625",
+          "https://openalex.org/W7097674682"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "citation neighbors of top-ranked papers"
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W2292443655"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.29661,
+        "score": 2.29661
+      },
+      {
+        "id": "https://openalex.org/W3020300014",
+        "title": "Aplicación del dropout a lacuantificación de la incertidumbreen redes neuronales",
+        "doi": null,
+        "year": 2020,
+        "abstract": "El alcance de este trabajo es el análisis completo del método del dropout en las redes neuronales. El dropout es una técnica de regularización que se basa en la eliminación de neuronas en las capas de la red neuronal que es aplicada en base a la probabilidad dada por la distribución de Bernoulli. El dropout se ha utilizado desde su concepción como un método de regularización de los modelos. El objetivo principal de esta técnica es esencialmente mitigar la posible aparición del fenómeno conocido como overfitting. Este fenómeno es muy característico de las redes neuronales y se produce en la gran mayoría de entrenamientos. Se puede definir como la excesiva particularización del ajuste de los parámetros del modelo para el conjunto de datos con los que se entrena. Esto provoca que el modelo no sea capaz de generalizar y funcionar correctamente con otros datos de entrada. Esta es la principal aplicación que tiene esta técnica, pero durante los tres últimos años se ha reinventado para poder ser utilizada en otro campo totalmente diferente. Esta nueva función es la cuantificación de la incertidumbre de los propios modelos de las redes neuronales y nace como un enfoque alternativo a las redes neuronales bayesianas, pero mucho más práctico y sencillo de implementar. Ambas aplicaciones están ligadas con el fenómeno del overfitting, mientras que la primera que ha sido descrita busca su mitigación de forma activa, la segunda busca el poder cuantificar la incertidumbre del modelo provocado por el overfitting, entre otras causas. Por lo tanto, con este trabajo buscamos poder obtener un análisis completo de este método en sus dos aplicaciones. En este estudio vamos a buscar que su implementación en modelos de redes neuronales sea satisfactoria y se consiga en líneas generales un resultado acorde con su teoría. Además, se pretende hacer un análisis más en profundidad en cada uno de los ejemplos de aplicación y ver cómo influye en el resultado de la técnica la variación de los parámetros asociados a dichas aplicaciones. Con todos los experimentos realizados y programas desarrollados se ha conseguido un banco de pruebas completo, global y escalable a cualquier tipo de dato que se quiera utilizar. Los experimentos realizados se han desarrollado en el programa Rstudio, programando un código para cada uno de ellos de forma que sea legible y entendible por cualquier persona. Cada experimento tiene una métrica específica del éxito o no de la implementación de nuestro método.",
+        "authors": [
+          "Alejandro Antona Castañares"
+        ],
+        "venue": null,
+        "citations": 0,
+        "open_access": false,
+        "url": "https://oa.upm.es/57875/",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [],
+        "rrf": 0.020513359983168524,
+        "aliases": [
+          "https://openalex.org/W3020300014"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.25877,
+        "score": 2.25877
+      },
+      {
+        "id": "https://openalex.org/W1485147275",
+        "title": "An empirical analysis of dropout in piecewise linear networks",
+        "doi": "https://doi.org/10.48550/arxiv.1312.6197",
+        "year": 2013,
+        "abstract": "The recently introduced dropout training criterion for neural networks has been the subject of much attention due to its simplicity and remarkable effectiveness as a regularizer, as well as its interpretation as a training procedure for an exponentially large ensemble of networks that share parameters. In this work we empirically investigate several questions related to the efficacy of dropout, specifically as it concerns networks employing the popular rectified linear activation function. We investigate the quality of the test time weight-scaling inference procedure by evaluating the geometric average exactly in small models, as well as compare the performance of the geometric mean to the arithmetic mean more commonly employed by ensemble techniques. We explore the effect of tied weights on the ensemble interpretation by training ensembles of masked networks without tied weights. Finally, we investigate an alternative criterion based on a biased estimator of the maximum likelihood ensemble gradient.",
+        "authors": [
+          "David Warde-Farley",
+          "Ian Goodfellow",
+          "Aaron C. Courville",
+          "Yoshua Bengio"
+        ],
+        "venue": "arXiv",
+        "citations": 124,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.1312.6197",
+        "pdf_url": "https://arxiv.org/pdf/1312.6197",
+        "references": [
+          "https://openalex.org/W4919037",
+          "https://openalex.org/W1606347560",
+          "https://openalex.org/W1872489089",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W1907282891",
+          "https://openalex.org/W2035424729",
+          "https://openalex.org/W2042208472",
+          "https://openalex.org/W2093717447",
+          "https://openalex.org/W2100805904",
+          "https://openalex.org/W2111406701",
+          "https://openalex.org/W2112796928",
+          "https://openalex.org/W2145094598",
+          "https://openalex.org/W2152722485",
+          "https://openalex.org/W2156387975",
+          "https://openalex.org/W2166093887",
+          "https://openalex.org/W2183112036",
+          "https://openalex.org/W2294567968",
+          "https://openalex.org/W2546302380",
+          "https://openalex.org/W2912934387",
+          "https://openalex.org/W3147600416",
+          "https://openalex.org/W7237396817"
+        ],
+        "arxiv_id": "1312.6197",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [],
+        "rrf": 0.029411764705882353,
+        "aliases": [
+          "https://openalex.org/W1485147275"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.24446,
+        "score": 2.24446
+      },
+      {
+        "id": "https://openalex.org/W2198087598",
+        "title": "Flip-Rotate-Pooling Convolution and Split Dropout on Convolution Neural Networks for Image Classification",
+        "doi": "https://doi.org/10.48550/arxiv.1507.08754",
+        "year": 2015,
+        "abstract": "This paper presents a new version of Dropout called Split Dropout (sDropout) and rotational convolution techniques to improve CNNs' performance on image classification. The widely used standard Dropout has advantage of preventing deep neural networks from overfitting by randomly dropping units during training. Our sDropout randomly splits the data into two subsets and keeps both rather than discards one subset. We also introduce two rotational convolution techniques, i.e. rotate-pooling convolution (RPC) and flip-rotate-pooling convolution (FRPC) to boost CNNs' performance on the robustness for rotation transformation. These two techniques encode rotation invariance into the network without adding extra parameters. Experimental evaluations on ImageNet2012 classification task demonstrate that sDropout not only enhances the performance but also converges faster. Additionally, RPC and FRPC make CNNs more robust for rotation transformations. Overall, FRPC together with sDropout bring $1.18\\%$ (model of Zeiler and Fergus~\\cite{zeiler2013visualizing}, 10-view, top-1) accuracy increase in ImageNet 2012 classification task compared to the original network.",
+        "authors": [
+          "Fa Wu",
+          "Peijun Hu",
+          "Dexing Kong"
+        ],
+        "venue": "arXiv",
+        "citations": 34,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.1507.08754",
+        "pdf_url": "https://arxiv.org/pdf/1507.08754",
+        "references": [
+          "https://openalex.org/W4919037",
+          "https://openalex.org/W35527955",
+          "https://openalex.org/W1598866093",
+          "https://openalex.org/W1665214252",
+          "https://openalex.org/W1677182931",
+          "https://openalex.org/W1686810756",
+          "https://openalex.org/W1709548961",
+          "https://openalex.org/W1804629308",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W1994906459",
+          "https://openalex.org/W2104985274",
+          "https://openalex.org/W2120480077",
+          "https://openalex.org/W2125085157",
+          "https://openalex.org/W2136026194",
+          "https://openalex.org/W2136836265",
+          "https://openalex.org/W2141200610",
+          "https://openalex.org/W2147800946",
+          "https://openalex.org/W2147860648",
+          "https://openalex.org/W2163922914",
+          "https://openalex.org/W2167383966",
+          "https://openalex.org/W2546241758",
+          "https://openalex.org/W2950179405",
+          "https://openalex.org/W2952186574",
+          "https://openalex.org/W3147600416"
+        ],
+        "arxiv_id": "1507.08754",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: introducing dropout as randomly dropping neural-network units during training prevent overfitting"
+        ],
+        "criteria": [],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W2198087598"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.24026,
+        "score": 2.24026
+      },
+      {
+        "id": "https://openalex.org/W3155762894",
+        "title": "Adaptive Dropout Method Based on Biological Principles",
+        "doi": "https://doi.org/10.1109/tnnls.2021.3070895",
+        "year": 2021,
+        "abstract": "Dropout is one of the most widely used methods to avoid overfitting neural networks. However, it rigidly and randomly activates neurons according to a fixed probability, which is not consistent with the activation mode of neurons in the human cerebral cortex. Inspired by gene theory and the activation mechanism of brain neurons, we propose a more intelligent adaptive dropout, in which a variational self-encoder (VAE) overlaps to an existing neural network to regularize its hidden neurons by adaptively setting activities to zero. Through alternating iterative training, the discarding probability of each hidden neuron can be learned according to the weights and thus effectively avoid the shortcomings of the standard dropout method. The experimental results in multiple data sets illustrate that this method can better suppress overfitting in various neural networks than can the standard dropout. Additionally, this adaptive dropout technique can reduce the number of neurons and improve training efficiency.",
+        "authors": [
+          "Hailiang Li",
+          "Jian Weng",
+          "Yijun Mao",
+          "Yonghua Wang",
+          "Zhan Yiju",
+          "Qingling Cai",
+          "Wanrong Gu"
+        ],
+        "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+        "citations": 22,
+        "open_access": false,
+        "url": "https://doi.org/10.1109/tnnls.2021.3070895",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W4919037",
+          "https://openalex.org/W35527955",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W1907282891",
+          "https://openalex.org/W1965766334",
+          "https://openalex.org/W2004915807",
+          "https://openalex.org/W2007339694",
+          "https://openalex.org/W2016043834",
+          "https://openalex.org/W2042076346",
+          "https://openalex.org/W2069362932",
+          "https://openalex.org/W2086892703",
+          "https://openalex.org/W2093522043",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2102492718",
+          "https://openalex.org/W2114733238",
+          "https://openalex.org/W2136836265",
+          "https://openalex.org/W2152722485",
+          "https://openalex.org/W2156163116",
+          "https://openalex.org/W2163605009",
+          "https://openalex.org/W2164370980",
+          "https://openalex.org/W2170947705",
+          "https://openalex.org/W2184852195",
+          "https://openalex.org/W2511374729",
+          "https://openalex.org/W2789018429",
+          "https://openalex.org/W2804176584",
+          "https://openalex.org/W2919115771",
+          "https://openalex.org/W2953231776",
+          "https://openalex.org/W3005593316",
+          "https://openalex.org/W3118608800",
+          "https://openalex.org/W4246784033"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+          "coverage repair: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+        ],
+        "criteria": [],
+        "rrf": 0.025645240835114255,
+        "aliases": [
+          "https://openalex.org/W3155762894"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.2379,
+        "score": 2.2379
+      },
+      {
+        "id": "https://openalex.org/W2947644971",
+        "title": "Learning Sparse Networks Using Targeted Dropout",
+        "doi": "https://doi.org/10.48550/arxiv.1905.13678",
+        "year": 2019,
+        "abstract": "Neural networks are easier to optimise when they have many more weights than are required for modelling the mapping from inputs to outputs. This suggests a two-stage learning procedure that first learns a large net and then prunes away connections or hidden units. But standard training does not necessarily encourage nets to be amenable to pruning. We introduce targeted dropout, a method for training a neural network so that it is robust to subsequent pruning. Before computing the gradients for each weight update, targeted dropout stochastically selects a set of units or weights to be dropped using a simple self-reinforcing sparsity criterion and then computes the gradients for the remaining weights. The resulting network is robust to post hoc pruning of weights or units that frequently occur in the dropped sets. The method improves upon more complicated sparsifying regularisers while being simple to implement and easy to tune.",
+        "authors": [
+          "Aidan N. Gomez",
+          "Ivan Zhang",
+          "Siddhartha Rao Kamalakara",
+          "Divyam Madaan",
+          "Kevin Swersky",
+          "Yarin Gal",
+          "Geoffrey E. Hinton"
+        ],
+        "venue": "arXiv",
+        "citations": 125,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.1905.13678",
+        "pdf_url": "https://arxiv.org/pdf/1905.13678",
+        "references": [
+          "https://openalex.org/W4919037",
+          "https://openalex.org/W1665214252",
+          "https://openalex.org/W1686810756",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2114766824",
+          "https://openalex.org/W2117539524",
+          "https://openalex.org/W2119144962",
+          "https://openalex.org/W2125389748",
+          "https://openalex.org/W2136836265",
+          "https://openalex.org/W2138019504",
+          "https://openalex.org/W2160660594",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2513419314",
+          "https://openalex.org/W2519091744",
+          "https://openalex.org/W2540404261",
+          "https://openalex.org/W2549252813",
+          "https://openalex.org/W2573360526",
+          "https://openalex.org/W2582745083",
+          "https://openalex.org/W2588860837",
+          "https://openalex.org/W2618305643",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2701971652",
+          "https://openalex.org/W2707890836",
+          "https://openalex.org/W2757143157",
+          "https://openalex.org/W2771655537",
+          "https://openalex.org/W2783873922",
+          "https://openalex.org/W2793348910",
+          "https://openalex.org/W2805003733",
+          "https://openalex.org/W2807434070",
+          "https://openalex.org/W2896409484",
+          "https://openalex.org/W2899771611",
+          "https://openalex.org/W2919347051",
+          "https://openalex.org/W2948879487",
+          "https://openalex.org/W2963140066",
+          "https://openalex.org/W2964137095"
+        ],
+        "arxiv_id": "1905.13678",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "citation neighbors of top-ranked papers"
+        ],
+        "criteria": [],
+        "rrf": 0.014084507042253521,
+        "aliases": [
+          "https://openalex.org/W2947644971"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.21417,
+        "score": 2.21417
+      }
+    ],
+    "usage": {
+      "api_calls": 5,
+      "cache_hits": 0,
+      "llm_calls": 0
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [
+      {
+        "id": "c1",
+        "text": "Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting."
+      }
+    ],
+    "repaired": true,
+    "warnings": [
+      "Hosted analysis unavailable (gemini-3.6-flash: temporarily cooling down; gemini-2.5-flash: temporarily cooling down)"
+    ],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W3185970101",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W3185970101",
+        "target": "https://openalex.org/W2292443655"
+      },
+      {
+        "source": "https://openalex.org/W3185970101",
+        "target": "https://openalex.org/W2294567968"
+      },
+      {
+        "source": "https://openalex.org/W3185970101",
+        "target": "https://openalex.org/W2947644971"
+      },
+      {
+        "source": "https://openalex.org/W2969404624",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W2969404624",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W2183112036",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W4221155911",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W2940751747",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W2597357081",
+        "target": "https://openalex.org/W2294567968"
+      },
+      {
+        "source": "https://openalex.org/W3005406397",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W3005406397",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W3005406397",
+        "target": "https://openalex.org/W2164370980"
+      },
+      {
+        "source": "https://openalex.org/W3005406397",
+        "target": "https://openalex.org/W2294567968"
+      },
+      {
+        "source": "https://openalex.org/W3180689527",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W3110700750",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W3110700750",
+        "target": "https://openalex.org/W2294567968"
+      },
+      {
+        "source": "https://openalex.org/W2164370980",
+        "target": "https://openalex.org/W2294567968"
+      },
+      {
+        "source": "https://openalex.org/W2524501917",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W2479750863",
+        "target": "https://openalex.org/W1485147275"
+      },
+      {
+        "source": "https://openalex.org/W2479750863",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W2479750863",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W4323076646",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W4323076646",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W4323076646",
+        "target": "https://openalex.org/W2947644971"
+      },
+      {
+        "source": "https://openalex.org/W2934810769",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W2934810769",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W2934810769",
+        "target": "https://openalex.org/W2294567968"
+      },
+      {
+        "source": "https://openalex.org/W4414728064",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W4414728064",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W2294567968",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W2294567968",
+        "target": "https://openalex.org/W2164370980"
+      },
+      {
+        "source": "https://openalex.org/W629369108",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W629369108",
+        "target": "https://openalex.org/W2183112036"
+      },
+      {
+        "source": "https://openalex.org/W2292443655",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W2292443655",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W1485147275",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W1485147275",
+        "target": "https://openalex.org/W2183112036"
+      },
+      {
+        "source": "https://openalex.org/W1485147275",
+        "target": "https://openalex.org/W2294567968"
+      },
+      {
+        "source": "https://openalex.org/W2198087598",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W3155762894",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W3155762894",
+        "target": "https://openalex.org/W2095705004"
+      },
+      {
+        "source": "https://openalex.org/W3155762894",
+        "target": "https://openalex.org/W2164370980"
+      },
+      {
+        "source": "https://openalex.org/W2947644971",
+        "target": "https://openalex.org/W1904365287"
+      },
+      {
+        "source": "https://openalex.org/W2947644971",
+        "target": "https://openalex.org/W2095705004"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W2095705004",
+        "https://openalex.org/W2183112036",
+        "https://openalex.org/W1904365287",
+        "https://openalex.org/W2294567968",
+        "https://openalex.org/W2164370980",
+        "https://openalex.org/W2136836265",
+        "https://openalex.org/W2943008967",
+        "https://openalex.org/W1485147275",
+        "https://openalex.org/W3093577436",
+        "https://openalex.org/W4323076646",
+        "https://openalex.org/W2940751747",
+        "https://openalex.org/W3110700750",
+        "https://openalex.org/W2560628199",
+        "https://openalex.org/W302823870",
+        "https://openalex.org/W4226378578",
+        "https://openalex.org/W4407143300",
+        "https://openalex.org/W3155762894",
+        "https://openalex.org/W2524501917",
+        "https://openalex.org/W3185970101",
+        "https://openalex.org/W4385366282",
+        "https://openalex.org/W4205945679",
+        "https://openalex.org/W3005406397",
+        "https://openalex.org/W4414728064",
+        "https://openalex.org/W2733428782",
+        "https://openalex.org/W4221155911",
+        "https://openalex.org/W3163011088",
+        "https://openalex.org/W4379662103",
+        "https://openalex.org/W4368274933",
+        "https://openalex.org/W4413861696",
+        "https://openalex.org/W2582420655",
+        "https://openalex.org/W4392057979",
+        "https://openalex.org/W3104949480",
+        "https://openalex.org/W3216526425",
+        "https://openalex.org/W629369108",
+        "https://openalex.org/W2962827250",
+        "https://openalex.org/W2910960089",
+        "https://openalex.org/W2460162604",
+        "https://openalex.org/W3020300014",
+        "https://openalex.org/W4417464808",
+        "https://openalex.org/W4386972928"
+      ],
+      "rrf": [
+        "https://openalex.org/W2943008967",
+        "https://openalex.org/W2294567968",
+        "https://openalex.org/W2095705004",
+        "https://openalex.org/W2136836265",
+        "https://openalex.org/W35527955",
+        "https://openalex.org/W2940751747",
+        "https://openalex.org/W4221155911",
+        "https://openalex.org/W2597357081",
+        "https://openalex.org/W1034159276",
+        "https://openalex.org/W2183112036",
+        "https://openalex.org/W1567512734",
+        "https://openalex.org/W3212653571",
+        "https://openalex.org/W1904365287",
+        "https://openalex.org/W189596042",
+        "https://openalex.org/W1907282891",
+        "https://openalex.org/W2198087598",
+        "https://openalex.org/W2164370980",
+        "https://openalex.org/W2770949156",
+        "https://openalex.org/W3205836616",
+        "https://openalex.org/W1492459858",
+        "https://openalex.org/W1485147275",
+        "https://openalex.org/W2934810769",
+        "https://openalex.org/W3093577436",
+        "https://openalex.org/W2962734882",
+        "https://openalex.org/W4410455491",
+        "https://openalex.org/W4323076646",
+        "https://openalex.org/W2292443655",
+        "https://openalex.org/W2582745083",
+        "https://openalex.org/W2947644971",
+        "https://openalex.org/W4206569030",
+        "https://openalex.org/W3110700750",
+        "https://openalex.org/W137106866",
+        "https://openalex.org/W2560628199",
+        "https://openalex.org/W4384666235",
+        "https://openalex.org/W302823870",
+        "https://openalex.org/W4283524045",
+        "https://openalex.org/W4226378578",
+        "https://openalex.org/W4407143300",
+        "https://openalex.org/W3118394139",
+        "https://openalex.org/W3155762894",
+        "https://openalex.org/W2553794264",
+        "https://openalex.org/W2524501917",
+        "https://openalex.org/W4389526726",
+        "https://openalex.org/W3185970101",
+        "https://openalex.org/W1938632290",
+        "https://openalex.org/W4385366282",
+        "https://openalex.org/W4919037",
+        "https://openalex.org/W4205945679",
+        "https://openalex.org/W2524428287",
+        "https://openalex.org/W3005406397",
+        "https://openalex.org/W2969404624",
+        "https://openalex.org/W4414728064",
+        "https://openalex.org/W2758609995",
+        "https://openalex.org/W2733428782",
+        "https://openalex.org/W3177349994",
+        "https://openalex.org/W4224237294",
+        "https://openalex.org/W3163011088",
+        "https://openalex.org/W2997515054",
+        "https://openalex.org/W4379662103",
+        "https://openalex.org/W4368274933"
+      ],
+      "rerank": [
+        "https://openalex.org/W2095705004",
+        "https://openalex.org/W4407143300",
+        "https://openalex.org/W3185970101",
+        "https://openalex.org/W2969404624",
+        "https://openalex.org/W2183112036",
+        "https://openalex.org/W4221155911",
+        "https://openalex.org/W2940751747",
+        "https://openalex.org/W4368274933",
+        "https://openalex.org/W2597357081",
+        "https://openalex.org/W3005406397",
+        "https://openalex.org/W3163011088",
+        "https://openalex.org/W1904365287",
+        "https://openalex.org/W3110700750",
+        "https://openalex.org/W2164370980",
+        "https://openalex.org/W4410455491",
+        "https://openalex.org/W2524501917",
+        "https://openalex.org/W4323076646",
+        "https://openalex.org/W2934810769",
+        "https://openalex.org/W4414728064",
+        "https://openalex.org/W2294567968",
+        "https://openalex.org/W2292443655",
+        "https://openalex.org/W1485147275",
+        "https://openalex.org/W2198087598",
+        "https://openalex.org/W3155762894",
+        "https://openalex.org/W2947644971",
+        "https://openalex.org/W3205836616",
+        "https://openalex.org/W4205945679",
+        "https://openalex.org/W4385366282",
+        "https://openalex.org/W302823870",
+        "https://openalex.org/W3118394139",
+        "https://openalex.org/W3212653571",
+        "https://openalex.org/W1034159276",
+        "https://openalex.org/W35527955",
+        "https://openalex.org/W2997515054",
+        "https://openalex.org/W4389526726",
+        "https://openalex.org/W4384666235",
+        "https://openalex.org/W4224237294",
+        "https://openalex.org/W4226378578",
+        "https://openalex.org/W2553794264",
+        "https://openalex.org/W2770949156",
+        "https://openalex.org/W2136836265",
+        "https://openalex.org/W1938632290",
+        "https://openalex.org/W2962734882",
+        "https://openalex.org/W4919037",
+        "https://openalex.org/W3093577436",
+        "https://openalex.org/W2733428782",
+        "https://openalex.org/W4283524045",
+        "https://openalex.org/W2943008967",
+        "https://openalex.org/W1907282891",
+        "https://openalex.org/W4206569030",
+        "https://openalex.org/W2582745083",
+        "https://openalex.org/W2560628199",
+        "https://openalex.org/W4379662103",
+        "https://openalex.org/W1567512734",
+        "https://openalex.org/W3177349994",
+        "https://openalex.org/W2758609995",
+        "https://openalex.org/W189596042",
+        "https://openalex.org/W2524428287",
+        "https://openalex.org/W137106866",
+        "https://openalex.org/W1492459858"
+      ]
+    },
+    "candidate_index": {
+      "https://openalex.org/W2597357081": {
+        "title": "An Analysis of the Regularization Between L2 and Dropout in Single Hidden Layer Neural Network",
+        "year": 2016
+      },
+      "https://openalex.org/W1034159276": {
+        "title": "Towards dropout training for convolutional neural networks",
+        "year": 2015
+      },
+      "https://openalex.org/W3212653571": {
+        "title": "R-Drop: Regularized Dropout for Neural Networks",
+        "year": 2021
+      },
+      "https://openalex.org/W2136836265": {
+        "title": "Adaptive dropout for training deep neural networks",
+        "year": 2013
+      },
+      "https://openalex.org/W2198087598": {
+        "title": "Flip-Rotate-Pooling Convolution and Split Dropout on Convolution Neural Networks for Image Classification",
+        "year": 2015
+      },
+      "https://openalex.org/W2770949156": {
+        "title": "Regularization of deep neural networks with spectral dropout",
+        "year": 2018
+      },
+      "https://openalex.org/W3205836616": {
+        "title": "DropGNN: Random Dropouts Increase the Expressiveness of Graph Neural Networks",
+        "year": 2021
+      },
+      "https://openalex.org/W2943008967": {
+        "title": "Survey of Dropout Methods for Deep Neural Networks",
+        "year": 2019
+      },
+      "https://openalex.org/W2934810769": {
+        "title": "Effective and Efficient Dropout for Deep Convolutional Neural Networks",
+        "year": 2019
+      },
+      "https://openalex.org/W4410455491": {
+        "title": "Effects and results of dropout layer in reducing overfitting with convolutional Neural Networks (CNN)",
+        "year": 2024
+      },
+      "https://openalex.org/W2582745083": {
+        "title": "Variational Dropout Sparsifies Deep Neural Networks",
+        "year": 2017
+      },
+      "https://openalex.org/W4206569030": {
+        "title": "Avoiding Overfitting: A Survey on Regularization Methods for Convolutional Neural Networks",
+        "year": 2022
+      },
+      "https://openalex.org/W35527955": {
+        "title": "Fast dropout training",
+        "year": 2013
+      },
+      "https://openalex.org/W4384666235": {
+        "title": "A Review on Dropout Regularization Approaches for Deep Neural Networks within the Scholarly Domain",
+        "year": 2023
+      },
+      "https://openalex.org/W4283524045": {
+        "title": "Quality of randomness and node dropout regularization for fitting neural networks",
+        "year": 2022
+      },
+      "https://openalex.org/W4221155911": {
+        "title": "Neuron-Specific Dropout: A Deterministic Regularization Technique to Prevent Neural Networks from Overfitting & Reduce Dependence on Large Training Samples",
+        "year": 2022
+      },
+      "https://openalex.org/W3118394139": {
+        "title": "Reducing Overfitting and Improving Generalization in Training Convolutional Neural Network (CNN) under Limited Sample Sizes in Image Recognition",
+        "year": 2020
+      },
+      "https://openalex.org/W2553794264": {
+        "title": "Compacting Neural Network Classifiers via Dropout Training",
+        "year": 2016
+      },
+      "https://openalex.org/W4389526726": {
+        "title": "A General Approach to Dropout in Quantum Neural Networks",
+        "year": 2023
+      },
+      "https://openalex.org/W1938632290": {
+        "title": "Dropout Rademacher complexity of deep neural networks",
+        "year": 2016
+      },
+      "https://openalex.org/W4919037": {
+        "title": "Regularization of Neural Networks using DropConnect",
+        "year": 2013
+      },
+      "https://openalex.org/W2524428287": {
+        "title": "Quantized Neural Networks: Training Neural Networks with Low Precision Weights and Activations",
+        "year": 2016
+      },
+      "https://openalex.org/W2969404624": {
+        "title": "Dropout with Tabu Strategy for Regularizing Deep Neural Networks",
+        "year": 2019
+      },
+      "https://openalex.org/W2758609995": {
+        "title": "Domain-Adversarial Training of Neural Networks",
+        "year": 2015
+      },
+      "https://openalex.org/W3177349994": {
+        "title": "Randomness In Neural Network Training: Characterizing The Impact of Tooling",
+        "year": 2021
+      },
+      "https://openalex.org/W4224237294": {
+        "title": "Hybridized sine cosine algorithm with convolutional neural networks dropout regularization application",
+        "year": 2022
+      },
+      "https://openalex.org/W2997515054": {
+        "title": "Impact of deep learning-based dropout on shallow neural networks applied to stream temperature modelling",
+        "year": 2019
+      },
+      "https://openalex.org/W2940751747": {
+        "title": "A Survey on Prevention of Overfitting in Convolution Neural Networks Using Machine Learning Techniques",
+        "year": 2018
+      },
+      "https://openalex.org/W3013269789": {
+        "title": "Sequence-Dropout Block for Reducing Overfitting Problem in Image Classification",
+        "year": 2020
+      },
+      "https://openalex.org/W2997748707": {
+        "title": "Beyond Dropout: Feature Map Distortion to Regularize Deep Neural Networks",
+        "year": 2020
+      },
+      "https://openalex.org/W2121056381": {
+        "title": "Training Deep Neural Networks on Noisy Labels with Bootstrapping",
+        "year": 2014
+      },
+      "https://openalex.org/W4409196755": {
+        "title": "Effect of excessive neural network layers on overfitting",
+        "year": 2022
+      },
+      "https://openalex.org/W3033960544": {
+        "title": "EDropout: Energy-Based Dropout and Pruning of Deep Neural Networks",
+        "year": 2021
+      },
+      "https://openalex.org/W4403335116": {
+        "title": "Post-training approach for mitigating overfitting in quantum convolutional neural networks",
+        "year": 2024
+      },
+      "https://openalex.org/W2294567968": {
+        "title": "Understanding Dropout",
+        "year": 2013
+      },
+      "https://openalex.org/W2963334011": {
+        "title": "Regularizing Deep Neural Networks by Noise: Its Interpretation and Optimization",
+        "year": 2017
+      },
+      "https://openalex.org/W4410169845": {
+        "title": "Impact of Too Many Neural Network Layers on Overfitting",
+        "year": 2025
+      },
+      "https://openalex.org/W3044893488": {
+        "title": "Implementation of Dropout Neuronal Units Based on Stochastic Memristive Devices in Neural Networks with High Classification Accuracy",
+        "year": 2020
+      },
+      "https://openalex.org/W4285164317": {
+        "title": "Checkerboard Dropout: A Structured Dropout With Checkerboard Pattern for Convolutional Neural Networks",
+        "year": 2022
+      },
+      "https://openalex.org/W2804230133": {
+        "title": "Excitation Dropout: Encouraging Plasticity in Deep Neural Networks",
+        "year": 2021
+      },
+      "https://openalex.org/W2095705004": {
+        "title": "Dropout: a simple way to prevent neural networks from overfitting",
+        "year": 2014
+      },
+      "https://openalex.org/W2183112036": {
+        "title": "Improving Neural Networks with Dropout",
+        "year": 2013
+      },
+      "https://openalex.org/W1904365287": {
+        "title": "Improving neural networks by preventing co-adaptation of feature detectors",
+        "year": 2012
+      },
+      "https://openalex.org/W2164370980": {
+        "title": "The dropout learning algorithm",
+        "year": 2014
+      },
+      "https://openalex.org/W1485147275": {
+        "title": "An empirical analysis of dropout in piecewise linear networks",
+        "year": 2013
+      },
+      "https://openalex.org/W3093577436": {
+        "title": "On Convergence and Generalization of Dropout Training",
+        "year": 2020
+      },
+      "https://openalex.org/W4323076646": {
+        "title": "Dropout Reduces Underfitting",
+        "year": 2023
+      },
+      "https://openalex.org/W3110700750": {
+        "title": "A Study on Dropout Techniques to Reduce Overfitting in Deep Neural Networks",
+        "year": 2020
+      },
+      "https://openalex.org/W2560628199": {
+        "title": "Surprising properties of dropout in deep networks",
+        "year": 2016
+      },
+      "https://openalex.org/W302823870": {
+        "title": "A Bayesian encourages dropout",
+        "year": 2014
+      },
+      "https://openalex.org/W4226378578": {
+        "title": "Dropout neuronal unit with tunable probability based on NbOx stochastic memristor for efficient suppression of overfitting",
+        "year": 2022
+      },
+      "https://openalex.org/W4407143300": {
+        "title": "Dropout: An Effective Approach to Prevent Neural Networks from Overfitting",
+        "year": 2025
+      },
+      "https://openalex.org/W3155762894": {
+        "title": "Adaptive Dropout Method Based on Biological Principles",
+        "year": 2021
+      },
+      "https://openalex.org/W2524501917": {
+        "title": "Selective Dropout for Deep Neural Networks",
+        "year": 2016
+      },
+      "https://openalex.org/W3185970101": {
+        "title": "Dropout- A Detailed Survey",
+        "year": 2021
+      },
+      "https://openalex.org/W4385366282": {
+        "title": "Efficient Deep Neural Network Training Techniques for Overfitting Avoidance",
+        "year": 2023
+      },
+      "https://openalex.org/W4205945679": {
+        "title": "Fault Tolerance Analysis in Neural Networks Using Dropouts",
+        "year": 2022
+      },
+      "https://openalex.org/W3005406397": {
+        "title": "Almost Sure Convergence of Dropout Algorithms for Neural Networks",
+        "year": 2020
+      },
+      "https://openalex.org/W4414728064": {
+        "title": "Analytic theory of dropout regularization",
+        "year": 2025
+      },
+      "https://openalex.org/W2733428782": {
+        "title": "Dropout Prevention: What We Have Learned",
+        "year": 1989
+      },
+      "https://openalex.org/W3163011088": {
+        "title": "A Dropout Optimization Algorithm for Preventing Overfitting in Machine Learning",
+        "year": 2019
+      },
+      "https://openalex.org/W4379662103": {
+        "title": "Continuously evolving dropout with multi-objective evolutionary optimisation",
+        "year": 2023
+      },
+      "https://openalex.org/W4368274933": {
+        "title": "Integrating Dropout Regularization Technique at Different Layers to Improve the Performance of Neural Networks",
+        "year": 2023
+      },
+      "https://openalex.org/W4413861696": {
+        "title": "Dropout and Its Role in Neural Networking",
+        "year": 2025
+      },
+      "https://openalex.org/W2582420655": {
+        "title": "Applying Dropout to Prevent Shallow Neural Networks from Overtraining",
+        "year": 2017
+      },
+      "https://openalex.org/W4392057979": {
+        "title": "Flipover outperforms dropout in deep learning",
+        "year": 2024
+      },
+      "https://openalex.org/W3104949480": {
+        "title": "Automatic Dropout for Deep Neural Networks",
+        "year": 2020
+      },
+      "https://openalex.org/W3216526425": {
+        "title": "A variance principle explains why dropout finds flatter minima.",
+        "year": 2021
+      },
+      "https://openalex.org/W629369108": {
+        "title": "A comparison of dropout and weight decay for regularizing deep neural networks",
+        "year": 2014
+      },
+      "https://openalex.org/W2962827250": {
+        "title": "Understanding Dropout: Training Multi-Layer Perceptrons with Auxiliary Independent Stochastic Neurons",
+        "year": 2013
+      },
+      "https://openalex.org/W2910960089": {
+        "title": "Jumpout: Improved Dropout for Deep Neural Networks with Rectified Linear Units",
+        "year": 2018
+      },
+      "https://openalex.org/W2460162604": {
+        "title": "Neural Network Dropout Training",
+        "year": 2014
+      },
+      "https://openalex.org/W3020300014": {
+        "title": "Aplicación del dropout a lacuantificación de la incertidumbreen redes neuronales",
+        "year": 2020
+      },
+      "https://openalex.org/W4417464808": {
+        "title": "Dropout neural network training viewed from a percolation perspective",
+        "year": 2026
+      },
+      "https://openalex.org/W4386972928": {
+        "title": "Mutual Information Dropout: Mutual Information Can Be All You Need",
+        "year": 2023
+      },
+      "https://openalex.org/W1567512734": {
+        "title": "Bayesian Learning for Neural Networks",
+        "year": 1996
+      },
+      "https://openalex.org/W189596042": {
+        "title": "Deep Boltzmann machines",
+        "year": 2009
+      },
+      "https://openalex.org/W1907282891": {
+        "title": "Stochastic Pooling for Regularization of Deep Convolutional Neural Networks",
+        "year": 2013
+      },
+      "https://openalex.org/W1492459858": {
+        "title": "Rank, Trace-Norm and Max-Norm",
+        "year": 2005
+      },
+      "https://openalex.org/W2962734882": {
+        "title": "Max-Pooling Dropout for Regularization of Convolutional Neural Networks",
+        "year": 2015
+      },
+      "https://openalex.org/W2292443655": {
+        "title": "RNNDROP: A novel dropout for RNNS in ASR",
+        "year": 2015
+      },
+      "https://openalex.org/W2947644971": {
+        "title": "Learning Sparse Networks Using Targeted Dropout",
+        "year": 2019
+      },
+      "https://openalex.org/W137106866": {
+        "title": "CUDAMat: a CUDA-based matrix class for Python",
+        "year": 2009
+      },
+      "https://openalex.org/W2479750863": {
+        "title": "Shakeout: A New Regularized Deep Neural Network Training Scheme",
+        "year": 2016
+      },
+      "https://openalex.org/W3180689527": {
+        "title": "Weight Dropout for Preventing Neural Networks from Overfitting",
+        "year": 2020
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": true,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T03:49:47.870970+00:00",
+      "step": "retrieve",
+      "message": "0 papers from arXiv",
+      "query": "introducing dropout as randomly dropping neural-network units during training prevent overfitting",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:49:50.325952+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "introducing dropout as randomly dropping neural-network units during training prevent overfitting",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:49:53.126056+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:50:17.826755+00:00",
+      "step": "rank",
+      "message": "Ranked 60 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:50:19.771231+00:00",
+      "step": "citations",
+      "message": "Explored 12 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T03:50:22.679602+00:00",
+      "step": "rank",
+      "message": "Ranked 60 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:50:22.689128+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:50:22.699638+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:50:22.711743+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:50:22.723262+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:50:25.389088+00:00",
+      "step": "repair",
+      "message": "Targeted a criterion with no supported match: Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+      "query": "introducing dropout as randomly dropping neural-network units during training prevent overfitting Find the paper introducing dropout as randomly dropping neural-network units during training to prevent overfitting.",
+      "candidates": 40
+    },
+    {
+      "at": "2026-12-05T03:50:28.559063+00:00",
+      "step": "rank",
+      "message": "Ranked 60 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:50:28.569579+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:50:28.592125+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:50:28.604650+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:50:28.620676+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:50:28.645251+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T03:50:28.656775+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 41.78
+    }
+  ],
+  "feedback": {},
+  "task_id": "dropout",
+  "elapsed_seconds": 42.12
+}

@@ -1,0 +1,3079 @@
+{
+  "id": "82702894-0c60-4700-bd69-267c5b42cbb6",
+  "created_at": "2026-12-05T03:50:28.995995+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+      "queries": [
+        "GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        }
+      ],
+      "year_from": 2018,
+      "year_to": 2024,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "reviewable rule-based plan; hosted model unavailable"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W2972317931",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "doi": "https://doi.org/10.48550/arxiv.1903.03894",
+        "year": 2019,
+        "abstract": "Graph Neural Networks (GNNs) are a powerful tool for machine learning on graphs. GNNs combine node feature information with the graph structure by recursively passing neural messages along edges of the input graph. However, incorporating both graph structure and feature information leads to complex models and explaining predictions made by GNNs remains unsolved. Here we propose GnnExplainer, the first general, model-agnostic approach for providing interpretable explanations for predictions of any GNN-based model on any graph-based machine learning task. Given an instance, GnnExplainer identifies a compact subgraph structure and a small subset of node features that have a crucial role in GNN's prediction. Further, GnnExplainer can generate consistent and concise explanations for an entire class of instances. We formulate GnnExplainer as an optimization task that maximizes the mutual information between a GNN's prediction and distribution of possible subgraph structures. Experiments on synthetic and real-world graphs show that our approach can identify important graph structures as well as node features, and outperforms alternative baseline approaches by up to 43.0% in explanation accuracy. GnnExplainer provides a variety of benefits, from the ability to visualize semantically relevant structures to interpretability, to giving insights into errors of faulty GNNs.",
+        "authors": [
+          "Rex Ying",
+          "Dylan Bourgeois",
+          "Jiaxuan You",
+          "Marinka Žitnik",
+          "Jure Leskovec"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 1610,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.1903.03894",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1849277567",
+          "https://openalex.org/W1959608418",
+          "https://openalex.org/W1990088911",
+          "https://openalex.org/W2008857988",
+          "https://openalex.org/W2056562706",
+          "https://openalex.org/W2094839437",
+          "https://openalex.org/W2110953678",
+          "https://openalex.org/W2158599326",
+          "https://openalex.org/W2244807774",
+          "https://openalex.org/W2282821441",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2522925973",
+          "https://openalex.org/W2590082389",
+          "https://openalex.org/W2594475271",
+          "https://openalex.org/W2594633041",
+          "https://openalex.org/W2597603852",
+          "https://openalex.org/W2605409611",
+          "https://openalex.org/W2618851150",
+          "https://openalex.org/W2624431344",
+          "https://openalex.org/W2724999822",
+          "https://openalex.org/W2766856748",
+          "https://openalex.org/W2786016794",
+          "https://openalex.org/W2786715987",
+          "https://openalex.org/W2786915849",
+          "https://openalex.org/W2787337315",
+          "https://openalex.org/W2788199784",
+          "https://openalex.org/W2788512147",
+          "https://openalex.org/W2788708648",
+          "https://openalex.org/W2804057010",
+          "https://openalex.org/W2805177834",
+          "https://openalex.org/W2805516822",
+          "https://openalex.org/W2807021761",
+          "https://openalex.org/W2811124557",
+          "https://openalex.org/W2890457888",
+          "https://openalex.org/W2890703109",
+          "https://openalex.org/W2891503716",
+          "https://openalex.org/W2891612330",
+          "https://openalex.org/W2903458990",
+          "https://openalex.org/W2940868410",
+          "https://openalex.org/W2946721323"
+        ],
+        "arxiv_id": "1903.03894",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs",
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03278688524590164,
+        "aliases": [
+          "https://openalex.org/W2972317931",
+          "https://openalex.org/W2970119293"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.53543,
+        "score": 2.53543
+      },
+      {
+        "id": "https://openalex.org/W3156338379",
+        "title": "Generative Causal Explanations for Graph Neural Networks",
+        "doi": "https://doi.org/10.48550/arxiv.2104.06643",
+        "year": 2021,
+        "abstract": "This paper presents Gem, a model-agnostic approach for providing interpretable explanations for any GNNs on various graph learning tasks. Specifically, we formulate the problem of providing explanations for the decisions of GNNs as a causal learning task. Then we train a causal explanation model equipped with a loss function based on Granger causality. Different from existing explainers for GNNs, Gem explains GNNs on graph-structured data from a causal perspective. It has better generalization ability as it has no requirements on the internal structure of the GNNs or prior knowledge on the graph learning tasks. In addition, Gem, once trained, can be used to explain the target GNN very quickly. Our theoretical analysis shows that several recent explainers fall into a unified framework of additive feature attribution methods. Experimental results on synthetic and real-world datasets show that Gem achieves a relative increase of the explanation accuracy by up to $30\\%$ and speeds up the explanation process by up to $110\\times$ as compared to its state-of-the-art alternatives.",
+        "authors": [
+          "Wanyu Lin",
+          "Hao Lan",
+          "Baochun Li"
+        ],
+        "venue": "International Conference on Machine Learning",
+        "citations": 204,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2104.06643",
+        "pdf_url": "https://proceedings.mlr.press/v139/lin21d/lin21d.pdf",
+        "references": [
+          "https://openalex.org/W1607114662",
+          "https://openalex.org/W2034618876",
+          "https://openalex.org/W2035678379",
+          "https://openalex.org/W2056562706",
+          "https://openalex.org/W2113762408",
+          "https://openalex.org/W2125847307",
+          "https://openalex.org/W2178225550",
+          "https://openalex.org/W2420245003",
+          "https://openalex.org/W2510508396",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2554952599",
+          "https://openalex.org/W2618851150",
+          "https://openalex.org/W2624431344",
+          "https://openalex.org/W2735272571",
+          "https://openalex.org/W2786016794",
+          "https://openalex.org/W2786103815",
+          "https://openalex.org/W2788512147",
+          "https://openalex.org/W2899700230",
+          "https://openalex.org/W2912692476",
+          "https://openalex.org/W2963028280",
+          "https://openalex.org/W2970670424",
+          "https://openalex.org/W2972317931",
+          "https://openalex.org/W2979481854",
+          "https://openalex.org/W3033892090",
+          "https://openalex.org/W3040576166",
+          "https://openalex.org/W3047456059",
+          "https://openalex.org/W3093206758",
+          "https://openalex.org/W3103717137",
+          "https://openalex.org/W3201444869"
+        ],
+        "arxiv_id": "2104.06643",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://openalex.org/W3156338379"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.44306,
+        "score": 2.44306
+      },
+      {
+        "id": "https://openalex.org/W3179413940",
+        "title": "Robust Counterfactual Explanations on Graph Neural Networks",
+        "doi": "https://doi.org/10.48550/arxiv.2107.04086",
+        "year": 2021,
+        "abstract": "Massive deployment of Graph Neural Networks (GNNs) in high-stake applications generates a strong demand for explanations that are robust to noise and align well with human intuition. Most existing methods generate explanations by identifying a subgraph of an input graph that has a strong correlation with the prediction. These explanations are not robust to noise because independently optimizing the correlation for a single input can easily overfit noise. Moreover, they do not align well with human intuition because removing an identified subgraph from an input graph does not necessarily change the prediction result. In this paper, we propose a novel method to generate robust counterfactual explanations on GNNs by explicitly modelling the common decision logic of GNNs on similar input graphs. Our explanations are naturally robust to noise because they are produced from the common decision boundaries of a GNN that govern the predictions of many similar input graphs. The explanations also align well with human intuition because removing the set of edges identified by an explanation from the input graph changes the prediction significantly. Exhaustive experiments on many public datasets demonstrate the superior performance of our method.",
+        "authors": [
+          "Mohit Bajaj",
+          "Lingyang Chu",
+          "Zi Yu Xue",
+          "Jian Pei",
+          "Lanjun Wang",
+          "Peter Cho-Ho Lam",
+          "Yong Zhang"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 163,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2107.04086",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2021/file/2c8c3a57383c63caef6724343eb62257-Paper.pdf",
+        "references": [
+          "https://openalex.org/W1533861849",
+          "https://openalex.org/W1665214252",
+          "https://openalex.org/W1677182931",
+          "https://openalex.org/W1849277567",
+          "https://openalex.org/W1977340881",
+          "https://openalex.org/W2009867031",
+          "https://openalex.org/W2029828838",
+          "https://openalex.org/W2056562706",
+          "https://openalex.org/W2072585422",
+          "https://openalex.org/W2110953678",
+          "https://openalex.org/W2138597123",
+          "https://openalex.org/W2147638953",
+          "https://openalex.org/W2156387975",
+          "https://openalex.org/W2161388792",
+          "https://openalex.org/W2169393322",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2776207810",
+          "https://openalex.org/W2788512147",
+          "https://openalex.org/W2803831897",
+          "https://openalex.org/W2891612330",
+          "https://openalex.org/W2914721378",
+          "https://openalex.org/W2914953695",
+          "https://openalex.org/W2920396325",
+          "https://openalex.org/W2945022594",
+          "https://openalex.org/W2951823788",
+          "https://openalex.org/W2962824341",
+          "https://openalex.org/W2962843949",
+          "https://openalex.org/W2962858109",
+          "https://openalex.org/W2963094133",
+          "https://openalex.org/W2964971928",
+          "https://openalex.org/W2970552844",
+          "https://openalex.org/W2971567992",
+          "https://openalex.org/W2972317931",
+          "https://openalex.org/W2974581576",
+          "https://openalex.org/W2979481854",
+          "https://openalex.org/W3026235644",
+          "https://openalex.org/W3032123378",
+          "https://openalex.org/W3033892090",
+          "https://openalex.org/W3038064289",
+          "https://openalex.org/W3093206758"
+        ],
+        "arxiv_id": "2107.04086",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013888888888888888,
+        "aliases": [
+          "https://openalex.org/W3179413940"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.44301,
+        "score": 2.44301
+      },
+      {
+        "id": "https://openalex.org/W3093206758",
+        "title": "PGM-Explainer: Probabilistic Graphical Model Explanations for Graph Neural Networks",
+        "doi": "https://doi.org/10.48550/arxiv.2010.05788",
+        "year": 2020,
+        "abstract": "In Graph Neural Networks (GNNs), the graph structure is incorporated into the learning of node representations. This complex structure makes explaining GNNs' predictions become much more challenging. In this paper, we propose PGM-Explainer, a Probabilistic Graphical Model (PGM) model-agnostic explainer for GNNs. Given a prediction to be explained, PGM-Explainer identifies crucial graph components and generates an explanation in form of a PGM approximating that prediction. Different from existing explainers for GNNs where the explanations are drawn from a set of linear functions of explained features, PGM-Explainer is able to demonstrate the dependencies of explained features in form of conditional probabilities. Our theoretical analysis shows that the PGM generated by PGM-Explainer includes the Markov-blanket of the target prediction, i.e. including all its statistical information. We also show that the explanation returned by PGM-Explainer contains the same set of independence statements in the perfect map. Our experiments on both synthetic and real-world datasets show that PGM-Explainer achieves better performance than existing explainers in many benchmark tasks.",
+        "authors": [
+          "Minh N. Vu",
+          "My T. Thai"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 516,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2010.05788",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/8fb134f258b1f7865a6ab2d935a897c9-Paper.pdf",
+        "references": [
+          "https://openalex.org/W114565888",
+          "https://openalex.org/W1787224781",
+          "https://openalex.org/W1970687027",
+          "https://openalex.org/W2123045220",
+          "https://openalex.org/W2129564794",
+          "https://openalex.org/W2169393322",
+          "https://openalex.org/W2282821441",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2553389628",
+          "https://openalex.org/W2585835859",
+          "https://openalex.org/W2594475271",
+          "https://openalex.org/W2605409611",
+          "https://openalex.org/W2618170429",
+          "https://openalex.org/W2618851150",
+          "https://openalex.org/W2624431344",
+          "https://openalex.org/W2748718876",
+          "https://openalex.org/W2786016794",
+          "https://openalex.org/W2787706614",
+          "https://openalex.org/W2788512147",
+          "https://openalex.org/W2805177834",
+          "https://openalex.org/W2811124557",
+          "https://openalex.org/W2939208918",
+          "https://openalex.org/W2947197489",
+          "https://openalex.org/W2962858109",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2970119293",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2979481854",
+          "https://openalex.org/W3007332492",
+          "https://openalex.org/W3048778589",
+          "https://openalex.org/W3080555959",
+          "https://openalex.org/W7237390737"
+        ],
+        "arxiv_id": "2010.05788",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014492753623188406,
+        "aliases": [
+          "https://openalex.org/W3093206758"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.3683,
+        "score": 2.3683
+      },
+      {
+        "id": "https://openalex.org/W4327813569",
+        "title": "Evaluating explainability for graph neural networks",
+        "doi": "https://doi.org/10.1038/s41597-023-01974-x",
+        "year": 2023,
+        "abstract": "As explanations are increasingly used to understand the behavior of graph neural networks (GNNs), evaluating the quality and reliability of GNN explanations is crucial. However, assessing the quality of GNN explanations is challenging as existing graph datasets have no or unreliable ground-truth explanations. Here, we introduce a synthetic graph data generator, SHAPEGGEN, which can generate a variety of benchmark datasets (e.g., varying graph sizes, degree distributions, homophilic vs. heterophilic graphs) accompanied by ground-truth explanations. The flexibility to generate diverse synthetic datasets and corresponding ground-truth explanations allows SHAPEGGEN to mimic the data in various real-world areas. We include SHAPEGGEN and several real-world graph datasets in a graph explainability library, GRAPHXAI. In addition to synthetic and real-world graph datasets with ground-truth explanations, GRAPHXAI provides data loaders, data processing functions, visualizers, GNN model implementations, and evaluation metrics to benchmark GNN explainability methods.",
+        "authors": [
+          "Chirag Agarwal",
+          "Owen Queen",
+          "Himabindu Lakkaraju",
+          "Marinka Žitnik"
+        ],
+        "venue": "Scientific Data",
+        "citations": 320,
+        "open_access": true,
+        "url": "https://doi.org/10.1038/s41597-023-01974-x",
+        "pdf_url": "https://www.nature.com/articles/s41597-023-01974-x.pdf",
+        "references": [
+          "https://openalex.org/W1757990252",
+          "https://openalex.org/W1909740415",
+          "https://openalex.org/W1977340881",
+          "https://openalex.org/W2008620264",
+          "https://openalex.org/W2011301426",
+          "https://openalex.org/W2101234009",
+          "https://openalex.org/W2124637492",
+          "https://openalex.org/W2132022337",
+          "https://openalex.org/W2153959628",
+          "https://openalex.org/W2162630660",
+          "https://openalex.org/W2169393322",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2594633041",
+          "https://openalex.org/W2786016794",
+          "https://openalex.org/W2907492528",
+          "https://openalex.org/W2918342466",
+          "https://openalex.org/W2947873642",
+          "https://openalex.org/W2970119293",
+          "https://openalex.org/W2972317931",
+          "https://openalex.org/W2979481854",
+          "https://openalex.org/W3000120900",
+          "https://openalex.org/W3002924435",
+          "https://openalex.org/W3017271475",
+          "https://openalex.org/W3021975806",
+          "https://openalex.org/W3080555959",
+          "https://openalex.org/W3091534907",
+          "https://openalex.org/W3093206758",
+          "https://openalex.org/W3093814892",
+          "https://openalex.org/W3094162143",
+          "https://openalex.org/W3098173972",
+          "https://openalex.org/W3103717137",
+          "https://openalex.org/W3105657048",
+          "https://openalex.org/W3114928288",
+          "https://openalex.org/W3116637551",
+          "https://openalex.org/W3126371003",
+          "https://openalex.org/W3133595540",
+          "https://openalex.org/W3136465512",
+          "https://openalex.org/W3158399077",
+          "https://openalex.org/W3169325548",
+          "https://openalex.org/W3181995918"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03149801587301587,
+        "aliases": [
+          "https://openalex.org/W4327813569"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.32938,
+        "score": 2.32938
+      },
+      {
+        "id": "https://arxiv.org/abs/2406.04548",
+        "arxiv_id": "2406.04548",
+        "title": "GNNAnatomy: Rethinking Model-Level Explanations for Graph Neural Networks",
+        "abstract": "Graph Neural Networks (GNNs) achieve outstanding performance across graph-based tasks but remain difficult to interpret. In this paper, we revisit foundational assumptions underlying model-level explanation methods for GNNs, namely: (1) maximizing classification confidence yields representative explanations, (2) a single explanation suffices for an entire class of graphs, and (3) explanations are inherently trustworthy. We identify pitfalls resulting from these assumptions: methods that optimize for classification confidence may overlook partially learned patterns; topological diversity across graph subsets within the same class is often underrepresented; and explanations alone offer limited support for building user trust when applied to new datasets or models. This paper introduces GNNAnatomy, a distillation-based method designed to generate explanations while avoiding these pitfalls. GNNAnatomy first characterizes graph topology using graphlets, a set of fundamental substructures. We then train a transparent multilayer perceptron surrogate to directly approximate GNN predictions based on the graphlet representations. By analyzing the weights assigned to each graphlet, we identify the most discriminative topologies, which serve as GNN explanations. To account for structural diversity within a class, GNNAnatomy generates explanations at the required granularity through an interface that supports human-AI teaming. This interface helps users identify subsets of graphs where distinct critical substructures drive class differentiation, enabling multi-grained explanations. Additionally, by enabling exploration and linking explanations back to input graphs, the interface fosters greater transparency and trust. We evaluate GNNAnatomy on both synthetic and real-world datasets through quantitative metrics and qualitative comparisons with state-of-the-art model-level explainable GNN methods.",
+        "year": 2024,
+        "published": "2024-06-06T23:09:54Z",
+        "authors": [
+          "Hsiao-Ying Lu",
+          "Yiran Li",
+          "Ujwal Pratap Krishna Kaluvakolanu Thyagarajan",
+          "Kwan-Liu Ma"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2406.04548",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2406.04548",
+        "pdf_url": "https://arxiv.org/pdf/2406.04548",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W1512140523",
+          "https://openalex.org/W2008857988",
+          "https://openalex.org/W2052262538",
+          "https://openalex.org/W2056562706",
+          "https://openalex.org/W2104812688",
+          "https://openalex.org/W2131681506",
+          "https://openalex.org/W2282821441",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2606462007",
+          "https://openalex.org/W2618851150",
+          "https://openalex.org/W2751731070",
+          "https://openalex.org/W2811124557",
+          "https://openalex.org/W2963300178",
+          "https://openalex.org/W2969396217",
+          "https://openalex.org/W2970447476",
+          "https://openalex.org/W2972317931",
+          "https://openalex.org/W2979481854",
+          "https://openalex.org/W2986308225",
+          "https://openalex.org/W3000120900",
+          "https://openalex.org/W3020930839",
+          "https://openalex.org/W3033892090",
+          "https://openalex.org/W3042313988",
+          "https://openalex.org/W3091534907",
+          "https://openalex.org/W3093206758",
+          "https://openalex.org/W3098173972",
+          "https://openalex.org/W3101369110",
+          "https://openalex.org/W3103717137",
+          "https://openalex.org/W3116637551",
+          "https://openalex.org/W3121087702",
+          "https://openalex.org/W3126371003",
+          "https://openalex.org/W3175201128",
+          "https://openalex.org/W3176894340",
+          "https://openalex.org/W3184370740",
+          "https://openalex.org/W3210378911",
+          "https://openalex.org/W3210611486",
+          "https://openalex.org/W3214353465",
+          "https://openalex.org/W4210513286",
+          "https://openalex.org/W4296413061",
+          "https://openalex.org/W4319311001",
+          "https://openalex.org/W4391128914"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: GNN explanation through evaluate real-world graph datasets not synthetic graphs",
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.032018442622950824,
+        "aliases": [
+          "https://arxiv.org/abs/2406.04548",
+          "https://openalex.org/W4399511754"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.27927,
+        "score": 2.27927
+      },
+      {
+        "id": "https://openalex.org/W4404863529",
+        "title": "Chiseling the Graph: An Edge-Sculpting Method for Explaining Graph Neural Networks",
+        "doi": "https://doi.org/10.21203/rs.3.rs-5414037/v1",
+        "year": 2024,
+        "abstract": "Graph Neural Networks (GNNs) leverage the structural properties of the graph to inform the architecture of the neural network, thus achieving improved accuracy in graph learning tasks. However, like many neural network models, GNNs face a significant challenge with interpretability. To mitigate this issue, recent works have developed post-hoc instance-level explanation methods that focus on identifying minimal and sufficient subgraphs which strongly influence GNN predictions. Approaches that build on the graph information bottleneck principle (GIB) to quantify minimality and sufficiency have received particular attention, and have been used in several state-of-the-art explanation mechanisms. This work identifies several fundamental issues in such quantifications, particularly a signaling issue in the sufficiency, and a redundancy issue in the minimality quantifications. These may lead to explanations that do not accurately reflect the rationale behind GNN decisions. To overcome these challenges, we propose a new objective function and explainer architecture, dubbed the SculptEdgeX. The SculptEdgeX framework assesses the sufficiency of an input subgraph by generating an in-distribution supergraph and evaluating its prediction accuracy when processed by the GNN. This involves an initial densification process that adds edges to the input graph, followed by a selective edge removal step — called edge sculpting — to produce an in-distribution supergraph. To ensure the in-distribution property, we pre-train a calibrator network that parametrizes the underlying distribution of a given graph, hence enabling us to compare the distribution parameters with those of the original input distribution. We validate our method through extensive experiments on both synthetic and real-world datasets, demonstrating the effectiveness of SculptEdgeX in producing informative explanations.",
+        "authors": [
+          "Tianchun Wang",
+          "Farhad Shirani",
+          "Xiaolong Zheng",
+          "Wei Dong Cheng",
+          "Haifeng Chen",
+          "Dongsheng Luo",
+          "X. D. Zhang"
+        ],
+        "venue": "Research Square",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.21203/rs.3.rs-5414037/v1",
+        "pdf_url": "https://www.researchsquare.com/article/rs-5414037/latest.pdf",
+        "references": [
+          "https://openalex.org/W2056562706",
+          "https://openalex.org/W2109737807",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2547875792",
+          "https://openalex.org/W2548228487",
+          "https://openalex.org/W2594633041",
+          "https://openalex.org/W2771655537",
+          "https://openalex.org/W2806115886",
+          "https://openalex.org/W2918342466",
+          "https://openalex.org/W2947873642",
+          "https://openalex.org/W2979481854",
+          "https://openalex.org/W2996268457",
+          "https://openalex.org/W3035739162",
+          "https://openalex.org/W3088751026",
+          "https://openalex.org/W3093206758",
+          "https://openalex.org/W3095746859",
+          "https://openalex.org/W3101620381",
+          "https://openalex.org/W3102419180",
+          "https://openalex.org/W3103717137",
+          "https://openalex.org/W3116637551",
+          "https://openalex.org/W3156338379",
+          "https://openalex.org/W3166798139",
+          "https://openalex.org/W3179413940",
+          "https://openalex.org/W3186377753",
+          "https://openalex.org/W3195415198",
+          "https://openalex.org/W3209008141",
+          "https://openalex.org/W3210188290",
+          "https://openalex.org/W3214353465",
+          "https://openalex.org/W4221146190",
+          "https://openalex.org/W4221152136",
+          "https://openalex.org/W4288099617",
+          "https://openalex.org/W4298185360",
+          "https://openalex.org/W4308671321",
+          "https://openalex.org/W4312252283",
+          "https://openalex.org/W4312645761",
+          "https://openalex.org/W4322716343",
+          "https://openalex.org/W4327813569",
+          "https://openalex.org/W4382239899",
+          "https://openalex.org/W4384643953",
+          "https://openalex.org/W4387214902"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014084507042253521,
+        "aliases": [
+          "https://openalex.org/W4404863529"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.26129,
+        "score": 2.26129
+      },
+      {
+        "id": "https://openalex.org/W3108823960",
+        "title": "Higher-Order Explanations of Graph Neural Networks via Relevant Walks",
+        "doi": "https://doi.org/10.1109/tpami.2021.3115452",
+        "year": 2021,
+        "abstract": "Graph Neural Networks (GNNs) are a popular approach for predicting graph structured data. As GNNs tightly entangle the input graph into the neural network structure, common explainable AI approaches are not applicable. To a large extent, GNNs have remained black-boxes for the user so far. In this paper, we show that GNNs can in fact be naturally explained using higher-order expansions, i.e., by identifying groups of edges that jointly contribute to the prediction. Practically, we find that such explanations can be extracted using a nested attribution scheme, where existing techniques such as layer-wise relevance propagation (LRP) can be applied at each step. The output is a collection of walks into the input graph that are relevant for the prediction. Our novel explanation method, which we denote by GNN-LRP, is applicable to a broad range of graph neural networks and lets us extract practically relevant insights on sentiment analysis of text data, structure-property relationships in quantum chemistry, and image classification.",
+        "authors": [
+          "Thomas Schnake",
+          "Oliver Eberle",
+          "Jonas Lederer",
+          "Shinichi Nakajima",
+          "Kristof T. Schütt",
+          "Klaus‐Robert Müller",
+          "Grégoire Montavon"
+        ],
+        "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "citations": 423,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/tpami.2021.3115452",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1662382123",
+          "https://openalex.org/W1686810756",
+          "https://openalex.org/W1787224781",
+          "https://openalex.org/W1849277567",
+          "https://openalex.org/W1996796871",
+          "https://openalex.org/W2080635178",
+          "https://openalex.org/W2102851236",
+          "https://openalex.org/W2116341502",
+          "https://openalex.org/W2124637492",
+          "https://openalex.org/W2173027866",
+          "https://openalex.org/W2195388612",
+          "https://openalex.org/W2240067561",
+          "https://openalex.org/W2251939518",
+          "https://openalex.org/W2282821441",
+          "https://openalex.org/W2346578521",
+          "https://openalex.org/W2483215953",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2527189750",
+          "https://openalex.org/W2558748708",
+          "https://openalex.org/W2591954064",
+          "https://openalex.org/W2594475271",
+          "https://openalex.org/W2594633041",
+          "https://openalex.org/W2600702321",
+          "https://openalex.org/W2606780347",
+          "https://openalex.org/W2612769033",
+          "https://openalex.org/W2612881151",
+          "https://openalex.org/W2616267373",
+          "https://openalex.org/W2624431344",
+          "https://openalex.org/W2657631929",
+          "https://openalex.org/W2726670313",
+          "https://openalex.org/W2756203131",
+          "https://openalex.org/W2778051509",
+          "https://openalex.org/W2786016794",
+          "https://openalex.org/W2798749466",
+          "https://openalex.org/W2811124557",
+          "https://openalex.org/W2811215593",
+          "https://openalex.org/W2891365537",
+          "https://openalex.org/W2891612330",
+          "https://openalex.org/W2892094955",
+          "https://openalex.org/W2894175828"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.012195121951219513,
+        "aliases": [
+          "https://openalex.org/W3108823960"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.23218,
+        "score": 2.23218
+      },
+      {
+        "id": "https://openalex.org/W3033892090",
+        "title": "XGNN: Towards Model-Level Explanations of Graph Neural Networks",
+        "doi": "https://doi.org/10.1145/3394486.3403085",
+        "year": 2020,
+        "abstract": "Graphs neural networks (GNNs) learn node features by aggregating and combining neighbor information, which have achieved promising performance on many graph tasks. However, GNNs are mostly treated as black-boxes and lack human intelligible explanations. Thus, they cannot be fully trusted and used in certain application domains if GNN models cannot be explained. In this work, we propose a novel approach, known as XGNN, to interpret GNNs at the model-level. Our approach can provide high-level insights and generic understanding of how GNNs work. In particular, we propose to explain GNNs by training a graph generator so that the generated graph patterns maximize a certain prediction of the model. We formulate the graph generation as a reinforcement learning task, where for each step, the graph generator predicts how to add an edge into the current graph. The graph generator is trained via a policy gradient method based on information from the trained GNNs. In addition, we incorporate several graph rules to encourage the generated graphs to be valid. Experimental results on both synthetic and real-world datasets show that our proposed methods help understand and verify the trained GNNs. Furthermore, our experimental results indicate that the generated graphs can provide guidance on how to improve the trained GNNs.",
+        "authors": [
+          "Hao Yuan",
+          "Jiliang Tang",
+          "Xia Hu",
+          "Shuiwang Ji"
+        ],
+        "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+        "citations": 599,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3394486.3403085",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3394486.3403085",
+        "references": [
+          "https://openalex.org/W1599969036",
+          "https://openalex.org/W1787224781",
+          "https://openalex.org/W1849277567",
+          "https://openalex.org/W1932198206",
+          "https://openalex.org/W2056562706",
+          "https://openalex.org/W2061425021",
+          "https://openalex.org/W2083844448",
+          "https://openalex.org/W2110699703",
+          "https://openalex.org/W2123045220",
+          "https://openalex.org/W2132022337",
+          "https://openalex.org/W2153624566",
+          "https://openalex.org/W2155027007",
+          "https://openalex.org/W2169393322",
+          "https://openalex.org/W2295107390",
+          "https://openalex.org/W2440159969",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2557449848",
+          "https://openalex.org/W2594475271",
+          "https://openalex.org/W2606462007",
+          "https://openalex.org/W2606780347",
+          "https://openalex.org/W2618625858",
+          "https://openalex.org/W2619351609",
+          "https://openalex.org/W2624431344",
+          "https://openalex.org/W2626639386",
+          "https://openalex.org/W2786103815",
+          "https://openalex.org/W2786722833",
+          "https://openalex.org/W2787740662",
+          "https://openalex.org/W2788512147",
+          "https://openalex.org/W2788919350",
+          "https://openalex.org/W2805177834",
+          "https://openalex.org/W2899771611",
+          "https://openalex.org/W2904479140",
+          "https://openalex.org/W2939208918",
+          "https://openalex.org/W2947873642",
+          "https://openalex.org/W2962858109",
+          "https://openalex.org/W2963169753",
+          "https://openalex.org/W2963639956",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2964268978",
+          "https://openalex.org/W2970119293"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W3033892090"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.19085,
+        "score": 2.19085
+      },
+      {
+        "id": "https://openalex.org/W3103717137",
+        "title": "Parameterized Explainer for Graph Neural Network",
+        "doi": "https://doi.org/10.48550/arxiv.2011.04573",
+        "year": 2020,
+        "abstract": "Despite recent progress in Graph Neural Networks (GNNs), explaining predictions made by GNNs remains a challenging open problem. The leading method independently addresses the local explanations (i.e., important subgraph structure and node features) to interpret why a GNN model makes the prediction for a single instance, e.g. a node or a graph. As a result, the explanation generated is painstakingly customized for each instance. The unique explanation interpreting each instance independently is not sufficient to provide a global understanding of the learned GNN model, leading to a lack of generalizability and hindering it from being used in the inductive setting. Besides, as it is designed for explaining a single instance, it is challenging to explain a set of instances naturally (e.g., graphs of a given class). In this study, we address these key challenges and propose PGExplainer, a parameterized explainer for GNNs. PGExplainer adopts a deep neural network to parameterize the generation process of explanations, which enables PGExplainer a natural approach to explaining multiple instances collectively. Compared to the existing work, PGExplainer has better generalization ability and can be utilized in an inductive setting easily. Experiments on both synthetic and real-life datasets show highly competitive performance with up to 24.7\\% relative improvement in AUC on explaining graph classification over the leading baseline.",
+        "authors": [
+          "Dongsheng Luo",
+          "Wei Xin Cheng",
+          "Dongkuan Xu",
+          "Wenchao Yu",
+          "Bo Zong",
+          "Haifeng Chen",
+          "Xiang Zhang"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 1070,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2011.04573",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/e37b08dd3015330dcbb5d6663667b8b8-Paper.pdf",
+        "references": [
+          "https://openalex.org/W1492230849",
+          "https://openalex.org/W1501856433",
+          "https://openalex.org/W1662382123",
+          "https://openalex.org/W1996796871",
+          "https://openalex.org/W2024729467",
+          "https://openalex.org/W2056562706",
+          "https://openalex.org/W2066459332",
+          "https://openalex.org/W2101491865",
+          "https://openalex.org/W2111708605",
+          "https://openalex.org/W2116341502",
+          "https://openalex.org/W2139391136",
+          "https://openalex.org/W2282821441",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2547875792",
+          "https://openalex.org/W2548228487",
+          "https://openalex.org/W2562979205",
+          "https://openalex.org/W2594633041",
+          "https://openalex.org/W2606462007",
+          "https://openalex.org/W2606780347",
+          "https://openalex.org/W2618851150",
+          "https://openalex.org/W2619351609",
+          "https://openalex.org/W2624431344",
+          "https://openalex.org/W2724999822",
+          "https://openalex.org/W2766453196",
+          "https://openalex.org/W2783981490",
+          "https://openalex.org/W2788199784",
+          "https://openalex.org/W2788512147",
+          "https://openalex.org/W2794980531",
+          "https://openalex.org/W2806115886",
+          "https://openalex.org/W2807021761",
+          "https://openalex.org/W2890991187",
+          "https://openalex.org/W2894175828",
+          "https://openalex.org/W2914721378",
+          "https://openalex.org/W2944850456",
+          "https://openalex.org/W2945420892",
+          "https://openalex.org/W2952621348",
+          "https://openalex.org/W2962946486",
+          "https://openalex.org/W2963017945",
+          "https://openalex.org/W2963208207",
+          "https://openalex.org/W2963492126"
+        ],
+        "arxiv_id": "2011.04573",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013157894736842105,
+        "aliases": [
+          "https://openalex.org/W3103717137"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.17361,
+        "score": 2.17361
+      },
+      {
+        "id": "https://openalex.org/W4287118279",
+        "title": "Probing GNN Explainers: A Rigorous Theoretical and Empirical Analysis of GNN Explanation Methods",
+        "doi": "https://doi.org/10.48550/arxiv.2106.09078",
+        "year": 2022,
+        "abstract": "As Graph Neural Networks (GNNs) are increasingly being employed in critical real-world applications, several methods have been proposed in recent literature to explain the predictions of these models. However, there has been little to no work on systematically analyzing the reliability of these methods. Here, we introduce the first-ever theoretical analysis of the reliability of state-of-the-art GNN explanation methods. More specifically, we theoretically analyze the behavior of various state-of-the-art GNN explanation methods with respect to several desirable properties (e.g., faithfulness, stability, and fairness preservation) and establish upper bounds on the violation of these properties. We also empirically validate our theoretical results using extensive experimentation with nine real-world graph datasets. Our empirical results further shed light on several interesting insights about the behavior of state-of-the-art GNN explanation methods.",
+        "authors": [
+          "Chirag Agarwal",
+          "Marinka Žitnik",
+          "Himabindu Lakkaraju"
+        ],
+        "venue": "International Conference on Artificial Intelligence and Statistics",
+        "citations": 66,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2106.09078",
+        "pdf_url": "https://proceedings.mlr.press/v151/agarwal22b/agarwal22b.pdf",
+        "references": [
+          "https://openalex.org/W1638081485",
+          "https://openalex.org/W1979958697",
+          "https://openalex.org/W2056562706",
+          "https://openalex.org/W2105465844",
+          "https://openalex.org/W2153959628",
+          "https://openalex.org/W2162630660",
+          "https://openalex.org/W2168190036",
+          "https://openalex.org/W2169393322",
+          "https://openalex.org/W2530395818",
+          "https://openalex.org/W2594633041",
+          "https://openalex.org/W2786016794",
+          "https://openalex.org/W2796892552",
+          "https://openalex.org/W2912477312",
+          "https://openalex.org/W2918342466",
+          "https://openalex.org/W2947873642",
+          "https://openalex.org/W2951476734",
+          "https://openalex.org/W2972059645",
+          "https://openalex.org/W2972317931",
+          "https://openalex.org/W2979481854",
+          "https://openalex.org/W2988346595",
+          "https://openalex.org/W2998313947",
+          "https://openalex.org/W3000208741",
+          "https://openalex.org/W3002924435",
+          "https://openalex.org/W3013882617",
+          "https://openalex.org/W3021975806",
+          "https://openalex.org/W3033892090",
+          "https://openalex.org/W3041877813",
+          "https://openalex.org/W3091534907",
+          "https://openalex.org/W3093206758",
+          "https://openalex.org/W3094162143",
+          "https://openalex.org/W3098173972",
+          "https://openalex.org/W3102742482",
+          "https://openalex.org/W3103453294",
+          "https://openalex.org/W3103717137",
+          "https://openalex.org/W3108823960",
+          "https://openalex.org/W3121980643",
+          "https://openalex.org/W3130948427",
+          "https://openalex.org/W3131925747",
+          "https://openalex.org/W3133595540",
+          "https://openalex.org/W3154992862"
+        ],
+        "arxiv_id": "2106.09078",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs",
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03970501147383226,
+        "aliases": [
+          "https://openalex.org/W4287118279"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.17084,
+        "score": 2.17084
+      },
+      {
+        "id": "https://openalex.org/W4221148418",
+        "title": "Explainability in Graph Neural Networks: An Experimental Survey",
+        "doi": "https://doi.org/10.48550/arxiv.2203.09258",
+        "year": 2022,
+        "abstract": "Graph neural networks (GNNs) have been extensively developed for graph representation learning in various application domains. However, similar to all other neural networks models, GNNs suffer from the black-box problem as people cannot understand the mechanism underlying them. To solve this problem, several GNN explainability methods have been proposed to explain the decisions made by GNNs. In this survey, we give an overview of the state-of-the-art GNN explainability methods and how they are evaluated. Furthermore, we propose a new evaluation metric and conduct thorough experiments to compare GNN explainability methods on real world datasets. We also suggest future directions for GNN explainability.",
+        "authors": [
+          "Peibo Li",
+          "Yixing Yang",
+          "Maurice Pagnucco",
+          "Yang Song"
+        ],
+        "venue": "arXiv",
+        "citations": 48,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2203.09258",
+        "pdf_url": "https://arxiv.org/pdf/2203.09258",
+        "references": [
+          "https://openalex.org/W1951216520",
+          "https://openalex.org/W2013587512",
+          "https://openalex.org/W2026905436",
+          "https://openalex.org/W2056562706",
+          "https://openalex.org/W2083844448",
+          "https://openalex.org/W2123045220",
+          "https://openalex.org/W2153959628",
+          "https://openalex.org/W2162630660",
+          "https://openalex.org/W2168190036",
+          "https://openalex.org/W2169393322",
+          "https://openalex.org/W2195388612",
+          "https://openalex.org/W2282821441",
+          "https://openalex.org/W2292919134",
+          "https://openalex.org/W2295107390",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2594183968",
+          "https://openalex.org/W2605409611",
+          "https://openalex.org/W2618851150",
+          "https://openalex.org/W2766447205",
+          "https://openalex.org/W2771655537",
+          "https://openalex.org/W2776207810",
+          "https://openalex.org/W2786715987",
+          "https://openalex.org/W2787132559",
+          "https://openalex.org/W2884585870",
+          "https://openalex.org/W2914721378",
+          "https://openalex.org/W2945976633",
+          "https://openalex.org/W2947873642",
+          "https://openalex.org/W2950697450",
+          "https://openalex.org/W2959587146",
+          "https://openalex.org/W2962858109",
+          "https://openalex.org/W2968210605",
+          "https://openalex.org/W2968734407",
+          "https://openalex.org/W2971048680",
+          "https://openalex.org/W2972317931",
+          "https://openalex.org/W2976040872",
+          "https://openalex.org/W2979481854",
+          "https://openalex.org/W2980013009",
+          "https://openalex.org/W2981731882",
+          "https://openalex.org/W2985331920",
+          "https://openalex.org/W3006750212"
+        ],
+        "arxiv_id": "2203.09258",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.026144907723855092,
+        "aliases": [
+          "https://openalex.org/W4221148418"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.13543,
+        "score": 2.13543
+      },
+      {
+        "id": "https://openalex.org/W4398420451",
+        "title": "GraphXAI",
+        "doi": "https://doi.org/10.7910/dvn/kulos8",
+        "year": 2022,
+        "abstract": "As post hoc explanations are increasingly used to understand the behavior of Graph Neural Networks (GNNs), it becomes crucial to evaluate the quality and reliability of GNN explanations. However, assessing the quality of GNN explanations is challenging as existing graph datasets have no or unreliable ground-truth explanations for a given task. Here, we introduce a synthetic graph data generator, ShapeGGen, which can generate a variety of benchmark datasets (e.g., varying graph sizes, degree distributions, homophilic vs. heterophilic graphs) accompanied by ground-truth explanations. Further, the flexibility to generate diverse synthetic datasets and corresponding ground-truth explanations allows us to mimic the data generated by various real-world applications. We include ShapeGGen and additional XAI-ready real-world graph datasets into an open-source graph explainability library, GraphXAI. In addition, GraphXAI provides a broader ecosystem of data loaders, data processing functions, synthetic and real-world graph datasets with ground-truth explanations, visualizers, GNN model implementations, and a set of evaluation metrics to benchmark the performance of any given GNN explainer.",
+        "authors": [
+          "Owen Queen"
+        ],
+        "venue": "Harvard Dataverse",
+        "citations": 2,
+        "open_access": true,
+        "url": "https://doi.org/10.7910/dvn/kulos8",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.020309278350515464,
+        "aliases": [
+          "https://openalex.org/W4398420451"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.08119,
+        "score": 2.08119
+      },
+      {
+        "id": "https://openalex.org/W3169325548",
+        "title": "When Comparing to Ground Truth is Wrong: On Evaluating GNN Explanation Methods",
+        "doi": "https://doi.org/10.1145/3447548.3467283",
+        "year": 2021,
+        "abstract": "We study the evaluation of graph explanation methods. The state of the art to evaluate explanation methods is to first train a GNN, then generate explanations, and finally compare those explanations with the ground truth. We show five pitfalls that sabotage this pipeline because the GNN does not use the ground-truth edges. Thus, the explanation method cannot detect the ground truth. We propose three novel benchmarks: (i) pattern detection, (ii) community detection, and (iii) handling negative evidence and gradient saturation. In a re-evaluation of state-of-the-art explanation methods, we show paths for improving existing methods and highlight further paths for GNN explanation research.",
+        "authors": [
+          "Lukas Faber",
+          "Amin K. Moghaddam",
+          "Roger P. Wattenhofer"
+        ],
+        "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+        "citations": 96,
+        "open_access": false,
+        "url": "https://doi.org/10.1145/3447548.3467283",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1849277567",
+          "https://openalex.org/W1932742904",
+          "https://openalex.org/W2027731328",
+          "https://openalex.org/W2056562706",
+          "https://openalex.org/W2282821441",
+          "https://openalex.org/W2561715562",
+          "https://openalex.org/W2594183968",
+          "https://openalex.org/W2605409611",
+          "https://openalex.org/W2606780347",
+          "https://openalex.org/W2803678876",
+          "https://openalex.org/W2803831897",
+          "https://openalex.org/W2891503716",
+          "https://openalex.org/W2914103174",
+          "https://openalex.org/W2918342466",
+          "https://openalex.org/W2934842096",
+          "https://openalex.org/W2947873642",
+          "https://openalex.org/W2962858109",
+          "https://openalex.org/W2968210605",
+          "https://openalex.org/W2979481854",
+          "https://openalex.org/W3006206211",
+          "https://openalex.org/W3015283273",
+          "https://openalex.org/W3019407432",
+          "https://openalex.org/W3021975806",
+          "https://openalex.org/W3042313988",
+          "https://openalex.org/W3085380432",
+          "https://openalex.org/W3093206758",
+          "https://openalex.org/W3094162143",
+          "https://openalex.org/W3116637551",
+          "https://openalex.org/W4287331425"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.027031963470319637,
+        "aliases": [
+          "https://openalex.org/W3169325548"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.05598,
+        "score": 2.05598
+      },
+      {
+        "id": "https://openalex.org/W4321485252",
+        "title": "Cooperative Explanations of Graph Neural Networks",
+        "doi": "https://doi.org/10.1145/3539597.3570378",
+        "year": 2023,
+        "abstract": "With the growing success of graph neural networks (GNNs), the explainability of GNN is attracting considerable attention. Current explainers mostly leverage feature attribution and selection to explain a prediction. By tracing the importance of input features, they select the salient subgraph as the explanation. However, their explainability is at the granularity of input features only, and cannot reveal the usefulness of hidden neurons. This inherent limitation makes the explainers fail to scrutinize the model behavior thoroughly, resulting in unfaithful explanations. In this work, we explore the explainability of GNNs at the granularity of both input features and hidden neurons. To this end, we propose an explainer-agnostic framework, Cooperative GNN Explanation (CGE) to generate the explanatory subgraph and subnetwork simultaneously, which jointly explain how the GNN model arrived at its prediction. Specifically, it first initializes the importance scores of input features and hidden neurons with masking networks. Then it iteratively retrains the importance scores, refining the salient subgraph and subnetwork by discarding low-scored features and neurons in each iteration. Through such cooperative learning, CGE not only generates faithful and concise explanations, but also exhibits how the salient information flows by activating and deactivating neurons. We conduct extensive experiments on both synthetic and real-world datasets, validating the superiority of CGE over state-of-the-art approaches. Code is available at https://github.com/MangoKiller/CGE_demo.",
+        "authors": [
+          "Junfeng Fang",
+          "Xiang Wang",
+          "An Zhang",
+          "Zemin Liu",
+          "Xiangnan He",
+          "Tat‐Seng Chua"
+        ],
+        "venue": "ACM International Conference on Web Search and Data Mining (WSDM)",
+        "citations": 46,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3539597.3570378",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3539597.3570378",
+        "references": [
+          "https://openalex.org/W1492230849",
+          "https://openalex.org/W1977340881",
+          "https://openalex.org/W1985690171",
+          "https://openalex.org/W2007339694",
+          "https://openalex.org/W2282821441",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2558460151",
+          "https://openalex.org/W2766453196",
+          "https://openalex.org/W2788199784",
+          "https://openalex.org/W2788919350",
+          "https://openalex.org/W2811124557",
+          "https://openalex.org/W2907492528",
+          "https://openalex.org/W2945976633",
+          "https://openalex.org/W2947873642",
+          "https://openalex.org/W2970119293",
+          "https://openalex.org/W2970929262",
+          "https://openalex.org/W2979481854",
+          "https://openalex.org/W2984323660",
+          "https://openalex.org/W2996074092",
+          "https://openalex.org/W2999693458",
+          "https://openalex.org/W3007332492",
+          "https://openalex.org/W3008455288",
+          "https://openalex.org/W3015616869",
+          "https://openalex.org/W3021338900",
+          "https://openalex.org/W3028772300",
+          "https://openalex.org/W3082665562",
+          "https://openalex.org/W3093206758",
+          "https://openalex.org/W3102419180",
+          "https://openalex.org/W3103717137",
+          "https://openalex.org/W3116637551",
+          "https://openalex.org/W3126371003",
+          "https://openalex.org/W3129711340",
+          "https://openalex.org/W3156338379",
+          "https://openalex.org/W3161597531",
+          "https://openalex.org/W3214353465",
+          "https://openalex.org/W4221152136",
+          "https://openalex.org/W4283065718",
+          "https://openalex.org/W4285134706",
+          "https://openalex.org/W4290948450",
+          "https://openalex.org/W4298289240"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.01282051282051282,
+        "aliases": [
+          "https://openalex.org/W4321485252"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.04897,
+        "score": 2.04897
+      },
+      {
+        "id": "https://openalex.org/W4221150275",
+        "title": "GraphWorld: Fake Graphs Bring Real Insights for GNNs",
+        "doi": "https://doi.org/10.1145/3534678.3539203",
+        "year": 2022,
+        "abstract": "Despite advances in the field of Graph Neural Networks (GNNs), only a small number (~5) of datasets are currently used to evaluate new models. This continued reliance on a handful of datasets provides minimal insight into the performance differences between models, and is especially challenging for industrial practitioners who are likely to have datasets which are very different from academic benchmarks. In the course of our work on GNN infrastructure and open-source software at Google, we have sought to develop benchmarks that are robust, tunable, scalable, and generalizable. In this work we introduce GraphWorld, a novel methodology and system for benchmarking GNN models on an arbitrarily-large population ofsynthetic graphs for any conceivable GNN task. GraphWorld allows a user to efficiently generate a world with millions of statistically diverse datasets. It is accessible, scalable, and easy to use. GraphWorld can be run on a single machine without specialized hardware, or it can be easily scaled up to run on arbitrary clusters or cloud frameworks. Using GraphWorld, a user has fine-grained control over graph generator parameters, and can benchmark arbitrary GNN models with built-in hyperparameter tuning. We present insights from GraphWorld experiments regarding the performance characteristics of thirteen GNN models and baselines over millions of benchmark datasets. We further show that GraphWorld efficiently explores regions of benchmark dataset space uncovered by standard benchmarks, revealing comparisons between models that have not been historically obtainable. Using GraphWorld, we also are able to study in-detail the relationship between graph properties and task performance metrics, which is nearly impossible with the classic collection of real-world benchmarks.",
+        "authors": [
+          "John Palowitch",
+          "Anton Tsitsulin",
+          "Brandon A. Mayer",
+          "Bryan Perozzi"
+        ],
+        "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+        "citations": 86,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3534678.3539203",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3534678.3539203",
+        "references": [
+          "https://openalex.org/W1987869189",
+          "https://openalex.org/W1996881001",
+          "https://openalex.org/W2007444087",
+          "https://openalex.org/W2018045523",
+          "https://openalex.org/W2037705937",
+          "https://openalex.org/W2066636486",
+          "https://openalex.org/W2119998616",
+          "https://openalex.org/W2123402141",
+          "https://openalex.org/W2154454189",
+          "https://openalex.org/W2294347342",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2611775752",
+          "https://openalex.org/W2624431344",
+          "https://openalex.org/W2766453196",
+          "https://openalex.org/W2798643531",
+          "https://openalex.org/W2806021783",
+          "https://openalex.org/W2881747041",
+          "https://openalex.org/W2894175828",
+          "https://openalex.org/W2900470550",
+          "https://openalex.org/W2907492528",
+          "https://openalex.org/W2912636151",
+          "https://openalex.org/W2916106175",
+          "https://openalex.org/W2918342466",
+          "https://openalex.org/W2954380329",
+          "https://openalex.org/W2957191877",
+          "https://openalex.org/W2962756421",
+          "https://openalex.org/W2993086250",
+          "https://openalex.org/W2995983896",
+          "https://openalex.org/W3005043394",
+          "https://openalex.org/W3007332492",
+          "https://openalex.org/W3016828850",
+          "https://openalex.org/W3021975806",
+          "https://openalex.org/W3022208364",
+          "https://openalex.org/W3034850762",
+          "https://openalex.org/W3034946435",
+          "https://openalex.org/W3040115141",
+          "https://openalex.org/W3042313988",
+          "https://openalex.org/W3093814892",
+          "https://openalex.org/W3098230582",
+          "https://openalex.org/W3112486745"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [],
+        "rrf": 0.028169014084507043,
+        "aliases": [
+          "https://openalex.org/W4221150275"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.99599,
+        "score": 1.99599
+      },
+      {
+        "id": "https://openalex.org/W4224309172",
+        "title": "Learning and Evaluating Graph Neural Network Explanations based on Counterfactual and Factual Reasoning",
+        "doi": "https://doi.org/10.1145/3485447.3511948",
+        "year": 2022,
+        "abstract": "Structural data well exists in Web applications, such as social networks in social media, citation networks in academic websites, and threads data in online forums. Due to the complex topology, it is difficult to process and make use of the rich information within such data. Graph Neural Networks (GNNs) have shown great advantages on learning representations for structural data. However, the non-transparency of the deep learning models makes it non-trivial to explain and interpret the predictions made by GNNs. Meanwhile, it is also a big challenge to evaluate the GNN explanations, since in many cases, the ground-truth explanations are unavailable. In this paper, we take insights of Counterfactual and Factual (CF2) reasoning from causal inference theory, to solve both the learning and evaluation problems in explainable GNNs. For generating explanations, we propose a model-agnostic framework by formulating an optimization problem based on both of the two casual perspectives. This distinguishes CF2 from previous explainable GNNs that only consider one of them. Another contribution of the work is the evaluation of GNN explanations. For quantitatively evaluating the generated explanations without the requirement of ground-truth, we design metrics based on Counterfactual and Factual reasoning to evaluate the necessity and sufficiency of the explanations. Experiments show that no matter ground-truth explanations are available or not, CF2 generates better explanations than previous state-of-the-art methods on real-world datasets. Moreover, the statistic analysis justifies the correlation between the performance on ground-truth evaluation and our proposed metrics.",
+        "authors": [
+          "Juntao Tan",
+          "Shijie Geng",
+          "Zuohui Fu",
+          "Yingqiang Ge",
+          "Shuyuan Xu",
+          "Yunqi Li",
+          "Yongfeng Zhang"
+        ],
+        "venue": "International World Wide Web Conference (WWW)",
+        "citations": 214,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3485447.3511948",
+        "pdf_url": "https://arxiv.org/pdf/2202.08816",
+        "references": [
+          "https://openalex.org/W1908728294",
+          "https://openalex.org/W1979354511",
+          "https://openalex.org/W2008857988",
+          "https://openalex.org/W2056562706",
+          "https://openalex.org/W2070902649",
+          "https://openalex.org/W2129131372",
+          "https://openalex.org/W2152184085",
+          "https://openalex.org/W2153959628",
+          "https://openalex.org/W2164452299",
+          "https://openalex.org/W2169393322",
+          "https://openalex.org/W2282821441",
+          "https://openalex.org/W2562979205",
+          "https://openalex.org/W2605409611",
+          "https://openalex.org/W2798431140",
+          "https://openalex.org/W2798435682",
+          "https://openalex.org/W2878885168",
+          "https://openalex.org/W2947873642",
+          "https://openalex.org/W2950275995",
+          "https://openalex.org/W2962816513",
+          "https://openalex.org/W2962858109",
+          "https://openalex.org/W2963767865",
+          "https://openalex.org/W2972317931",
+          "https://openalex.org/W2979481854",
+          "https://openalex.org/W3000120900",
+          "https://openalex.org/W3016419862",
+          "https://openalex.org/W3024683329",
+          "https://openalex.org/W3033892090",
+          "https://openalex.org/W3035017890",
+          "https://openalex.org/W3038757991",
+          "https://openalex.org/W3043865406",
+          "https://openalex.org/W3103717137",
+          "https://openalex.org/W3104142662",
+          "https://openalex.org/W3116637551",
+          "https://openalex.org/W3117696238",
+          "https://openalex.org/W3144386677",
+          "https://openalex.org/W3156338379",
+          "https://openalex.org/W3172136722",
+          "https://openalex.org/W3175536494",
+          "https://openalex.org/W3177934633",
+          "https://openalex.org/W3187467055"
+        ],
+        "arxiv_id": "2202.08816",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [],
+        "rrf": 0.014925373134328358,
+        "aliases": [
+          "https://openalex.org/W4224309172"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.96142,
+        "score": 1.96142
+      },
+      {
+        "id": "https://openalex.org/W7133234814",
+        "title": "Beyond Real-World Benchmark Datasets: An Empirical Study of Node Classification with GNNs",
+        "doi": "https://doi.org/10.52202/068431-0402",
+        "year": 2022,
+        "abstract": "Graph Neural Networks (GNNs) have achieved great success on a node classification task. Despite the broad interest in developing and evaluating GNNs, they have been assessed with limited benchmark datasets. As a result, the existing evaluation of GNNs lacks fine-grained analysis from various characteristics of graphs. Motivated by this, we conduct extensive experiments with a synthetic graph generator that can generate graphs having controlled characteristics for fine-grained analysis. Our empirical studies clarify the strengths and weaknesses of GNNs from four major characteristics of real-world graphs with class labels of nodes, i.e., 1) class size distributions (balanced vs. imbalanced), 2) edge connection proportions between classes (homophilic vs. heterophilic), 3) attribute values (biased vs. random), and 4) graph sizes (small vs. large). In addition, to foster future research on GNNs, we publicly release our codebase that allows users to evaluate various GNNs with various graphs. We hope this work offers interesting insights for future research.",
+        "authors": [
+          "Seiji Maekawa",
+          "Koki Noda",
+          "Yuya Sasaki",
+          "Makoto Onizuka"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 43,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/068431-0402",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2118978333",
+          "https://openalex.org/W2315403234",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2558460151",
+          "https://openalex.org/W2624431344",
+          "https://openalex.org/W2804057010",
+          "https://openalex.org/W2883384506",
+          "https://openalex.org/W2900470550",
+          "https://openalex.org/W2900763475",
+          "https://openalex.org/W2904642422",
+          "https://openalex.org/W2907492528",
+          "https://openalex.org/W2916106175",
+          "https://openalex.org/W2961295589",
+          "https://openalex.org/W2995509042",
+          "https://openalex.org/W3005050348",
+          "https://openalex.org/W3007332492",
+          "https://openalex.org/W3011667710",
+          "https://openalex.org/W3019011053",
+          "https://openalex.org/W3021975806",
+          "https://openalex.org/W3024961463",
+          "https://openalex.org/W3090016979",
+          "https://openalex.org/W3090999459",
+          "https://openalex.org/W3093814892",
+          "https://openalex.org/W3108911915",
+          "https://openalex.org/W3125542198",
+          "https://openalex.org/W3134509497",
+          "https://openalex.org/W3144257051",
+          "https://openalex.org/W3152893301",
+          "https://openalex.org/W3162380333",
+          "https://openalex.org/W3165435112",
+          "https://openalex.org/W3171389163",
+          "https://openalex.org/W3176640980",
+          "https://openalex.org/W3200513127",
+          "https://openalex.org/W3208238874",
+          "https://openalex.org/W4206482253",
+          "https://openalex.org/W4221150249",
+          "https://openalex.org/W4221150275",
+          "https://openalex.org/W4285378361",
+          "https://openalex.org/W7223762255",
+          "https://openalex.org/W7237385227"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs",
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [],
+        "rrf": 0.039926739926739924,
+        "aliases": [
+          "https://openalex.org/W7133234814"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.95227,
+        "score": 1.95227
+      },
+      {
+        "id": "https://openalex.org/W2996084050",
+        "title": "Measuring and Improving the Use of Graph Information in Graph Neural Networks",
+        "doi": "https://doi.org/10.48550/arxiv.2206.13170",
+        "year": 2020,
+        "abstract": "Graph neural networks (GNNs) have been widely used for representation learning on graph data. However, there is limited understanding on how much performance GNNs actually gain from graph data. This paper introduces a context-surrounding GNN framework and proposes two smoothness metrics to measure the quantity and quality of information obtained from graph data. A new GNN model, called CS-GNN, is then designed to improve the use of graph information based on the smoothness values of a graph. CS-GNN is shown to achieve better performance than existing methods in different types of real graphs.",
+        "authors": [
+          "Yifan Hou",
+          "Jian Zhang",
+          "James Sheung-Chak Cheng",
+          "Kaili Ma",
+          "Richard T. B. Ma",
+          "Hongzhi Chen",
+          "Ming-Chang Yang"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 102,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2206.13170",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W67413104",
+          "https://openalex.org/W1965555277",
+          "https://openalex.org/W2027731328",
+          "https://openalex.org/W2044744030",
+          "https://openalex.org/W2140408177",
+          "https://openalex.org/W2142498761",
+          "https://openalex.org/W2153959628",
+          "https://openalex.org/W2154851992",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2581887665",
+          "https://openalex.org/W2607500032",
+          "https://openalex.org/W2624431344",
+          "https://openalex.org/W2751808960",
+          "https://openalex.org/W2765407302",
+          "https://openalex.org/W2788667846",
+          "https://openalex.org/W2792234394",
+          "https://openalex.org/W2796431263",
+          "https://openalex.org/W2950407619",
+          "https://openalex.org/W2951486171",
+          "https://openalex.org/W2962946486",
+          "https://openalex.org/W2963175158",
+          "https://openalex.org/W2992240171",
+          "https://openalex.org/W7237385227",
+          "https://openalex.org/W7237390737"
+        ],
+        "arxiv_id": "2206.13170",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [],
+        "rrf": 0.02817460317460317,
+        "aliases": [
+          "https://openalex.org/W2996084050"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.93381,
+        "score": 1.93381
+      },
+      {
+        "id": "https://openalex.org/W7133207447",
+        "title": "Task-Agnostic Graph Explanations",
+        "doi": "https://doi.org/10.52202/068431-0874",
+        "year": 2022,
+        "abstract": "Graph Neural Networks (GNNs) have emerged as powerful tools to encode graph-structured data. Due to their broad applications, there is an increasing need to develop tools to explain how GNNs make decisions given graph-structured data. Existing learning-based GNN explanation approaches are task-specific in training and hence suffer from crucial drawbacks. Specifically, they are incapable of producing explanations for a multitask prediction model with a single explainer. They are also unable to provide explanations in cases where the GNN is trained in a self-supervised manner, and the resulting representations are used in future downstream tasks. To address these limitations, we propose a Task-Agnostic GNN Explainer (TAGE) that is independent of downstream models and trained under self-supervision with no knowledge of downstream tasks. TAGE enables the explanation of GNN embedding models with unseen downstream tasks and allows efficient explanation of multitask models. Our extensive experiments show that TAGE can significantly speed up the explanation efficiency by using the same model to explain predictions for multiple downstream tasks while achieving explanation quality as good as or even better than current state-of-the-art GNN explanation approaches. Our code is pubicly available as part of the DIG library at https://github.com/divelab/DIG/tree/main/dig/xgraph/TAGE/.",
+        "authors": [
+          "Yaochen Xie",
+          "Sumeet Katariya",
+          "Xianfeng Tang",
+          "Edward W Huang",
+          "Nikhil Rao",
+          "Karthik Subbian",
+          "Shuiwang Ji"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 47,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/068431-0874",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1757990252",
+          "https://openalex.org/W1994242115",
+          "https://openalex.org/W2049466195",
+          "https://openalex.org/W2152790380",
+          "https://openalex.org/W2419501139",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2554952599",
+          "https://openalex.org/W2594183968",
+          "https://openalex.org/W2605409611",
+          "https://openalex.org/W2606780347",
+          "https://openalex.org/W2735272571",
+          "https://openalex.org/W2807021761",
+          "https://openalex.org/W2887997457",
+          "https://openalex.org/W2914721378",
+          "https://openalex.org/W2918342466",
+          "https://openalex.org/W2965556524",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2972317931",
+          "https://openalex.org/W2979481854",
+          "https://openalex.org/W2996604169",
+          "https://openalex.org/W3033039844",
+          "https://openalex.org/W3040246664",
+          "https://openalex.org/W3103717137",
+          "https://openalex.org/W3116637551",
+          "https://openalex.org/W3120618935",
+          "https://openalex.org/W3126371003",
+          "https://openalex.org/W3126424996",
+          "https://openalex.org/W3129850062",
+          "https://openalex.org/W3136465512",
+          "https://openalex.org/W3156338379",
+          "https://openalex.org/W3214353465",
+          "https://openalex.org/W4221152136",
+          "https://openalex.org/W4221161769",
+          "https://openalex.org/W4283021664",
+          "https://openalex.org/W4312645761",
+          "https://openalex.org/W7133187631"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [],
+        "rrf": 0.012048192771084338,
+        "aliases": [
+          "https://openalex.org/W7133207447"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.89591,
+        "score": 1.89591
+      },
+      {
+        "id": "https://openalex.org/W4387250121",
+        "title": "Generalizing Graph Neural Networks on Out-of-Distribution Graphs",
+        "doi": "https://doi.org/10.1109/tpami.2023.3321097",
+        "year": 2023,
+        "abstract": "Graph Neural Networks (GNNs) are proposed without considering the agnostic distribution shifts between training graphs and testing graphs, inducing the degeneration of the generalization ability of GNNs in Out-Of-Distribution (OOD) settings. The fundamental reason for such degeneration is that most GNNs are developed based on the I.I.D hypothesis. In such a setting, GNNs tend to exploit subtle statistical correlations existing in the training set for predictions, even though it is a spurious correlation. This learning mechanism inherits from the common characteristics of machine learning approaches. However, such spurious correlations may change in the wild testing environments, leading to the failure of GNNs. Therefore, eliminating the impact of spurious correlations is crucial for stable GNN models. To this end, in this paper, we argue that the spurious correlation exists among subgraph-level units and analyze the degeneration of GNN in causal view. Based on the causal view analysis, we propose a general causal representation framework for stable GNN, called StableGNN. The main idea of this framework is to extract high-level representations from raw graph data first and resort to the distinguishing ability of causal inference to help the model get rid of spurious correlations. Particularly, to extract meaningful high-level representations, we exploit a differentiable graph pooling layer to extract subgraph-based representations by an end-to-end manner. Furthermore, inspired by the confounder balancing techniques from causal inference, based on the learned high-level representations, we propose a causal variable distinguishing regularizer to correct the biased training distribution by learning a set of sample weights. Hence, GNNs would concentrate more on the true connection between discriminative substructures and labels. Extensive experiments are conducted on both synthetic datasets with various distribution shift degrees and eight real-world OOD graph datasets. The results well verify that the proposed model StableGNN not only outperforms the state-of-the-arts but also provides a flexible framework to enhance existing GNNs. In addition, the interpretability experiments validate that StableGNN could leverage causal structures for predictions.",
+        "authors": [
+          "Shaohua Fan",
+          "Xiao Wang",
+          "Chuan Shi",
+          "Peng Cui",
+          "Bai Wang"
+        ],
+        "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+        "citations": 190,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/tpami.2023.3321097",
+        "pdf_url": "https://arxiv.org/pdf/2111.10657",
+        "references": [
+          "https://openalex.org/W1522301498",
+          "https://openalex.org/W1601867506",
+          "https://openalex.org/W1638081485",
+          "https://openalex.org/W1836465849",
+          "https://openalex.org/W2056562706",
+          "https://openalex.org/W2096451472",
+          "https://openalex.org/W2101267652",
+          "https://openalex.org/W2104780889",
+          "https://openalex.org/W2116341502",
+          "https://openalex.org/W2120817734",
+          "https://openalex.org/W2127658298",
+          "https://openalex.org/W2142498761",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2328078142",
+          "https://openalex.org/W2342840547",
+          "https://openalex.org/W2404287312",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2558460151",
+          "https://openalex.org/W2565113373",
+          "https://openalex.org/W2594183968",
+          "https://openalex.org/W2604314403",
+          "https://openalex.org/W2604942799",
+          "https://openalex.org/W2624431344",
+          "https://openalex.org/W2765424254",
+          "https://openalex.org/W2766453196",
+          "https://openalex.org/W2788512147",
+          "https://openalex.org/W2788919350",
+          "https://openalex.org/W2804057010",
+          "https://openalex.org/W2807992610",
+          "https://openalex.org/W2809343047",
+          "https://openalex.org/W2811124557",
+          "https://openalex.org/W2885707361",
+          "https://openalex.org/W2894175828",
+          "https://openalex.org/W2905631704",
+          "https://openalex.org/W2907101105",
+          "https://openalex.org/W2907520152",
+          "https://openalex.org/W2914607694",
+          "https://openalex.org/W2916106175",
+          "https://openalex.org/W2939208918",
+          "https://openalex.org/W2943931381"
+        ],
+        "arxiv_id": "2111.10657",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [],
+        "rrf": 0.012987012987012988,
+        "aliases": [
+          "https://openalex.org/W4387250121"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.86681,
+        "score": 1.86681
+      },
+      {
+        "id": "https://openalex.org/W4304543900",
+        "title": "Application de GNN sur des graphes non-attribués : Benchmark de performances",
+        "doi": null,
+        "year": 2022,
+        "abstract": "Les Graph Neural Networks (GNNs) sont des méthodes d'apprentissage profond construisant un modèle lié à un graphe. Cet apprentissage rend possible la classification et la prédiction de noeuds ou d'arêtes manquantes. Cependant, ces approches produisent des résultats significatifs lorsque les features sur les noeuds sont suffisamment nombreuses, ce qui n'est pas le cas pour les problèmes de terrain. En effet, du fait de l'origine des données et de leur génération non maîtrisée, les graphes résultants contiennent peu de features. En outre certaines contraintes légales, peuvent limiter l'utilisation des données. Dans cet article, nous montrons que des graphes issus de traces d'activité utilisateur (logs) comportent également de telles limites. Notre démonstration commence par une synthèse de l'état de l'art justifiant notre utilisation des GNNs pour la tâche de classification. Par la suite, nous détaillons les expérimentations conduites sur notre corpus de données de terrain (logs issus du produit Sedit produit par Berger-Levrault). Les résultats démontrent les limites effectives des GNNs. Enfin, certaines approches pouvant proposer des solutions à ce problème sont avancées",
+        "authors": [
+          "Ikram Boukharouba",
+          "Florence Sèdes",
+          "Christophe Bortolaso",
+          "Florent Mouysset"
+        ],
+        "venue": "HAL",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://hal.science/hal-03783370",
+        "pdf_url": "https://hal.science/hal-03783370/document",
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [],
+        "rrf": 0.0221001221001221,
+        "aliases": [
+          "https://openalex.org/W4304543900"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.85069,
+        "score": 1.85069
+      },
+      {
+        "id": "https://openalex.org/W7133238270",
+        "title": "GNNEvaluator: Evaluating GNN Performance On Unseen Graphs Without Labels",
+        "doi": "https://doi.org/10.52202/075280-1460",
+        "year": 2023,
+        "abstract": "Evaluating the performance of graph neural networks (GNNs) is an essential task for practical GNN model deployment and serving, as deployed GNNs face significant performance uncertainty when inferring on unseen and unlabeled test graphs, due to mismatched training-test graph distributions. In this paper, we study a new problem, GNN model evaluation, that aims to assess the performance of a specific GNN model trained on labeled and observed graphs, by precisely estimating its performance (e.g., node classification accuracy) on unseen graphs without labels. Concretely, we propose a two-stage GNN model evaluation framework, including (1) DiscGraph set construction and (2) GNNEvaluator training and inference. The DiscGraph set captures wide-range and diverse graph data distribution discrepancies through a discrepancy measurement function, which exploits the outputs of GNNs related to latent node embeddings and node class predictions. Under the effective training supervision from the DiscGraph set, GNNEvaluator learns to precisely estimate node classification accuracy of the to-be-evaluated GNN model and makes an accurate inference for evaluating GNN model performance. Extensive experiments on real-world unseen and unlabeled test graphs demonstrate the effectiveness of our proposed method for GNN model evaluation.",
+        "authors": [
+          "Xin Zheng",
+          "Miao Zhang",
+          "Chunyang Chen",
+          "Soheila Molaei",
+          "Chuan Zhou",
+          "Shirui Pan"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 37,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/075280-1460",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2078179989",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2624431344",
+          "https://openalex.org/W2626967530",
+          "https://openalex.org/W2945876331",
+          "https://openalex.org/W2947726804",
+          "https://openalex.org/W3012644407",
+          "https://openalex.org/W3033623365",
+          "https://openalex.org/W3035237680",
+          "https://openalex.org/W3125314187",
+          "https://openalex.org/W3160096312",
+          "https://openalex.org/W3171613114",
+          "https://openalex.org/W3176783553",
+          "https://openalex.org/W3180332766",
+          "https://openalex.org/W3182341722",
+          "https://openalex.org/W3188978989",
+          "https://openalex.org/W4221150249",
+          "https://openalex.org/W4221150449",
+          "https://openalex.org/W4221153523",
+          "https://openalex.org/W4221159018",
+          "https://openalex.org/W4308161732",
+          "https://openalex.org/W4308671321",
+          "https://openalex.org/W4318828927",
+          "https://openalex.org/W4320559157",
+          "https://openalex.org/W4366327286",
+          "https://openalex.org/W4367047312",
+          "https://openalex.org/W4378942422",
+          "https://openalex.org/W4379539820",
+          "https://openalex.org/W4380714603",
+          "https://openalex.org/W4382239867",
+          "https://openalex.org/W4386942777",
+          "https://openalex.org/W4387322659",
+          "https://openalex.org/W4387355843",
+          "https://openalex.org/W4387724855",
+          "https://openalex.org/W4390692489",
+          "https://openalex.org/W4393034172",
+          "https://openalex.org/W4399929809",
+          "https://openalex.org/W4400909850",
+          "https://openalex.org/W4412795935",
+          "https://openalex.org/W6986873751"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [],
+        "rrf": 0.024390243902439025,
+        "aliases": [
+          "https://openalex.org/W7133238270"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.84803,
+        "score": 1.84803
+      },
+      {
+        "id": "https://openalex.org/W7133187675",
+        "title": "CLEAR: Generative Counterfactual Explanations on Graphs",
+        "doi": "https://doi.org/10.52202/068431-1878",
+        "year": 2022,
+        "abstract": "Counterfactual explanations promote explainability in machine learning models by answering the question \"how should an input instance be perturbed to obtain a desired predicted label?\". The comparison of this instance before and after perturbation can enhance human interpretation. Most existing studies on counterfactual explanations are limited in tabular data or image data. In this work, we study the problem of counterfactual explanation generation on graphs. A few studies have explored counterfactual explanations on graphs, but many challenges of this problem are still not well-addressed: 1) optimizing in the discrete and disorganized space of graphs; 2) generalizing on unseen graphs; and 3) maintaining the causality in the generated counterfactuals without prior knowledge of the causal model. To tackle these challenges, we propose a novel framework CLEAR which aims to generate counterfactual explanations on graphs for graph-level prediction models. Specifically, CLEAR leverages a graph variational autoencoder based mechanism to facilitate its optimization and generalization, and promotes causality by leveraging an auxiliary variable to better identify the underlying causal model. Extensive experiments on both synthetic and real-world graphs validate the superiority of CLEAR over the state-of-the-art methods in different aspects.",
+        "authors": [
+          "Jing Ma",
+          "Ruocheng Guo",
+          "Saumitra Mishra",
+          "Aidong Zhang",
+          "Jundong Li"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 120,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/068431-1878",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1959608418",
+          "https://openalex.org/W2001220096",
+          "https://openalex.org/W2132022337",
+          "https://openalex.org/W2151226328",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2554952599",
+          "https://openalex.org/W2594183968",
+          "https://openalex.org/W2715209044",
+          "https://openalex.org/W2765204106",
+          "https://openalex.org/W2785542811",
+          "https://openalex.org/W2786722833",
+          "https://openalex.org/W2789160704",
+          "https://openalex.org/W2794980531",
+          "https://openalex.org/W2803532212",
+          "https://openalex.org/W2806115886",
+          "https://openalex.org/W2806351858",
+          "https://openalex.org/W2887447356",
+          "https://openalex.org/W2891340972",
+          "https://openalex.org/W2909392392",
+          "https://openalex.org/W2918342466",
+          "https://openalex.org/W2945295328",
+          "https://openalex.org/W2956607501",
+          "https://openalex.org/W2963169753",
+          "https://openalex.org/W2972317931",
+          "https://openalex.org/W2973319951",
+          "https://openalex.org/W2994363832",
+          "https://openalex.org/W3019132020",
+          "https://openalex.org/W3023497337",
+          "https://openalex.org/W3103683805",
+          "https://openalex.org/W3116286104",
+          "https://openalex.org/W3126928293",
+          "https://openalex.org/W3135487809",
+          "https://openalex.org/W3154573290",
+          "https://openalex.org/W3168736611",
+          "https://openalex.org/W3179413940",
+          "https://openalex.org/W3210274420",
+          "https://openalex.org/W4206482253",
+          "https://openalex.org/W4287331425",
+          "https://openalex.org/W4288365952",
+          "https://openalex.org/W4311079930"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [],
+        "rrf": 0.0125,
+        "aliases": [
+          "https://openalex.org/W7133187675"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.82686,
+        "score": 1.82686
+      },
+      {
+        "id": "https://openalex.org/W4384807749",
+        "title": "Examining the Effects of Degree Distribution and Homophily in Graph Learning Models",
+        "doi": "https://doi.org/10.48550/arxiv.2307.08881",
+        "year": 2023,
+        "abstract": "Despite a surge in interest in GNN development, homogeneity in benchmarking datasets still presents a fundamental issue to GNN research. GraphWorld is a recent solution which uses the Stochastic Block Model (SBM) to generate diverse populations of synthetic graphs for benchmarking any GNN task. Despite its success, the SBM imposed fundamental limitations on the kinds of graph structure GraphWorld could create. In this work we examine how two additional synthetic graph generators can improve GraphWorld's evaluation; LFR, a well-established model in the graph clustering literature and CABAM, a recent adaptation of the Barabasi-Albert model tailored for GNN benchmarking. By integrating these generators, we significantly expand the coverage of graph space within the GraphWorld framework while preserving key graph properties observed in real-world networks. To demonstrate their effectiveness, we generate 300,000 graphs to benchmark 11 GNN models on a node classification task. We find GNN performance variations in response to homophily, degree distribution and feature signal. Based on these findings, we classify models by their sensitivity to the new generators under these properties. Additionally, we release the extensions made to GraphWorld on the GitHub repository, offering further evaluation of GNN performance on new graphs.",
+        "authors": [
+          "M Hammad Yasir",
+          "John Palowitch",
+          "Anton Tsitsulin",
+          "Long Tran-Thanh",
+          "Bryan Perozzi"
+        ],
+        "venue": "arXiv",
+        "citations": 7,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2307.08881",
+        "pdf_url": "https://arxiv.org/pdf/2307.08881",
+        "references": [
+          "https://openalex.org/W2000042664",
+          "https://openalex.org/W2023655578",
+          "https://openalex.org/W2066636486",
+          "https://openalex.org/W2119998616",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2624431344",
+          "https://openalex.org/W2766453196",
+          "https://openalex.org/W2894175828",
+          "https://openalex.org/W2900470550",
+          "https://openalex.org/W2912636151",
+          "https://openalex.org/W2916106175",
+          "https://openalex.org/W2954380329",
+          "https://openalex.org/W3096609297",
+          "https://openalex.org/W3122063025",
+          "https://openalex.org/W3166257724",
+          "https://openalex.org/W3171970564",
+          "https://openalex.org/W3187966659",
+          "https://openalex.org/W4221150275",
+          "https://openalex.org/W4226257053",
+          "https://openalex.org/W4254962106",
+          "https://openalex.org/W4289389616",
+          "https://openalex.org/W7049474937"
+        ],
+        "arxiv_id": "2307.08881",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [],
+        "rrf": 0.023669467787114845,
+        "aliases": [
+          "https://openalex.org/W4384807749"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.78066,
+        "score": 1.78066
+      },
+      {
+        "id": "https://openalex.org/W4391167037",
+        "title": "Community-aware explanations in knowledge graphs with XP-GNN",
+        "doi": "https://doi.org/10.1101/2024.01.21.576302",
+        "year": 2024,
+        "abstract": "Machine learning applications for the drug discovery pipeline have exponentially increased in the last few years. An example of these applications is the biological Knowledge Graph. These graphs represent biological entities and the relations between them based on existing knowledge. Graph machine learning models such as Graph Neural Networks can be applied on top of knowledge graphs to support the development of novel therapeutics. Nevertheless, Graph Neural Networks present an improved performance at the expense of complexity, becoming difficult to explain their decisions. State-of-the-art explanation algorithms for Graph Neural Networks focus on determining the most relevant subgraphs involved in their decision-making while considering graph elements (nodes and edges) as independent entities and ignoring any communities these graphs could present. We explore in this work the idea that graph community structure in biological Knowledge Graphs could provide a better grasp of the decision-making of Graph Neural Networks. For that purpose, we introduce XP-GNN, a novel explanation technique for Graph Neural Networks in Knowledge Graphs. XP-GNN exploits the communities of nodes or edges in graphs to refine their explanations, inspired by cooperative game theory. We characterize XP-GNN in a basic example and in terms of scalability and stability. In two relevant use cases for the drug discovery pipeline, XP-GNN provides more relevant explanations than previous techniques, being evaluated quantitatively and by domain experts. At the same time, XP-GNN presents limitations on scalability and stability, which we will address. ACM Reference Format Andrés Martínez Mora, Dimitris Polychronopoulos, Michaël Ughetto, and Sebastian Nilsson. 2024. Community-aware explanations in knowledge graphs with XP-GNN. In Proceedings of ACM Conference (Conference’17). ACM, New York, NY, USA, 21 pages. https://doi.org/10.1145/nnnnnnn.nnnnnnn This work has been funded by AstraZeneca AB, Mölndal, Sweden and AstraZeneca Cambridge. Unfortunately, due to proprietary reasons from AstraZeneca AB, the data used in this work cannot be shared.",
+        "authors": [
+          "Andrés Martínez Mora",
+          "Dimitris Polychronopoulos",
+          "Michaël Ughetto",
+          "Sebastian Nilsson"
+        ],
+        "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.1101/2024.01.21.576302",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2024/01/24/2024.01.21.576302.full.pdf",
+        "references": [
+          "https://openalex.org/W1854214752",
+          "https://openalex.org/W1975146254",
+          "https://openalex.org/W2007069550",
+          "https://openalex.org/W2010854338",
+          "https://openalex.org/W2033835987",
+          "https://openalex.org/W2069939853",
+          "https://openalex.org/W2089523646",
+          "https://openalex.org/W2116341502",
+          "https://openalex.org/W2124637492",
+          "https://openalex.org/W2131581981",
+          "https://openalex.org/W2136989592",
+          "https://openalex.org/W2161821474",
+          "https://openalex.org/W2173027866",
+          "https://openalex.org/W2223869627",
+          "https://openalex.org/W2282821441",
+          "https://openalex.org/W2487898712",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2557530941",
+          "https://openalex.org/W2598556627",
+          "https://openalex.org/W2604314403",
+          "https://openalex.org/W2618851150",
+          "https://openalex.org/W2766453196",
+          "https://openalex.org/W2789816271",
+          "https://openalex.org/W2894175828",
+          "https://openalex.org/W2906413107",
+          "https://openalex.org/W2909679049",
+          "https://openalex.org/W2913446254",
+          "https://openalex.org/W2918342466",
+          "https://openalex.org/W2949311246",
+          "https://openalex.org/W2970119293",
+          "https://openalex.org/W3006936835",
+          "https://openalex.org/W3016255844",
+          "https://openalex.org/W3016726849",
+          "https://openalex.org/W3016979687",
+          "https://openalex.org/W3021975806",
+          "https://openalex.org/W3093206758",
+          "https://openalex.org/W3093988619",
+          "https://openalex.org/W3098230582",
+          "https://openalex.org/W3103717137",
+          "https://openalex.org/W3126371003"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs"
+        ],
+        "criteria": [],
+        "rrf": 0.0136986301369863,
+        "aliases": [
+          "https://openalex.org/W4391167037"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.72973,
+        "score": 1.72973
+      },
+      {
+        "id": "https://openalex.org/W7240118721",
+        "title": "Graph neural networks and applications",
+        "doi": null,
+        "year": 2023,
+        "abstract": "Τα Νευρωνικά Δίκτυα Γράφων (GNNs) έχουν αναδυθεί ως ένα ισχυρό παράδειγμα για την αντιμετώπιση περίπλοκων εργασιών σε δεδομένα που έχουν δομή γράφου, όπως η κατηγοριοποίηση κόμβων και η πρόβλεψη συνδέσμων. Αυτή η διπλωματική διερευνά λεπτομερώς διάφορα προηγμένα μοντέλα και μεθοδολογίες GNNs, με στόχο να αντιμετωπίσει τις προκλήσεις που προκύπτουν στην ανάλυση δεδομένων βασισμένων σε γράφους. Η μελέτη ξεκινά με την εξερεύνηση δημοφιλών αρχιτεκτονικών GNN, συμπεριλαμβανομένου των Συνελικτικών Δικτύων σε Γράφους (GCNs), των Δικτύων Προσοχής Γράφων (GATs) και των Συνεχών Νευρωνικών Δικτύων σε Γράφους (CGNNs) για την κατηγοριοποίηση κόμβων. Επιπρόσθετα, η διπλωματική εξετάζει το πεδίο της μη επιβλεπόμενης μάθησης, αναλύοντας την μέθοδο Βαθιάς Μεγιστοποίησης Πληροφορίας για μάθηση αναπαραστάσεων σε γράφους (Deep Graph Infomax - DGI). Αυτή η προσέγγιση αξιοποιεί την μεγιστοποίηση της από κοινού πληροφορίας για να παράγει σημαντικές αναπαραστάσεις κόμβων από μη ετικετοποιημένα δεδομένα. Η μέθοδος DGI επιτυχημένα καταγράφει υψηλού επιπέδου αναπαραστάσεις κόμβων και αποτελεί πολύτιμο εργαλείο σε περιπτώσεις που έχουμε περιορισμένης ποσότητας ετικετοποιημένα δεδομένα. Ένα σημαντικό κομμάτι των GNN που διερευνούμε είναι το πρόβλημα του υπερταιριάσματος. Για την αντιμετώπιση αυτού του προβλήματος, εξετάζουμε την μέθοδο PairNorm, η οποία αντιμετωπίζει αποτελεσματικά το υπερταίριασμα διατηρώντας την ποικιλομορφία στις αναπαραστάσεις των κόμβων κατά την επαναληπτική συγκεντρωτική διεργασία των στρωμάτων. Η μέθοδος PairNorm επιτυγχάνει την βελτίωση της ανθεκτικότητας των GNNs σε πολλές διεργασίες. Για την πρόβλεψη συνδέσμων, αξιολογούμε διάφορες ευρετικές μεθόδους, συμπεριλαμβανομένων των πρώτων, δεύτερων και ολικών ευρετικών μεθόδων, καθώς και την δομή SEAL και την προσέγγιση του Γραμμικού Γράφου (Line Graph) για πρόβλεψη συνδέσμων. Κάθε μέθοδος αποδεικνύει την αποτελεσματικότητα της στην πρόβλεψη ακμών στο γράφων με βάση πάντα των συγκεκριμένων απαιτήσεων της κάθε εργασίας. Επιπρόσθετα, παρουσιάζουμε την έννοια των Μεταβλητών Αυτόματων Κωδικοποιητών σε Γράφους (VGAEs), ένα γενετικό μοντέλο που σχεδιάστηκε για να μαθαίνει αποτελεσματικά τις κρυφές αναπαραστάσεις των κόμβων. Η ανάλυση μας δείχνει την ικανότητα των VGAEs να καταγράψουν την υποκείμενη δομή του γράφου και τις δυνατότητες τους σε εφαρμογές όπως η πρόβλεψη συνδέσμων. Για να επιβεβαιώσουμε την θεωρητική μας μελέτη, υλοποιούμε τις μεθόδους GCNs, GATs, DGI και VGAEs με χρήση της γλώσσας προγραμματισμού Python. Συνοψίζοντας, αυτή η διπλωματική συμβάλλει στην προαγωγή των GNNs παρέχοντας μια σφαιρική ανάλυση των προηγμένων μοντέλων και μεθοδολογιών για την κατηγοριοποίηση κόμβων και την πρόβλεψη συνδέσμων. Τα ευρήματα της έρευνας αναδεικνύουν τα πλεονεκτήματα και τους περιορισμούς διαφόρων παραλλαγών GNN, ανοίγοντας το δρόμο για μελλοντικές προκλήσεις και βελτιώσεις σε αυτόν τον γρήγορα εξελισσόμενο τομέα.",
+        "authors": [
+          "Γεώργιος Σολωμός"
+        ],
+        "venue": "Νημερτής",
+        "citations": 0,
+        "open_access": false,
+        "url": "https://hdl.handle.net/10889/25906",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [],
+        "rrf": 0.02075268817204301,
+        "aliases": [
+          "https://openalex.org/W7240118721"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.72425,
+        "score": 1.72425
+      },
+      {
+        "id": "https://openalex.org/W4393875414",
+        "title": "GIGN_baselines_dataset",
+        "doi": "https://doi.org/10.5281/zenodo.7490622",
+        "year": 2022,
+        "abstract": "Processed graphs for six GNN-based methods.",
+        "authors": [
+          "Ziduo Yang"
+        ],
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.5281/zenodo.7490622",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [],
+        "rrf": 0.02133696515718988,
+        "aliases": [
+          "https://openalex.org/W4393875414"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.70536,
+        "score": 1.70536
+      },
+      {
+        "id": "https://openalex.org/W3098173972",
+        "title": "Evaluating Attribution for Graph Neural Networks",
+        "doi": null,
+        "year": 2020,
+        "abstract": "Interpretability of machine learning models is critical to scientific understanding, AI safety, as well as debugging. Attribution is one approach to interpretability, which highlights input dimensions that are influential to a neural network’s prediction. Evaluation of these methods is largely qualitative for image and text models, because acquiring ground truth attributions requires expensive and unreliable human judgment. Attribution has been little studied for graph neural networks (GNNs), a model class of growing importance that makes predictions on arbitrarily-sized graphs. In this work we adapt commonly-used attribution methods for GNNs and quantitatively evaluate them using computable ground-truths that are objective and challenging to learn. We make concrete recommendations for which attribution methods to use, and provide the data and code for our benchmarking suite. Rigorous and open source benchmarking of attribution methods in graphs could enable new methods development and broader use of attribution in real-world ML tasks.",
+        "authors": [
+          "Benjamín Sánchez-Lengeling",
+          "Jennifer N. Wei",
+          "Brian K. Lee",
+          "Emily Reif",
+          "Peter Y. Wang",
+          "Wesley Wei Qian",
+          "Kevin McCloskey",
+          "Lucy J. Colwell",
+          "Alexander B. Wiltschko"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 211,
+        "open_access": true,
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/417fbbf2e9d5a28a855a11894b2e795a-Abstract.html",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/417fbbf2e9d5a28a855a11894b2e795a-Paper.pdf",
+        "references": [
+          "https://openalex.org/W1599263113",
+          "https://openalex.org/W1757990252",
+          "https://openalex.org/W2066273100",
+          "https://openalex.org/W2076498053",
+          "https://openalex.org/W2098824882",
+          "https://openalex.org/W2116341502",
+          "https://openalex.org/W2173027866",
+          "https://openalex.org/W2295107390",
+          "https://openalex.org/W2561412020",
+          "https://openalex.org/W2606780347",
+          "https://openalex.org/W2626639386",
+          "https://openalex.org/W2735272571",
+          "https://openalex.org/W2766453196",
+          "https://openalex.org/W2770662937",
+          "https://openalex.org/W2796885425",
+          "https://openalex.org/W2805516822",
+          "https://openalex.org/W2805985513",
+          "https://openalex.org/W2807124908",
+          "https://openalex.org/W2891612330",
+          "https://openalex.org/W2902645734",
+          "https://openalex.org/W2918180218",
+          "https://openalex.org/W2944116764",
+          "https://openalex.org/W2946617578",
+          "https://openalex.org/W2947873642",
+          "https://openalex.org/W2948060161",
+          "https://openalex.org/W2951157442",
+          "https://openalex.org/W2956281901",
+          "https://openalex.org/W2970119293",
+          "https://openalex.org/W2973136764",
+          "https://openalex.org/W2977944219",
+          "https://openalex.org/W2981998613",
+          "https://openalex.org/W2992525328",
+          "https://openalex.org/W3000120900",
+          "https://openalex.org/W3037932933",
+          "https://openalex.org/W3101413764",
+          "https://openalex.org/W4394670254",
+          "https://openalex.org/W7062726295"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: GNN explanation through evaluate real-world graph datasets not synthetic graphs",
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [],
+        "rrf": 0.028258706467661692,
+        "aliases": [
+          "https://openalex.org/W3098173972"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.70405,
+        "score": 1.70405
+      },
+      {
+        "id": "https://openalex.org/W7220797977",
+        "title": "CREATING LARGE REAL AND SYNTHETIC GRAPH DATASETS FOR GNN APPLICATIONS",
+        "doi": null,
+        "year": 2022,
+        "abstract": "Graphs are powerful data structures that are used in algorithms for solving complex problems like recommender systems, fraud detection, and influence prediction. However, graphs alone have limited explicit information, and mining this information to get additional insights is often challenging. Graph Neural Nets (GNNs), a class of deep neural networks, have become a popular method to process graph data for such insights and to solve a wide variety of emerging downstream tasks like classification, clustering, molecular and protein structure prediction, recommendation, and predicting user behavior in e-commerce and social networks and extracting meaningful insights from unstructured data. GNNs have proliferated in these emerging applications due to their unique capabilities, like incorporating node, edge, and graph-level information into the output prediction. However, the lack of datasets of realistic sizes has plagued the development of GNNs due to the proprietary nature of industry data, limited size, and the non-availability of high-fidelity synthetic datasets. In this work, we introduce the Illinois Graph Benchmark (IGB), a collection of enormous graph datasets for node classification tasks. IGB incorporates the most extensive real-world homogeneous graph with 260 million nodes and more than three billion edges, including 220 million labeled nodes for node classification tasks. Compared to the largest graph dataset publicly available, IGB provides over 162× more labeled data for deep learning practitioners and developers to create and evaluate the model with higher accuracy. IGB captures relational information in the Microsoft Academic Graph for the edges and nodes and the Semantic Scholar database for the node labels. IGB also comprises synthetic and real graph datasets where the synthetic dataset has randomly initialized node embeddings while the real graph dataset has variable dimension node embeddings generated using Sentence-BERT models. IGB provides a comprehensive study on the impact of embedding generation and large labeled nodes on various GNN models. IGB is compatible with popular GNN frameworks like DGL and PyTorch Geometric and comes with predefined popular models like graph Convolutional Neural Networks (GCN), GraphSAGE, and Graph Attention Network (GAT) for easy model development. IGB is open-sourced, including its methodology, and is available at https://github.com/IllinoisGraphBenchmark.",
+        "authors": [
+          "Arpandeep Khatua"
+        ],
+        "venue": "Illinois Digital Environment for Access to Learning and Scholarship (University of Illinois at Urbana-Champaign)",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://hdl.handle.net/2142/117044",
+        "pdf_url": "https://www.ideals.illinois.edu/items/126120/bitstreams/412952/data.pdf",
+        "references": [
+          "https://openalex.org/W2153959628",
+          "https://openalex.org/W2168190036",
+          "https://openalex.org/W2187089797",
+          "https://openalex.org/W2271840356",
+          "https://openalex.org/W2294798173",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2604314403",
+          "https://openalex.org/W2624431344",
+          "https://openalex.org/W2766453196",
+          "https://openalex.org/W2786016794",
+          "https://openalex.org/W2807021761",
+          "https://openalex.org/W2890273554",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2918342466",
+          "https://openalex.org/W2921480401",
+          "https://openalex.org/W2956901422",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2971193649",
+          "https://openalex.org/W2973154071",
+          "https://openalex.org/W2980282514",
+          "https://openalex.org/W2995509042",
+          "https://openalex.org/W3006150655",
+          "https://openalex.org/W3012871709",
+          "https://openalex.org/W3016913119",
+          "https://openalex.org/W3021975806",
+          "https://openalex.org/W3031913912",
+          "https://openalex.org/W3034793897",
+          "https://openalex.org/W3035666843",
+          "https://openalex.org/W3035965352",
+          "https://openalex.org/W3080997787",
+          "https://openalex.org/W3106620263",
+          "https://openalex.org/W3125773586",
+          "https://openalex.org/W3136399186",
+          "https://openalex.org/W3144812654",
+          "https://openalex.org/W3152893301",
+          "https://openalex.org/W3167523712",
+          "https://openalex.org/W3168349256",
+          "https://openalex.org/W3168547639",
+          "https://openalex.org/W3213543645"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+          "coverage repair: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+        ],
+        "criteria": [],
+        "rrf": 0.022154222766217868,
+        "aliases": [
+          "https://openalex.org/W7220797977"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.62548,
+        "score": 1.62548
+      }
+    ],
+    "usage": {
+      "api_calls": 5,
+      "cache_hits": 0,
+      "llm_calls": 1
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [
+      {
+        "id": "c1",
+        "text": "Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs."
+      }
+    ],
+    "repaired": true,
+    "warnings": [
+      "Hosted analysis unavailable (gemini-3.6-flash: HTTP 429; gemini-2.5-flash: temporarily cooling down)",
+      "Hosted analysis unavailable (gemini-3.6-flash: temporarily cooling down; gemini-2.5-flash: temporarily cooling down)"
+    ],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W3156338379",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://openalex.org/W3156338379",
+        "target": "https://openalex.org/W3033892090"
+      },
+      {
+        "source": "https://openalex.org/W3156338379",
+        "target": "https://openalex.org/W3093206758"
+      },
+      {
+        "source": "https://openalex.org/W3156338379",
+        "target": "https://openalex.org/W3103717137"
+      },
+      {
+        "source": "https://openalex.org/W3179413940",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://openalex.org/W3179413940",
+        "target": "https://openalex.org/W3033892090"
+      },
+      {
+        "source": "https://openalex.org/W3179413940",
+        "target": "https://openalex.org/W3093206758"
+      },
+      {
+        "source": "https://openalex.org/W3093206758",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://openalex.org/W4327813569",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://openalex.org/W4327813569",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://openalex.org/W4327813569",
+        "target": "https://openalex.org/W3093206758"
+      },
+      {
+        "source": "https://openalex.org/W4327813569",
+        "target": "https://openalex.org/W3098173972"
+      },
+      {
+        "source": "https://openalex.org/W4327813569",
+        "target": "https://openalex.org/W3103717137"
+      },
+      {
+        "source": "https://openalex.org/W4327813569",
+        "target": "https://openalex.org/W3169325548"
+      },
+      {
+        "source": "https://arxiv.org/abs/2406.04548",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://arxiv.org/abs/2406.04548",
+        "target": "https://openalex.org/W3033892090"
+      },
+      {
+        "source": "https://arxiv.org/abs/2406.04548",
+        "target": "https://openalex.org/W3093206758"
+      },
+      {
+        "source": "https://arxiv.org/abs/2406.04548",
+        "target": "https://openalex.org/W3098173972"
+      },
+      {
+        "source": "https://arxiv.org/abs/2406.04548",
+        "target": "https://openalex.org/W3103717137"
+      },
+      {
+        "source": "https://openalex.org/W4404863529",
+        "target": "https://openalex.org/W3093206758"
+      },
+      {
+        "source": "https://openalex.org/W4404863529",
+        "target": "https://openalex.org/W3103717137"
+      },
+      {
+        "source": "https://openalex.org/W4404863529",
+        "target": "https://openalex.org/W3156338379"
+      },
+      {
+        "source": "https://openalex.org/W4404863529",
+        "target": "https://openalex.org/W3179413940"
+      },
+      {
+        "source": "https://openalex.org/W4404863529",
+        "target": "https://openalex.org/W4327813569"
+      },
+      {
+        "source": "https://openalex.org/W3033892090",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://openalex.org/W4287118279",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://openalex.org/W4287118279",
+        "target": "https://openalex.org/W3033892090"
+      },
+      {
+        "source": "https://openalex.org/W4287118279",
+        "target": "https://openalex.org/W3093206758"
+      },
+      {
+        "source": "https://openalex.org/W4287118279",
+        "target": "https://openalex.org/W3098173972"
+      },
+      {
+        "source": "https://openalex.org/W4287118279",
+        "target": "https://openalex.org/W3103717137"
+      },
+      {
+        "source": "https://openalex.org/W4287118279",
+        "target": "https://openalex.org/W3108823960"
+      },
+      {
+        "source": "https://openalex.org/W4221148418",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://openalex.org/W3169325548",
+        "target": "https://openalex.org/W3093206758"
+      },
+      {
+        "source": "https://openalex.org/W4321485252",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://openalex.org/W4321485252",
+        "target": "https://openalex.org/W3093206758"
+      },
+      {
+        "source": "https://openalex.org/W4321485252",
+        "target": "https://openalex.org/W3103717137"
+      },
+      {
+        "source": "https://openalex.org/W4321485252",
+        "target": "https://openalex.org/W3156338379"
+      },
+      {
+        "source": "https://openalex.org/W4224309172",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://openalex.org/W4224309172",
+        "target": "https://openalex.org/W3033892090"
+      },
+      {
+        "source": "https://openalex.org/W4224309172",
+        "target": "https://openalex.org/W3103717137"
+      },
+      {
+        "source": "https://openalex.org/W4224309172",
+        "target": "https://openalex.org/W3156338379"
+      },
+      {
+        "source": "https://openalex.org/W7133234814",
+        "target": "https://openalex.org/W4221150275"
+      },
+      {
+        "source": "https://openalex.org/W7133207447",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://openalex.org/W7133207447",
+        "target": "https://openalex.org/W3103717137"
+      },
+      {
+        "source": "https://openalex.org/W7133207447",
+        "target": "https://openalex.org/W3156338379"
+      },
+      {
+        "source": "https://openalex.org/W7133187675",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://openalex.org/W7133187675",
+        "target": "https://openalex.org/W3179413940"
+      },
+      {
+        "source": "https://openalex.org/W4384807749",
+        "target": "https://openalex.org/W4221150275"
+      },
+      {
+        "source": "https://openalex.org/W4391167037",
+        "target": "https://openalex.org/W2972317931"
+      },
+      {
+        "source": "https://openalex.org/W4391167037",
+        "target": "https://openalex.org/W3093206758"
+      },
+      {
+        "source": "https://openalex.org/W4391167037",
+        "target": "https://openalex.org/W3103717137"
+      },
+      {
+        "source": "https://openalex.org/W3098173972",
+        "target": "https://openalex.org/W2972317931"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W2970119293",
+        "https://openalex.org/W4390906246",
+        "https://openalex.org/W4327813569",
+        "https://openalex.org/W2947665307",
+        "https://openalex.org/W7113157668",
+        "https://openalex.org/W3205836616",
+        "https://openalex.org/W3098173972",
+        "https://openalex.org/W3012166292",
+        "https://openalex.org/W4377247629",
+        "https://openalex.org/W2996084050",
+        "https://openalex.org/W4221150275",
+        "https://openalex.org/W4287118279",
+        "https://openalex.org/W3169325548",
+        "https://openalex.org/W4366343219",
+        "https://openalex.org/W4288099617",
+        "https://openalex.org/W4221148418",
+        "https://openalex.org/W3203331145",
+        "https://openalex.org/W7133234814",
+        "https://openalex.org/W4283080554",
+        "https://openalex.org/W4392435161",
+        "https://openalex.org/W4380520401",
+        "https://openalex.org/W7133238270",
+        "https://openalex.org/W3209186743",
+        "https://openalex.org/W4404798035",
+        "https://openalex.org/W4384807749",
+        "https://openalex.org/W4383046836",
+        "https://openalex.org/W4360982845",
+        "https://openalex.org/W4304700929",
+        "https://openalex.org/W4393875414",
+        "https://openalex.org/W4287141390",
+        "https://openalex.org/W4304543900",
+        "https://openalex.org/W4392617622",
+        "https://openalex.org/W7240118721",
+        "https://openalex.org/W7235811279",
+        "https://openalex.org/W7220797977",
+        "https://openalex.org/W4386964662",
+        "https://openalex.org/W4365384740",
+        "https://openalex.org/W7235821068",
+        "https://openalex.org/W3210048979",
+        "https://openalex.org/W4398420451"
+      ],
+      "rrf": [
+        "https://openalex.org/W4392435161",
+        "https://openalex.org/W2972317931",
+        "https://arxiv.org/abs/2406.04548",
+        "https://openalex.org/W3098173972",
+        "https://openalex.org/W7133234814",
+        "https://openalex.org/W4287118279",
+        "https://openalex.org/W3156338379",
+        "https://openalex.org/W4390906246",
+        "https://openalex.org/W3033892090",
+        "https://openalex.org/W4327813569",
+        "https://openalex.org/W2947665307",
+        "https://openalex.org/W4400667593",
+        "https://openalex.org/W7113157668",
+        "https://openalex.org/W3156989090",
+        "https://openalex.org/W3205836616",
+        "https://openalex.org/W4224309172",
+        "https://openalex.org/W4400976116",
+        "https://openalex.org/W3012166292",
+        "https://openalex.org/W3093206758",
+        "https://openalex.org/W4377247629",
+        "https://openalex.org/W2996084050",
+        "https://openalex.org/W4404863529",
+        "https://openalex.org/W4221150275",
+        "https://openalex.org/W3179413940",
+        "https://openalex.org/W4391167037",
+        "https://openalex.org/W3169325548",
+        "https://openalex.org/W4386390750",
+        "https://openalex.org/W4366343219",
+        "https://openalex.org/W4288099617",
+        "https://openalex.org/W3103717137",
+        "https://openalex.org/W4221148418",
+        "https://openalex.org/W4387250121",
+        "https://openalex.org/W3203331145",
+        "https://openalex.org/W4321485252",
+        "https://openalex.org/W4283080554",
+        "https://openalex.org/W7133187675",
+        "https://openalex.org/W3173716304",
+        "https://openalex.org/W4380520401",
+        "https://openalex.org/W3108823960",
+        "https://openalex.org/W7133238270",
+        "https://openalex.org/W7133207447",
+        "https://openalex.org/W3209186743",
+        "https://openalex.org/W4287331425",
+        "https://openalex.org/W4404798035",
+        "https://openalex.org/W4221145276",
+        "https://openalex.org/W4384807749",
+        "https://openalex.org/W4415795676",
+        "https://openalex.org/W4383046836",
+        "https://openalex.org/W3098230582",
+        "https://openalex.org/W4360982845",
+        "https://openalex.org/W4403487612",
+        "https://openalex.org/W4402473812",
+        "https://openalex.org/W4393875414",
+        "https://openalex.org/W4377864870",
+        "https://openalex.org/W4287141390",
+        "https://openalex.org/W4285818445",
+        "https://openalex.org/W4304543900",
+        "https://openalex.org/W3116637551",
+        "https://openalex.org/W4392617622",
+        "https://openalex.org/W3085479328"
+      ],
+      "rerank": [
+        "https://openalex.org/W2972317931",
+        "https://openalex.org/W3156338379",
+        "https://openalex.org/W3179413940",
+        "https://openalex.org/W4377864870",
+        "https://openalex.org/W3093206758",
+        "https://openalex.org/W4327813569",
+        "https://arxiv.org/abs/2406.04548",
+        "https://openalex.org/W4404863529",
+        "https://openalex.org/W3108823960",
+        "https://openalex.org/W3033892090",
+        "https://openalex.org/W3103717137",
+        "https://openalex.org/W4287118279",
+        "https://openalex.org/W4221148418",
+        "https://openalex.org/W3169325548",
+        "https://openalex.org/W4321485252",
+        "https://openalex.org/W4221150275",
+        "https://openalex.org/W4224309172",
+        "https://openalex.org/W7133234814",
+        "https://openalex.org/W4287331425",
+        "https://openalex.org/W2996084050",
+        "https://openalex.org/W7133207447",
+        "https://openalex.org/W4387250121",
+        "https://openalex.org/W4304543900",
+        "https://openalex.org/W7133238270",
+        "https://openalex.org/W4221145276",
+        "https://openalex.org/W7133187675",
+        "https://openalex.org/W4384807749",
+        "https://openalex.org/W3085479328",
+        "https://openalex.org/W4391167037",
+        "https://openalex.org/W3116637551",
+        "https://openalex.org/W4393875414",
+        "https://openalex.org/W3098173972",
+        "https://openalex.org/W4402473812",
+        "https://openalex.org/W4288099617",
+        "https://openalex.org/W4366343219",
+        "https://openalex.org/W4383046836",
+        "https://openalex.org/W4392617622",
+        "https://openalex.org/W3209186743",
+        "https://openalex.org/W7113157668",
+        "https://openalex.org/W4415795676",
+        "https://openalex.org/W4403487612",
+        "https://openalex.org/W4400667593",
+        "https://openalex.org/W4287141390",
+        "https://openalex.org/W4400976116",
+        "https://openalex.org/W4377247629",
+        "https://openalex.org/W3203331145",
+        "https://openalex.org/W3205836616",
+        "https://openalex.org/W4360982845",
+        "https://openalex.org/W4380520401",
+        "https://openalex.org/W4386390750",
+        "https://openalex.org/W4283080554",
+        "https://openalex.org/W3156989090",
+        "https://openalex.org/W4392435161",
+        "https://openalex.org/W3173716304",
+        "https://openalex.org/W4404798035",
+        "https://openalex.org/W3098230582",
+        "https://openalex.org/W4390906246",
+        "https://openalex.org/W3012166292",
+        "https://openalex.org/W2947665307",
+        "https://openalex.org/W4285818445"
+      ]
+    },
+    "candidate_index": {
+      "https://arxiv.org/abs/2406.04548": {
+        "title": "GNNAnatomy: Rethinking Model-Level Explanations for Graph Neural Networks",
+        "year": 2024
+      },
+      "https://openalex.org/W2972317931": {
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "year": 2019
+      },
+      "https://openalex.org/W3156338379": {
+        "title": "Generative Causal Explanations for Graph Neural Networks",
+        "year": 2021
+      },
+      "https://openalex.org/W3033892090": {
+        "title": "XGNN: Towards Model-Level Explanations of Graph Neural Networks",
+        "year": 2020
+      },
+      "https://openalex.org/W4399511754": {
+        "title": "GNNAnatomy: Rethinking Model-Level Explanations for Graph Neural Networks",
+        "year": 2024
+      },
+      "https://openalex.org/W4400667593": {
+        "title": "Commute-Time-Optimised Graphs for GNNs",
+        "year": 2024
+      },
+      "https://openalex.org/W3156989090": {
+        "title": "GraphSVX: Shapley Value Explanations for Graph Neural Networks",
+        "year": 2021
+      },
+      "https://openalex.org/W4224309172": {
+        "title": "Learning and Evaluating Graph Neural Network Explanations based on Counterfactual and Factual Reasoning",
+        "year": 2022
+      },
+      "https://openalex.org/W4400976116": {
+        "title": "GNN-IDS: Graph Neural Network based Intrusion Detection System",
+        "year": 2024
+      },
+      "https://openalex.org/W3093206758": {
+        "title": "PGM-Explainer: Probabilistic Graphical Model Explanations for Graph Neural Networks",
+        "year": 2020
+      },
+      "https://openalex.org/W7133234814": {
+        "title": "Beyond Real-World Benchmark Datasets: An Empirical Study of Node Classification with GNNs",
+        "year": 2022
+      },
+      "https://openalex.org/W4404863529": {
+        "title": "Chiseling the Graph: An Edge-Sculpting Method for Explaining Graph Neural Networks",
+        "year": 2024
+      },
+      "https://openalex.org/W3179413940": {
+        "title": "Robust Counterfactual Explanations on Graph Neural Networks",
+        "year": 2021
+      },
+      "https://openalex.org/W4391167037": {
+        "title": "Community-aware explanations in knowledge graphs with XP-GNN",
+        "year": 2024
+      },
+      "https://openalex.org/W4386390750": {
+        "title": "A Survey on Graph Counterfactual Explanations: Definitions, Methods, Evaluation, and Research Challenges",
+        "year": 2024
+      },
+      "https://openalex.org/W3098173972": {
+        "title": "Evaluating Attribution for Graph Neural Networks",
+        "year": 2020
+      },
+      "https://openalex.org/W3103717137": {
+        "title": "Parameterized Explainer for Graph Neural Network",
+        "year": 2020
+      },
+      "https://openalex.org/W4387250121": {
+        "title": "Generalizing Graph Neural Networks on Out-of-Distribution Graphs",
+        "year": 2023
+      },
+      "https://openalex.org/W4321485252": {
+        "title": "Cooperative Explanations of Graph Neural Networks",
+        "year": 2023
+      },
+      "https://openalex.org/W4287118279": {
+        "title": "Probing GNN Explainers: A Rigorous Theoretical and Empirical Analysis of GNN Explanation Methods",
+        "year": 2022
+      },
+      "https://openalex.org/W7133187675": {
+        "title": "CLEAR: Generative Counterfactual Explanations on Graphs",
+        "year": 2022
+      },
+      "https://openalex.org/W3173716304": {
+        "title": "Federated Graph Classification over Non-IID Graphs",
+        "year": 2021
+      },
+      "https://openalex.org/W3108823960": {
+        "title": "Higher-Order Explanations of Graph Neural Networks via Relevant Walks",
+        "year": 2021
+      },
+      "https://openalex.org/W7133207447": {
+        "title": "Task-Agnostic Graph Explanations",
+        "year": 2022
+      },
+      "https://openalex.org/W4287331425": {
+        "title": "CF-GNNExplainer: Counterfactual Explanations for Graph Neural Networks",
+        "year": 2021
+      },
+      "https://openalex.org/W4221145276": {
+        "title": "Deconfounding to Explanation Evaluation in Graph Neural Networks",
+        "year": 2022
+      },
+      "https://openalex.org/W4415795676": {
+        "title": "PowerGraph: A power grid benchmark dataset for graph neural networks",
+        "year": 2024
+      },
+      "https://openalex.org/W3098230582": {
+        "title": "Design Space for Graph Neural Networks",
+        "year": 2020
+      },
+      "https://openalex.org/W4403487612": {
+        "title": "Graph Classification with GNNs: Optimisation, Representation & Inductive Bias",
+        "year": 2024
+      },
+      "https://openalex.org/W4402473812": {
+        "title": "ES-GNN: Generalizing Graph Neural Networks Beyond Homophily With Edge Splitting",
+        "year": 2024
+      },
+      "https://openalex.org/W4377864870": {
+        "title": "DEGREE: Decomposition Based Explanation For Graph Neural Networks",
+        "year": 2022
+      },
+      "https://openalex.org/W4285818445": {
+        "title": "A Comprehensive Survey of Graph Neural Networks for Knowledge Graphs",
+        "year": 2022
+      },
+      "https://openalex.org/W3116637551": {
+        "title": "Explainability in Graph Neural Networks: A Taxonomic Survey",
+        "year": 2022
+      },
+      "https://openalex.org/W3085479328": {
+        "title": "Transfer Learning of Graph Neural Networks with Ego-graph Information Maximization",
+        "year": 2021
+      },
+      "https://openalex.org/W4309258819": {
+        "title": "Quantitative evaluation of explainable graph neural networks for molecular property prediction",
+        "year": 2022
+      },
+      "https://openalex.org/W7133227520": {
+        "title": "Revisiting Heterophily for Graph Neural Networks",
+        "year": 2022
+      },
+      "https://openalex.org/W4394972160": {
+        "title": "Improving the interpretability of GNN predictions through conformal-based graph sparsification",
+        "year": 2024
+      },
+      "https://openalex.org/W4391252043": {
+        "title": "CI-GNN: A Granger causality-inspired graph neural network for interpretable brain network-based psychiatric diagnosis",
+        "year": 2024
+      },
+      "https://openalex.org/W3200726313": {
+        "title": "Is Heterophily A Real Nightmare For Graph Neural Networks To Do Node Classification?",
+        "year": 2021
+      },
+      "https://openalex.org/W4393153654": {
+        "title": "Stratified GNN Explanations through Sufficient Expansion",
+        "year": 2024
+      },
+      "https://openalex.org/W4384643953": {
+        "title": "MixupExplainer: Generalizing Explanations for Graph Neural Networks with Data Augmentation",
+        "year": 2023
+      },
+      "https://openalex.org/W2970119293": {
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks.",
+        "year": 2019
+      },
+      "https://openalex.org/W4390906246": {
+        "title": "A review of graph neural networks: concepts, architectures, techniques, challenges, datasets, applications, and future directions",
+        "year": 2024
+      },
+      "https://openalex.org/W4327813569": {
+        "title": "Evaluating explainability for graph neural networks",
+        "year": 2023
+      },
+      "https://openalex.org/W2947665307": {
+        "title": "On the equivalence between graph isomorphism testing and function approximation with GNNs",
+        "year": 2019
+      },
+      "https://openalex.org/W7113157668": {
+        "title": "Graph Neural Networks for temporal graphs: State of the art, open challenges, and opportunities",
+        "year": 2023
+      },
+      "https://openalex.org/W3205836616": {
+        "title": "DropGNN: Random Dropouts Increase the Expressiveness of Graph Neural Networks",
+        "year": 2021
+      },
+      "https://openalex.org/W3012166292": {
+        "title": "Introduction to Graph Neural Networks",
+        "year": 2020
+      },
+      "https://openalex.org/W4377247629": {
+        "title": "Methods and Applications of Graph Neural Networks for Fake News Detection Using AI-Inspired Algorithms",
+        "year": 2023
+      },
+      "https://openalex.org/W2996084050": {
+        "title": "Measuring and Improving the Use of Graph Information in Graph Neural Networks",
+        "year": 2020
+      },
+      "https://openalex.org/W4221150275": {
+        "title": "GraphWorld: Fake Graphs Bring Real Insights for GNNs",
+        "year": 2022
+      },
+      "https://openalex.org/W3169325548": {
+        "title": "When Comparing to Ground Truth is Wrong: On Evaluating GNN Explanation Methods",
+        "year": 2021
+      },
+      "https://openalex.org/W4366343219": {
+        "title": "An Empirical Study of Realized GNN Expressiveness",
+        "year": 2024
+      },
+      "https://openalex.org/W4288099617": {
+        "title": "A Survey of Explainable Graph Neural Networks: Taxonomy and Evaluation Metrics",
+        "year": 2022
+      },
+      "https://openalex.org/W4221148418": {
+        "title": "Explainability in Graph Neural Networks: An Experimental Survey",
+        "year": 2022
+      },
+      "https://openalex.org/W3203331145": {
+        "title": "Reconstruction for Powerful Graph Representations",
+        "year": 2021
+      },
+      "https://openalex.org/W4283080554": {
+        "title": "Taxonomy of Benchmarks in Graph Representation Learning",
+        "year": 2022
+      },
+      "https://openalex.org/W4392435161": {
+        "title": "Weisfeiler–Lehman goes dynamic: An analysis of the expressive power of Graph Neural Networks for attributed and dynamic graphs",
+        "year": 2024
+      },
+      "https://openalex.org/W4380520401": {
+        "title": "Graph Neural Network Meets Sparse Representation: Graph Sparse Neural Networks via Exclusive Group Lasso",
+        "year": 2023
+      },
+      "https://openalex.org/W7133238270": {
+        "title": "GNNEvaluator: Evaluating GNN Performance On Unseen Graphs Without Labels",
+        "year": 2023
+      },
+      "https://openalex.org/W3209186743": {
+        "title": "A New Concept for Explaining Graph Neural Networks.",
+        "year": 2021
+      },
+      "https://openalex.org/W4404798035": {
+        "title": "GPNet: Simplifying graph neural networks via multi-channel geometric polynomials",
+        "year": 2024
+      },
+      "https://openalex.org/W4384807749": {
+        "title": "Examining the Effects of Degree Distribution and Homophily in Graph Learning Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4383046836": {
+        "title": "Graphtester: Exploring Theoretical Boundaries of GNNs on Graph Datasets",
+        "year": 2023
+      },
+      "https://openalex.org/W4360982845": {
+        "title": "Benchmarking GNNs with GenCAT Workbench",
+        "year": 2023
+      },
+      "https://openalex.org/W4304700929": {
+        "title": "Weisfeiler-Lehman goes Dynamic: An Analysis of the Expressive Power of Graph Neural Networks for Attributed and Dynamic Graphs",
+        "year": 2022
+      },
+      "https://openalex.org/W4393875414": {
+        "title": "GIGN_baselines_dataset",
+        "year": 2022
+      },
+      "https://openalex.org/W4287141390": {
+        "title": "Adversarial attack and defense on graph neural networks: a survey",
+        "year": 2021
+      },
+      "https://openalex.org/W4304543900": {
+        "title": "Application de GNN sur des graphes non-attribués : Benchmark de performances",
+        "year": 2022
+      },
+      "https://openalex.org/W4392617622": {
+        "title": "Entropy Aware Message Passing in Graph Neural Networks",
+        "year": 2024
+      },
+      "https://openalex.org/W7240118721": {
+        "title": "Graph neural networks and applications",
+        "year": 2023
+      },
+      "https://openalex.org/W7235811279": {
+        "title": "FASTRAIN-GNN: Fast and Accurate Self-Training for Graph Neural Networks",
+        "year": 2023
+      },
+      "https://openalex.org/W7220797977": {
+        "title": "CREATING LARGE REAL AND SYNTHETIC GRAPH DATASETS FOR GNN APPLICATIONS",
+        "year": 2022
+      },
+      "https://openalex.org/W4386964662": {
+        "title": "Towards robust and efficient graph neural networks",
+        "year": 2023
+      },
+      "https://openalex.org/W4365384740": {
+        "title": "Weisfeiler-Lehman Goes Dynamic: An Analysis of the Expressive Power of Graph Neural Networks for Attributed and Dynamic Graphs",
+        "year": 2023
+      },
+      "https://openalex.org/W7235821068": {
+        "title": "[Re] GNNInterpreter: A probabilistic generative model-level explanation for Graph Neural Networks",
+        "year": 2024
+      },
+      "https://openalex.org/W3210048979": {
+        "title": "Towards a Taxonomy of Graph Learning Datasets",
+        "year": 2021
+      },
+      "https://openalex.org/W4398420451": {
+        "title": "GraphXAI",
+        "year": 2022
+      },
+      "https://openalex.org/W3152893301": {
+        "title": "Graph neural networks: A review of methods and applications",
+        "year": 2020
+      },
+      "https://openalex.org/W2900470550": {
+        "title": "Pitfalls of Graph Neural Network Evaluation",
+        "year": 2018
+      },
+      "https://openalex.org/W4321853830": {
+        "title": "A critical look at the evaluation of GNNs under heterophily: Are we really making progress?",
+        "year": 2023
+      },
+      "https://openalex.org/W4309796907": {
+        "title": "A survey of graph neural networks in various learning paradigms: methods, applications, and challenges",
+        "year": 2022
+      },
+      "https://openalex.org/W7133241215": {
+        "title": "Evaluating Graph Neural Networks for Link Prediction: Current Pitfalls and New Benchmarking",
+        "year": 2023
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": true,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T03:50:30.074215+00:00",
+      "step": "retrieve",
+      "message": "1 papers from arXiv",
+      "query": "GNN explanation through evaluate real-world graph datasets not synthetic graphs",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:50:32.575309+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "GNN explanation through evaluate real-world graph datasets not synthetic graphs",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:50:35.176420+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:51:04.479466+00:00",
+      "step": "rank",
+      "message": "Ranked 60 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:51:06.267071+00:00",
+      "step": "citations",
+      "message": "Explored 16 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T03:51:06.295511+00:00",
+      "step": "rank",
+      "message": "Ranked 60 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:51:06.308026+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:51:06.868526+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:51:06.883703+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:51:06.895217+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:51:10.240616+00:00",
+      "step": "repair",
+      "message": "Targeted a criterion with no supported match: Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+      "query": "GNN explanation through evaluate real-world graph datasets not synthetic graphs Find GNN explanation methods published from 2018 through 2024 that evaluate on real-world graph datasets, not only synthetic graphs.",
+      "candidates": 40
+    },
+    {
+      "at": "2026-12-05T03:51:17.793743+00:00",
+      "step": "rank",
+      "message": "Ranked 60 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:51:17.803409+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:51:17.818933+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:51:17.839076+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:51:17.850589+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:51:17.884339+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T03:51:17.894854+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 48.88
+    }
+  ],
+  "feedback": {},
+  "task_id": "constraints-gnn",
+  "elapsed_seconds": 51.16
+}

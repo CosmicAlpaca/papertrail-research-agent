@@ -10,6 +10,7 @@ from langgraph.graph import StateGraph, START, END
 from server.config import settings
 from server.db import event, update_run, Session, Cache
 from server import providers, llm, arxiv
+from server.ranking import intent_for, order_results
 
 _model = None
 _model_lock = Lock()
@@ -251,16 +252,7 @@ def repair(state):
     return state
 
 def finish(state):
-    ranked = state['papers']
-    # Explicit counter-evidence should not be hidden beneath a similarity score.
-    # Missing evidence stays separate from a supported match; none are excluded.
-    def evidence_group(p):
-        rows = p.get('criteria', [])
-        if any(c['status'] == 'contradicted' for c in rows): return 2
-        if rows and all(c['status'] == 'supported' for c in rows): return 0
-        return 1
-    if state['request']['plan']['criteria']:
-        ranked = sorted(ranked, key=evidence_group)
+    ranked = order_results(state['papers'],state['request']['plan'],state.get('ablations',{}).get('single_semantic',[]))
     papers = ranked[:30]
     alias_map = {alias: p['id'] for p in papers for alias in p.get('aliases', [p['id']])}
     edges = []
@@ -273,7 +265,8 @@ def finish(state):
               'citation_edges': edges, 'evidence_basis': 'Title and abstract; no full text read',
               'ablations': state['ablations'],
               'candidate_index': state['candidate_index'],
-              'ordering': 'All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties',
+              'intent':intent_for(state['request']['plan']),
+              'ordering': 'Specific-paper search: original semantic order with explicit counter-evidence last' if intent_for(state['request']['plan'])=='known_item' else 'All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties',
               'joint_gap': state.get('joint_gap', False),
               'model': settings.llm_model if settings.llm_api_key else None,
               'reranker_model': settings.reranker_model, 'reranker_backend': settings.reranker_backend}

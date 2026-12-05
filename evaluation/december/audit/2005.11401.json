@@ -1,0 +1,298 @@
+{
+  "arxiv_id": "2005.11401",
+  "elapsed_seconds": 17.7,
+  "abstract": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Evaluates on Natural Questions"
+      },
+      {
+        "id": "c2",
+        "text": "Evaluates on TriviaQA"
+      },
+      {
+        "id": "c3",
+        "text": "Uses the December 2018 Wikipedia dump for experiments"
+      },
+      {
+        "id": "c4",
+        "text": "Keeps the BART generator fixed during fine-tuning"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c1",
+        "criterion": "Evaluates on Natural Questions",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The abstract mentions evaluating on open domain QA tasks but does not explicitly name Natural Questions."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c2",
+        "criterion": "Evaluates on TriviaQA",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The abstract does not explicitly mention TriviaQA."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c3",
+        "criterion": "Uses the December 2018 Wikipedia dump for experiments",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The abstract mentions a dense vector index of Wikipedia, but does not specify using the December 2018 Wikipedia dump."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c4",
+        "criterion": "Keeps the BART generator fixed during fine-tuning",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The abstract does not mention whether BART is used or whether its generator is kept fixed during fine-tuning."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c5",
+        "criterion": "Reports training energy consumption in kilowatt-hours",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The abstract does not mention training energy consumption or kilowatt-hours."
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "decision": "review",
+        "changed_cells": 0
+      }
+    ],
+    "changed_cells": 0,
+    "resolved_cells": 0,
+    "unresolved_criteria": [
+      {
+        "id": "c1",
+        "text": "Evaluates on Natural Questions"
+      },
+      {
+        "id": "c2",
+        "text": "Evaluates on TriviaQA"
+      },
+      {
+        "id": "c3",
+        "text": "Uses the December 2018 Wikipedia dump for experiments"
+      },
+      {
+        "id": "c4",
+        "text": "Keeps the BART generator fixed during fine-tuning"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "url": "https://arxiv.org/abs/2005.11401",
+        "basis": "Abstract only",
+        "context_pages": [],
+        "pages_total": null,
+        "pages_read": 0
+      }
+    ],
+    "model": "gemini-3.6-flash",
+    "sections": [],
+    "citation_check": "Quotations checked against selected passages; eligibility is an AI assessment, not a systematic-review verdict."
+  },
+  "pdf": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Evaluates on Natural Questions"
+      },
+      {
+        "id": "c2",
+        "text": "Evaluates on TriviaQA"
+      },
+      {
+        "id": "c3",
+        "text": "Uses the December 2018 Wikipedia dump for experiments"
+      },
+      {
+        "id": "c4",
+        "text": "Keeps the BART generator fixed during fine-tuning"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c1",
+        "criterion": "Evaluates on Natural Questions",
+        "before": "uncertain",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "We consider four popular open-domain QA datasets: Natural Questions (NQ) [29], TriviaQA (TQA) [24]."
+          }
+        ],
+        "reason": "The paper explicitly states that it evaluates on Natural Questions among four popular open-domain QA datasets."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c2",
+        "criterion": "Evaluates on TriviaQA",
+        "before": "uncertain",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "We consider four popular open-domain QA datasets: Natural Questions (NQ) [29], TriviaQA (TQA) [24]."
+          }
+        ],
+        "reason": "The paper explicitly states that it evaluates on TriviaQA among four popular open-domain QA datasets."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c3",
+        "criterion": "Uses the December 2018 Wikipedia dump for experiments",
+        "before": "uncertain",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "For all experiments, we use a single Wikipedia dump for our non-parametric knowledge source. Following Lee et al. [31] and Karpukhin et al. [26], we use the December 2018 dump."
+          }
+        ],
+        "reason": "The paper states that all experiments use the December 2018 Wikipedia dump as the non-parametric knowledge source."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c4",
+        "criterion": "Keeps the BART generator fixed during fine-tuning",
+        "before": "uncertain",
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "keep the document encoder (and index) fixed, only fine-tuning the query encoder BERTq and the BART generator."
+          }
+        ],
+        "reason": "The paper explicitly states that the BART generator is fine-tuned during training, rather than kept fixed."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c5",
+        "criterion": "Reports training energy consumption in kilowatt-hours",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The paper mentions hardware details for training but does not report training energy consumption in kilowatt-hours."
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "decision": "exclude",
+        "changed_cells": 4
+      }
+    ],
+    "changed_cells": 4,
+    "resolved_cells": 4,
+    "unresolved_criteria": [
+      {
+        "id": "c4",
+        "text": "Keeps the BART generator fixed during fine-tuning"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "url": "https://arxiv.org/abs/2005.11401",
+        "pdf_url": "https://arxiv.org/pdf/2005.11401",
+        "basis": "PDF excerpts",
+        "pages_total": 19,
+        "pages_read": 19,
+        "context_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          13,
+          17,
+          18,
+          19
+        ]
+      }
+    ],
+    "model": "gemini-3.6-flash",
+    "sections": [],
+    "citation_check": "Quotations checked against selected passages; eligibility is an AI assessment, not a systematic-review verdict."
+  },
+  "source_hash_verified": true,
+  "reference_pages_in_context": {
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true
+  }
+}

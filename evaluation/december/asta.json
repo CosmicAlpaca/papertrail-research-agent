@@ -1,0 +1,102 @@
+[
+  {
+    "task_id": "lora",
+    "titles": [
+      "LoRA: Low-Rank Adaptation of Large Language Models"
+    ],
+    "observed_by_seconds": 52.765,
+    "observed_at": "2026-12-05T03:40:53.294Z",
+    "reported_research_seconds": 31
+  },
+  {
+    "task_id": "dpo",
+    "titles": [
+      "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+      "A General Theoretical Paradigm to Understand Learning from Human Preferences",
+      "Direct Language Model Alignment from Online AI Feedback",
+      "Statistical Rejection Sampling Improves Preference Optimization",
+      "Provably Robust DPO: Aligning Language Models with Noisy Feedback",
+      "Direct Preference Optimization with an Offset",
+      "Beyond One-Preference-Fits-All Alignment: Multi-Objective Direct Preference Optimization",
+      "LiPO: Listwise Preference Optimization through Learning-to-Rank",
+      "Cal-DPO: Calibrated Direct Preference Optimization for Language Model Alignment",
+      "Direct Preference-based Policy Optimization without Reward Modeling"
+    ],
+    "observed_at": "2026-12-05T03:44:07.356Z",
+    "reported_research_seconds": 55
+  },
+  {
+    "task_id": "rag",
+    "titles": [
+      "A Comprehensive Survey of Hallucination Mitigation Techniques in Large Language Models",
+      "Few-shot Learning with Retrieval Augmented Language Models",
+      "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "KILT: a Benchmark for Knowledge Intensive Language Tasks",
+      "Towards a Unified Framework for Reference Retrieval and Related Work Generation",
+      "Leveraging the Domain Adaptation of Retrieval Augmented Generation Models for Question Answering and Reducing Hallucination",
+      "ExpertRAG: Efficient RAG with Mixture of Experts - Optimizing Context Retrieval for Adaptive LLM Responses",
+      "VERAFI: Verified Agentic Financial Intelligence through Neurosymbolic Policy Generation",
+      "Enhancing Scientific Literature Chatbots with Retrieval-Augmented Generation: A Performance Evaluation of Vector and Graph-Based Systems",
+      "Adapting Knowledge for Few-Shot Table-to-Text Generation"
+    ],
+    "observed_at": "2026-12-05T03:46:37.744Z",
+    "reported_research_seconds": 52
+  },
+  {
+    "task_id": "alphafold",
+    "titles": [
+      "Highly accurate protein structure prediction with AlphaFold"
+    ],
+    "observed_at": "2026-12-05T03:49:09.458Z",
+    "reported_research_seconds": 36
+  },
+  {
+    "task_id": "rrf",
+    "titles": [
+      "Reciprocal rank fusion outperforms condorcet and individual rank learning methods"
+    ],
+    "observed_at": "2026-12-05T03:51:49.345Z",
+    "reported_research_seconds": 29
+  },
+  {
+    "task_id": "dropout",
+    "titles": [
+      "Dropout: a simple way to prevent neural networks from overfitting"
+    ],
+    "observed_at": "2026-12-05T03:55:23.988Z",
+    "reported_research_seconds": 34
+  },
+  {
+    "task_id": "constraints-gnn",
+    "titles": [
+      "Evaluating explainability for graph neural networks",
+      "View-based Explanations for Graph Neural Networks (Extended Abstract)",
+      "MixupExplainer: Generalizing Explanations for Graph Neural Networks with Data Augmentation",
+      "GStarX: Explaining Graph Neural Networks with Structure-Aware Cooperative Games",
+      "Graph Neural Network Causal Explanation via Neural Causal Models",
+      "GNNShap: Scalable and Accurate GNN Explanation using Shapley Values",
+      "GOAt: Explaining Graph Neural Networks via Graph Output Attribution",
+      "GNNInterpreter: A Probabilistic Generative Model-Level Explanation for Graph Neural Networks",
+      "DEGREE: Decomposition Based Explanation for Graph Neural Networks",
+      "Game-theoretic Counterfactual Explanation for Graph Neural Networks"
+    ],
+    "observed_at": "2026-12-05T03:58:48.950Z",
+    "reported_research_seconds": 65
+  },
+  {
+    "task_id": "constraints-rag",
+    "titles": [
+      "A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications",
+      "FlashRAG: A Modular Toolkit for Efficient Retrieval-Augmented Generation Research",
+      "RAGCache: Efficient Knowledge Caching for Retrieval-Augmented Generation",
+      "REAR: A Relevance-Aware Retrieval-Augmented Framework for Open-Domain Question Answering",
+      "RA-ISF: Learning to Answer and Understand from Retrieval Augmentation via Iterative Self-Feedback",
+      "Mitigating the Privacy Issues in Retrieval-Augmented Generation (RAG) via Pure Synthetic Data",
+      "An Information Bottleneck Perspective for Effective Noise Filtering on Retrieval-Augmented Generation",
+      "Retrieval-Generation Synergy Augmented Large Language Models",
+      "Don't Forget to Connect! Improving RAG with Graph-based Reranking",
+      "Inference Scaling for Long-Context Retrieval Augmented Generation"
+    ],
+    "observed_at": "2026-12-05T04:02:23.210Z"
+  }
+]

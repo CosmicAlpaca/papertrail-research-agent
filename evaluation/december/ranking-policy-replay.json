@@ -1,0 +1,372 @@
+{
+  "method": "Replay of final retained 30-paper pools only. Existing metadata, assessments and candidate lists unchanged. This is not a new end-to-end run. Cannot restore candidates trimmed before final output. Policy frozen before extension outputs were inspected.",
+  "decision": "Reject automatic switching after extension regression. Final app keeps semantic anchoring only as an explicit user search-goal option.",
+  "groups": {
+    "diagnostic": {
+      "n": 6,
+      "before_hits": 5,
+      "replay_hits": 6,
+      "before_mrr": 0.625,
+      "replay_mrr": 0.9166666666666666,
+      "paired_mrr_difference": 0.2916666666666667,
+      "bootstrap_95": [
+        0.0417,
+        0.5833
+      ],
+      "rows": [
+        {
+          "task_id": "lora",
+          "intent": "known_item",
+          "before": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "replay": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "replay_top10": [
+            "LoRA: Low-Rank Adaptation of Large Language Models",
+            "DyLoRA: Parameter-Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low-Rank Adaptation",
+            "VeRA: Vector-based Random Matrix Adaptation",
+            "AFLoRA: Adaptive Freezing of Low Rank Adaptation in Parameter Efficient Fine-Tuning of Large Models",
+            "LoTR: Low Tensor Rank Weight Adaptation",
+            "NoRA: Nested Low-Rank Adaptation for Efficient Fine-Tuning Large Models",
+            "Large Language Model Fine-tuning with Low-Rank Adaptation: A Performance Exploration",
+            "LoRAN: Improved Low-Rank Adaptation by a Non-Linear Transformation",
+            "Low-Rank Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models",
+            "Fast Randomized Low-Rank Adaptation of Pre-trained Language Models with PAC Regularization"
+          ]
+        },
+        {
+          "task_id": "dpo",
+          "intent": "known_item",
+          "before": {
+            "hit_at_10": 0,
+            "target_recall_at_10": 0.0,
+            "mrr_at_10": 0
+          },
+          "replay": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "replay_top10": [
+            "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "Self-Play Preference Optimization for Language Model Alignment",
+            "Unpacking DPO and PPO: Disentangling Best Practices for Learning from Preference Feedback",
+            "Active Preference Learning for Large Language Models",
+            "Beyond Bradley-Terry Models: A General Preference Model for Language Model Alignment",
+            "Improving Context-Aware Preference Modeling for Language Models",
+            "Sample Efficient Preference Alignment in LLMs via Active Exploration",
+            "Compositional preference models for aligning LMs",
+            "A density estimation perspective on learning from pairwise human preferences",
+            "ICPL: Few-shot In-context Preference Learning via LLMs"
+          ]
+        },
+        {
+          "task_id": "rag",
+          "intent": "known_item",
+          "before": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "replay": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "replay_top10": [
+            "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "Generating Wikipedia by Summarizing Long Sequences",
+            "Generate rather than Retrieve: Large Language Models are Strong Context Generators",
+            "KILT: a Benchmark for Knowledge Intensive Language Tasks",
+            "Demonstrate-Search-Predict: Composing retrieval and language models for knowledge-intensive NLP",
+            "Learning to generate one-sentence biographies from Wikidata",
+            "Harvesting Paragraph-level Question-Answer Pairs from Wikipedia",
+            "WikiReading: A Novel Large-scale Language Understanding Task over Wikipedia",
+            "Using Local Knowledge Graph Construction to Scale Seq2Seq Models to Multi-Document Inputs",
+            "CorpusBrain: Pre-train a Generative Retrieval Model for Knowledge-Intensive Language Tasks"
+          ]
+        },
+        {
+          "task_id": "alphafold",
+          "intent": "known_item",
+          "before": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 0.25
+          },
+          "replay": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 0.5
+          },
+          "replay_top10": [
+            "Applying and improving AlphaFold at CASP14",
+            "Highly accurate protein structure prediction with AlphaFold",
+            "High\u2010accuracy protein structure prediction in CASP14",
+            "AlphaFold 2: Why It Works and Its Implications for Understanding the Relationships of Protein Sequence, Structure, and Function",
+            "Critical assessment of methods of protein structure prediction (CASP)\u2014Round XV",
+            "Progress at protein structure prediction, as seen in CASP15",
+            "Assessment of protein model structure accuracy estimation in CASP14: Old and new challenges",
+            "The breakthrough in protein structure prediction",
+            "Assessment of prediction methods for protein structures determined by NMR in CASP14: Impact of AlphaFold2",
+            "Topology evaluation of models for difficult targets in the 14th round of the critical assessment of protein structure prediction (CASP14)"
+          ]
+        },
+        {
+          "task_id": "rrf",
+          "intent": "known_item",
+          "before": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 0.5
+          },
+          "replay": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "replay_top10": [
+            "Reciprocal rank fusion outperforms condorcet and individual rank learning methods",
+            "Comparing Rank and Score Combination Methods for Data Fusion in Information Retrieval",
+            "Condorcet fusion for improved retrieval",
+            "Web metasearch: rank vs. score based rank aggregation methods",
+            "An outranking approach for rank aggregation in information retrieval",
+            "Automatic ranking of information retrieval systems using data fusion",
+            "A probabilistic solution to the selection and fusion problem in distributed information retrieval",
+            "Risk-Reward Trade-offs in Rank Fusion",
+            "A rank fusion approach based on score distributions for prioritizing relevance assessments in information retrieval evaluation",
+            "Inverse square rank fusion for multimodal search"
+          ]
+        },
+        {
+          "task_id": "dropout",
+          "intent": "known_item",
+          "before": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "replay": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "replay_top10": [
+            "Dropout: a simple way to prevent neural networks from overfitting",
+            "Improving Neural Networks with Dropout",
+            "Improving neural networks by preventing co-adaptation of feature detectors",
+            "Understanding Dropout",
+            "The dropout learning algorithm",
+            "An empirical analysis of dropout in piecewise linear networks",
+            "Dropout Reduces Underfitting",
+            "A Survey on Prevention of Overfitting in Convolution Neural Networks Using Machine Learning Techniques",
+            "A Study on Dropout Techniques to Reduce Overfitting in Deep Neural Networks",
+            "Dropout: An Effective Approach to Prevent Neural Networks from Overfitting"
+          ]
+        }
+      ]
+    },
+    "extension": {
+      "n": 7,
+      "before_hits": 4,
+      "replay_hits": 4,
+      "before_mrr": 0.39285714285714285,
+      "replay_mrr": 0.32142857142857145,
+      "paired_mrr_difference": -0.07142857142857142,
+      "bootstrap_95": [
+        -0.2143,
+        0.0
+      ],
+      "rows": [
+        {
+          "task_id": "litsearch-109",
+          "intent": "discovery",
+          "before": {
+            "hit_at_10": 0,
+            "target_recall_at_10": 0.0,
+            "mrr_at_10": 0
+          },
+          "replay": {
+            "hit_at_10": 0,
+            "target_recall_at_10": 0.0,
+            "mrr_at_10": 0
+          },
+          "replay_top10": [
+            "Automatic Prompt Optimization for Knowledge Graph Construction: Insights from an Empirical Study",
+            "Promptomatix: An Automatic Prompt Optimization Framework for Large Language Models",
+            "Enhancing LLM Instruction Following: An Evaluation-Driven Multi-Agentic Workflow for Prompt Instructions Optimization",
+            "How to get better results from LLMs",
+            "EvoPrompt: Connecting LLMs with Evolutionary Algorithms Yields Powerful Prompt Optimizers",
+            "From Manual to Automated Prompt Engineering: Evolving LLM Prompts with Genetic Algorithms",
+            "Large Language Models Are Human-Level Prompt Engineers",
+            "RePrompt: Planning by Automatic Prompt Engineering for Large Language Models Agents",
+            "LLM Prompt Duel Optimizer: Efficient Label-Free Prompt Optimization",
+            "Extracting Prompts by Inverting LLM Outputs"
+          ]
+        },
+        {
+          "task_id": "litsearch-112",
+          "intent": "discovery",
+          "before": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 0.25
+          },
+          "replay": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 0.25
+          },
+          "replay_top10": [
+            "Few-shot Slot Tagging with Collapsed Dependency Transfer and Label-enhanced Task-adaptive Projection Network",
+            "Vector Projection Network for Few-shot Slot Tagging in Natural Language Understanding",
+            "MCML: A Novel Memory-based Contrastive Meta-Learning Method for Few Shot Slot Tagging",
+            "Inverse is Better! Fast and Accurate Prompt for Few-shot Slot Tagging",
+            "Shrinkage based features for slot tagging with conditional random fields",
+            "Learning to Tag OOV Tokens by Integrating Contextual Representation and Background Knowledge",
+            "Frustratingly Simple Few-Shot Slot Tagging",
+            "CONTaiNER: Few-Shot Named Entity Recognition via Contrastive Learning",
+            "Few-Shot Sequence Labeling with Label Dependency Transfer and Pair-wise Embedding",
+            "Few-shot Learning for Slot Tagging with Attentive Relational Network"
+          ]
+        },
+        {
+          "task_id": "litsearch-378",
+          "intent": "discovery",
+          "before": {
+            "hit_at_10": 0,
+            "target_recall_at_10": 0.0,
+            "mrr_at_10": 0
+          },
+          "replay": {
+            "hit_at_10": 0,
+            "target_recall_at_10": 0.0,
+            "mrr_at_10": 0
+          },
+          "replay_top10": [
+            "DiffSim: Taming Diffusion Models for Evaluating Visual Similarity",
+            "When Are Two Scores Better Than One? Investigating Ensembles of Diffusion Models",
+            "RsDiff: Rational score based knowledge graph diffusion for recommendation",
+            "ModelDiff: testing-based DNN similarity comparison for model reuse detection",
+            "Maximum Likelihood Training of Score-Based Diffusion Models",
+            "VarFlow: Proper Scoring-Rule Diffusion Distillation via Energy Matching",
+            "Similarity Analysis and Diffusion",
+            "Score-Control for Hallucination Reduction in Diffusion Models",
+            "A Contribution to Similarity Measures in the Context of Knowledge Management Systems",
+            "Diffusion-like recommendation with enhanced similarity of objects"
+          ]
+        },
+        {
+          "task_id": "litsearch-387",
+          "intent": "discovery",
+          "before": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 0.5
+          },
+          "replay": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 0.5
+          },
+          "replay_top10": [
+            "Out-of-distribution detection of machine generated text",
+            "Multi-Level Knowledge Distillation for Out-of-Distribution Detection in Text",
+            "An Anomaly Detection Model Training Method Based on LLM Knowledge Distillation",
+            "Large Language Models for Anomaly and Out-of-Distribution Detection: A Survey",
+            "Can LLMs Find a Needle in a Haystack? A Look at Anomaly Detection Language Modeling",
+            "Distributionally Robust Recurrent Decoders with Random Network Distillation",
+            "Distilling Large Vision-Language Model with Out-of-Distribution Generalizability",
+            "Protecting Language Models Against Unauthorized Distillation through Trace Rewriting",
+            "Distance-aware Calibration for Pre-trained Language Models",
+            "Large Language Model Guided Knowledge Distillation for Time Series Anomaly Detection"
+          ]
+        },
+        {
+          "task_id": "litsearch-512",
+          "intent": "discovery",
+          "before": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "replay": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "replay_top10": [
+            "Learning to Relax: Setting Solver Parameters Across a Sequence of Linear System Instances",
+            "Quantile Randomized Kaczmarz for Streaming Linear Systems with Massart Noise",
+            "Solving Systems of Linear Equations by Distributed Convex Optimization in the Presence of Stochastic Uncertainty",
+            "Sequential analysis in large-scale problems in linear programming",
+            "Rigorous Dynamics and Consistent Estimation in Arbitrarily Conditioned Linear Systems",
+            "Solutions of linear systems with random coefficients",
+            "Effective learning of belief rule based systems with sequential linear programming",
+            "Probabilistic Linear Solvers for Machine Learning",
+            "Stochastic Dual Ascent for Solving Linear Systems",
+            "Some technics for solving linear equation systems with guarantee"
+          ]
+        },
+        {
+          "task_id": "litsearch-519",
+          "intent": "discovery",
+          "before": {
+            "hit_at_10": 0,
+            "target_recall_at_10": 0.0,
+            "mrr_at_10": 0
+          },
+          "replay": {
+            "hit_at_10": 0,
+            "target_recall_at_10": 0.0,
+            "mrr_at_10": 0
+          },
+          "replay_top10": [
+            "AlphaTrans: A Neuro-Symbolic Compositional Approach for Repository-Level Code Translation and Validation",
+            "N-TORC: Native Tensor Optimizer for Real-time Constraints",
+            "INTERTRANS: Leveraging Transitive Intermediate Translations to Enhance LLM-Based Code Translation",
+            "Enhancing Code-mixed Text Generation Using Synthetic Data Filtering in Neural Machine Translation",
+            "CoMeT: Towards Code-Mixed Translation Using Parallel Monolingual Sentences",
+            "SpecTra: Enhancing the Code Translation Ability of Language Models by Generating Multi-Modal Specifications",
+            "Gui at MixMT 2022 : English-Hinglish : An MT Approach for Translation of Code Mixed Data",
+            "Code Translation with Compiler Representations",
+            "An Invariant Neural-Network Eddy-Viscosity Closure with Iterative Solver Coupling for Molten Salt Fast Reactor Thermal-Hydraulics",
+            "FeaMix: Feature Mix With Memory Batch Based on Self-Consistency Learning for Code Generation and Code Translation"
+          ]
+        },
+        {
+          "task_id": "litsearch-579",
+          "intent": "known_item",
+          "before": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 1.0
+          },
+          "replay": {
+            "hit_at_10": 1,
+            "target_recall_at_10": 1.0,
+            "mrr_at_10": 0.5
+          },
+          "replay_top10": [
+            "Understanding Transformer Reasoning Capabilities via Graph Algorithms",
+            "When can transformers reason with abstract symbols?",
+            "A Mechanistic Analysis of a Transformer Trained on a Symbolic Multi-Step Reasoning Task",
+            "Reasoning with Transformer-based Models: Deep Learning, but Shallow Reasoning",
+            "Relational Attention: Generalizing Transformers for Graph-Structured Tasks",
+            "Transformers Provably Solve Parity Efficiently with Chain of Thought",
+            "Transformers Provably Learn Chain-of-Thought Reasoning with Length Generalization",
+            "Abstractors and relational cross-attention: An inductive bias for explicit relational reasoning in Transformers",
+            "Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data",
+            "Disentangling and Integrating Relational and Sensory Information in Transformer Architectures"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -12,6 +12,7 @@ class Settings(BaseSettings):
     llm_model: str = 'gemini-3.6-flash'
     llm_fallback_model: str = 'gemini-2.5-flash'
     llm_api_key: str = ''
+    llm_min_interval: float = 15.0
     access_code: str = ''
     reranker_enabled: bool = True
     reranker_model: str = 'Alibaba-NLP/gte-reranker-modernbert-base'

@@ -1,0 +1,3602 @@
+{
+  "id": "a02994c8-ceec-4f9e-92f2-2215a6e03ccb",
+  "created_at": "2026-12-05T03:51:27.684788+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA.",
+      "queries": [
+        "retrieval-augmented generation",
+        "RAG method Natural Questions TriviaQA"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "introduces a method rather than a survey"
+        },
+        {
+          "id": "c2",
+          "text": "reports experiments on Natural Questions"
+        },
+        {
+          "id": "c3",
+          "text": "reports experiments on TriviaQA"
+        }
+      ],
+      "year_from": 2020,
+      "year_to": 2024,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "gemini-2.5-flash"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W3176182290",
+        "title": "Generation-Augmented Retrieval for Open-Domain Question Answering",
+        "doi": "https://doi.org/10.18653/v1/2021.acl-long.316",
+        "year": 2021,
+        "abstract": "We propose Generation-Augmented Retrieval (GAR) for answering open-domain questions, which augments a query through text generation of heuristically discovered relevant contexts without external resources as supervision. We demonstrate that the generated contexts substantially enrich the semantics of the queries and GAR with sparse representations (BM25) achieves comparable or better performance than state-of-the-art dense retrieval methods such as DPR. We show that generating diverse contexts for a query is beneficial as fusing their results consistently yields better retrieval accuracy. Moreover, as sparse and dense representations are often complementary, GAR can be easily combined with DPR to achieve even better performance. GAR achieves state-of-the-art performance on Natural Questions and TriviaQA datasets under the extractive QA setup when equipped with an extractive reader, and consistently outperforms other retrieval methods when the same generative reader is used.",
+        "authors": [
+          "Yuning Mao",
+          "Pengcheng He",
+          "Xiaodong Liu",
+          "Yelong Shen",
+          "Jianfeng Gao",
+          "Jiawei Han",
+          "Weizhu Chen"
+        ],
+        "venue": null,
+        "citations": 411,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.acl-long.316",
+        "pdf_url": "https://aclanthology.org/2021.acl-long.316.pdf",
+        "references": [
+          "https://openalex.org/W836999996",
+          "https://openalex.org/W2142769902",
+          "https://openalex.org/W2148972377",
+          "https://openalex.org/W2164547069",
+          "https://openalex.org/W2558203065",
+          "https://openalex.org/W2593864460",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2740321901",
+          "https://openalex.org/W2906208572",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2913443447",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963609889",
+          "https://openalex.org/W2970168256",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2982817792",
+          "https://openalex.org/W2989312920",
+          "https://openalex.org/W2990928880",
+          "https://openalex.org/W3007672467",
+          "https://openalex.org/W3008686018",
+          "https://openalex.org/W3015468748",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3022870761",
+          "https://openalex.org/W3027879771",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3035169992",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3043590089",
+          "https://openalex.org/W3047026265",
+          "https://openalex.org/W3094090968",
+          "https://openalex.org/W3100292568",
+          "https://openalex.org/W3130740619",
+          "https://openalex.org/W3157758108",
+          "https://openalex.org/W3194673245",
+          "https://openalex.org/W3198536471"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA.",
+          "keyword: RAG method Natural Questions TriviaQA",
+          "semantic: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We propose Generation-Augmented Retrieval (GAR) for answering open-domain questions",
+            "quote_verified": true,
+            "reason": "The paper proposes a new method, Generation-Augmented Retrieval."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "GAR achieves state-of-the-art performance on Natural Questions and TriviaQA datasets",
+            "quote_verified": true,
+            "reason": "The paper reports experiments on Natural Questions."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "supported",
+            "quote": "GAR achieves state-of-the-art performance on Natural Questions and TriviaQA datasets",
+            "quote_verified": true,
+            "reason": "The paper reports experiments on TriviaQA."
+          }
+        ],
+        "rrf": 0.04502247488101534,
+        "aliases": [
+          "https://openalex.org/W3176182290"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.51594,
+        "score": 2.51594
+      },
+      {
+        "id": "https://openalex.org/W3039017601",
+        "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+        "doi": "https://doi.org/10.18653/v1/2021.eacl-main.74",
+        "year": 2021,
+        "abstract": "Generative models for open domain question answering have proven to be competitive, without resorting to external knowledge. While promising, this approach requires to use models with billions of parameters, which are expensive to train and query. In this paper, we investigate how much these models can benefit from retrieving text passages, potentially containing evidence. We obtain state-of-the-art results on the Natural Questions and TriviaQA open benchmarks. Interestingly, we observe that the performance of this method significantly improves when increasing the number of retrieved passages. This is evidence that sequence-to-sequence models offers a flexible framework to efficiently aggregate and combine evidence from multiple passages.",
+        "authors": [
+          "Gautier Izacard",
+          "Édouard Grave"
+        ],
+        "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+        "citations": 2878,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.eacl-main.74",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2086511124",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2765390718",
+          "https://openalex.org/W2769395616",
+          "https://openalex.org/W2779681640",
+          "https://openalex.org/W2787560479",
+          "https://openalex.org/W2888296173",
+          "https://openalex.org/W2889729765",
+          "https://openalex.org/W2912817604",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2970168256",
+          "https://openalex.org/W2970476646",
+          "https://openalex.org/W2971105107",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2989312920",
+          "https://openalex.org/W2990928880",
+          "https://openalex.org/W2991382858",
+          "https://openalex.org/W2998696444",
+          "https://openalex.org/W3007672467",
+          "https://openalex.org/W3008686018",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3027879771",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3100292568",
+          "https://openalex.org/W4289865932",
+          "https://openalex.org/W7000759487"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA.",
+          "keyword: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "In this paper, we investigate how much these models can benefit from retrieving text passages",
+            "quote_verified": true,
+            "reason": "The paper introduces and investigates a method/approach."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "We obtain state-of-the-art results on the Natural Questions and TriviaQA open benchmarks.",
+            "quote_verified": true,
+            "reason": "The paper reports experiments on Natural Questions."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "supported",
+            "quote": "We obtain state-of-the-art results on the Natural Questions and TriviaQA open benchmarks.",
+            "quote_verified": true,
+            "reason": "The paper reports experiments on TriviaQA."
+          }
+        ],
+        "rrf": 0.02928692699490662,
+        "aliases": [
+          "https://openalex.org/W3039017601"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.87247,
+        "score": 1.87247
+      },
+      {
+        "id": "https://openalex.org/W4376274519",
+        "title": "A Hybrid Text Generation-Based Query Expansion Method for Open-Domain Question Answering",
+        "doi": "https://doi.org/10.3390/fi15050180",
+        "year": 2023,
+        "abstract": "In the two-stage open-domain question answering (OpenQA) systems, the retriever identifies a subset of relevant passages, which the reader then uses to extract or generate answers. However, the performance of OpenQA systems is often hindered by issues such as short and semantically ambiguous queries, making it challenging for the retriever to find relevant passages quickly. This paper introduces Hybrid Text Generation-Based Query Expansion (HTGQE), an effective method to improve retrieval efficiency. HTGQE combines large language models with Pseudo-Relevance Feedback techniques to enhance the input for generative models, improving text generation speed and quality. Building on this foundation, HTGQE employs multiple query expansion generators, each trained to provide query expansion contexts from distinct perspectives. This enables the retriever to explore relevant passages from various angles for complementary retrieval results. As a result, under an extractive and generative QA setup, HTGQE achieves promising results on both Natural Questions (NQ) and TriviaQA (Trivia) datasets for passage retrieval and reading tasks.",
+        "authors": [
+          "Wenhao Zhu",
+          "Xiaoyu Zhang",
+          "Qiuhong Zhai",
+          "Chenyun Liu"
+        ],
+        "venue": "Future Internet",
+        "citations": 6,
+        "open_access": true,
+        "url": "https://doi.org/10.3390/fi15050180",
+        "pdf_url": "https://www.mdpi.com/1999-5903/15/5/180/pdf?version=1684202901",
+        "references": [
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2950729111",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2970168256",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2989312920",
+          "https://openalex.org/W2990928880",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3027879771",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3092288641",
+          "https://openalex.org/W3100107515",
+          "https://openalex.org/W3100292568",
+          "https://openalex.org/W3151620310",
+          "https://openalex.org/W3176182290",
+          "https://openalex.org/W3180230246",
+          "https://openalex.org/W3207553988"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA.",
+          "keyword: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "This paper introduces Hybrid Text Generation-Based Query Expansion (HTGQE), an effective method to improve retrieval efficiency.",
+            "quote_verified": true,
+            "reason": "The paper introduces a method."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "HTGQE achieves promising results on both Natural Questions (NQ) and TriviaQA (Trivia) datasets",
+            "quote_verified": true,
+            "reason": "The paper reports experiments on Natural Questions."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "supported",
+            "quote": "HTGQE achieves promising results on both Natural Questions (NQ) and TriviaQA (Trivia) datasets",
+            "quote_verified": true,
+            "reason": "The paper reports experiments on TriviaQA."
+          }
+        ],
+        "rrf": 0.02105496453900709,
+        "aliases": [
+          "https://openalex.org/W4376274519"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.82966,
+        "score": 1.82966
+      },
+      {
+        "id": "https://openalex.org/W4385212420",
+        "title": "Generator-Retriever-Generator Approach for Open-Domain Question Answering",
+        "doi": "https://doi.org/10.48550/arxiv.2307.11278",
+        "year": 2023,
+        "abstract": "Open-domain question answering (QA) tasks usually require the retrieval of relevant information from a large corpus to generate accurate answers. We propose a novel approach called Generator-Retriever-Generator (GRG) that combines document retrieval techniques with a large language model (LLM), by first prompting the model to generate contextual documents based on a given question. In parallel, a dual-encoder network retrieves documents that are relevant to the question from an external corpus. The generated and retrieved documents are then passed to the second LLM, which generates the final answer. By combining document retrieval and LLM generation, our approach addresses the challenges of open-domain QA, such as generating informative and contextually relevant answers. GRG outperforms the state-of-the-art generate-then-read and retrieve-then-read pipelines (GENREAD and RFiD) improving their performance by at least by +5.2, +4.2, and +1.6 on TriviaQA, NQ, and WebQ datasets, respectively. We provide code, datasets, and checkpoints at https://github.com/abdoelsayed2016/GRG.",
+        "authors": [
+          "Abdelrahman Abdallah",
+          "Adam Jatowt"
+        ],
+        "venue": "arXiv",
+        "citations": 40,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2307.11278",
+        "pdf_url": "https://arxiv.org/pdf/2307.11278",
+        "references": [
+          "https://openalex.org/W2252136820",
+          "https://openalex.org/W2551396370",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2883730939",
+          "https://openalex.org/W2895671740",
+          "https://openalex.org/W2912817604",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2950729111",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2971193649",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W3001279689",
+          "https://openalex.org/W3008686018",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3034671305",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3118999024",
+          "https://openalex.org/W3124424060",
+          "https://openalex.org/W3129831491",
+          "https://openalex.org/W3162626524",
+          "https://openalex.org/W3166576616",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3175627818",
+          "https://openalex.org/W3198002980",
+          "https://openalex.org/W3201147818",
+          "https://openalex.org/W4200634402",
+          "https://openalex.org/W4224306499",
+          "https://openalex.org/W4226146865",
+          "https://openalex.org/W4284685333",
+          "https://openalex.org/W4287547451",
+          "https://openalex.org/W4297899309",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4385572188",
+          "https://openalex.org/W4385573057",
+          "https://openalex.org/W4385573970",
+          "https://openalex.org/W4389520342",
+          "https://openalex.org/W4389524089",
+          "https://openalex.org/W7133211372"
+        ],
+        "arxiv_id": "2307.11278",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We propose a novel approach called Generator-Retriever-Generator (GRG) that combines document retrieval techniques with a large language model (LLM)",
+            "quote_verified": true,
+            "reason": "The paper proposes a novel approach/method rather than a survey."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "improving their performance by at least by +5.2, +4.2, and +1.6 on TriviaQA, NQ, and WebQ datasets, respectively.",
+            "quote_verified": true,
+            "reason": "The abstract reports experiments on the NQ dataset."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "supported",
+            "quote": "improving their performance by at least by +5.2, +4.2, and +1.6 on TriviaQA, NQ, and WebQ datasets, respectively.",
+            "quote_verified": true,
+            "reason": "The abstract reports experiments on the TriviaQA dataset."
+          }
+        ],
+        "rrf": 0.013513513513513514,
+        "aliases": [
+          "https://openalex.org/W4385212420"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.65194,
+        "score": 1.65194
+      },
+      {
+        "id": "https://arxiv.org/abs/2405.13002",
+        "arxiv_id": "2405.13002",
+        "title": "DuetRAG: Collaborative Retrieval-Augmented Generation",
+        "abstract": "Retrieval-Augmented Generation (RAG) methods augment the input of Large Language Models (LLMs) with relevant retrieved passages, reducing factual errors in knowledge-intensive tasks. However, contemporary RAG approaches suffer from irrelevant knowledge retrieval issues in complex domain questions (e.g., HotPot QA) due to the lack of corresponding domain knowledge, leading to low-quality generations. To address this issue, we propose a novel Collaborative Retrieval-Augmented Generation framework, DuetRAG. Our bootstrapping philosophy is to simultaneously integrate the domain fintuning and RAG models to improve the knowledge retrieval quality, thereby enhancing generation quality. Finally, we demonstrate DuetRAG' s matches with expert human researchers on HotPot QA.",
+        "year": 2024,
+        "published": "2024-05-12T09:48:28Z",
+        "authors": [
+          "Dian Jiao",
+          "Li Cai",
+          "Jingsheng Huang",
+          "Wenqiao Zhang",
+          "Siliang Tang",
+          "Yueting Zhuang"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2405.13002",
+        "pdf_url": "https://arxiv.org/pdf/2405.13002",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: retrieval-augmented generation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "we propose a novel Collaborative Retrieval-Augmented Generation framework, DuetRAG.",
+            "quote_verified": true,
+            "reason": "The paper introduces a novel framework/method."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014084507042253521,
+        "aliases": [
+          "https://arxiv.org/abs/2405.13002"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 1.8542,
+        "score": 1.8542
+      },
+      {
+        "id": "https://arxiv.org/abs/2305.06983",
+        "arxiv_id": "2305.06983",
+        "title": "Active Retrieval Augmented Generation",
+        "abstract": "Despite the remarkable ability of large language models (LMs) to comprehend and generate language, they have a tendency to hallucinate and create factually inaccurate output. Augmenting LMs by retrieving information from external knowledge resources is one promising solution. Most existing retrieval augmented LMs employ a retrieve-and-generate setup that only retrieves information once based on the input. This is limiting, however, in more general scenarios involving generation of long texts, where continually gathering information throughout generation is essential. In this work, we provide a generalized view of active retrieval augmented generation, methods that actively decide when and what to retrieve across the course of the generation. We propose Forward-Looking Active REtrieval augmented generation (FLARE), a generic method which iteratively uses a prediction of the upcoming sentence to anticipate future content, which is then utilized as a query to retrieve relevant documents to regenerate the sentence if it contains low-confidence tokens. We test FLARE along with baselines comprehensively over 4 long-form knowledge-intensive generation tasks/datasets. FLARE achieves superior or competitive performance on all tasks, demonstrating the effectiveness of our method. Code and datasets are available at https://github.com/jzbjyb/FLARE.",
+        "year": 2023,
+        "published": "2023-05-11T17:13:40Z",
+        "authors": [
+          "Zhengbao Jiang",
+          "Frank F. Xu",
+          "Luyu Gao",
+          "Zhiqing Sun",
+          "Qian Liu",
+          "Jane Dwivedi-Yu",
+          "Yiming Yang",
+          "Jamie Callan",
+          "Graham Neubig"
+        ],
+        "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.495",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2305.06983",
+        "pdf_url": "https://arxiv.org/pdf/2305.06983",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W2154652894",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2970476646",
+          "https://openalex.org/W2988841832",
+          "https://openalex.org/W2991382858",
+          "https://openalex.org/W3007672467",
+          "https://openalex.org/W3008686018",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3021338988",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3083410900",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3115947671",
+          "https://openalex.org/W3134521268",
+          "https://openalex.org/W3142525300",
+          "https://openalex.org/W3159959439",
+          "https://openalex.org/W3166576616",
+          "https://openalex.org/W3173343821",
+          "https://openalex.org/W3176182290",
+          "https://openalex.org/W3176503701",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W3199958362",
+          "https://openalex.org/W4221152111",
+          "https://openalex.org/W4221161695",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4226082499",
+          "https://openalex.org/W4226209916",
+          "https://openalex.org/W4226227340",
+          "https://openalex.org/W4226278401",
+          "https://openalex.org/W4229005866",
+          "https://openalex.org/W4252076394",
+          "https://openalex.org/W4285429195",
+          "https://openalex.org/W4297899309",
+          "https://openalex.org/W4298186941",
+          "https://openalex.org/W4301243929",
+          "https://openalex.org/W4302305884"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: retrieval-augmented generation",
+          "keyword: retrieval-augmented generation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We propose Forward-Looking Active REtrieval augmented generation (FLARE), a generic method",
+            "quote_verified": true,
+            "reason": "The paper introduces a method."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.0287391216352965,
+        "aliases": [
+          "https://arxiv.org/abs/2305.06983",
+          "https://openalex.org/W4389519118"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.78795,
+        "score": 1.78795
+      },
+      {
+        "id": "https://openalex.org/W4226391321",
+        "title": "End-to-End Table Question Answering via Retrieval-Augmented Generation",
+        "doi": "https://doi.org/10.48550/arxiv.2203.16714",
+        "year": 2022,
+        "abstract": "Most existing end-to-end Table Question Answering (Table QA) models consist of a two-stage framework with a retriever to select relevant table candidates from a corpus and a reader to locate the correct answers from table candidates. Even though the accuracy of the reader models is significantly improved with the recent transformer-based approaches, the overall performance of such frameworks still suffers from the poor accuracy of using traditional information retrieval techniques as retrievers. To alleviate this problem, we introduce T-RAG, an end-to-end Table QA model, where a non-parametric dense vector index is fine-tuned jointly with BART, a parametric sequence-to-sequence model to generate answer tokens. Given any natural language question, T-RAG utilizes a unified pipeline to automatically search through a table corpus to directly locate the correct answer from the table cells. We apply T-RAG to recent open-domain Table QA benchmarks and demonstrate that the fine-tuned T-RAG model is able to achieve state-of-the-art performance in both the end-to-end Table QA and the table retrieval tasks.",
+        "authors": [
+          "Feifei Pan",
+          "Mustafa Canim",
+          "Michael R. Glass",
+          "Alfio Gliozzo",
+          "James Hendler"
+        ],
+        "venue": "arXiv",
+        "citations": 52,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2203.16714",
+        "pdf_url": "https://arxiv.org/pdf/2203.16714",
+        "references": [
+          "https://openalex.org/W1967830139",
+          "https://openalex.org/W1988217119",
+          "https://openalex.org/W2108223890",
+          "https://openalex.org/W2130942839",
+          "https://openalex.org/W2132083030",
+          "https://openalex.org/W2140116426",
+          "https://openalex.org/W2162020046",
+          "https://openalex.org/W2342096063",
+          "https://openalex.org/W2593864460",
+          "https://openalex.org/W2768409085",
+          "https://openalex.org/W2788550262",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2947354947",
+          "https://openalex.org/W2952380375",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2963759819",
+          "https://openalex.org/W2963899988",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W3012644370",
+          "https://openalex.org/W3013003636",
+          "https://openalex.org/W3014265582",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3034944976",
+          "https://openalex.org/W3035231859",
+          "https://openalex.org/W3092288641",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3101082165",
+          "https://openalex.org/W3124424060",
+          "https://openalex.org/W3138967041",
+          "https://openalex.org/W3154697502",
+          "https://openalex.org/W3174986053",
+          "https://openalex.org/W3176069778",
+          "https://openalex.org/W3189383166",
+          "https://openalex.org/W3196679537",
+          "https://openalex.org/W4287113924",
+          "https://openalex.org/W4287547451"
+        ],
+        "arxiv_id": "2203.16714",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "we introduce T-RAG, an end-to-end Table QA model",
+            "quote_verified": true,
+            "reason": "The paper introduces a method named T-RAG."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014084507042253521,
+        "aliases": [
+          "https://openalex.org/W4226391321"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.78228,
+        "score": 1.78228
+      },
+      {
+        "id": "https://openalex.org/W4404781233",
+        "title": "Open-RAG: Enhanced Retrieval Augmented Reasoning with Open-Source Large Language Models",
+        "doi": "https://doi.org/10.18653/v1/2024.findings-emnlp.831",
+        "year": 2024,
+        "abstract": "Retrieval Augmented Generation (RAG) has been shown to enhance the factual accuracy of Large Language Models (LLMs) by providing external evidence, but existing methods often suffer from limited reasoning capabilities (e.g., multi-hop complexities) in effectively using such evidence, particularly when using open-source LLMs. To mitigate this gap, in this paper, we introduce a novel framework, **Open-RAG**, designed to enhance reasoning capabilities in RAG with open-source LLMs. Our framework transforms an arbitrary dense LLM into a parameter-efficient sparse mixture of experts (MoE) model capable of handling complex reasoning tasks, including both single- and multi-hop queries. Open-RAG uniquely trains the model to navigate challenging distractors that appear relevant but are misleading. By combining the constructive learning and architectural transformation, Open-RAG leverages latent learning, dynamically selecting relevant experts and integrating external knowledge effectively for more accurate and contextually relevant responses. Additionally, we propose a hybrid adaptive retrieval method to determine retrieval necessity and balance the trade-off between performance gain and inference speed. Experimental results show that Open-RAG outperforms state-of-the-art LLMs and RAG models in various knowledge-intensive tasks. Our method based on Llama2-7B sets new benchmarks, surpassing ChatGPT-RAG and Self-RAG. For example, in multi-hop HotpotQA, it achieves an EM score of 63.3, compared to RAG 2.0’s 54 and Command R+’s 60.",
+        "authors": [
+          "Shayekh Bin Islam",
+          "M. A. Rahman",
+          "K S M Tozammel Hossain",
+          "Enamul Hoque",
+          "Shafiq Joty",
+          "Md Rizwan Parvez"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+        "citations": 68,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.831",
+        "pdf_url": "https://aclanthology.org/2024.findings-emnlp.831.pdf",
+        "references": [
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2909544278",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3115947671",
+          "https://openalex.org/W3190126809",
+          "https://openalex.org/W3212136196",
+          "https://openalex.org/W4289865932",
+          "https://openalex.org/W4303441863",
+          "https://openalex.org/W4304195432",
+          "https://openalex.org/W4311252752",
+          "https://openalex.org/W4313304293",
+          "https://openalex.org/W4319049323",
+          "https://openalex.org/W4327644588",
+          "https://openalex.org/W4363675974",
+          "https://openalex.org/W4378474184",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385570290",
+          "https://openalex.org/W4385570777",
+          "https://openalex.org/W4385571271",
+          "https://openalex.org/W4385573898",
+          "https://openalex.org/W4387800173",
+          "https://openalex.org/W4388093317",
+          "https://openalex.org/W4388717437",
+          "https://openalex.org/W4389519118",
+          "https://openalex.org/W4389519598",
+          "https://openalex.org/W4389520103",
+          "https://openalex.org/W4389520670",
+          "https://openalex.org/W4392930030",
+          "https://openalex.org/W4393905017",
+          "https://openalex.org/W4394645901",
+          "https://openalex.org/W4400128031",
+          "https://openalex.org/W4401042753",
+          "https://openalex.org/W4401043457",
+          "https://openalex.org/W4404782838",
+          "https://openalex.org/W4410705984",
+          "https://openalex.org/W4411120035",
+          "https://openalex.org/W7133211372",
+          "https://openalex.org/W7133216684",
+          "https://openalex.org/W7133220558"
+        ],
+        "arxiv_id": "2410.01782",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "we introduce a novel framework, **Open-RAG**, designed to enhance reasoning capabilities in RAG with open-source LLMs.",
+            "quote_verified": true,
+            "reason": "The paper introduces a novel framework."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.022917757988475642,
+        "aliases": [
+          "https://openalex.org/W4404781233",
+          "https://openalex.org/W4403852133"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.77006,
+        "score": 1.77006
+      },
+      {
+        "id": "https://openalex.org/W3098425262",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "doi": "https://doi.org/10.48550/arxiv.2005.11401",
+        "year": 2020,
+        "abstract": "Large pre-trained language models have been shown to store factual knowledge in their parameters, and achieve state-of-the-art results when fine-tuned on downstream NLP tasks. However, their ability to access and precisely manipulate knowledge is still limited, and hence on knowledge-intensive tasks, their performance lags behind task-specific architectures. Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pre-trained models with a differentiable access mechanism to explicit non-parametric memory can overcome this issue, but have so far been only investigated for extractive downstream tasks. We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) -- models which combine pre-trained parametric and non-parametric memory for language generation. We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passages across the whole generated sequence, the other can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledge-intensive NLP tasks and set the state-of-the-art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+        "authors": [
+          "Patrick Lewis",
+          "Ethan Perez",
+          "Aleksandra Piktus",
+          "Fabio Petroni",
+          "Vladimir Karpukhin",
+          "Naman Goyal",
+          "Heinrich Küttler",
+          "Mike Lewis",
+          "Wen-tau Yih",
+          "Tim Rocktäschel",
+          "Sebastian Riedel",
+          "Douwe Kiela"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 21688,
+        "open_access": true,
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/6b493230205f780e1bc26945df7481e5-Paper.pdf",
+        "references": [
+          "https://openalex.org/W1732222442",
+          "https://openalex.org/W1793121960",
+          "https://openalex.org/W1801866228",
+          "https://openalex.org/W2252136820",
+          "https://openalex.org/W2558203065",
+          "https://openalex.org/W2586847566",
+          "https://openalex.org/W2593864460",
+          "https://openalex.org/W2609826708",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2741263286",
+          "https://openalex.org/W2765390718",
+          "https://openalex.org/W2769395616",
+          "https://openalex.org/W2787214294",
+          "https://openalex.org/W2788277448",
+          "https://openalex.org/W2788330850",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2885421725",
+          "https://openalex.org/W2885623676",
+          "https://openalex.org/W2888812214",
+          "https://openalex.org/W2890397703",
+          "https://openalex.org/W2891103209",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2909544278",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2923014074",
+          "https://openalex.org/W2933138175",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2951534261",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963018920",
+          "https://openalex.org/W2963096510",
+          "https://openalex.org/W2963206148",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963469388",
+          "https://openalex.org/W2963777589",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2969958763",
+          "https://openalex.org/W2970401203",
+          "https://openalex.org/W2970476646"
+        ],
+        "arxiv_id": "2005.11401",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: retrieval-augmented generation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever.",
+            "quote_verified": true,
+            "reason": "The paper introduces RAG models."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.02877846790890269,
+        "aliases": [
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3027879771"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.71832,
+        "score": 1.71832
+      },
+      {
+        "id": "https://openalex.org/W4317898419",
+        "title": "Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering",
+        "doi": "https://doi.org/10.1162/tacl_a_00530",
+        "year": 2023,
+        "abstract": "Retrieval Augment Generation (RAG) is a recent advancement in Open-Domain Question Answering (ODQA). RAG has only been trained and explored with a Wikipedia-based external knowledge base and is not optimized for use in other specialized domains such as healthcare and news. In this paper, we evaluate the impact of joint training of the retriever and generator components of RAG for the task of domain adaptation in ODQA. We propose RAG-end2end, an extension to RAG that can adapt to a domain-specific knowledge base by updating all components of the external knowledge base during training. In addition, we introduce an auxiliary training signal to inject more domain-specific knowledge. This auxiliary signal forces RAG-end2end to reconstruct a given sentence by accessing the relevant information from the external knowledge base. Our novel contribution is that, unlike RAG, RAG-end2end does joint training of the retriever and generator for the end QA task and domain adaptation. We evaluate our approach with datasets from three domains: COVID-19, News, and Conversations, and achieve significant performance improvements compared to the original RAG model. Our work has been open-sourced through the HuggingFace Transformers library, attesting to our work’s credibility and technical consistency.",
+        "authors": [
+          "Shamane Siriwardhana",
+          "Rivindu Weerasekera",
+          "Elliott Wen",
+          "Tharindu Indrajith Kaluarachchi",
+          "Rajib Kumar Rana",
+          "Suranga Chandima Nanayakkara"
+        ],
+        "venue": "Transactions of the Association for Computational Linguistics",
+        "citations": 657,
+        "open_access": true,
+        "url": "https://doi.org/10.1162/tacl_a_00530",
+        "pdf_url": "https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00530/2067834/tacl_a_00530.pdf",
+        "references": [
+          "https://openalex.org/W1544827683",
+          "https://openalex.org/W1801866228",
+          "https://openalex.org/W2143017621",
+          "https://openalex.org/W2251818205",
+          "https://openalex.org/W2252136820",
+          "https://openalex.org/W2557764419",
+          "https://openalex.org/W2593864460",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2949776890",
+          "https://openalex.org/W2949849869",
+          "https://openalex.org/W2951632090",
+          "https://openalex.org/W2953035981",
+          "https://openalex.org/W2953320089",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2973049837",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W2980282514",
+          "https://openalex.org/W2981456979",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W3007672467",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3020786614",
+          "https://openalex.org/W3027879771",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3037854022",
+          "https://openalex.org/W3047026265",
+          "https://openalex.org/W3047636089",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3103420681",
+          "https://openalex.org/W3119437245",
+          "https://openalex.org/W3132730484",
+          "https://openalex.org/W3155807546",
+          "https://openalex.org/W3156836409",
+          "https://openalex.org/W3163458033",
+          "https://openalex.org/W3166576616"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We propose RAG-end2end, an extension to RAG that can adapt to a domain-specific knowledge base by updating all components of the external knowledge base during training.",
+            "quote_verified": true,
+            "reason": "The paper proposes RAG-end2end, which is a method."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://openalex.org/W4317898419"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.71126,
+        "score": 1.71126
+      },
+      {
+        "id": "https://openalex.org/W4403679005",
+        "title": "SFR-RAG: Towards Contextually Faithful LLMs",
+        "doi": "https://doi.org/10.48550/arxiv.2409.09916",
+        "year": 2024,
+        "abstract": "Retrieval Augmented Generation (RAG), a paradigm that integrates external contextual information with large language models (LLMs) to enhance factual accuracy and relevance, has emerged as a pivotal area in generative AI. The LLMs used in RAG applications are required to faithfully and completely comprehend the provided context and users' questions, avoid hallucination, handle unanswerable, counterfactual or otherwise low-quality and irrelevant contexts, perform complex multi-hop reasoning and produce reliable citations. In this paper, we introduce SFR-RAG, a small LLM that is instruction-tuned with an emphasis on context-grounded generation and hallucination minimization. We also present ContextualBench, a new evaluation framework compiling multiple popular and diverse RAG benchmarks, such as HotpotQA and TriviaQA, with consistent RAG settings to ensure reproducibility and consistency in model assessments. Experimental results demonstrate that our SFR-RAG-9B model outperforms leading baselines such as Command-R+ (104B) and GPT-4o, achieving state-of-the-art results in 3 out of 7 benchmarks in ContextualBench with significantly fewer parameters. The model is also shown to be resilient to alteration in the contextual information and behave appropriately when relevant context is removed. Additionally, the SFR-RAG model maintains competitive performance in general instruction-following tasks and function-calling capabilities.",
+        "authors": [
+          "Xuan-Phi Nguyen",
+          "Shrey Pandit",
+          "Senthil Purushwalkam",
+          "Austin Xu",
+          "H.X. Chen",
+          "Yifei Ming",
+          "Zixuan Ke",
+          "Silvio Savarese",
+          "Caiming Xong",
+          "Shafiq Joty"
+        ],
+        "venue": "arXiv",
+        "citations": 39,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2409.09916",
+        "pdf_url": "https://arxiv.org/pdf/2409.09916",
+        "references": [
+          "https://openalex.org/W2606964149",
+          "https://openalex.org/W2609826708",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2746097825",
+          "https://openalex.org/W2794325560",
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2949776890",
+          "https://openalex.org/W2950700477",
+          "https://openalex.org/W2951365061",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W3115947671",
+          "https://openalex.org/W3121904249",
+          "https://openalex.org/W3190126809",
+          "https://openalex.org/W3194676777",
+          "https://openalex.org/W3201174429",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4226399820",
+          "https://openalex.org/W4304195432",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4377865924",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385570777",
+          "https://openalex.org/W4386576685",
+          "https://openalex.org/W4387225871",
+          "https://openalex.org/W4387561528",
+          "https://openalex.org/W4387800173",
+          "https://openalex.org/W4389519872",
+          "https://openalex.org/W4389520264",
+          "https://openalex.org/W4392822465",
+          "https://openalex.org/W4394645901",
+          "https://openalex.org/W4395064792",
+          "https://openalex.org/W4401042773",
+          "https://openalex.org/W4401043267",
+          "https://openalex.org/W4401306886",
+          "https://openalex.org/W4402670856",
+          "https://openalex.org/W4402671663",
+          "https://openalex.org/W4403928879",
+          "https://openalex.org/W4415795407",
+          "https://openalex.org/W7118085507"
+        ],
+        "arxiv_id": "2409.09916",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "In this paper, we introduce SFR-RAG, a small LLM that is instruction-tuned with an emphasis on context-grounded generation and hallucination minimization.",
+            "quote_verified": true,
+            "reason": "The paper introduces SFR-RAG."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "supported",
+            "quote": "We also present ContextualBench, a new evaluation framework compiling multiple popular and diverse RAG benchmarks, such as HotpotQA and TriviaQA, with consistent RAG settings to ensure reproducibility and consistency in model assessments.",
+            "quote_verified": true,
+            "reason": "The paper reports experiments on TriviaQA as part of ContextualBench evaluation."
+          }
+        ],
+        "rrf": 0.013888888888888888,
+        "aliases": [
+          "https://openalex.org/W4403679005"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.68691,
+        "score": 1.68691
+      },
+      {
+        "id": "https://arxiv.org/abs/2407.03955",
+        "arxiv_id": "2407.03955",
+        "title": "Meta-prompting Optimized Retrieval-augmented Generation",
+        "abstract": "Retrieval-augmented generation resorts to content retrieved from external sources in order to leverage the performance of large language models in downstream tasks. The excessive volume of retrieved content, the possible dispersion of its parts, or their out of focus range may happen nevertheless to eventually have a detrimental rather than an incremental effect. To mitigate this issue and improve retrieval-augmented generation, we propose a method to refine the retrieved content before it is included in the prompt by resorting to meta-prompting optimization. Put to empirical test with the demanding multi-hop question answering task from the StrategyQA dataset, the evaluation results indicate that this method outperforms a similar retrieval-augmented system but without this method by over 30%.",
+        "year": 2024,
+        "published": "2024-07-04T14:20:12Z",
+        "authors": [
+          "João Rodrigues",
+          "António Branco"
+        ],
+        "doi": "https://doi.org/10.1007/978-3-031-73503-5_17",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2407.03955",
+        "pdf_url": "https://arxiv.org/pdf/2407.03955",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2798812533",
+          "https://openalex.org/W2889662161",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2953163841",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W3027879771",
+          "https://openalex.org/W3030810692",
+          "https://openalex.org/W3035164567",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3104301091",
+          "https://openalex.org/W3115947671",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3159959439",
+          "https://openalex.org/W3166986030",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W3196383184",
+          "https://openalex.org/W3201174429",
+          "https://openalex.org/W3213868621",
+          "https://openalex.org/W4226023695",
+          "https://openalex.org/W4235194366",
+          "https://openalex.org/W4309674289",
+          "https://openalex.org/W4366308332",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4386554921",
+          "https://openalex.org/W4386839807",
+          "https://openalex.org/W4387963849",
+          "https://openalex.org/W4389746748",
+          "https://openalex.org/W4393034763",
+          "https://openalex.org/W4402671289",
+          "https://openalex.org/W4404783241",
+          "https://openalex.org/W6950182629",
+          "https://openalex.org/W7131787912",
+          "https://openalex.org/W7131792799",
+          "https://openalex.org/W7131803730",
+          "https://openalex.org/W7133209886",
+          "https://openalex.org/W7133224126"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: retrieval-augmented generation",
+          "semantic: Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "we propose a method to refine the retrieved content before it is included in the prompt by resorting to meta-prompting optimization.",
+            "quote_verified": true,
+            "reason": "The paper proposes a method."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.024758454106280192,
+        "aliases": [
+          "https://arxiv.org/abs/2407.03955",
+          "https://openalex.org/W4404356647"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.6163,
+        "score": 1.6163
+      },
+      {
+        "id": "https://openalex.org/W4400528864",
+        "title": "Boosting Conversational Question Answering with Fine-Grained Retrieval-Augmentation and Self-Check",
+        "doi": "https://doi.org/10.1145/3626772.3657980",
+        "year": 2024,
+        "abstract": "Retrieval-Augmented Generation (RAG) aims to generate more reliable and accurate responses, by augmenting large language models(LLMs) with the external vast and dynamic knowledge. Most previous work focuses on using RAG for single-round question answering, while how to adapt RAG to the complex conversational setting wherein the question is interdependent on the preceding context is not well studied. In this paper, we propose a conversation-level RAG (ConvRAG) approach, which incorporates fine-grained retrieval augmentation and self-check for conversational question answering (CQA). In particular, our approach consists of three components, namely conversational question refiner, fine-grained retriever and self-check based response generator, which work collaboratively for question understanding and relevant information acquisition in conversational settings. Extensive experiments demonstrate the great advantages of our approach over the state-of-the-art baselines. Moreover, we also release a Chinese CQA dataset with new features including reformulated question, extracted keyword, retrieved paragraphs and their helpfulness, which facilitates further researches in RAG enhanced CQA.",
+        "authors": [
+          "Linhao Ye",
+          "Zhikai Lei",
+          "Jianghao Yin",
+          "Qin Chen",
+          "Jie Zhou",
+          "Liang He"
+        ],
+        "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+        "citations": 57,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3626772.3657980",
+        "pdf_url": "https://arxiv.org/pdf/2403.18243",
+        "references": [
+          "https://openalex.org/W2101105183",
+          "https://openalex.org/W2123301721",
+          "https://openalex.org/W2154652894",
+          "https://openalex.org/W2468328197",
+          "https://openalex.org/W2799176105",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2970996870",
+          "https://openalex.org/W3015322406",
+          "https://openalex.org/W3022870761",
+          "https://openalex.org/W3027879771",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3034671305",
+          "https://openalex.org/W3092307876",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3155807546",
+          "https://openalex.org/W3201686424",
+          "https://openalex.org/W4226059645",
+          "https://openalex.org/W4226082499",
+          "https://openalex.org/W4226227340",
+          "https://openalex.org/W4226278401",
+          "https://openalex.org/W4226399820",
+          "https://openalex.org/W4229005866",
+          "https://openalex.org/W4301243929",
+          "https://openalex.org/W4309674289",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4366456685",
+          "https://openalex.org/W4367165010",
+          "https://openalex.org/W4377121468",
+          "https://openalex.org/W4385007455",
+          "https://openalex.org/W4385568240",
+          "https://openalex.org/W4385572239",
+          "https://openalex.org/W4385572464",
+          "https://openalex.org/W4386942538",
+          "https://openalex.org/W4387171830",
+          "https://openalex.org/W4387800173",
+          "https://openalex.org/W4388650842",
+          "https://openalex.org/W4389518784",
+          "https://openalex.org/W4389777735",
+          "https://openalex.org/W4392669753"
+        ],
+        "arxiv_id": "2403.18243",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "In this paper, we propose a conversation-level RAG (ConvRAG) approach",
+            "quote_verified": true,
+            "reason": "The paper introduces an approach/method."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013888888888888888,
+        "aliases": [
+          "https://openalex.org/W4400528864"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.61225,
+        "score": 1.61225
+      },
+      {
+        "id": "https://openalex.org/W3166576616",
+        "title": "End-to-End Training of Multi-Document Reader and Retriever for Open-Domain Question Answering",
+        "doi": "https://doi.org/10.48550/arxiv.2106.05346",
+        "year": 2021,
+        "abstract": "We present an end-to-end differentiable training method for retrieval-augmented open-domain question answering systems that combine information from multiple retrieved documents when generating answers. We model retrieval decisions as latent variables over sets of relevant documents. Since marginalizing over sets of retrieved documents is computationally hard, we approximate this using an expectation-maximization algorithm. We iteratively estimate the value of our latent variable (the set of relevant documents for a given question) and then use this estimate to update the retriever and reader parameters. We hypothesize that such end-to-end training allows training signals to flow to the reader and then to the retriever better than staged-wise training. This results in a retriever that is able to select more relevant documents for a question and a reader that is trained on more accurate documents to generate an answer. Experiments on three benchmark datasets demonstrate that our proposed method outperforms all existing approaches of comparable size by 2-3% absolute exact match points, achieving new state-of-the-art results. Our results also demonstrate the feasibility of learning to retrieve to improve answer generation without explicit supervision of retrieval decisions.",
+        "authors": [
+          "Devendra Singh Sachan",
+          "Siva Reddy",
+          "William L. Hamilton",
+          "Chris Dyer",
+          "Dani Yogatama"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 157,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2106.05346",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2021/file/da3fde159d754a2555eaa198d2d105b2-Paper.pdf",
+        "references": [
+          "https://openalex.org/W1610356397",
+          "https://openalex.org/W2049633694",
+          "https://openalex.org/W2252136820",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2765390718",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2948743095",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2970168256",
+          "https://openalex.org/W2970476646",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2971105107",
+          "https://openalex.org/W2973727699",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2988841832",
+          "https://openalex.org/W3008686018",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3021397474",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3034671305",
+          "https://openalex.org/W3037109418",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3090145300",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3119437245",
+          "https://openalex.org/W3124337456",
+          "https://openalex.org/W3134891661",
+          "https://openalex.org/W3157700644",
+          "https://openalex.org/W3157758108",
+          "https://openalex.org/W3166035055",
+          "https://openalex.org/W4252076394",
+          "https://openalex.org/W4289865932"
+        ],
+        "arxiv_id": "2106.05346",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We present an end-to-end differentiable training method for retrieval-augmented open-domain question answering systems",
+            "quote_verified": true,
+            "reason": "The paper introduces a method."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W3166576616"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.59779,
+        "score": 1.59779
+      },
+      {
+        "id": "https://arxiv.org/abs/2407.04925",
+        "arxiv_id": "2407.04925",
+        "title": "RAMO: Retrieval-Augmented Generation for Enhancing MOOCs Recommendations",
+        "abstract": "Massive Open Online Courses (MOOCs) have significantly enhanced educational accessibility by offering a wide variety of courses and breaking down traditional barriers related to geography, finance, and time. However, students often face difficulties navigating the vast selection of courses, especially when exploring new fields of study. Driven by this challenge, researchers have been exploring course recommender systems to offer tailored guidance that aligns with individual learning preferences and career aspirations. These systems face particular challenges in effectively addressing the ``cold start'' problem for new users. Recent advancements in recommender systems suggest integrating large language models (LLMs) into the recommendation process to enhance personalized recommendations and address the ``cold start'' problem. Motivated by these advancements, our study introduces RAMO (Retrieval-Augmented Generation for MOOCs), a system specifically designed to overcome the ``cold start'' challenges of traditional course recommender systems. The RAMO system leverages the capabilities of LLMs, along with Retrieval-Augmented Generation (RAG)-facilitated contextual understanding, to provide course recommendations through a conversational interface, aiming to enhance the e-learning experience.",
+        "year": 2024,
+        "published": "2024-07-06T02:22:25Z",
+        "authors": [
+          "Jiarui Rao",
+          "Jionghao Lin"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2407.04925",
+        "pdf_url": "https://arxiv.org/pdf/2407.04925",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: retrieval-augmented generation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "our study introduces RAMO (Retrieval-Augmented Generation for MOOCs), a system specifically designed to overcome the ``cold start'' challenges",
+            "quote_verified": true,
+            "reason": "The paper introduces a system/method."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://arxiv.org/abs/2407.04925"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 1.55997,
+        "score": 1.55997
+      },
+      {
+        "id": "https://openalex.org/W4393147971",
+        "title": "UniGen: A Unified Generative Framework for Retrieval and Question Answering with Large Language Models",
+        "doi": "https://doi.org/10.1609/aaai.v38i8.28714",
+        "year": 2024,
+        "abstract": "Generative information retrieval, encompassing two major tasks of Generative Document Retrieval (GDR) and Grounded Answer Generation (GAR), has gained significant attention in natural language processing. Existing methods for GDR and GAR rely on separate retrieval and reader modules, which hinder simultaneous optimization. To overcome this, we present UniGen, a Unified Generative framework for retrieval and question answering that integrates both tasks into a single generative model leveraging the capabilities of large language models. UniGen employs a shared encoder and two distinct decoders for generative retrieval and question answering. To facilitate the learning of both tasks, we introduce connectors, generated by large language models, to bridge the gaps between query inputs and generation targets, as well as between document identifiers and answers. Furthermore, we propose an iterative enhancement strategy that leverages generated answers and retrieved documents to iteratively improve both tasks. Through extensive experiments on the MS MARCO and NQ datasets, we demonstrate the effectiveness of UniGen, showcasing its superior performance in both retrieval and question answering tasks.",
+        "authors": [
+          "Xiaoxi Li",
+          "Yujia Zhou",
+          "Zhicheng Dou"
+        ],
+        "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "citations": 67,
+        "open_access": true,
+        "url": "https://doi.org/10.1609/aaai.v38i8.28714",
+        "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/28714/29380",
+        "references": [
+          "https://openalex.org/W2558203065",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2980282514",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W3007306981",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3034671305",
+          "https://openalex.org/W3038572442",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3166576616",
+          "https://openalex.org/W3176182290",
+          "https://openalex.org/W3185146124",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4226082499",
+          "https://openalex.org/W4252076394",
+          "https://openalex.org/W4283315779",
+          "https://openalex.org/W4292761107",
+          "https://openalex.org/W4297899309",
+          "https://openalex.org/W4301243929",
+          "https://openalex.org/W4302305884",
+          "https://openalex.org/W4315649724",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4380136635",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385567756",
+          "https://openalex.org/W4385569809",
+          "https://openalex.org/W4385571319",
+          "https://openalex.org/W4387848863",
+          "https://openalex.org/W4388778348",
+          "https://openalex.org/W4389520393",
+          "https://openalex.org/W4389520743",
+          "https://openalex.org/W4400525588",
+          "https://openalex.org/W4401042773",
+          "https://openalex.org/W7133190757",
+          "https://openalex.org/W7133197669",
+          "https://openalex.org/W7133207351"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA."
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W4393147971"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.54554,
+        "score": 1.54554
+      },
+      {
+        "id": "https://openalex.org/W3206427007",
+        "title": "Attention-guided Generative Models for Extractive Question Answering",
+        "doi": "https://doi.org/10.48550/arxiv.2110.06393",
+        "year": 2021,
+        "abstract": "We propose a novel method for applying Transformer models to extractive question answering (QA) tasks. Recently, pretrained generative sequence-to-sequence (seq2seq) models have achieved great success in question answering. Contributing to the success of these models are internal attention mechanisms such as cross-attention. We propose a simple strategy to obtain an extractive answer span from the generative model by leveraging the decoder cross-attention patterns. Viewing cross-attention as an architectural prior, we apply joint training to further improve QA performance. Empirical results show that on open-domain question answering datasets like NaturalQuestions and TriviaQA, our method approaches state-of-the-art performance on both generative and extractive inference, all while using much fewer parameters. Furthermore, this strategy allows us to perform hallucination-free inference while conferring significant improvements to the model's ability to rerank relevant passages.",
+        "authors": [
+          "Xu, Peng",
+          "Davis Liang",
+          "Zhiheng Huang",
+          "Bing Xiang"
+        ],
+        "venue": "arXiv",
+        "citations": 25,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2110.06393",
+        "pdf_url": "https://arxiv.org/pdf/2110.06393",
+        "references": [
+          "https://openalex.org/W2606974598",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2779681640",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2947813521",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2971105107",
+          "https://openalex.org/W2975059944",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2989312920",
+          "https://openalex.org/W3008686018",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3021338988",
+          "https://openalex.org/W3027879771",
+          "https://openalex.org/W3038831159",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3047026265",
+          "https://openalex.org/W3111425437",
+          "https://openalex.org/W3173343821",
+          "https://openalex.org/W3211582110",
+          "https://openalex.org/W4290994954"
+        ],
+        "arxiv_id": "2110.06393",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA."
+        ],
+        "criteria": [],
+        "rrf": 0.01282051282051282,
+        "aliases": [
+          "https://openalex.org/W3206427007"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.52876,
+        "score": 1.52876
+      },
+      {
+        "id": "https://openalex.org/W4402683011",
+        "title": "Retrieval-augmented generation in multilingual settings",
+        "doi": "https://doi.org/10.18653/v1/2024.knowllm-1.15",
+        "year": 2024,
+        "abstract": "Retrieval-augmented generation (RAG) has recently emerged as a promising solution for incorporating up-to-date or domain-specific knowledge into large language models (LLMs) and improving LLM factuality, but is predominantly studied in English-only settings. In this work, we consider RAG in the multilingual setting (mRAG), i.e. with user queries and the datastore in 13 languages, and investigate which components and with which adjustments are needed to build a well-performing mRAG pipeline, that can be used as a strong baseline in future works. Our findings highlight that despite the availability of high-quality off-the-shelf multilingual retrievers and generators, task-specific prompt engineering is needed to enable generation in user languages. Moreover, current evaluation metrics need adjustments for multilingual setting, to account for variations in spelling named entities. The main limitations to be addressed in future works include frequent code-switching in non-Latin alphabet languages, occasional fluency errors, wrong reading of the provided documents, or irrelevant retrieval. We release the code for the resulting mRAG baseline pipeline at https://github.com/naver/bergen, Documentation: https://github.com/naver/bergen/blob/main/documentations/multilingual.md.",
+        "authors": [
+          "Nadezhda Chirkova",
+          "David Rau",
+          "Hervé Déjean",
+          "Thibault Formal",
+          "Stéphane Clinchant",
+          "Vassilina Nikoulina"
+        ],
+        "venue": null,
+        "citations": 110,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.knowllm-1.15",
+        "pdf_url": "https://aclanthology.org/2024.knowllm-1.15.pdf",
+        "references": [
+          "https://openalex.org/W2468328197",
+          "https://openalex.org/W2558203065",
+          "https://openalex.org/W2563351168",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2983040767",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3045462440",
+          "https://openalex.org/W3045958725",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3169937871",
+          "https://openalex.org/W3185042171",
+          "https://openalex.org/W4283835457",
+          "https://openalex.org/W4285077564",
+          "https://openalex.org/W4287887143",
+          "https://openalex.org/W4380558350",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4387355694",
+          "https://openalex.org/W4387800173",
+          "https://openalex.org/W4388717437",
+          "https://openalex.org/W4388778348",
+          "https://openalex.org/W4389518671",
+          "https://openalex.org/W4389519118",
+          "https://openalex.org/W4390306040",
+          "https://openalex.org/W4390723197",
+          "https://openalex.org/W4394645901",
+          "https://openalex.org/W4395064688",
+          "https://openalex.org/W4402670856",
+          "https://openalex.org/W4404752308",
+          "https://openalex.org/W4404781523",
+          "https://openalex.org/W4411113501"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: retrieval-augmented generation"
+        ],
+        "criteria": [],
+        "rrf": 0.013888888888888888,
+        "aliases": [
+          "https://openalex.org/W4402683011"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.49482,
+        "score": 1.49482
+      },
+      {
+        "id": "https://openalex.org/W3176390686",
+        "title": "UnitedQA: A Hybrid Approach for Open Domain Question Answering",
+        "doi": "https://doi.org/10.18653/v1/2021.acl-long.240",
+        "year": 2021,
+        "abstract": "To date, most of recent work under the retrieval-reader framework for open-domain QA focuses on either extractive or generative reader exclusively. In this paper, we study a hybrid approach for leveraging the strengths of both models. We apply novel techniques to enhance both extractive and generative readers built upon recent pretrained neural language models, and find that proper training methods can provide large improvement over previous state-of-the-art models. We demonstrate that a simple hybrid approach by combining answers from both readers can efficiently take advantages of extractive and generative answer inference strategies and outperforms single models as well as homogeneous ensembles. Our approach outperforms previous state-of-the-art models by 3.3 and 2.7 points in exact match on NaturalQuestions and TriviaQA respectively.",
+        "authors": [
+          "Hao Cheng",
+          "Yelong Shen",
+          "Xiaodong Liu",
+          "Pengcheng He",
+          "Weizhu Chen",
+          "Jianfeng Gao"
+        ],
+        "venue": null,
+        "citations": 69,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.acl-long.240",
+        "pdf_url": "https://aclanthology.org/2021.acl-long.240.pdf",
+        "references": [
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2765390718",
+          "https://openalex.org/W2799081691",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2947497897",
+          "https://openalex.org/W2962985038",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2970168256",
+          "https://openalex.org/W2975291987",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2985884876",
+          "https://openalex.org/W2996035354",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3034671305",
+          "https://openalex.org/W3035187010",
+          "https://openalex.org/W3037722615",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3047026265",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3154994385",
+          "https://openalex.org/W3168875417",
+          "https://openalex.org/W3171847983",
+          "https://openalex.org/W3194673245",
+          "https://openalex.org/W7099296618"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA.",
+          "keyword: RAG method Natural Questions TriviaQA",
+          "semantic: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [],
+        "rrf": 0.04018764696514057,
+        "aliases": [
+          "https://openalex.org/W3176390686"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.46583,
+        "score": 1.46583
+      },
+      {
+        "id": "https://openalex.org/W4404782048",
+        "title": "You Make me Feel like a Natural Question: Training QA Systems on Transformed Trivia Questions",
+        "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.1140",
+        "year": 2024,
+        "abstract": "Training question-answering QA and information retrieval systems for web queries require large, expensive datasets that are difficult to annotate and time-consuming to gather. Moreover, while natural datasets of information-seeking questions are often prone to ambiguity or ill-formed, there are troves of freely available, carefully crafted question datasets for many languages. Thus, we automatically generate shorter, information-seeking questions, resembling web queries in the style of the Natural Questions (NQ) dataset from longer trivia data. Training a QA system on these transformed questions is a viable strategy for alternating to more expensive training setups showing the F1 score difference of less than six points and contrasting the final systems.",
+        "authors": [
+          "Tasnim Kabir",
+          "Yoo Yeon Sung",
+          "Saptarashmi Bandyopadhyay",
+          "Hao Zou",
+          "Abhranil Chandra",
+          "Jordan Lee Boyd-Graber"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 5,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.emnlp-main.1140",
+        "pdf_url": "https://aclanthology.org/2024.emnlp-main.1140.pdf",
+        "references": [
+          "https://openalex.org/W8895266",
+          "https://openalex.org/W1933349210",
+          "https://openalex.org/W2001771035",
+          "https://openalex.org/W2106595396",
+          "https://openalex.org/W2107695330",
+          "https://openalex.org/W2120735855",
+          "https://openalex.org/W2141080726",
+          "https://openalex.org/W2475089067",
+          "https://openalex.org/W2609826708",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2891308403",
+          "https://openalex.org/W2903950532",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2936615257",
+          "https://openalex.org/W2968287414",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982180741",
+          "https://openalex.org/W2982565009",
+          "https://openalex.org/W3015468748",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3020908159",
+          "https://openalex.org/W3022845607",
+          "https://openalex.org/W3045462440",
+          "https://openalex.org/W3045733172",
+          "https://openalex.org/W3096367574",
+          "https://openalex.org/W3098095571",
+          "https://openalex.org/W3099756172",
+          "https://openalex.org/W3100292568",
+          "https://openalex.org/W3106298483",
+          "https://openalex.org/W3121904249",
+          "https://openalex.org/W3132730484",
+          "https://openalex.org/W3138967041",
+          "https://openalex.org/W3156072192",
+          "https://openalex.org/W3165871279",
+          "https://openalex.org/W3174870841",
+          "https://openalex.org/W3176134652",
+          "https://openalex.org/W3184751871",
+          "https://openalex.org/W3198002980",
+          "https://openalex.org/W3199421823"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA.",
+          "semantic: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [],
+        "rrf": 0.025003906860446942,
+        "aliases": [
+          "https://openalex.org/W4404782048"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.43593,
+        "score": 1.43593
+      },
+      {
+        "id": "https://arxiv.org/abs/2403.15450",
+        "arxiv_id": "2403.15450",
+        "title": "Loops On Retrieval Augmented Generation (LoRAG)",
+        "abstract": "This paper presents Loops On Retrieval Augmented Generation (LoRAG), a new framework designed to enhance the quality of retrieval-augmented text generation through the incorporation of an iterative loop mechanism. The architecture integrates a generative model, a retrieval mechanism, and a dynamic loop module, allowing for iterative refinement of the generated text through interactions with relevant information retrieved from the input context. Experimental evaluations on benchmark datasets demonstrate that LoRAG surpasses existing state-of-the-art models in terms of BLEU score, ROUGE score, and perplexity, showcasing its effectiveness in achieving both coherence and relevance in generated text. The qualitative assessment further illustrates LoRAG's capability to produce contextually rich and coherent outputs. This research contributes valuable insights into the potential of iterative loops in mitigating challenges in text generation, positioning LoRAG as a promising advancement in the field.",
+        "year": 2024,
+        "published": "2024-03-18T15:19:17Z",
+        "authors": [
+          "Ayush Thakur",
+          "Rashmi Vashisth"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2403.15450",
+        "pdf_url": "https://arxiv.org/pdf/2403.15450",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: retrieval-augmented generation"
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://arxiv.org/abs/2403.15450"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 1.42803,
+        "score": 1.42803
+      },
+      {
+        "id": "https://openalex.org/W4402669975",
+        "title": "RetrievalQA: Assessing Adaptive Retrieval-Augmented Generation for Short-form Open-Domain Question Answering",
+        "doi": "https://doi.org/10.18653/v1/2024.findings-acl.415",
+        "year": 2024,
+        "abstract": "Adaptive retrieval-augmented generation (ARAG) aims to dynamically determine the necessity of retrieval for queries instead of retrieving indiscriminately to enhance the efficiency and relevance of the sourced information. However, previous works largely overlook the evaluation of ARAG approaches, leading to their effectiveness being understudied. This work presents a benchmark, RetrievalQA, comprising 1,271 short-form questions covering new world and long-tail knowledge. The knowledge necessary to answer the questions is absent from LLMs; therefore, external information must be retrieved to answer correctly. This makes RetrievalQA a suitable testbed to evaluate existing ARAG methods. We observe that calibration-based methods heavily rely on threshold tuning, while vanilla prompting is inadequate for guiding LLMs to make reliable retrieval decisions. Based on our findings, we propose Time-Aware Adaptive Retrieval (TA-ARE), a simple yet effective method that helps LLMs assess the necessity of retrieval without calibration or additional training.",
+        "authors": [
+          "Zihan Zhang",
+          "Meng Fang",
+          "Ling Chen"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "citations": 116,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.findings-acl.415",
+        "pdf_url": "https://aclanthology.org/2024.findings-acl.415.pdf",
+        "references": [
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2970476646",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3034671305",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3156636935",
+          "https://openalex.org/W4285429195",
+          "https://openalex.org/W4309217888",
+          "https://openalex.org/W4319049323",
+          "https://openalex.org/W4320813768",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4377161703",
+          "https://openalex.org/W4381586770",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385007455",
+          "https://openalex.org/W4385570290",
+          "https://openalex.org/W4385570777",
+          "https://openalex.org/W4385571050",
+          "https://openalex.org/W4385572334",
+          "https://openalex.org/W4385573003",
+          "https://openalex.org/W4386655575",
+          "https://openalex.org/W4387156782",
+          "https://openalex.org/W4387321091",
+          "https://openalex.org/W4387355694",
+          "https://openalex.org/W4387432227",
+          "https://openalex.org/W4387800173",
+          "https://openalex.org/W4388650842",
+          "https://openalex.org/W4388778348",
+          "https://openalex.org/W4389519118",
+          "https://openalex.org/W4389520806",
+          "https://openalex.org/W4389984066",
+          "https://openalex.org/W4390632065",
+          "https://openalex.org/W4393147129",
+          "https://openalex.org/W4401042808",
+          "https://openalex.org/W7133214447",
+          "https://openalex.org/W7133215177",
+          "https://openalex.org/W7133230376"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA."
+        ],
+        "criteria": [],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W4402669975"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.41366,
+        "score": 1.41366
+      },
+      {
+        "id": "https://arxiv.org/abs/2402.12317",
+        "arxiv_id": "2402.12317",
+        "title": "EVOR: Evolving Retrieval for Code Generation",
+        "abstract": "Recently the retrieval-augmented generation (RAG) has been successfully applied in code generation. However, existing pipelines for retrieval-augmented code generation (RACG) employ static knowledge bases with a single source, limiting the adaptation capabilities of Large Language Models (LLMs) to domains they have insufficient knowledge of. In this work, we develop a novel pipeline, EVOR, that employs the synchronous evolution of both queries and diverse knowledge bases. On two realistic settings where the external knowledge is required to solve code generation tasks, we compile four new datasets associated with frequently updated libraries and long-tail programming languages, named EVOR-BENCH. Extensive experiments demonstrate that EVOR achieves two to four times of execution accuracy compared to other methods such as Reflexion (Shinn et al., 2024), DocPrompting (Zhou et al., 2023), etc. We demonstrate that EVOR is flexible and can be easily combined with them to achieve further improvement. Further analysis reveals that EVOR benefits from the synchronous evolution of queries and documents and the diverse information sources in the knowledge base. We hope that our studies will inspire more insights into the design of advanced RACG pipelines in future research. Our model, code, and data are available at https://arks-codegen.github.io.",
+        "year": 2024,
+        "published": "2024-02-19T17:37:28Z",
+        "authors": [
+          "Hongjin Su",
+          "Shuyang Jiang",
+          "Yuhang Lai",
+          "Haoyuan Wu",
+          "Boao Shi",
+          "Che Liu",
+          "Qian Liu",
+          "Tao Yu"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2402.12317",
+        "pdf_url": "https://arxiv.org/pdf/2402.12317",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: retrieval-augmented generation"
+        ],
+        "criteria": [],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://arxiv.org/abs/2402.12317"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 1.39664,
+        "score": 1.39664
+      },
+      {
+        "id": "https://openalex.org/W4404784153",
+        "title": "Model Internals-based Answer Attribution for Trustworthy Retrieval-Augmented Generation",
+        "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.347",
+        "year": 2024,
+        "abstract": "Ensuring the verifiability of model answers is a fundamental challenge for retrieval-augmented generation (RAG) in the question answering (QA) domain. Recently, self-citation prompting was proposed to make large language models (LLMs) generate citations to supporting documents along with their answers. However, self-citing LLMs often struggle to match the required format, refer to non-existent sources, and fail to faithfully reflect LLMs’ context usage throughout the generation. In this work, we present MIRAGE – Model Internals-based RAG Explanations – a plug-and-play approach using model internals for faithful answer attribution in RAG applications. MIRAGE detects context-sensitive answer tokens and pairs them with retrieved documents contributing to their prediction via saliency methods. We evaluate our proposed approach on a multilingual extractive QA dataset, finding high agreement with human answer attribution. On open-ended QA, MIRAGE achieves citation quality and efficiency comparable to self-citation while also allowing for a finer-grained control of attribution parameters. Our qualitative evaluation highlights the faithfulness of MIRAGE’s attributions and underscores the promising application of model internals for RAG answer attribution. Code and data released at https://github.com/Betswish/MIRAGE.",
+        "authors": [
+          "Jirui Qi",
+          "Gabriele Sarti",
+          "Raquel Fernández",
+          "Arianna Bisazza"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 106,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.emnlp-main.347",
+        "pdf_url": "https://aclanthology.org/2024.emnlp-main.347.pdf",
+        "references": [
+          "https://openalex.org/W1965555277",
+          "https://openalex.org/W2765383698",
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2891555348",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2951286828",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W3015575765",
+          "https://openalex.org/W3021533447",
+          "https://openalex.org/W3022265721",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3034850762",
+          "https://openalex.org/W3098415518",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3101155149",
+          "https://openalex.org/W3119636502",
+          "https://openalex.org/W3134521268",
+          "https://openalex.org/W3169483174",
+          "https://openalex.org/W3185042171",
+          "https://openalex.org/W3187467055",
+          "https://openalex.org/W3205068155",
+          "https://openalex.org/W3212136196",
+          "https://openalex.org/W3213645763",
+          "https://openalex.org/W4221164017",
+          "https://openalex.org/W4223554833",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4225933709",
+          "https://openalex.org/W4226082499",
+          "https://openalex.org/W4226227340",
+          "https://openalex.org/W4285112556",
+          "https://openalex.org/W4287855110",
+          "https://openalex.org/W4301243929",
+          "https://openalex.org/W4307079201",
+          "https://openalex.org/W4311731003",
+          "https://openalex.org/W4377121468",
+          "https://openalex.org/W4381432831",
+          "https://openalex.org/W4384647938",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385007455",
+          "https://openalex.org/W4385569886"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W4404784153"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.38875,
+        "score": 1.38875
+      },
+      {
+        "id": "https://openalex.org/W4387800173",
+        "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+        "doi": "https://doi.org/10.48550/arxiv.2310.11511",
+        "year": 2024,
+        "abstract": "Despite their remarkable capabilities, large language models (LLMs) often produce responses containing factual inaccuracies due to their sole reliance on the parametric knowledge they encapsulate. Retrieval-Augmented Generation (RAG), an ad hoc approach that augments LMs with retrieval of relevant knowledge, decreases such issues. However, indiscriminately retrieving and incorporating a fixed number of retrieved passages, regardless of whether retrieval is necessary, or passages are relevant, diminishes LM versatility or can lead to unhelpful response generation. We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (Self-RAG) that enhances an LM's quality and factuality through retrieval and self-reflection. Our framework trains a single arbitrary LM that adaptively retrieves passages on-demand, and generates and reflects on retrieved passages and its own generations using special tokens, called reflection tokens. Generating reflection tokens makes the LM controllable during the inference phase, enabling it to tailor its behavior to diverse task requirements. Experiments show that Self-RAG (7B and 13B parameters) significantly outperforms state-of-the-art LLMs and retrieval-augmented models on a diverse set of tasks. Specifically, Self-RAG outperforms ChatGPT and retrieval-augmented Llama2-chat on Open-domain QA, reasoning and fact verification tasks, and it shows significant gains in improving factuality and citation accuracy for long-form generations relative to these models.",
+        "authors": [
+          "Akari Asai",
+          "Zeqiu Wu",
+          "Yizhong Wang",
+          "Avirup Sil",
+          "Hannaneh Hajishirzi"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 3645,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2310.11511",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/25f7be9694d7b32d5cc670927b8091e1-Paper-Conference.pdf",
+        "references": [
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2794325560",
+          "https://openalex.org/W2890894339",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2970168256",
+          "https://openalex.org/W2973049837",
+          "https://openalex.org/W2973379954",
+          "https://openalex.org/W2995638926",
+          "https://openalex.org/W3083182073",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3198002980",
+          "https://openalex.org/W3205068155",
+          "https://openalex.org/W3212136196",
+          "https://openalex.org/W4221164017",
+          "https://openalex.org/W4226227340",
+          "https://openalex.org/W4301243929",
+          "https://openalex.org/W4311731003",
+          "https://openalex.org/W4319049323",
+          "https://openalex.org/W4320813768",
+          "https://openalex.org/W4321392329",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4363675974",
+          "https://openalex.org/W4378474184",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385570290",
+          "https://openalex.org/W4385570569",
+          "https://openalex.org/W4385570777",
+          "https://openalex.org/W4385573898",
+          "https://openalex.org/W4385573970",
+          "https://openalex.org/W4386942462",
+          "https://openalex.org/W4387321091",
+          "https://openalex.org/W4387322982",
+          "https://openalex.org/W4387355694",
+          "https://openalex.org/W4388778348",
+          "https://openalex.org/W4389422760",
+          "https://openalex.org/W4389518925",
+          "https://openalex.org/W4389518954"
+        ],
+        "arxiv_id": "2310.11511",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [],
+        "rrf": 0.014925373134328358,
+        "aliases": [
+          "https://openalex.org/W4387800173"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.38188,
+        "score": 1.38188
+      },
+      {
+        "id": "https://openalex.org/W4405205161",
+        "title": "Advancing Retrieval-Augmented Generation with Inverted Question Matching for Enhanced QA Performance",
+        "doi": "https://doi.org/10.1109/access.2024.3513155",
+        "year": 2024,
+        "abstract": "This work presents a novel architecture for building Retrieval-Augmented Generation (RAG) systems to improve Question Answering (QA) tasks from a target corpus. Large Language Models (LLMs) have revolutionized the analyzing and generation of human-like text. These models rely on pre-trained data and lack real-time updates unless integrated with live data tools. RAG enhances LLMs by integrating online resources and databases to generate contextually appropriate responses. However, traditional RAG still encounters challenges like information dilution and hallucinations when handling vast amounts of data. Our approach addresses these challenges by converting corpora into a domain-specific dataset and RAG architecture is constructed to generate responses from the target document. We introduce QuIM-RAG (Question-to-question Inverted Index Matching), a novel approach for the retrieval mechanism in our system. This strategy generates potential questions from document chunks and matches these with user queries to identify the most relevant text chunks for generating accurate answers. We have implemented our RAG system on top of the open-source Meta-LLaMA3-8B-instruct model by Meta Inc. that is available on Hugging Face. We constructed a custom corpus of 500+ pages from a high-traffic website accessed thousands of times daily for answering complex questions, along with manually prepared ground truth QA for evaluation. We compared our approach with traditional RAG models using BERT-Score and RAGAS, state-of-the-art metrics for evaluating LLM applications. Our evaluation demonstrates that our approach outperforms traditional RAG architectures on both metrics.",
+        "authors": [
+          "Binita Saha",
+          "Utsha Saha",
+          "Muhammad Zubair Malik"
+        ],
+        "venue": "IEEE Access",
+        "citations": 86,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/access.2024.3513155",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2113839990",
+          "https://openalex.org/W2123301721",
+          "https://openalex.org/W2560647685",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2936695845",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3104215796",
+          "https://openalex.org/W3132730484",
+          "https://openalex.org/W3133702157",
+          "https://openalex.org/W3184751871",
+          "https://openalex.org/W3214483457",
+          "https://openalex.org/W4221152111",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4225576545",
+          "https://openalex.org/W4284689799",
+          "https://openalex.org/W4285294631",
+          "https://openalex.org/W4309217888",
+          "https://openalex.org/W4309674289",
+          "https://openalex.org/W4321177655",
+          "https://openalex.org/W4362598815",
+          "https://openalex.org/W4382319416",
+          "https://openalex.org/W4383737134",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4386576685",
+          "https://openalex.org/W4387156782",
+          "https://openalex.org/W4389519321",
+          "https://openalex.org/W4389519805",
+          "https://openalex.org/W4389984066",
+          "https://openalex.org/W4390961148",
+          "https://openalex.org/W4394912813",
+          "https://openalex.org/W4396870811",
+          "https://openalex.org/W4399437809",
+          "https://openalex.org/W4402263827",
+          "https://openalex.org/W4404782930",
+          "https://openalex.org/W4411630045",
+          "https://openalex.org/W7055488843"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [],
+        "rrf": 0.015151515151515152,
+        "aliases": [
+          "https://openalex.org/W4405205161"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.37383,
+        "score": 1.37383
+      },
+      {
+        "id": "https://openalex.org/W4403928906",
+        "title": "Reward-RAG: Enhancing RAG with Reward Driven Supervision",
+        "doi": "https://doi.org/10.48550/arxiv.2410.03780",
+        "year": 2024,
+        "abstract": "In this paper, we introduce Reward-RAG, a novel approach designed to enhance the Retrieval-Augmented Generation (RAG) model through Reward-Driven Supervision. Unlike previous RAG methodologies, which focus on training language models (LMs) to utilize external knowledge retrieved from external sources, our method adapts retrieval information to specific domains by employing CriticGPT to train a dedicated reward model. This reward model generates synthesized datasets for fine-tuning the RAG encoder, aligning its outputs more closely with human preferences. The versatility of our approach allows it to be effectively applied across various domains through domain-specific fine-tuning. We evaluate Reward-RAG on publicly available benchmarks from multiple domains, comparing it to state-of-the-art methods. Our experimental results demonstrate significant improvements in performance, highlighting the effectiveness of Reward-RAG in improving the relevance and quality of generated responses. These findings underscore the potential of integrating reward models with RAG to achieve superior outcomes in natural language generation tasks.",
+        "authors": [
+          "Thang Nguyen",
+          "Peter S. Chin",
+          "Yu‐Wing Tai"
+        ],
+        "venue": "arXiv",
+        "citations": 17,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2410.03780",
+        "pdf_url": "https://arxiv.org/pdf/2410.03780",
+        "references": [
+          "https://openalex.org/W1981208470",
+          "https://openalex.org/W2065240770",
+          "https://openalex.org/W2144211451",
+          "https://openalex.org/W2593864460",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2970482702",
+          "https://openalex.org/W2970641574",
+          "https://openalex.org/W2982596739",
+          "https://openalex.org/W2988841832",
+          "https://openalex.org/W3007672467",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3081168214",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3083182073",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3110453189",
+          "https://openalex.org/W3121904249",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3157758108",
+          "https://openalex.org/W3162922479",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3205949070",
+          "https://openalex.org/W4200635123",
+          "https://openalex.org/W4221154592",
+          "https://openalex.org/W4221164017",
+          "https://openalex.org/W4226082499",
+          "https://openalex.org/W4252076394",
+          "https://openalex.org/W4284664419",
+          "https://openalex.org/W4287887100",
+          "https://openalex.org/W4297162632",
+          "https://openalex.org/W4297808394"
+        ],
+        "arxiv_id": "2410.03780",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [],
+        "rrf": 0.015151515151515152,
+        "aliases": [
+          "https://openalex.org/W4403928906"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.37128,
+        "score": 1.37128
+      },
+      {
+        "id": "https://openalex.org/W4400526126",
+        "title": "Evaluating Retrieval Quality in Retrieval-Augmented Generation",
+        "doi": "https://doi.org/10.1145/3626772.3657957",
+        "year": 2024,
+        "abstract": "Evaluating retrieval-augmented generation (RAG) presents challenges, particularly for retrieval models within these systems. Traditional end-to-end evaluation methods are computationally expensive. Furthermore, evaluation of the retrieval model's performance based on query-document relevance labels shows a small correlation with the RAG system's downstream performance. We propose a novel evaluation approach, eRAG, where each document in the retrieval list is individually utilized by the large language model within the RAG system. The output generated for each document is then evaluated based on the downstream task ground truth labels. In this manner, the downstream performance for each document serves as its relevance label. We employ various downstream task metrics to obtain document-level annotations and aggregate them using set-based or ranking metrics. Extensive experiments on a wide range of datasets demonstrate that eRAG achieves a higher correlation with downstream RAG performance compared to baseline methods, with improvements in Kendall's tau correlation ranging from 0.168 to 0.494. Additionally, eRAG offers significant computational advantages, improving runtime and consuming up to 50 times less GPU memory than end-to-end evaluation.",
+        "authors": [
+          "Alireza Salemi",
+          "Hamed Zamani"
+        ],
+        "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+        "citations": 424,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3626772.3657957",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W166710158",
+          "https://openalex.org/W1520352740",
+          "https://openalex.org/W2154652894",
+          "https://openalex.org/W2154739689",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2789566302",
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2898875342",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W3015883388",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3083182073",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3124337456",
+          "https://openalex.org/W3155807546",
+          "https://openalex.org/W3180230246",
+          "https://openalex.org/W4229065825",
+          "https://openalex.org/W4251560691",
+          "https://openalex.org/W4320813768",
+          "https://openalex.org/W4366559947",
+          "https://openalex.org/W4384774018",
+          "https://openalex.org/W4385688545",
+          "https://openalex.org/W4387561528",
+          "https://openalex.org/W4400525546",
+          "https://openalex.org/W4400526908",
+          "https://openalex.org/W4400529966",
+          "https://openalex.org/W4401042808",
+          "https://openalex.org/W4401043168",
+          "https://openalex.org/W4402671806",
+          "https://openalex.org/W4415124086"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: retrieval-augmented generation"
+        ],
+        "criteria": [],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W4400526126"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.35336,
+        "score": 1.35336
+      },
+      {
+        "id": "https://openalex.org/W4415798682",
+        "title": "ChatQA: Surpassing GPT-4 on Conversational QA and RAG",
+        "doi": "https://doi.org/10.52202/079017-0493",
+        "year": 2024,
+        "abstract": "In this work, we introduce ChatQA, a suite of models that outperform GPT-4 on retrieval-augmented generation (RAG) and conversational question answering (QA). To enhance generation, we propose a two-stage instruction tuning method that significantly boosts the performance of RAG. For effective retrieval, we introduce a dense retriever optimized for conversational QA, which yields results comparable to the alternative state-of-the-art query rewriting models, while substantially reducing deployment costs. We also present the ChatRAG Bench, which encompasses ten datasets covering comprehensive evaluations on RAG, table-related QA, arithmetic calculations, and scenarios involving unanswerable questions. Our ChatQA-1.0-70B (score: 54.14), built on Llama2, a weaker foundation model than GPT-4, can slightly outperform GPT-4-0613 (score: 53.90) and GPT-4-Turbo-2024-04-09 (score: 54.03) on the ChatRAG Bench, without relying on any synthetic data from OpenAI GPT models. Notably, the Llama3-ChatQA-1.5-70B model surpasses the accuracy of GPT-4-Turbo-2024-04-09, achieving a 4.4% improvement. To advance research in this field, we open-sourced the model weights, instruction tuning data, ChatRAG Bench, and retriever for the community: https://chatqa-project.github.io/.",
+        "authors": [
+          "Zihan Liu",
+          "Wei Ping",
+          "Rajarshi Roy",
+          "Peng Xu",
+          "Chankyu Lee",
+          "Mohammad Shoeybi",
+          "Bryan Catanzaro"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 175,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/079017-0493",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2557764419",
+          "https://openalex.org/W2558203065",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2779681640",
+          "https://openalex.org/W2888296173",
+          "https://openalex.org/W2888302696",
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2891304738",
+          "https://openalex.org/W2912924812",
+          "https://openalex.org/W2919420119",
+          "https://openalex.org/W2950681488",
+          "https://openalex.org/W2963323070",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2963899988",
+          "https://openalex.org/W2968154628",
+          "https://openalex.org/W2970996870",
+          "https://openalex.org/W2987553933",
+          "https://openalex.org/W2997854847",
+          "https://openalex.org/W3022870761",
+          "https://openalex.org/W3023614204",
+          "https://openalex.org/W3034654340",
+          "https://openalex.org/W3035169992",
+          "https://openalex.org/W3039017601",
+          "https://openalex.org/W3083182073",
+          "https://openalex.org/W3092307876",
+          "https://openalex.org/W3099590177",
+          "https://openalex.org/W3122993368",
+          "https://openalex.org/W3174986053",
+          "https://openalex.org/W3196731672",
+          "https://openalex.org/W3198002980",
+          "https://openalex.org/W3198952405",
+          "https://openalex.org/W3204850704",
+          "https://openalex.org/W3205068155",
+          "https://openalex.org/W3209939081",
+          "https://openalex.org/W4221159960",
+          "https://openalex.org/W4224124421",
+          "https://openalex.org/W4224292708",
+          "https://openalex.org/W4225141790",
+          "https://openalex.org/W4226059645",
+          "https://openalex.org/W4284963800"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: RAG method Natural Questions TriviaQA"
+        ],
+        "criteria": [],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://openalex.org/W4415798682"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.34924,
+        "score": 1.34924
+      },
+      {
+        "id": "https://arxiv.org/abs/2202.01110",
+        "arxiv_id": "2202.01110",
+        "title": "A Survey on Retrieval-Augmented Text Generation",
+        "abstract": "Recently, retrieval-augmented text generation attracted increasing attention of the computational linguistics community. Compared with conventional generation models, retrieval-augmented text generation has remarkable advantages and particularly has achieved state-of-the-art performance in many NLP tasks. This paper aims to conduct a survey about retrieval-augmented text generation. It firstly highlights the generic paradigm of retrieval-augmented generation, and then it reviews notable approaches according to different tasks including dialogue response generation, machine translation, and other generation tasks. Finally, it points out some important directions on top of recent methods to facilitate future research.",
+        "year": 2022,
+        "published": "2022-02-02T16:18:41Z",
+        "authors": [
+          "Huayang Li",
+          "Yixuan Su",
+          "Deng Cai",
+          "Yan Wang",
+          "Lemao Liu"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2202.01110",
+        "pdf_url": "https://arxiv.org/pdf/2202.01110",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: retrieval-augmented generation"
+        ],
+        "criteria": [],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://arxiv.org/abs/2202.01110"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 1.34772,
+        "score": 1.34772
+      }
+    ],
+    "usage": {
+      "api_calls": 7,
+      "cache_hits": 0,
+      "llm_calls": 4,
+      "models_used": [
+        "gemini-2.5-flash"
+      ]
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [],
+    "repaired": false,
+    "warnings": [],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W3176182290",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W3176182290",
+        "target": "https://openalex.org/W3039017601"
+      },
+      {
+        "source": "https://openalex.org/W3039017601",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4376274519",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4376274519",
+        "target": "https://openalex.org/W3039017601"
+      },
+      {
+        "source": "https://openalex.org/W4376274519",
+        "target": "https://openalex.org/W3176182290"
+      },
+      {
+        "source": "https://openalex.org/W4385212420",
+        "target": "https://openalex.org/W3039017601"
+      },
+      {
+        "source": "https://openalex.org/W4385212420",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4385212420",
+        "target": "https://openalex.org/W3166576616"
+      },
+      {
+        "source": "https://arxiv.org/abs/2305.06983",
+        "target": "https://openalex.org/W3039017601"
+      },
+      {
+        "source": "https://arxiv.org/abs/2305.06983",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://arxiv.org/abs/2305.06983",
+        "target": "https://openalex.org/W3166576616"
+      },
+      {
+        "source": "https://arxiv.org/abs/2305.06983",
+        "target": "https://openalex.org/W3176182290"
+      },
+      {
+        "source": "https://openalex.org/W4226391321",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4404781233",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4404781233",
+        "target": "https://openalex.org/W4387800173"
+      },
+      {
+        "source": "https://openalex.org/W4404781233",
+        "target": "https://arxiv.org/abs/2305.06983"
+      },
+      {
+        "source": "https://openalex.org/W4317898419",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4317898419",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4317898419",
+        "target": "https://openalex.org/W3166576616"
+      },
+      {
+        "source": "https://openalex.org/W4403679005",
+        "target": "https://openalex.org/W4387800173"
+      },
+      {
+        "source": "https://arxiv.org/abs/2407.03955",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://arxiv.org/abs/2407.03955",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4400528864",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4400528864",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4400528864",
+        "target": "https://openalex.org/W4387800173"
+      },
+      {
+        "source": "https://openalex.org/W3166576616",
+        "target": "https://openalex.org/W3039017601"
+      },
+      {
+        "source": "https://openalex.org/W3166576616",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4393147971",
+        "target": "https://openalex.org/W3039017601"
+      },
+      {
+        "source": "https://openalex.org/W4393147971",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4393147971",
+        "target": "https://openalex.org/W3166576616"
+      },
+      {
+        "source": "https://openalex.org/W4393147971",
+        "target": "https://openalex.org/W3176182290"
+      },
+      {
+        "source": "https://openalex.org/W3206427007",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W3206427007",
+        "target": "https://openalex.org/W3039017601"
+      },
+      {
+        "source": "https://openalex.org/W4402683011",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4402683011",
+        "target": "https://openalex.org/W4387800173"
+      },
+      {
+        "source": "https://openalex.org/W4402683011",
+        "target": "https://arxiv.org/abs/2305.06983"
+      },
+      {
+        "source": "https://openalex.org/W3176390686",
+        "target": "https://openalex.org/W3039017601"
+      },
+      {
+        "source": "https://openalex.org/W3176390686",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4402669975",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4402669975",
+        "target": "https://openalex.org/W4387800173"
+      },
+      {
+        "source": "https://openalex.org/W4402669975",
+        "target": "https://arxiv.org/abs/2305.06983"
+      },
+      {
+        "source": "https://openalex.org/W4404784153",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4387800173",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4405205161",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4403928906",
+        "target": "https://openalex.org/W3039017601"
+      },
+      {
+        "source": "https://openalex.org/W4403928906",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4400526126",
+        "target": "https://openalex.org/W3039017601"
+      },
+      {
+        "source": "https://openalex.org/W4400526126",
+        "target": "https://openalex.org/W3098425262"
+      },
+      {
+        "source": "https://openalex.org/W4415798682",
+        "target": "https://openalex.org/W3039017601"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W3176182290",
+        "https://openalex.org/W3039017601",
+        "https://openalex.org/W3166576616",
+        "https://openalex.org/W3196385594",
+        "https://openalex.org/W4402669975",
+        "https://openalex.org/W2994900646",
+        "https://openalex.org/W3003604522",
+        "https://openalex.org/W3119437245",
+        "https://openalex.org/W3176390686",
+        "https://openalex.org/W4393147971",
+        "https://openalex.org/W4385572046",
+        "https://openalex.org/W3201266133",
+        "https://openalex.org/W4367844670",
+        "https://openalex.org/W4385212420",
+        "https://openalex.org/W3105956114",
+        "https://openalex.org/W2998451506",
+        "https://openalex.org/W2985722768",
+        "https://openalex.org/W3206427007",
+        "https://openalex.org/W3102998438",
+        "https://openalex.org/W4405862163",
+        "https://openalex.org/W4404782048",
+        "https://openalex.org/W4304701418",
+        "https://openalex.org/W4393300286",
+        "https://openalex.org/W4323520658",
+        "https://openalex.org/W4327498763",
+        "https://openalex.org/W4385570556",
+        "https://openalex.org/W4385567294",
+        "https://openalex.org/W4391149001",
+        "https://openalex.org/W4285284346",
+        "https://openalex.org/W4387259538",
+        "https://openalex.org/W3182804680",
+        "https://openalex.org/W4404356647",
+        "https://openalex.org/W2998693386",
+        "https://openalex.org/W4376274519",
+        "https://openalex.org/W4385844696",
+        "https://openalex.org/W4306295003",
+        "https://openalex.org/W3197377812",
+        "https://openalex.org/W3199087338",
+        "https://openalex.org/W4403577943",
+        "https://openalex.org/W4399600149"
+      ],
+      "rrf": [
+        "https://openalex.org/W3119437245",
+        "https://arxiv.org/abs/2309.15217",
+        "https://openalex.org/W3176182290",
+        "https://openalex.org/W3176390686",
+        "https://openalex.org/W4415799040",
+        "https://openalex.org/W3039017601",
+        "https://openalex.org/W4404783449",
+        "https://openalex.org/W3098425262",
+        "https://arxiv.org/abs/2305.06983",
+        "https://openalex.org/W4404781523",
+        "https://arxiv.org/abs/2309.01431",
+        "https://openalex.org/W4404782048",
+        "https://arxiv.org/abs/2407.03955",
+        "https://openalex.org/W4393300286",
+        "https://openalex.org/W4403578737",
+        "https://openalex.org/W4404781233",
+        "https://openalex.org/W4376274519",
+        "https://arxiv.org/abs/2411.18583",
+        "https://arxiv.org/abs/2402.12317",
+        "https://openalex.org/W4402670290",
+        "https://openalex.org/W4401042753",
+        "https://arxiv.org/abs/2412.05838",
+        "https://openalex.org/W3166576616",
+        "https://openalex.org/W4404784426",
+        "https://arxiv.org/abs/2407.04925",
+        "https://openalex.org/W3196385594",
+        "https://openalex.org/W4317898419",
+        "https://openalex.org/W4400526126",
+        "https://openalex.org/W4402669975",
+        "https://openalex.org/W4403585726",
+        "https://openalex.org/W4404784153",
+        "https://arxiv.org/abs/2412.15404",
+        "https://openalex.org/W2994900646",
+        "https://openalex.org/W4403928906",
+        "https://openalex.org/W4405205161",
+        "https://arxiv.org/abs/2412.14457",
+        "https://openalex.org/W4389984066",
+        "https://openalex.org/W3003604522",
+        "https://openalex.org/W4387800173",
+        "https://arxiv.org/abs/2202.01110",
+        "https://openalex.org/W4404782883",
+        "https://openalex.org/W4415798682",
+        "https://arxiv.org/abs/2402.11794",
+        "https://openalex.org/W4402371950",
+        "https://openalex.org/W4406071694",
+        "https://arxiv.org/abs/2403.15450",
+        "https://openalex.org/W4393147971",
+        "https://openalex.org/W4398795761",
+        "https://arxiv.org/abs/2405.13002",
+        "https://openalex.org/W4403702563",
+        "https://openalex.org/W4385572046",
+        "https://openalex.org/W4404781805",
+        "https://openalex.org/W4226391321",
+        "https://openalex.org/W4402683011",
+        "https://openalex.org/W3201266133",
+        "https://openalex.org/W4403679005",
+        "https://openalex.org/W4400528864",
+        "https://arxiv.org/abs/2405.16506",
+        "https://openalex.org/W4401042808",
+        "https://openalex.org/W4367844670",
+        "https://openalex.org/W4385212420",
+        "https://openalex.org/W3105956114",
+        "https://openalex.org/W2998451506",
+        "https://openalex.org/W2985722768",
+        "https://openalex.org/W3206427007",
+        "https://openalex.org/W3102998438",
+        "https://openalex.org/W4405862163"
+      ],
+      "rerank": [
+        "https://openalex.org/W3176182290",
+        "https://openalex.org/W3039017601",
+        "https://arxiv.org/abs/2405.13002",
+        "https://openalex.org/W4376274519",
+        "https://arxiv.org/abs/2305.06983",
+        "https://openalex.org/W4226391321",
+        "https://openalex.org/W4404781233",
+        "https://openalex.org/W3098425262",
+        "https://openalex.org/W4317898419",
+        "https://openalex.org/W4403679005",
+        "https://openalex.org/W4385212420",
+        "https://arxiv.org/abs/2407.03955",
+        "https://openalex.org/W4400528864",
+        "https://openalex.org/W3166576616",
+        "https://arxiv.org/abs/2407.04925",
+        "https://openalex.org/W4393147971",
+        "https://openalex.org/W3206427007",
+        "https://openalex.org/W4402683011",
+        "https://openalex.org/W3176390686",
+        "https://openalex.org/W4404782048",
+        "https://arxiv.org/abs/2403.15450",
+        "https://openalex.org/W4402669975",
+        "https://arxiv.org/abs/2402.12317",
+        "https://openalex.org/W4404784153",
+        "https://openalex.org/W4387800173",
+        "https://openalex.org/W4405205161",
+        "https://openalex.org/W4403928906",
+        "https://openalex.org/W4400526126",
+        "https://openalex.org/W4415798682",
+        "https://arxiv.org/abs/2202.01110",
+        "https://openalex.org/W4406071694",
+        "https://arxiv.org/abs/2402.11794",
+        "https://openalex.org/W3119437245",
+        "https://openalex.org/W2998451506",
+        "https://openalex.org/W4389984066",
+        "https://openalex.org/W4404781523",
+        "https://openalex.org/W3201266133",
+        "https://openalex.org/W4393300286",
+        "https://arxiv.org/abs/2309.01431",
+        "https://arxiv.org/abs/2412.14457",
+        "https://openalex.org/W4404784426",
+        "https://openalex.org/W4404783449",
+        "https://openalex.org/W4385572046",
+        "https://arxiv.org/abs/2309.15217",
+        "https://openalex.org/W4367844670",
+        "https://openalex.org/W2994900646",
+        "https://openalex.org/W4404782883",
+        "https://arxiv.org/abs/2412.05838",
+        "https://openalex.org/W3003604522",
+        "https://openalex.org/W4398795761",
+        "https://arxiv.org/abs/2412.15404",
+        "https://arxiv.org/abs/2405.16506",
+        "https://openalex.org/W4403585726",
+        "https://openalex.org/W4405862163",
+        "https://openalex.org/W4415799040",
+        "https://openalex.org/W4402670290",
+        "https://openalex.org/W3105956114",
+        "https://openalex.org/W4401042808",
+        "https://openalex.org/W4403578737",
+        "https://openalex.org/W4404781805",
+        "https://openalex.org/W4403702563",
+        "https://openalex.org/W3102998438",
+        "https://openalex.org/W2985722768",
+        "https://arxiv.org/abs/2411.18583",
+        "https://openalex.org/W4401042753",
+        "https://openalex.org/W3196385594",
+        "https://openalex.org/W4402371950"
+      ]
+    },
+    "candidate_index": {
+      "https://arxiv.org/abs/2411.18583": {
+        "title": "Automated Literature Review Using NLP Techniques and LLM-Based Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2402.12317": {
+        "title": "EVOR: Evolving Retrieval for Code Generation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2412.05838": {
+        "title": "A Collaborative Multi-Agent Approach to Retrieval-Augmented Generation Across Diverse Data",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2407.04925": {
+        "title": "RAMO: Retrieval-Augmented Generation for Enhancing MOOCs Recommendations",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2309.15217": {
+        "title": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2412.15404": {
+        "title": "A Retrieval-Augmented Generation Framework for Academic Literature Navigation in Data Science",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2412.14457": {
+        "title": "VISA: Retrieval Augmented Generation with Visual Source Attribution",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2202.01110": {
+        "title": "A Survey on Retrieval-Augmented Text Generation",
+        "year": 2022
+      },
+      "https://arxiv.org/abs/2402.11794": {
+        "title": "Unveiling the Magic: Investigating Attention Distillation in Retrieval-augmented Generation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2403.15450": {
+        "title": "Loops On Retrieval Augmented Generation (LoRAG)",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2405.13002": {
+        "title": "DuetRAG: Collaborative Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2407.03955": {
+        "title": "Meta-prompting Optimized Retrieval-augmented Generation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2405.16506": {
+        "title": "GRAG: Graph Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2410.11321": {
+        "title": "Self-adaptive Multimodal Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2209.14290": {
+        "title": "FiD-Light: Efficient and Effective Retrieval-Augmented Text Generation",
+        "year": 2022
+      },
+      "https://arxiv.org/abs/2406.13692": {
+        "title": "Synchronous Faithfulness Monitoring for Trustworthy Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2312.08976": {
+        "title": "Dynamic Retrieval-Augmented Generation",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2406.03790": {
+        "title": "End-to-End Trainable Retrieval-Augmented Generation for Relation Extraction",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2501.00332": {
+        "title": "MAIN-RAG: Multi-Agent Filtering Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2309.01431": {
+        "title": "Benchmarking Large Language Models in Retrieval-Augmented Generation",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2305.06983": {
+        "title": "Active Retrieval Augmented Generation",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2312.07796": {
+        "title": "Harnessing Retrieval-Augmented Generation (RAG) for Uncovering Knowledge Gaps",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2411.08891": {
+        "title": "Reliable Decision Making via Calibration Oriented Retrieval Augmented Generation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2407.09394": {
+        "title": "PersonaRAG: Enhancing Retrieval-Augmented Generation Systems with User-Centric Agents",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2412.15246": {
+        "title": "Accelerating Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4389519118": {
+        "title": "Active Retrieval Augmented Generation",
+        "year": 2023
+      },
+      "https://openalex.org/W4402670290": {
+        "title": "Benchmarking Retrieval-Augmented Generation for Medicine",
+        "year": 2024
+      },
+      "https://openalex.org/W4411630045": {
+        "title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4387156782": {
+        "title": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+        "year": 2023
+      },
+      "https://openalex.org/W4400526126": {
+        "title": "Evaluating Retrieval Quality in Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4393147129": {
+        "title": "Benchmarking Large Language Models in Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4389984066": {
+        "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+        "year": 2023
+      },
+      "https://openalex.org/W4404782883": {
+        "title": "Searching for Best Practices in Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W3098425262": {
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "year": 2020
+      },
+      "https://openalex.org/W3027879771": {
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "year": 2020
+      },
+      "https://openalex.org/W4403702563": {
+        "title": "Trustworthiness in Retrieval-Augmented Generation Systems: A Survey",
+        "year": 2024
+      },
+      "https://openalex.org/W4402683011": {
+        "title": "Retrieval-augmented generation in multilingual settings",
+        "year": 2024
+      },
+      "https://openalex.org/W4401042808": {
+        "title": "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems",
+        "year": 2024
+      },
+      "https://openalex.org/W4393905017": {
+        "title": "RQ-RAG: Learning to Refine Queries for Retrieval Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4391631359": {
+        "title": "Rag-Fusion: A New Take on Retrieval Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4287891177": {
+        "title": "Retrieval-augmented Generation across Heterogeneous Knowledge",
+        "year": 2022
+      },
+      "https://openalex.org/W4415795407": {
+        "title": "RankRAG: Unifying Context Ranking with Retrieval-Augmented Generation in LLMs",
+        "year": 2024
+      },
+      "https://openalex.org/W4415798436": {
+        "title": "RAGChecker: A Fine-grained Framework for Diagnosing Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4391709255": {
+        "title": "Financial Report Chunking for Effective Retrieval Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4401042735": {
+        "title": "Reducing hallucination in structured outputs via Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4403753183": {
+        "title": "RAGBench: Explainable Benchmark for Retrieval-Augmented Generation Systems",
+        "year": 2024
+      },
+      "https://openalex.org/W4396941482": {
+        "title": "Interactive AI With Retrieval-Augmented Generation for Next Generation Networking",
+        "year": 2024
+      },
+      "https://openalex.org/W4404781523": {
+        "title": "BERGEN: A Benchmarking Library for Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4388717437": {
+        "title": "Learning to Filter Context for Retrieval-Augmented Generation",
+        "year": 2023
+      },
+      "https://openalex.org/W4403006857": {
+        "title": "LegalBench-RAG: A Benchmark for Retrieval-Augmented Generation in the Legal Domain",
+        "year": 2024
+      },
+      "https://openalex.org/W4399530612": {
+        "title": "Seven Failure Points When Engineering a Retrieval Augmented Generation System",
+        "year": 2024
+      },
+      "https://openalex.org/W4402727784": {
+        "title": "CPR: Retrieval Augmented Generation for Copyright Protection",
+        "year": 2024
+      },
+      "https://openalex.org/W4407278810": {
+        "title": "PANDORA: Jailbreak GPTs by Retrieval Augmented Generation Poisoning",
+        "year": 2024
+      },
+      "https://openalex.org/W4404781368": {
+        "title": "Unified Active Retrieval for Retrieval Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4396823873": {
+        "title": "Retrieval-Augmented Generation with Knowledge Graphs for Customer Service Question Answering",
+        "year": 2024
+      },
+      "https://openalex.org/W4391376072": {
+        "title": "MultiHop-RAG: Benchmarking Retrieval-Augmented Generation for Multi-Hop Queries",
+        "year": 2024
+      },
+      "https://openalex.org/W4402670423": {
+        "title": "The Good and The Bad: Exploring Privacy Issues in Retrieval-Augmented Generation (RAG)",
+        "year": 2024
+      },
+      "https://openalex.org/W4415795887": {
+        "title": "xRAG: Extreme Context Compression for Retrieval-augmented Generation with One Token",
+        "year": 2024
+      },
+      "https://openalex.org/W4404792869": {
+        "title": "R2AG: Incorporating Retrieval Information into Retrieval Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4391801218": {
+        "title": "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4415800738": {
+        "title": "G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering",
+        "year": 2024
+      },
+      "https://openalex.org/W4401836449": {
+        "title": "Retrieval augmented generation using engineering design knowledge",
+        "year": 2024
+      },
+      "https://openalex.org/W4404954244": {
+        "title": "Graph Retrieval-Augmented Generation for Large Language Models: A Survey",
+        "year": 2024
+      },
+      "https://openalex.org/W4399354120": {
+        "title": "BadRAG: Identifying Vulnerabilities in Retrieval Augmented Generation of Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4403578737": {
+        "title": "A Comprehensive Survey of Retrieval-Augmented Generation (RAG): Evolution, Current Landscape and Future Directions",
+        "year": 2024
+      },
+      "https://openalex.org/W3176182290": {
+        "title": "Generation-Augmented Retrieval for Open-Domain Question Answering",
+        "year": 2021
+      },
+      "https://openalex.org/W3039017601": {
+        "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+        "year": 2021
+      },
+      "https://openalex.org/W3166576616": {
+        "title": "End-to-End Training of Multi-Document Reader and Retriever for Open-Domain Question Answering",
+        "year": 2021
+      },
+      "https://openalex.org/W3196385594": {
+        "title": "A Review on Question Generation from Natural Language Text",
+        "year": 2021
+      },
+      "https://openalex.org/W4402669975": {
+        "title": "RetrievalQA: Assessing Adaptive Retrieval-Augmented Generation for Short-form Open-Domain Question Answering",
+        "year": 2024
+      },
+      "https://openalex.org/W2994900646": {
+        "title": "Reinforcement Learning Based Graph-to-Sequence Model for Natural Question Generation",
+        "year": 2020
+      },
+      "https://openalex.org/W3003604522": {
+        "title": "Asking Questions the Human Way: Scalable Question-Answer Generation from Text Corpus",
+        "year": 2020
+      },
+      "https://openalex.org/W3119437245": {
+        "title": "End-to-End Training of Neural Retrievers for Open-Domain Question Answering",
+        "year": 2021
+      },
+      "https://openalex.org/W3176390686": {
+        "title": "UnitedQA: A Hybrid Approach for Open Domain Question Answering",
+        "year": 2021
+      },
+      "https://openalex.org/W4393147971": {
+        "title": "UniGen: A Unified Generative Framework for Retrieval and Question Answering with Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4385572046": {
+        "title": "An Empirical Comparison of LM-based Question and Answer Generation Methods",
+        "year": 2023
+      },
+      "https://openalex.org/W3201266133": {
+        "title": "Improving Unsupervised Question Answering via Summarization-Informed Question Generation",
+        "year": 2021
+      },
+      "https://openalex.org/W4367844670": {
+        "title": "Automated Question and Answer Generation from Texts using Text-to-Text Transformers",
+        "year": 2023
+      },
+      "https://openalex.org/W4385212420": {
+        "title": "Generator-Retriever-Generator Approach for Open-Domain Question Answering",
+        "year": 2023
+      },
+      "https://openalex.org/W3105956114": {
+        "title": "Tell Me How to Ask Again: Question Data Augmentation with Controllable Rewriting in Continuous Space",
+        "year": 2020
+      },
+      "https://openalex.org/W2998451506": {
+        "title": "Neural Question Generation with Answer Pivot",
+        "year": 2020
+      },
+      "https://openalex.org/W2985722768": {
+        "title": "Ask to Learn: A Study on Curiosity-driven Question Generation",
+        "year": 2020
+      },
+      "https://openalex.org/W3206427007": {
+        "title": "Attention-guided Generative Models for Extractive Question Answering",
+        "year": 2021
+      },
+      "https://openalex.org/W3102998438": {
+        "title": "PathQG: Neural Question Generation from Facts",
+        "year": 2020
+      },
+      "https://openalex.org/W4405862163": {
+        "title": "Towards human-like questioning: Knowledge base question generation with bias-corrected reinforcement learning from human feedback",
+        "year": 2024
+      },
+      "https://openalex.org/W4404782048": {
+        "title": "You Make me Feel like a Natural Question: Training QA Systems on Transformed Trivia Questions",
+        "year": 2024
+      },
+      "https://openalex.org/W4304701418": {
+        "title": "Understanding and Improving Zero-shot Multi-hop Reasoning in Generative Question Answering",
+        "year": 2022
+      },
+      "https://openalex.org/W4393300286": {
+        "title": "TriviaHG: A Dataset for Automatic Hint Generation from Factoid Questions",
+        "year": 2024
+      },
+      "https://openalex.org/W4323520658": {
+        "title": "Natural Question Generation using Transformers and Reinforcement Learning",
+        "year": 2022
+      },
+      "https://openalex.org/W4327498763": {
+        "title": "PyGaggle: A Gaggle of Resources for Open-Domain Question Answering",
+        "year": 2023
+      },
+      "https://openalex.org/W4385570556": {
+        "title": "Learning Answer Generation using Supervision from Automatic Question Answering Evaluators",
+        "year": 2023
+      },
+      "https://openalex.org/W4385567294": {
+        "title": "Learning to Generate Question by Asking Question: A Primal-Dual Approach with Uncommon Word Generation",
+        "year": 2022
+      },
+      "https://openalex.org/W4391149001": {
+        "title": "Retrieve, Generate and Rerank: Simple and Effective Framework for Guided Human-Like Questions Generation",
+        "year": 2023
+      },
+      "https://openalex.org/W4285284346": {
+        "title": "A Copy-Augmented Generative Model for Open-Domain Question Answering",
+        "year": 2022
+      },
+      "https://openalex.org/W4387259538": {
+        "title": "Investigating better context representations for generative question answering",
+        "year": 2023
+      },
+      "https://openalex.org/W3182804680": {
+        "title": "Summary-Oriented Question Generation for Informational Queries",
+        "year": 2021
+      },
+      "https://openalex.org/W4404356647": {
+        "title": "Meta-prompting Optimized Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W2998693386": {
+        "title": "Generating Well-Formed Answers by Machine Reading with Stochastic Selector Networks",
+        "year": 2020
+      },
+      "https://openalex.org/W4376274519": {
+        "title": "A Hybrid Text Generation-Based Query Expansion Method for Open-Domain Question Answering",
+        "year": 2023
+      },
+      "https://openalex.org/W4385844696": {
+        "title": "QGAE: an end-to-end answer-agnostic question generation model for generating question-answer pairs",
+        "year": 2023
+      },
+      "https://openalex.org/W4306295003": {
+        "title": "Improving Question Answering with Generation of NQ-like Questions",
+        "year": 2022
+      },
+      "https://openalex.org/W3197377812": {
+        "title": "Evaluating BERT-based Rewards for Question Generation with Reinforcement Learning",
+        "year": 2021
+      },
+      "https://openalex.org/W3199087338": {
+        "title": "Generating Self-Contained and Summary-Centric Question Answer Pairs via Differentiable Reward Imitation Learning",
+        "year": 2021
+      },
+      "https://openalex.org/W4403577943": {
+        "title": "GaQR: An Efficient Generation-augmented Question Rewriter",
+        "year": 2024
+      },
+      "https://openalex.org/W4399600149": {
+        "title": "Prompt informativeness optimization for conditional question generation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2101.00408": {
+        "title": "End-to-End Training of Neural Retrievers for Open-Domain Question Answering",
+        "year": 2021
+      },
+      "https://openalex.org/W4415799040": {
+        "title": "CRAG - Comprehensive RAG Benchmark",
+        "year": 2024
+      },
+      "https://openalex.org/W4401042753": {
+        "title": "Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity",
+        "year": 2024
+      },
+      "https://openalex.org/W4317898419": {
+        "title": "Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering",
+        "year": 2023
+      },
+      "https://openalex.org/W4403585726": {
+        "title": "RAG based Question-Answering for Contextual Response Prediction System",
+        "year": 2024
+      },
+      "https://openalex.org/W4403928906": {
+        "title": "Reward-RAG: Enhancing RAG with Reward Driven Supervision",
+        "year": 2024
+      },
+      "https://openalex.org/W4387800173": {
+        "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+        "year": 2024
+      },
+      "https://openalex.org/W4415798682": {
+        "title": "ChatQA: Surpassing GPT-4 on Conversational QA and RAG",
+        "year": 2024
+      },
+      "https://openalex.org/W4402371950": {
+        "title": "QA-RAG: Exploring LLM Reliance on External Knowledge",
+        "year": 2024
+      },
+      "https://openalex.org/W4404783449": {
+        "title": "RAG-QA Arena: Evaluating Domain Robustness for Long-form Retrieval Augmented Question Answering",
+        "year": 2024
+      },
+      "https://openalex.org/W4404781805": {
+        "title": "Typos that Broke the RAG’s Back: Genetic Attack on RAG Pipeline by Simulating Documents in the Wild via Low-level Perturbations",
+        "year": 2024
+      },
+      "https://openalex.org/W4403679005": {
+        "title": "SFR-RAG: Towards Contextually Faithful LLMs",
+        "year": 2024
+      },
+      "https://openalex.org/W4404783567": {
+        "title": "RaFe: Ranking Feedback Improves Query Rewriting for RAG",
+        "year": 2024
+      },
+      "https://openalex.org/W4400668365": {
+        "title": "Context Embeddings for Efficient Answer Generation in RAG",
+        "year": 2024
+      },
+      "https://openalex.org/W4392930030": {
+        "title": "RAFT: Adapting Language Model to Domain Specific RAG",
+        "year": 2024
+      },
+      "https://openalex.org/W4399152181": {
+        "title": "Don't Forget to Connect! Improving RAG with Graph-based Reranking",
+        "year": 2024
+      },
+      "https://openalex.org/W4405030361": {
+        "title": "Auto-RAG: Autonomous Retrieval-Augmented Generation for Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4400529966": {
+        "title": "Stochastic RAG: End-to-End Retrieval-Augmented Generation through Expected Utility Maximization",
+        "year": 2024
+      },
+      "https://openalex.org/W4404313879": {
+        "title": "EACO-RAG: Towards Distributed Tiered LLM Deployment using Edge-Assisted and Collaborative RAG with Adaptive Knowledge Update",
+        "year": 2024
+      },
+      "https://openalex.org/W4404781233": {
+        "title": "Open-RAG: Enhanced Retrieval Augmented Reasoning with Open-Source Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4404782124": {
+        "title": "RE-RAG: Improving Open-Domain QA Performance and Interpretability with Relevance Estimator in Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4404781771": {
+        "title": "RAG-Studio: Towards In-Domain Adaptation of Retrieval Augmented Generation Through Self-Alignment",
+        "year": 2024
+      },
+      "https://openalex.org/W4403370500": {
+        "title": "RAG Foundry: A Framework for Enhancing LLMs for Retrieval Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4408120198": {
+        "title": "Optimizing and Evaluating Enterprise Retrieval-Augmented Generation (RAG): A Content Design Perspective",
+        "year": 2024
+      },
+      "https://openalex.org/W4403752879": {
+        "title": "SMART-RAG: Selection using Determinantal Matrices for Augmented Retrieval",
+        "year": 2024
+      },
+      "https://openalex.org/W4403796472": {
+        "title": "Retrieval Augmented Generation (RAG) and Beyond: A Comprehensive Survey on How to Make your LLMs use External Data More Wisely",
+        "year": 2024
+      },
+      "https://openalex.org/W4404402206": {
+        "title": "Invar-RAG: Invariant LLM-aligned Retrieval for Better Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4403852133": {
+        "title": "Open-RAG: Enhanced Retrieval-Augmented Reasoning with Open-Source Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W3196538463": {
+        "title": "Challenges in Generalization in Open Domain Question Answering",
+        "year": 2022
+      },
+      "https://openalex.org/W4405810201": {
+        "title": "CRP-RAG: A Retrieval-Augmented Generation Framework for Supporting Complex Logical Reasoning and Knowledge Planning",
+        "year": 2024
+      },
+      "https://openalex.org/W3207796810": {
+        "title": "KG-FiD: Infusing Knowledge Graph in Fusion-in-Decoder for Open-Domain Question Answering",
+        "year": 2022
+      },
+      "https://openalex.org/W4402703527": {
+        "title": "WeKnow-RAG: An Adaptive Approach for Retrieval-Augmented Generation Integrating Web Search and Knowledge Graphs",
+        "year": 2024
+      },
+      "https://openalex.org/W4395044467": {
+        "title": "When RAG and LLM Conflict: Who Will AI Listen to?",
+        "year": 2024
+      },
+      "https://openalex.org/W3120014137": {
+        "title": "Reader-Guided Passage Reranking for Open-Domain Question Answering",
+        "year": 2021
+      },
+      "https://openalex.org/W4226209916": {
+        "title": "You Only Need One Model for Open-domain Question Answering",
+        "year": 2022
+      },
+      "https://openalex.org/W4404784426": {
+        "title": "REAR: A Relevance-Aware Retrieval-Augmented Framework for Open-Domain Question Answering",
+        "year": 2024
+      },
+      "https://openalex.org/W4404784153": {
+        "title": "Model Internals-based Answer Attribution for Trustworthy Retrieval-Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4405205161": {
+        "title": "Advancing Retrieval-Augmented Generation with Inverted Question Matching for Enhanced QA Performance",
+        "year": 2024
+      },
+      "https://openalex.org/W4406071694": {
+        "title": "Evaluation of RAG Metrics for Question Answering in the Telecom Domain",
+        "year": 2024
+      },
+      "https://openalex.org/W4398795761": {
+        "title": "Automated Evaluation of Retrieval-Augmented Language Models with Task-Specific Exam Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4226391321": {
+        "title": "End-to-End Table Question Answering via Retrieval-Augmented Generation",
+        "year": 2022
+      },
+      "https://openalex.org/W4400528864": {
+        "title": "Boosting Conversational Question Answering with Fine-Grained Retrieval-Augmentation and Self-Check",
+        "year": 2024
+      },
+      "https://openalex.org/W4389523822": {
+        "title": "IAG: Induction-Augmented Generation Framework for Answering Reasoning Questions",
+        "year": 2023
+      },
+      "https://openalex.org/W4399992121": {
+        "title": "Evaluating RAG-Fusion with RAGElo: an Automated Elo-based Framework",
+        "year": 2024
+      },
+      "https://openalex.org/W4402687942": {
+        "title": "Emerging trends: a gentle introduction to RAG",
+        "year": 2024
+      },
+      "https://openalex.org/W4399911186": {
+        "title": "FoRAG: Factuality-optimized Retrieval Augmented Generation for Web-enhanced Long-form Question Answering",
+        "year": 2024
+      },
+      "https://openalex.org/W2982565009": {
+        "title": "What Question Answering can Learn from Trivia Nerds",
+        "year": 2020
+      },
+      "https://openalex.org/W3175741480": {
+        "title": "Fine-tune the Entire RAG Architecture (including DPR retriever) for Question-Answering",
+        "year": 2021
+      },
+      "https://openalex.org/W7166557661": {
+        "title": "Automated Question-Answer Generation for Evaluating RAG-based Chatbots",
+        "year": 2024
+      },
+      "https://openalex.org/W4404403040": {
+        "title": "Toward Optimal Search and Retrieval for RAG",
+        "year": 2024
+      },
+      "https://openalex.org/W4403810039": {
+        "title": "RAGProbe: An Automated Approach for Evaluating RAG Applications",
+        "year": 2024
+      },
+      "https://openalex.org/W4405031432": {
+        "title": "Know Your RAG: Dataset Taxonomy and Generation Strategies for Evaluating RAG Systems",
+        "year": 2024
+      },
+      "https://openalex.org/W4405143935": {
+        "title": "AU-RAG: Agent-based Universal Retrieval Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4400528059": {
+        "title": "Old IR Methods Meet RAG",
+        "year": 2024
+      },
+      "https://openalex.org/W4405261164": {
+        "title": "RAG-based Question Answering over Heterogeneous Data and Text",
+        "year": 2024
+      },
+      "https://openalex.org/W7199024052": {
+        "title": "Implementing and Evaluating a Retrieval-Augmented Generation Based Question Answering System",
+        "year": 2024
+      },
+      "https://openalex.org/W4404783330": {
+        "title": "DVD: Dynamic Contrastive Decoding for Knowledge Amplification in Multi-Document Question Answering",
+        "year": 2024
+      },
+      "https://openalex.org/W4404229815": {
+        "title": "Rag and Rau: A Survey on Retrieval-Augmented Language Model in Natural Language Processing",
+        "year": 2024
+      },
+      "https://openalex.org/W4404783996": {
+        "title": "Do You Know What You Are Talking About? Characterizing Query-Knowledge Relevance For Reliable Retrieval Augmented Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4282009696": {
+        "title": "Would You Ask it that Way? Measuring and Improving Question Naturalness for Knowledge Graph Question Answering",
+        "year": 2022
+      },
+      "https://openalex.org/W4403821520": {
+        "title": "Quantifying reliance on external information over parametric knowledge during Retrieval Augmented Generation (RAG) using mechanistic analysis",
+        "year": 2024
+      },
+      "https://openalex.org/W7223696699": {
+        "title": "Master Retrieval-Augmented Generation (RAG) Systems",
+        "year": 2024
+      },
+      "https://openalex.org/W4403322163": {
+        "title": "Enhancing Retrieval in QA Systems with Derived Feature Association",
+        "year": 2024
+      },
+      "https://openalex.org/W4396243791": {
+        "title": "InspectorRAGet: An Introspection Platform for RAG Evaluation",
+        "year": 2024
+      },
+      "https://openalex.org/W7128228270": {
+        "title": "Three Paradigms of RAG",
+        "year": 2024
+      },
+      "https://openalex.org/W7127000893": {
+        "title": "EziQA : integrando NLP, LLM y técnicas de RAG en una aplicación de preguntas y respuestas orientada a investigadores",
+        "year": 2024
+      },
+      "https://openalex.org/W4405768349": {
+        "title": "RAGONITE: Iterative Retrieval on Induced Databases and Verbalized RDF for Conversational QA over KGs with RAG",
+        "year": 2024
+      },
+      "https://openalex.org/W3126977074": {
+        "title": "NATURAL QUESTIONS FOR ARTIFICIAL INTELLIGENCE",
+        "year": 2020
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": false,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T03:51:29.021962+00:00",
+      "step": "retrieve",
+      "message": "25 papers from arXiv",
+      "query": "retrieval-augmented generation",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:51:31.254853+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "retrieval-augmented generation",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:51:33.482782+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Find retrieval-augmented generation methods published from 2020 through 2024 that report experiments on Natural Questions and TriviaQA.",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:51:34.469543+00:00",
+      "step": "retrieve",
+      "message": "1 papers from arXiv",
+      "query": "RAG method Natural Questions TriviaQA",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:51:36.991637+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "RAG method Natural Questions TriviaQA",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:51:39.753130+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "RAG method Natural Questions TriviaQA",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:52:09.298615+00:00",
+      "step": "rank",
+      "message": "Ranked 67 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:52:11.201645+00:00",
+      "step": "citations",
+      "message": "Explored 12 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T03:52:11.350818+00:00",
+      "step": "rank",
+      "message": "Ranked 67 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:52:11.374856+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:52:20.211634+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:52:31.851494+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:52:40.009365+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 0 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:52:40.055739+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T03:52:40.071762+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 72.33
+    }
+  ],
+  "feedback": {},
+  "task_id": "constraints-rag",
+  "elapsed_seconds": 82.75
+}

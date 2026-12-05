@@ -1,0 +1,3122 @@
+{
+  "id": "59b37c90-2afc-4d39-8f15-a0e1ea0b949d",
+  "created_at": "2026-12-05T03:47:24.593519+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+      "queries": [
+        "AlphaFold 2 CASP14 protein structure prediction",
+        "AlphaFold CASP14 results"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "Reports AlphaFold 2 protein structure prediction results"
+        },
+        {
+          "id": "c2",
+          "text": "Includes evaluation results from CASP14"
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "gemini-3.6-flash"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W3203459683",
+        "title": "Applying and improving AlphaFold at CASP14",
+        "doi": "https://doi.org/10.1002/prot.26257",
+        "year": 2021,
+        "abstract": "We describe the operation and improvement of AlphaFold, the system that was entered by the team AlphaFold2 to the \"human\" category in the 14th Critical Assessment of Protein Structure Prediction (CASP14). The AlphaFold system entered in CASP14 is entirely different to the one entered in CASP13. It used a novel end-to-end deep neural network trained to produce protein structures from amino acid sequence, multiple sequence alignments, and homologous proteins. In the assessors' ranking by summed z scores (>2.0), AlphaFold scored 244.0 compared to 90.8 by the next best group. The predictions made by AlphaFold had a median domain GDT_TS of 92.4; this is the first time that this level of average accuracy has been achieved during CASP, especially on the more difficult Free Modeling targets, and represents a significant improvement in the state of the art in protein structure prediction. We reported how AlphaFold was run as a human team during CASP14 and improved such that it now achieves an equivalent level of performance without intervention, opening the door to highly accurate large-scale structure prediction.",
+        "authors": [
+          "John Jumper",
+          "Richard Evans",
+          "Alexander Pritzel",
+          "Tim Green",
+          "Michael Figurnov",
+          "Olaf Ronneberger",
+          "Kathryn Tunyasuvunakool",
+          "Russ Bates",
+          "Augustin Žídek",
+          "Anna Potapenko",
+          "Alex Bridgland",
+          "Clemens Meyer",
+          "Simon Köhl",
+          "Andrew J. Ballard",
+          "Andrew Cowie"
+        ],
+        "venue": "Proteins Structure Function and Bioinformatics",
+        "citations": 469,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.26257",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1599454686",
+          "https://openalex.org/W2011301426",
+          "https://openalex.org/W2102245393",
+          "https://openalex.org/W2102461176",
+          "https://openalex.org/W2110483430",
+          "https://openalex.org/W2140673705",
+          "https://openalex.org/W2488156821",
+          "https://openalex.org/W2807861409",
+          "https://openalex.org/W2972411752",
+          "https://openalex.org/W2980272550",
+          "https://openalex.org/W2999044305",
+          "https://openalex.org/W3003257820",
+          "https://openalex.org/W3004499272",
+          "https://openalex.org/W3032534105",
+          "https://openalex.org/W3162141586",
+          "https://openalex.org/W3177828909",
+          "https://openalex.org/W3183475563",
+          "https://openalex.org/W3196998750",
+          "https://openalex.org/W3198923619",
+          "https://openalex.org/W3199246256",
+          "https://openalex.org/W4229658977",
+          "https://openalex.org/W4239634997"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "keyword: AlphaFold CASP14 results",
+          "semantic: AlphaFold CASP14 results"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We describe the operation and improvement of AlphaFold, the system that was entered by the team AlphaFold2 to the \"human\" category in the 14th Critical Assessment of Protein Structure Prediction (CASP14).",
+            "quote_verified": true,
+            "reason": "The paper reports results for AlphaFold, developed by the team AlphaFold2."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "We describe the operation and improvement of AlphaFold, the system that was entered by the team AlphaFold2 to the \"human\" category in the 14th Critical Assessment of Protein Structure Prediction (CASP14).",
+            "quote_verified": true,
+            "reason": "The paper includes evaluation results from CASP14."
+          }
+        ],
+        "rrf": 0.06557377049180328,
+        "aliases": [
+          "https://openalex.org/W3203459683"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.89231,
+        "score": 2.89231
+      },
+      {
+        "id": "https://openalex.org/W4414867950",
+        "title": "From CASP13 to the Nobel Prize: DeepMind’s AlphaFold Journey in Revolutionizing Protein Structure Prediction and Beyond",
+        "doi": "https://doi.org/10.2174/0113892037374986250711152300",
+        "year": 2025,
+        "abstract": "Four years ago, at the 14th Critical Assessment of Structure Prediction (CASP14), John Moult made a historic announcement that the long-standing challenge of Protein Structure Prediction- a problem that had confounded scientists for over five decades-had been \"solved\" for single protein chains. Supporting this groundbreaking statement was a plot depicting the median Global Distance Test (GDT) across 87 out of 92 domains, where AlphaFold2, developed by DeepMind, achieved an unprecedented score of 92.4. The bar chart not only underscored AlphaFold2' s remarkable performance-standing out prominently among other methods-but also revealed a level of accuracy that exceeded all prior expectations. In the years since this breakthrough, DeepMind's team has made significant strides. The AlphaFold Database now hosts approximately 214 million structures for various model organisms, covering nearly the entire genome. Research continues to explore multiple facets of protein science, including the prediction of multi-chain protein complex structures and the impact of missense mutations on protein function. The open availability of this extensive database and the suite of AlphaFold2 algorithms has catalysed remarkable advancements in protein biology and bioinformatics. This review will begin by revisiting DeepMind's early efforts in CASP13, detailing the architecture and the remarkable progress that led to their breakthrough of AlphaFold2 in CASP14 (2020). It will then delve into two main areas: (1) AlphaFold's contributions to the scientific community across various fields over the past four years, and (2) the latest improvements, enhancements, and achievements by DeepMind, including AlphaFold3 and the Nobel Prize in Chemistry.",
+        "authors": [
+          "Jad Abbass"
+        ],
+        "venue": "Current Protein and Peptide Science",
+        "citations": 8,
+        "open_access": false,
+        "url": "https://doi.org/10.2174/0113892037374986250711152300",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1573483709",
+          "https://openalex.org/W1898130445",
+          "https://openalex.org/W1965827393",
+          "https://openalex.org/W1985588649",
+          "https://openalex.org/W1991498388",
+          "https://openalex.org/W2014050554",
+          "https://openalex.org/W2014095962",
+          "https://openalex.org/W2017285544",
+          "https://openalex.org/W2040675004",
+          "https://openalex.org/W2045777307",
+          "https://openalex.org/W2053069893",
+          "https://openalex.org/W2080382112",
+          "https://openalex.org/W2087729059",
+          "https://openalex.org/W2097632784",
+          "https://openalex.org/W2102245393",
+          "https://openalex.org/W2110483430",
+          "https://openalex.org/W2120634113",
+          "https://openalex.org/W2127230663",
+          "https://openalex.org/W2140673705",
+          "https://openalex.org/W2142678478",
+          "https://openalex.org/W2144288821",
+          "https://openalex.org/W2158714788",
+          "https://openalex.org/W2161151688",
+          "https://openalex.org/W2168909179",
+          "https://openalex.org/W2170563234",
+          "https://openalex.org/W2257979135",
+          "https://openalex.org/W2470406062",
+          "https://openalex.org/W2557595285",
+          "https://openalex.org/W2613081940",
+          "https://openalex.org/W2807724242",
+          "https://openalex.org/W2944959599",
+          "https://openalex.org/W2949223833",
+          "https://openalex.org/W2949952216",
+          "https://openalex.org/W2952317511",
+          "https://openalex.org/W2962831078",
+          "https://openalex.org/W2963102852",
+          "https://openalex.org/W2979866130",
+          "https://openalex.org/W2980272550",
+          "https://openalex.org/W2984761660",
+          "https://openalex.org/W2999044305"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "semantic: AlphaFold CASP14 results"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "Supporting this groundbreaking statement was a plot depicting the median Global Distance Test (GDT) across 87 out of 92 domains, where AlphaFold2, developed by DeepMind, achieved an unprecedented score of 92.4.",
+            "quote_verified": true,
+            "reason": "The paper reports AlphaFold2 protein structure prediction performance."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Four years ago, at the 14th Critical Assessment of Structure Prediction (CASP14), John Moult made a historic announcement that the long-standing challenge of Protein Structure Prediction- a problem that had confounded scientists for over five decades-had been \"solved\" for single protein chains.",
+            "quote_verified": true,
+            "reason": "The paper references and discusses evaluation results from CASP14."
+          }
+        ],
+        "rrf": 0.03955923215226195,
+        "aliases": [
+          "https://openalex.org/W4414867950"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.47125,
+        "score": 2.47125
+      },
+      {
+        "id": "https://openalex.org/W3201869122",
+        "title": "AlphaFold 2: Why It Works and Its Implications for Understanding the Relationships of Protein Sequence, Structure, and Function",
+        "doi": "https://doi.org/10.1021/acs.jcim.1c01114",
+        "year": 2021,
+        "abstract": "AlphaFold 2 (AF2) was the star of CASP14, the last biannual structure prediction experiment. Using novel deep learning, AF2 predicted the structures of many difficult protein targets at or near experimental resolution. Here, we present our perspective of why AF2 works and show that it is a very sophisticated fold recognition algorithm that exploits the completeness of the library of single domain PDB structures. It has also learned local side chain packing rearrangements that enable it to refine proteins to high resolution. The benefits and limitations of its ability to predict the structures of many more proteins at or close to atomic detail are discussed.",
+        "authors": [
+          "Jeffrey Skolnick",
+          "Mu Gao",
+          "Hongyi Zhou",
+          "Suresh B. Singh"
+        ],
+        "venue": "Journal of Chemical Information and Modeling",
+        "citations": 275,
+        "open_access": true,
+        "url": "https://doi.org/10.1021/acs.jcim.1c01114",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1600959429",
+          "https://openalex.org/W1969327849",
+          "https://openalex.org/W1982583124",
+          "https://openalex.org/W1998173128",
+          "https://openalex.org/W2010931041",
+          "https://openalex.org/W2031368570",
+          "https://openalex.org/W2037312364",
+          "https://openalex.org/W2038117444",
+          "https://openalex.org/W2051268589",
+          "https://openalex.org/W2053260890",
+          "https://openalex.org/W2059517336",
+          "https://openalex.org/W2067852761",
+          "https://openalex.org/W2070888644",
+          "https://openalex.org/W2081208252",
+          "https://openalex.org/W2093769098",
+          "https://openalex.org/W2099254366",
+          "https://openalex.org/W2102245393",
+          "https://openalex.org/W2116836989",
+          "https://openalex.org/W2117340986",
+          "https://openalex.org/W2121125726",
+          "https://openalex.org/W2121911824",
+          "https://openalex.org/W2126679079",
+          "https://openalex.org/W2139774535",
+          "https://openalex.org/W2144258433",
+          "https://openalex.org/W2146190809",
+          "https://openalex.org/W2155201844",
+          "https://openalex.org/W2160902835",
+          "https://openalex.org/W2166912610",
+          "https://openalex.org/W2171641243",
+          "https://openalex.org/W2219859606",
+          "https://openalex.org/W2416913394",
+          "https://openalex.org/W2611792444",
+          "https://openalex.org/W2804171113",
+          "https://openalex.org/W2809303314",
+          "https://openalex.org/W2894906875",
+          "https://openalex.org/W2918296775",
+          "https://openalex.org/W2922340164",
+          "https://openalex.org/W2944535254",
+          "https://openalex.org/W2949952216",
+          "https://openalex.org/W2997234557"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "semantic: AlphaFold CASP14 results",
+          "citation neighbors of top-ranked papers"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "AlphaFold 2 (AF2) was the star of CASP14, the last biannual structure prediction experiment. Using novel deep learning, AF2 predicted the structures of many difficult protein targets at or near experimental resolution.",
+            "quote_verified": true,
+            "reason": "The paper reports AlphaFold 2 structure prediction outcomes."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "AlphaFold 2 (AF2) was the star of CASP14, the last biannual structure prediction experiment.",
+            "quote_verified": true,
+            "reason": "The paper discusses evaluation results from CASP14."
+          }
+        ],
+        "rrf": 0.06045634920634921,
+        "aliases": [
+          "https://openalex.org/W3201869122"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.46214,
+        "score": 2.46214
+      },
+      {
+        "id": "https://openalex.org/W3177828909",
+        "title": "Highly accurate protein structure prediction with AlphaFold",
+        "doi": "https://doi.org/10.1038/s41586-021-03819-2",
+        "year": 2021,
+        "abstract": "Proteins are essential to life, and understanding their structure can facilitate a mechanistic understanding of their function. Through an enormous experimental effort1-4, the structures of around 100,000 unique proteins have been determined5, but this represents a small fraction of the billions of known protein sequences6,7. Structural coverage is bottlenecked by the months to years of painstaking effort required to determine a single protein structure. Accurate computational approaches are needed to address this gap and to enable large-scale structural bioinformatics. Predicting the three-dimensional structure that a protein will adopt based solely on its amino acid sequence-the structure prediction component of the 'protein folding problem'8-has been an important open research problem for more than 50 years9. Despite recent progress10-14, existing methods fall far short of atomic accuracy, especially when no homologous structure is available. Here we provide the first computational method that can regularly predict protein structures with atomic accuracy even in cases in which no similar structure is known. We validated an entirely redesigned version of our neural network-based model, AlphaFold, in the challenging 14th Critical Assessment of protein Structure Prediction (CASP14)15, demonstrating accuracy competitive with experimental structures in a majority of cases and greatly outperforming other methods. Underpinning the latest version of AlphaFold is a novel machine learning approach that incorporates physical and biological knowledge about protein structure, leveraging multi-sequence alignments, into the design of the deep learning algorithm.",
+        "authors": [
+          "John Jumper",
+          "Richard Evans",
+          "Alexander Pritzel",
+          "Tim Green",
+          "Michael Figurnov",
+          "Olaf Ronneberger",
+          "Kathryn Tunyasuvunakool",
+          "Russ Bates",
+          "Augustin Žídek",
+          "Anna Potapenko",
+          "Alex Bridgland",
+          "Clemens Meyer",
+          "Simon Köhl",
+          "Andrew J. Ballard",
+          "Andrew Cowie"
+        ],
+        "venue": "Nature",
+        "citations": 52131,
+        "open_access": true,
+        "url": "https://doi.org/10.1038/s41586-021-03819-2",
+        "pdf_url": "https://www.nature.com/articles/s41586-021-03819-2.pdf",
+        "references": [
+          "https://openalex.org/W1537698211",
+          "https://openalex.org/W1589812083",
+          "https://openalex.org/W1605294025",
+          "https://openalex.org/W1976666280",
+          "https://openalex.org/W1979762151",
+          "https://openalex.org/W1982583124",
+          "https://openalex.org/W2014337316",
+          "https://openalex.org/W2017285544",
+          "https://openalex.org/W2033806446",
+          "https://openalex.org/W2037312364",
+          "https://openalex.org/W2045777307",
+          "https://openalex.org/W2051210555",
+          "https://openalex.org/W2061042699",
+          "https://openalex.org/W2065283382",
+          "https://openalex.org/W2069458148",
+          "https://openalex.org/W2072404529",
+          "https://openalex.org/W2102461176",
+          "https://openalex.org/W2110483430",
+          "https://openalex.org/W2113178668",
+          "https://openalex.org/W2119423166",
+          "https://openalex.org/W2129020329",
+          "https://openalex.org/W2129259959",
+          "https://openalex.org/W2138122982",
+          "https://openalex.org/W2140673705",
+          "https://openalex.org/W2144288821",
+          "https://openalex.org/W2161151688",
+          "https://openalex.org/W2166701319",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2271840356",
+          "https://openalex.org/W2557595285",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2888839841",
+          "https://openalex.org/W2898210859",
+          "https://openalex.org/W2906744519",
+          "https://openalex.org/W2949223833",
+          "https://openalex.org/W2949342052",
+          "https://openalex.org/W2949867299",
+          "https://openalex.org/W2950954328",
+          "https://openalex.org/W2952317511",
+          "https://openalex.org/W2953008890"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "keyword: AlphaFold CASP14 results",
+          "citation neighbors of top-ranked papers"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We validated an entirely redesigned version of our neural network-based model, AlphaFold, in the challenging 14th Critical Assessment of protein Structure Prediction (CASP14)15, demonstrating accuracy competitive with experimental structures in a majority of cases",
+            "quote_verified": true,
+            "reason": "The paper reports results for AlphaFold predicting protein structures."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "We validated an entirely redesigned version of our neural network-based model, AlphaFold, in the challenging 14th Critical Assessment of protein Structure Prediction (CASP14)15",
+            "quote_verified": true,
+            "reason": "The paper explicitly includes evaluation results from CASP14."
+          }
+        ],
+        "rrf": 0.06452452301209573,
+        "aliases": [
+          "https://openalex.org/W3177828909"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.45465,
+        "score": 2.45465
+      },
+      {
+        "id": "https://openalex.org/W3187563093",
+        "title": "Protein structure prediction by AlphaFold 2: are attention and symmetries all you need?",
+        "doi": "https://doi.org/10.1107/s2059798321007531",
+        "year": 2021,
+        "abstract": "The functions of most proteins result from their 3D structures, but determining their structures experimentally remains a challenge, despite steady advances in crystallography, NMR and single-particle cryoEM. Computationally predicting the structure of a protein from its primary sequence has long been a grand challenge in bioinformatics, intimately connected with understanding protein chemistry and dynamics. Recent advances in deep learning, combined with the availability of genomic data for inferring co-evolutionary patterns, provide a new approach to protein structure prediction that is complementary to longstanding physics-based approaches. The outstanding performance of AlphaFold2 in the recent Critical Assessment of protein Structure Prediction (CASP14) experiment demonstrates the remarkable power of deep learning in structure prediction. In this perspective, we focus on the key features of AlphaFold2, including its use of (i) attention mechanisms and Transformers to capture long-range dependencies, (ii) symmetry principles to facilitate reasoning over protein structures in three dimensions and (iii) end-to-end differentiability as a unifying framework for learning from protein data. The rules of protein folding are ultimately encoded in the physical principles that underpin it; to conclude, the implications of having a powerful computational model for structure prediction that does not explicitly rely on those principles are discussed.",
+        "authors": [
+          "Nazim Bouatta",
+          "Peter Karl Sorger",
+          "Mohammed AlQuraishi"
+        ],
+        "venue": "Acta Crystallographica Section D Structural Biology",
+        "citations": 94,
+        "open_access": true,
+        "url": "https://doi.org/10.1107/s2059798321007531",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W113688923",
+          "https://openalex.org/W126362881",
+          "https://openalex.org/W1548178570",
+          "https://openalex.org/W1616015000",
+          "https://openalex.org/W1978885914",
+          "https://openalex.org/W1981639762",
+          "https://openalex.org/W1985854865",
+          "https://openalex.org/W1991498388",
+          "https://openalex.org/W2014041755",
+          "https://openalex.org/W2014050554",
+          "https://openalex.org/W2014095962",
+          "https://openalex.org/W2045777307",
+          "https://openalex.org/W2049723792",
+          "https://openalex.org/W2065921821",
+          "https://openalex.org/W2067236515",
+          "https://openalex.org/W2075460992",
+          "https://openalex.org/W2082217691",
+          "https://openalex.org/W2082912027",
+          "https://openalex.org/W2093221728",
+          "https://openalex.org/W2106531843",
+          "https://openalex.org/W2120634113",
+          "https://openalex.org/W2129020329",
+          "https://openalex.org/W2143312809",
+          "https://openalex.org/W2152471738",
+          "https://openalex.org/W2160721947",
+          "https://openalex.org/W2169491052",
+          "https://openalex.org/W2257979135",
+          "https://openalex.org/W2425952260",
+          "https://openalex.org/W2499114572",
+          "https://openalex.org/W2593641128",
+          "https://openalex.org/W2747329762",
+          "https://openalex.org/W2788775653",
+          "https://openalex.org/W2789845225",
+          "https://openalex.org/W2898364362",
+          "https://openalex.org/W2919115771",
+          "https://openalex.org/W2944959599",
+          "https://openalex.org/W2949867299",
+          "https://openalex.org/W2952317511",
+          "https://openalex.org/W2980789587",
+          "https://openalex.org/W2982316857"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "keyword: AlphaFold CASP14 results"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "The outstanding performance of AlphaFold2 in the recent Critical Assessment of protein Structure Prediction (CASP14) experiment demonstrates the remarkable power of deep learning in structure prediction.",
+            "quote_verified": true,
+            "reason": "The paper reports results regarding AlphaFold 2 protein structure prediction."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "The outstanding performance of AlphaFold2 in the recent Critical Assessment of protein Structure Prediction (CASP14) experiment demonstrates the remarkable power of deep learning in structure prediction.",
+            "quote_verified": true,
+            "reason": "The paper includes evaluation results from the CASP14 experiment."
+          }
+        ],
+        "rrf": 0.02664576802507837,
+        "aliases": [
+          "https://openalex.org/W3187563093"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.4267,
+        "score": 2.4267
+      },
+      {
+        "id": "https://openalex.org/W4200527140",
+        "title": "Cover Image, Volume 89, Issue 12",
+        "doi": "https://doi.org/10.1002/prot.25949",
+        "year": 2021,
+        "abstract": "Reverse Cover: The cover image is based on the review Critical assessment of methods of protein structure prediction (CASP) – Round XIV by Andriy Kryshtafovych, Torsten Schwede, Maya Topf, Krzysztof Fidelis and John Moult, DOI 10.1002/prot.26237. The highlight of the CASP14 experiment was an outstanding performance of AlphaFold2 structure modeling method. The cover image shows the backbone agreement with experiment of the best models in CASP1 (1994), CASP5 (2002) and the latest three CASP experiments. The data are shown as linear trend lines; for the most recent round, individual target points are shown as circles. Performance in CASP14 (top black line) is very impressive, with accuracy approaching experimental accuracy for many targets (GDT_TS of 90 or more). This outstanding performance is dominated by AlphaFold2 models, although other groups also advanced substantially from CASP13 (dashed black line). The agreement metric, GDT_TS, is a multi-scale indicator of the closeness of the Cα atoms in a model to those in the corresponding experimental structure. Target difficulty is based on sequence and structure similarity to other proteins with known experimental structures.",
+        "authors": [],
+        "venue": "Proteins Structure Function and Bioinformatics",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.25949",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/prot.25949",
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "semantic: AlphaFold CASP14 results"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "The highlight of the CASP14 experiment was an outstanding performance of AlphaFold2 structure modeling method.",
+            "quote_verified": true,
+            "reason": "The paper reports on AlphaFold2 protein structure prediction."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "The highlight of the CASP14 experiment was an outstanding performance of AlphaFold2 structure modeling method.",
+            "quote_verified": true,
+            "reason": "The paper includes evaluation results from CASP14."
+          }
+        ],
+        "rrf": 0.048035540644768907,
+        "aliases": [
+          "https://openalex.org/W4200527140",
+          "https://openalex.org/W4200237564"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.37464,
+        "score": 2.37464
+      },
+      {
+        "id": "https://openalex.org/W3177814448",
+        "title": "Topology evaluation of models for difficult targets in the 14th round of the critical assessment of protein structure prediction (CASP14)",
+        "doi": "https://doi.org/10.1002/prot.26172",
+        "year": 2021,
+        "abstract": "This report describes the tertiary structure prediction assessment of difficult modeling targets in the 14th round of the Critical Assessment of Structure Prediction (CASP14). We implemented an official ranking scheme that used the same scores as the previous CASP topology-based assessment, but combined these scores with one that emphasized physically realistic models. The top performing AlphaFold2 group outperformed the rest of the prediction community on all but two of the difficult targets considered in this assessment. They provided high quality models for most of the targets (86% over GDT_TS 70), including larger targets above 150 residues, and they correctly predicted the topology of almost all the rest. AlphaFold2 performance was followed by two manual Baker methods, a Feig method that refined Zhang-server models, two notable automated Zhang server methods (QUARK and Zhang-server), and a Zhang manual group. Despite the remarkable progress in protein structure prediction of difficult targets, both the prediction community and AlphaFold2, to a lesser extent, faced challenges with flexible regions and obligate oligomeric assemblies. The official ranking of top-performing methods was supported by performance generated PCA and heatmap clusters that gave insight into target difficulties and the most successful state-of-the-art structure prediction methodologies.",
+        "authors": [
+          "Lisa N. Kinch",
+          "Jimin Pei",
+          "Andriy Kryshtafovych",
+          "Richard Dustin Schaeffer",
+          "Nick V. Grishin"
+        ],
+        "venue": "Proteins Structure Function and Bioinformatics",
+        "citations": 48,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.26172",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1617495083",
+          "https://openalex.org/W1965827393",
+          "https://openalex.org/W1989777815",
+          "https://openalex.org/W2017285544",
+          "https://openalex.org/W2110483430",
+          "https://openalex.org/W2113267464",
+          "https://openalex.org/W2133179696",
+          "https://openalex.org/W2144528635",
+          "https://openalex.org/W2154714625",
+          "https://openalex.org/W2165667682",
+          "https://openalex.org/W2280207768",
+          "https://openalex.org/W2299697047",
+          "https://openalex.org/W2766138638",
+          "https://openalex.org/W2769882797",
+          "https://openalex.org/W2962831078",
+          "https://openalex.org/W2999044305",
+          "https://openalex.org/W3188448537",
+          "https://openalex.org/W3193271391",
+          "https://openalex.org/W3197893047",
+          "https://openalex.org/W3198923619",
+          "https://openalex.org/W3199799076"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "semantic: AlphaFold CASP14 results"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "The top performing AlphaFold2 group outperformed the rest of the prediction community on all but two of the difficult targets considered in this assessment.",
+            "quote_verified": true,
+            "reason": "The paper reports AlphaFold2 prediction results."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "This report describes the tertiary structure prediction assessment of difficult modeling targets in the 14th round of the Critical Assessment of Structure Prediction (CASP14).",
+            "quote_verified": true,
+            "reason": "The paper explicitly includes evaluation results from CASP14."
+          }
+        ],
+        "rrf": 0.029236022193768675,
+        "aliases": [
+          "https://openalex.org/W3177814448"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.35098,
+        "score": 2.35098
+      },
+      {
+        "id": "https://arxiv.org/abs/2212.07702",
+        "arxiv_id": "2212.07702",
+        "title": "Protein Structure Prediction until CASP15",
+        "abstract": "In Dec 2020, the results of AlphaFold2 were presented at CASP14, sparking a revolution in the field of protein structure predictions. For the first time, a purely computational method could challenge experimental accuracy for structure prediction of single protein domains. The code of AlphaFold2 was released in the summer of 2021, and since then, it has been shown that it can be used to accurately predict the structure of most (ordered) proteins and many protein-protein interactions. It has also sparked an explosion of development in the field, improving AI-based methods to predict protein complexes, disordered regions, and protein design. Here I will review some of the inventions sparked by the release of AlphaFold.",
+        "year": 2022,
+        "published": "2022-12-15T10:25:44Z",
+        "authors": [
+          "Arne Elofsson"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2212.07702",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2212.07702",
+        "pdf_url": "https://arxiv.org/pdf/2212.07702",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W202531975",
+          "https://openalex.org/W1967292572",
+          "https://openalex.org/W1979762151",
+          "https://openalex.org/W2052935924",
+          "https://openalex.org/W2061042699",
+          "https://openalex.org/W2073758233",
+          "https://openalex.org/W2077235131",
+          "https://openalex.org/W2110779321",
+          "https://openalex.org/W2113358325",
+          "https://openalex.org/W2141216359",
+          "https://openalex.org/W2153731681",
+          "https://openalex.org/W2160223767",
+          "https://openalex.org/W2171641243",
+          "https://openalex.org/W2514282803",
+          "https://openalex.org/W2949867299",
+          "https://openalex.org/W2950954328",
+          "https://openalex.org/W2952317511",
+          "https://openalex.org/W2969180072",
+          "https://openalex.org/W2972411752",
+          "https://openalex.org/W2984894304",
+          "https://openalex.org/W2997234557",
+          "https://openalex.org/W2999044305",
+          "https://openalex.org/W3160144628",
+          "https://openalex.org/W3177828909",
+          "https://openalex.org/W3183475563",
+          "https://openalex.org/W3183921815",
+          "https://openalex.org/W3186179742",
+          "https://openalex.org/W3196998750",
+          "https://openalex.org/W3202105508",
+          "https://openalex.org/W3216341763",
+          "https://openalex.org/W3216930177",
+          "https://openalex.org/W4210279159",
+          "https://openalex.org/W4220745698",
+          "https://openalex.org/W4220824576",
+          "https://openalex.org/W4220887281",
+          "https://openalex.org/W4235787599",
+          "https://openalex.org/W4280513900",
+          "https://openalex.org/W4281790889",
+          "https://openalex.org/W4286669150",
+          "https://openalex.org/W4286779681"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: AlphaFold 2 CASP14 protein structure prediction",
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "arXiv: AlphaFold CASP14 results",
+          "semantic: AlphaFold CASP14 results"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "In Dec 2020, the results of AlphaFold2 were presented at CASP14, sparking a revolution in the field of protein structure predictions.",
+            "quote_verified": true,
+            "reason": "The paper reports AlphaFold2 results."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "In Dec 2020, the results of AlphaFold2 were presented at CASP14",
+            "quote_verified": true,
+            "reason": "The paper discusses evaluation results presented at CASP14."
+          }
+        ],
+        "rrf": 0.05827389823291462,
+        "aliases": [
+          "https://arxiv.org/abs/2212.07702",
+          "https://openalex.org/W4311726456"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.20874,
+        "score": 2.20874
+      },
+      {
+        "id": "https://openalex.org/W4387440403",
+        "title": "AlphaFold2 in Molecular Discovery",
+        "doi": "https://doi.org/10.1021/acs.jcim.3c01459",
+        "year": 2023,
+        "abstract": "A dvanced machine learning methods impacted not only the prediction of properties for small molecules and quantitative structure-activity relationships 1 but also the prediction of protein structures. Since its unveiling at the 14th Critical Assessment of protein Structure Prediction (CASP14), AlphaFold2 (AF2) 2 is widely considered as a major breakthrough in protein structure prediction due to the high accuracy it achieved.AF2 uses the primary sequence of the protein as input and, employing a combination of multiple sequence alignment and neural networks, it returns as output a prediction of the protein structure and a confidence score per residue, indicating how reliable the model is. Apart from the code available online, there is also the AlphaFold database, 3 with predictions available for human proteins and proteins from other organisms. Thanks to AF2, computational chemists can now have access to structures of proteins which had no experimental structure available and which were not suitable for modeling by other strategies to predict structures, such as homology modeling. This virtual issue showcases the multiple uses of AF2 in computational chemistry, and it consists of a collection of 15 selected papers published in JCIM from 2021 onward. It covers different applications of AF2, grappling with significant issues for drug discovery, such as whether the models obtained from AF2 are of sufficient quality for docking, virtual screening, and free energy calculations. It also highlights different applications enabled or enriched by the ability to model proteins not suitable for other modeling approaches, such as the identification of new druggable binding sites or the prediction of protein function and enzyme stability upon mutation. The Viewpoint from Skolnick and colleagues 4 explains some reasons why AF2 is so accurate in its predictions. The authors highlight that training was helped by the fact that the library of single domain protein structures is complete and that the combination of deep learning with residue covariation led to significant improvement in the predictions. Bæk and Kepp 5 evaluated the performance of AF2 in the prediction of human proteins using the local solvent exposure of a residue as a quality metric.AF2 had excellent performance for monomeric proteins. However, challenges and points of improvement were identified for multidomain structures, prolines, and exposed residues. Before AF2 many structure-based drug design campaigns were hampered by the lack of reliable information about protein structure. Now, many researchers are testing how useful AF2 models are in applications such as virtual screening and free energy perturbation. The Perspective from Schauperl and Denny 6 argues that AF2 can assist drug design by",
+        "authors": [
+          "Ariane Nunes‐Alves",
+          "Kenneth M. Merz"
+        ],
+        "venue": "Journal of Chemical Information and Modeling",
+        "citations": 25,
+        "open_access": true,
+        "url": "https://doi.org/10.1021/acs.jcim.3c01459",
+        "pdf_url": "https://pubs.acs.org/doi/pdf/10.1021/acs.jcim.3c01459",
+        "references": [
+          "https://openalex.org/W3177828909",
+          "https://openalex.org/W3201869122",
+          "https://openalex.org/W3211795435",
+          "https://openalex.org/W4283219703",
+          "https://openalex.org/W4283786718",
+          "https://openalex.org/W4292002633",
+          "https://openalex.org/W4293046261",
+          "https://openalex.org/W4295757800",
+          "https://openalex.org/W4307035489",
+          "https://openalex.org/W4310222678",
+          "https://openalex.org/W4316672813",
+          "https://openalex.org/W4318023216",
+          "https://openalex.org/W4321766024",
+          "https://openalex.org/W4323532710",
+          "https://openalex.org/W4323652503",
+          "https://openalex.org/W4323807713",
+          "https://openalex.org/W4372279308",
+          "https://openalex.org/W4380290408"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013157894736842105,
+        "aliases": [
+          "https://openalex.org/W4387440403"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.69311,
+        "score": 2.69311
+      },
+      {
+        "id": "https://openalex.org/W3215243312",
+        "title": "Evaluation of Deep Neural Network ProSPr for Accurate Protein Distance Predictions on CASP14 Targets",
+        "doi": "https://doi.org/10.3390/ijms222312835",
+        "year": 2021,
+        "abstract": "The field of protein structure prediction has recently been revolutionized through the introduction of deep learning. The current state-of-the-art tool AlphaFold2 can predict highly accurate structures; however, it has a prohibitively long inference time for applications that require the folding of hundreds of sequences. The prediction of protein structure annotations, such as amino acid distances, can be achieved at a higher speed with existing tools, such as the ProSPr network. Here, we report on important updates to the ProSPr network, its performance in the recent Critical Assessment of Techniques for Protein Structure Prediction (CASP14) competition, and an evaluation of its accuracy dependency on sequence length and multiple sequence alignment depth. We also provide a detailed description of the architecture and the training process, accompanied by reusable code. This work is anticipated to provide a solid foundation for the further development of protein distance prediction tools.",
+        "authors": [
+          "Jacob A. Stern",
+          "Bryce Hedelius",
+          "Olivia N. Fisher",
+          "W.M. Billings",
+          "Dennis Della Corte"
+        ],
+        "venue": "International Journal of Molecular Sciences",
+        "citations": 10,
+        "open_access": true,
+        "url": "https://doi.org/10.3390/ijms222312835",
+        "pdf_url": "https://www.mdpi.com/1422-0067/22/23/12835/pdf?version=1638005415",
+        "references": [
+          "https://openalex.org/W2008545402",
+          "https://openalex.org/W2008708467",
+          "https://openalex.org/W2031239680",
+          "https://openalex.org/W2051210555",
+          "https://openalex.org/W2176412452",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2286929393",
+          "https://openalex.org/W2891730570",
+          "https://openalex.org/W2904641630",
+          "https://openalex.org/W2923692070",
+          "https://openalex.org/W2968295962",
+          "https://openalex.org/W2971003495",
+          "https://openalex.org/W2977360892",
+          "https://openalex.org/W2980272550",
+          "https://openalex.org/W2985961606",
+          "https://openalex.org/W2997234557",
+          "https://openalex.org/W2999044305",
+          "https://openalex.org/W3088025502",
+          "https://openalex.org/W3093295276",
+          "https://openalex.org/W3129531632",
+          "https://openalex.org/W3130338110",
+          "https://openalex.org/W3146063182",
+          "https://openalex.org/W3152862263",
+          "https://openalex.org/W3158681841",
+          "https://openalex.org/W3165774652",
+          "https://openalex.org/W3177828909",
+          "https://openalex.org/W3183475563",
+          "https://openalex.org/W3186179742",
+          "https://openalex.org/W3196998750",
+          "https://openalex.org/W6982273903"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "keyword: AlphaFold CASP14 results"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.02020408163265306,
+        "aliases": [
+          "https://openalex.org/W3215243312"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.45577,
+        "score": 2.45577
+      },
+      {
+        "id": "https://openalex.org/W3199246256",
+        "title": "Assessment of prediction methods for protein structures determined by NMR in CASP14: Impact of AlphaFold2",
+        "doi": "https://doi.org/10.1002/prot.26246",
+        "year": 2021,
+        "abstract": "NMR studies can provide unique information about protein conformations in solution. In CASP14, three reference structures provided by solution NMR methods were available (T1027, T1029, and T1055), as well as a fourth data set of NMR-derived contacts for an integral membrane protein (T1088). For the three targets with NMR-based structures, the best prediction results ranged from very good (GDT_TS = 0.90, for T1055) to poor (GDT_TS = 0.47, for T1029). We explored the basis of these results by comparing all CASP14 prediction models against experimental NMR data. For T1027, NMR data reveal extensive internal dynamics, presenting a unique challenge for protein structure prediction methods. The analysis of T1029 motivated exploration of a novel method of \"inverse structure determination,\" in which an AlphaFold2 model was used to guide NMR data analysis. NMR data provided to CASP predictor groups for target T1088, a 238-residue integral membrane porin, was also used to assess several NMR-assisted prediction methods. Most groups involved in this exercise generated similar beta-barrel models, with good agreement with the experimental data. However, as was also observed in CASP13, some pure prediction groups that did not use any NMR data generated models for T1088 that better fit the NMR data than the models generated using these experimental data. These results demonstrate the remarkable power of modern methods to predict structures of proteins with accuracies rivaling solution NMR structures, and that it is now possible to reliably use prediction models to guide and complement experimental NMR data analysis.",
+        "authors": [
+          "Yuanpeng Janet Huang",
+          "Ning Zhang",
+          "Beate Bersch",
+          "Krzysztof A. Fidelis",
+          "Masayori Inouye",
+          "Yojiro Ishida",
+          "Andriy Kryshtafovych",
+          "Naohiro Kobayashi",
+          "Yutaka Kuroda",
+          "Gaohua Liu",
+          "Andy LiWang",
+          "G.V.T. Swapna",
+          "Nan Wu",
+          "Toshio Yamazaki",
+          "Gaetano Thomas Montelione"
+        ],
+        "venue": "Proteins Structure Function and Bioinformatics",
+        "citations": 49,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.26246",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/prot.26246",
+        "references": [
+          "https://openalex.org/W190397328",
+          "https://openalex.org/W1846072658",
+          "https://openalex.org/W1895528264",
+          "https://openalex.org/W1965144253",
+          "https://openalex.org/W1966403038",
+          "https://openalex.org/W1969164033",
+          "https://openalex.org/W1972276034",
+          "https://openalex.org/W1982583124",
+          "https://openalex.org/W1986191025",
+          "https://openalex.org/W1991285104",
+          "https://openalex.org/W1999479012",
+          "https://openalex.org/W2008207070",
+          "https://openalex.org/W2008545402",
+          "https://openalex.org/W2015500810",
+          "https://openalex.org/W2017421343",
+          "https://openalex.org/W2030764004",
+          "https://openalex.org/W2058974845",
+          "https://openalex.org/W2061042699",
+          "https://openalex.org/W2067847540",
+          "https://openalex.org/W2071486470",
+          "https://openalex.org/W2074986801",
+          "https://openalex.org/W2090107050",
+          "https://openalex.org/W2102198073",
+          "https://openalex.org/W2106154817",
+          "https://openalex.org/W2108554529",
+          "https://openalex.org/W2110483430",
+          "https://openalex.org/W2111930965",
+          "https://openalex.org/W2122339645",
+          "https://openalex.org/W2135338948",
+          "https://openalex.org/W2147979587",
+          "https://openalex.org/W2154714625",
+          "https://openalex.org/W2157442131",
+          "https://openalex.org/W2162797705",
+          "https://openalex.org/W2298851899",
+          "https://openalex.org/W2401285145",
+          "https://openalex.org/W2754054476",
+          "https://openalex.org/W2767404215",
+          "https://openalex.org/W2979735662",
+          "https://openalex.org/W2981689412",
+          "https://openalex.org/W3087164449"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "keyword: AlphaFold CASP14 results",
+          "semantic: AlphaFold CASP14 results"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.08029659561909394,
+        "aliases": [
+          "https://openalex.org/W3199246256",
+          "https://openalex.org/W4226203311"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.37508,
+        "score": 2.37508
+      },
+      {
+        "id": "https://openalex.org/W4200268506",
+        "title": "Implications of AlphaFold 2 for crystallographic phasing by molecular replacement",
+        "doi": "https://doi.org/10.1107/s2059798321012122",
+        "year": 2022,
+        "abstract": "The AlphaFold2 results in the 14th edition of Critical Assessment of Structure Prediction (CASP14) showed that accurate (low root-mean-square deviation) in silico models of protein structure domains are on the horizon, whether or not the protein is related to known structures through high-coverage sequence similarity. As highly accurate models become available, generated by harnessing the power of correlated mutations and deep learning, one of the aspects of structural biology to be impacted will be methods of phasing in crystallography. Here, the data from CASP14 are used to explore the prospects for changes in phasing methods, and in particular to explore the prospects for molecular-replacement phasing using in silico models.",
+        "authors": [
+          "Airlie J. McCoy",
+          "Massimo Domenico Sammito",
+          "Randy J. Read"
+        ],
+        "venue": "Acta Crystallographica Section D Structural Biology",
+        "citations": 115,
+        "open_access": true,
+        "url": "https://doi.org/10.1107/s2059798321012122",
+        "pdf_url": "https://journals.iucr.org/d/issues/2022/01/00/qg5003/qg5003.pdf",
+        "references": [
+          "https://openalex.org/W1910493854",
+          "https://openalex.org/W1963764308",
+          "https://openalex.org/W1966133848",
+          "https://openalex.org/W1993404146",
+          "https://openalex.org/W2003123340",
+          "https://openalex.org/W2008080532",
+          "https://openalex.org/W2021912270",
+          "https://openalex.org/W2038840577",
+          "https://openalex.org/W2045481255",
+          "https://openalex.org/W2046229791",
+          "https://openalex.org/W2053197719",
+          "https://openalex.org/W2053246850",
+          "https://openalex.org/W2061912672",
+          "https://openalex.org/W2108921801",
+          "https://openalex.org/W2110483430",
+          "https://openalex.org/W2120132320",
+          "https://openalex.org/W2127130852",
+          "https://openalex.org/W2131350133",
+          "https://openalex.org/W2136995436",
+          "https://openalex.org/W2153407809",
+          "https://openalex.org/W2159211495",
+          "https://openalex.org/W2163341755",
+          "https://openalex.org/W2231570435",
+          "https://openalex.org/W2296188372",
+          "https://openalex.org/W2598675397",
+          "https://openalex.org/W2610727414",
+          "https://openalex.org/W2791163521",
+          "https://openalex.org/W2793427439",
+          "https://openalex.org/W2795292973",
+          "https://openalex.org/W2795861088",
+          "https://openalex.org/W2795924323",
+          "https://openalex.org/W2967999860",
+          "https://openalex.org/W2991645566",
+          "https://openalex.org/W2996012593",
+          "https://openalex.org/W2999304916",
+          "https://openalex.org/W3013719558",
+          "https://openalex.org/W3016661839",
+          "https://openalex.org/W3021518336",
+          "https://openalex.org/W3035471880",
+          "https://openalex.org/W3036472364"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "keyword: AlphaFold CASP14 results"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "The AlphaFold2 results in the 14th edition of Critical Assessment of Structure Prediction (CASP14) showed that accurate (low root-mean-square deviation) in silico models of protein structure domains are on the horizon",
+            "quote_verified": true,
+            "reason": "The paper reports AlphaFold2 protein structure prediction results."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.0288981288981289,
+        "aliases": [
+          "https://openalex.org/W4200268506"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.36805,
+        "score": 2.36805
+      },
+      {
+        "id": "https://openalex.org/W3211795435",
+        "title": "AlphaFold Protein Structure Database: massively expanding the structural coverage of protein-sequence space with high-accuracy models",
+        "doi": "https://doi.org/10.1093/nar/gkab1061",
+        "year": 2021,
+        "abstract": "The AlphaFold Protein Structure Database (AlphaFold DB, https://alphafold.ebi.ac.uk) is an openly accessible, extensive database of high-accuracy protein-structure predictions. Powered by AlphaFold v2.0 of DeepMind, it has enabled an unprecedented expansion of the structural coverage of the known protein-sequence space. AlphaFold DB provides programmatic access to and interactive visualization of predicted atomic coordinates, per-residue and pairwise model-confidence estimates and predicted aligned errors. The initial release of AlphaFold DB contains over 360,000 predicted structures across 21 model-organism proteomes, which will soon be expanded to cover most of the (over 100 million) representative sequences from the UniRef90 data set.",
+        "authors": [
+          "Mihály Váradi",
+          "Stephen Anyango",
+          "Mandar Deshpande",
+          "Sreenath Sasidharan Nair",
+          "Cindy Natassia",
+          "Galabina Yordanova",
+          "David Yu Yuan",
+          "Oana Stroe",
+          "Gemma Wood",
+          "Agata Laydon",
+          "Augustin Žídek",
+          "Tim Green",
+          "Kathryn Tunyasuvunakool",
+          "Stig Petersen",
+          "John Jumper"
+        ],
+        "venue": "Nucleic Acids Research",
+        "citations": 8750,
+        "open_access": true,
+        "url": "https://doi.org/10.1093/nar/gkab1061",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2048947602",
+          "https://openalex.org/W2140673705",
+          "https://openalex.org/W2898210859",
+          "https://openalex.org/W2948831670",
+          "https://openalex.org/W2978232173",
+          "https://openalex.org/W2982977147",
+          "https://openalex.org/W2987335406",
+          "https://openalex.org/W3089916935",
+          "https://openalex.org/W3090889851",
+          "https://openalex.org/W3094967361",
+          "https://openalex.org/W3095583226",
+          "https://openalex.org/W3108316376",
+          "https://openalex.org/W3112376646",
+          "https://openalex.org/W3114897634",
+          "https://openalex.org/W3132153121",
+          "https://openalex.org/W3159719254",
+          "https://openalex.org/W3177828909",
+          "https://openalex.org/W3178087467",
+          "https://openalex.org/W3183475563",
+          "https://openalex.org/W3186179742",
+          "https://openalex.org/W4308463927"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "keyword: AlphaFold CASP14 results",
+          "citation neighbors of top-ranked papers"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "The AlphaFold Protein Structure Database (AlphaFold DB, https://alphafold.ebi.ac.uk) is an openly accessible, extensive database of high-accuracy protein-structure predictions. Powered by AlphaFold v2.0 of DeepMind",
+            "quote_verified": true,
+            "reason": "The paper reports protein structure prediction results using AlphaFold v2.0."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03824191796575518,
+        "aliases": [
+          "https://openalex.org/W3211795435"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.35202,
+        "score": 2.35202
+      },
+      {
+        "id": "https://openalex.org/W4387241968",
+        "title": "Evaluation of the Ability of AlphaFold to Predict the Three-Dimensional Structures of Antibodies and Epitopes",
+        "doi": "https://doi.org/10.4049/jimmunol.2300150",
+        "year": 2023,
+        "abstract": "Being able to accurately predict the three-dimensional structure of an Ab can facilitate Ab characterization and epitope prediction, with important diagnostic and clinical implications. In this study, we evaluated the ability of AlphaFold to predict the structures of 222 recently published, high-resolution Fab H and L chain structures of Abs from different species directed against different Ags. We show that although the overall Ab prediction quality is in line with the results of CASP14, regions such as the complementarity-determining regions (CDRs) of the H chain, which are prone to higher variation, are predicted less accurately. Moreover, we discovered that AlphaFold mispredicts the bending angles between the variable and constant domains. To evaluate the ability of AlphaFold to model Ab-Ag interactions based only on sequence, we used AlphaFold-Multimer in combination with ZDOCK to predict the structures of 26 known Ab-Ag complexes. ZDOCK, which was applied on bound components of both the Ab and the Ag, succeeded in assembling 11 complexes, whereas AlphaFold succeeded in predicting only 2 of 26 models, with significant deviations in the docking contacts predicted in the rest of the molecules. Within the 11 complexes that were successfully predicted by ZDOCK, 9 involved short-peptide Ags (18-mer or less), whereas only 2 were complexes of Ab with a full-length protein. Docking of modeled unbound Ab and Ag was unsuccessful. In summary, our study provides important information about the abilities and limitations of using AlphaFold to predict Ab-Ag interactions and suggests areas for possible improvement.",
+        "authors": [
+          "Ksenia Polonsky",
+          "Tal Pupko",
+          "Natalia Tarnovitski Freund"
+        ],
+        "venue": "The Journal of Immunology",
+        "citations": 44,
+        "open_access": true,
+        "url": "https://doi.org/10.4049/jimmunol.2300150",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2023/08/06/2023.08.03.551715.full.pdf",
+        "references": [
+          "https://openalex.org/W623638409",
+          "https://openalex.org/W1533371356",
+          "https://openalex.org/W1870003501",
+          "https://openalex.org/W1977292892",
+          "https://openalex.org/W1981239551",
+          "https://openalex.org/W1982679430",
+          "https://openalex.org/W1985946228",
+          "https://openalex.org/W1987134040",
+          "https://openalex.org/W2000591768",
+          "https://openalex.org/W2011038859",
+          "https://openalex.org/W2014709498",
+          "https://openalex.org/W2021294969",
+          "https://openalex.org/W2029525307",
+          "https://openalex.org/W2039531874",
+          "https://openalex.org/W2046986600",
+          "https://openalex.org/W2047544230",
+          "https://openalex.org/W2061766263",
+          "https://openalex.org/W2068747743",
+          "https://openalex.org/W2074534136",
+          "https://openalex.org/W2076198413",
+          "https://openalex.org/W2091477384",
+          "https://openalex.org/W2102245393",
+          "https://openalex.org/W2110483430",
+          "https://openalex.org/W2110505462",
+          "https://openalex.org/W2118274231",
+          "https://openalex.org/W2130084401",
+          "https://openalex.org/W2132629607",
+          "https://openalex.org/W2133465414",
+          "https://openalex.org/W2148495628",
+          "https://openalex.org/W2154135618",
+          "https://openalex.org/W2160358721",
+          "https://openalex.org/W2160415526",
+          "https://openalex.org/W2163418557",
+          "https://openalex.org/W2170564629",
+          "https://openalex.org/W2177083469",
+          "https://openalex.org/W2297142125",
+          "https://openalex.org/W2418663442",
+          "https://openalex.org/W2478226370",
+          "https://openalex.org/W2508425869",
+          "https://openalex.org/W2520345180"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold CASP14 results"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "In this study, we evaluated the ability of AlphaFold to predict the structures of 222 recently published, high-resolution Fab H and L chain structures of Abs",
+            "quote_verified": true,
+            "reason": "The paper reports AlphaFold structure prediction results."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015151515151515152,
+        "aliases": [
+          "https://openalex.org/W4387241968"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.22801,
+        "score": 2.22801
+      },
+      {
+        "id": "https://openalex.org/W4241806353",
+        "title": "Review for \"Assessment of Prediction Methods for Protein Structures Determined by NMR in CASP14 : Impact of AlphaFold2\"",
+        "doi": "https://doi.org/10.1002/prot.26246/v1/review2",
+        "year": 2021,
+        "abstract": "",
+        "authors": [],
+        "venue": "Publons reviews and discussion",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.26246/v1/review2",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14."
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.021858576206402296,
+        "aliases": [
+          "https://openalex.org/W4241806353",
+          "https://openalex.org/W4205441081"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.2155,
+        "score": 2.2155
+      },
+      {
+        "id": "https://openalex.org/W4310159409",
+        "title": "State-of-the-Art Estimation of Protein Model Accuracy Using AlphaFold",
+        "doi": "https://doi.org/10.1103/physrevlett.129.238101",
+        "year": 2022,
+        "abstract": "The problem of predicting a protein's 3D structure from its primary amino acid sequence is a longstanding challenge in structural biology. Recently, approaches like alphafold have achieved remarkable performance on this task by combining deep learning techniques with coevolutionary data from multiple sequence alignments of related protein sequences. The use of coevolutionary information is critical to these models' accuracy, and without it their predictive performance drops considerably. In living cells, however, the 3D structure of a protein is fully determined by its primary sequence and the biophysical laws that cause it to fold into a low-energy configuration. Thus, it should be possible to predict a protein's structure from only its primary sequence by learning an approximate biophysical energy function. We provide evidence that alphafold has learned such an energy function, and uses coevolution data to solve the global search problem of finding a low-energy conformation. We demonstrate that alphafold'slearned energy function can be used to rank the quality of candidate protein structures with state-of-the-art accuracy, without using any coevolution data. Finally, we explore several applications of this energy function, including the prediction of protein structures without multiple sequence alignments.",
+        "authors": [
+          "James P. Roney",
+          "Sergey Ovchinnikov"
+        ],
+        "venue": "Physical Review Letters",
+        "citations": 314,
+        "open_access": true,
+        "url": "https://doi.org/10.1103/physrevlett.129.238101",
+        "pdf_url": "https://link.aps.org/pdf/10.1103/PhysRevLett.129.238101",
+        "references": [
+          "https://openalex.org/W1973033471",
+          "https://openalex.org/W1987474460",
+          "https://openalex.org/W1991498388",
+          "https://openalex.org/W2008545402",
+          "https://openalex.org/W2014050554",
+          "https://openalex.org/W2046200242",
+          "https://openalex.org/W2087729059",
+          "https://openalex.org/W2110483430",
+          "https://openalex.org/W2140673705",
+          "https://openalex.org/W2154106236",
+          "https://openalex.org/W2161151688",
+          "https://openalex.org/W2164814134",
+          "https://openalex.org/W2165699943",
+          "https://openalex.org/W2166701319",
+          "https://openalex.org/W2169478909",
+          "https://openalex.org/W2538176089",
+          "https://openalex.org/W2606439133",
+          "https://openalex.org/W3132153121",
+          "https://openalex.org/W3134186384",
+          "https://openalex.org/W3146944767",
+          "https://openalex.org/W3177828909",
+          "https://openalex.org/W3186243460",
+          "https://openalex.org/W4221090435",
+          "https://openalex.org/W4231724620",
+          "https://openalex.org/W4296032638",
+          "https://openalex.org/W4306888844"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "keyword: AlphaFold CASP14 results"
+        ],
+        "criteria": [],
+        "rrf": 0.02388888888888889,
+        "aliases": [
+          "https://openalex.org/W4310159409"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.1608,
+        "score": 2.1608
+      },
+      {
+        "id": "https://openalex.org/W4365505983",
+        "title": "Progress at protein structure prediction, as seen in CASP15",
+        "doi": "https://doi.org/10.1016/j.sbi.2023.102594",
+        "year": 2023,
+        "abstract": "In Dec 2020, the results of AlphaFold version 2 were presented at CASP14, sparking a revolution in the field of protein structure predictions. For the first time, a purely computational method could challenge experimental accuracy for structure prediction of single protein domains. The code of AlphaFold v2 was released in the summer of 2021, and since then, it has been shown that it can be used to accurately predict the structure of most ordered proteins and many protein-protein interactions. It has also sparked an explosion of development in the field, improving AI-based methods to predict protein complexes, disordered regions, and protein design. Here I will review some of the inventions sparked by the release of AlphaFold.",
+        "authors": [
+          "Arne Elofsson"
+        ],
+        "venue": "Current Opinion in Structural Biology",
+        "citations": 112,
+        "open_access": true,
+        "url": "https://doi.org/10.1016/j.sbi.2023.102594",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W202531975",
+          "https://openalex.org/W1967292572",
+          "https://openalex.org/W1979762151",
+          "https://openalex.org/W2010458285",
+          "https://openalex.org/W2052935924",
+          "https://openalex.org/W2061042699",
+          "https://openalex.org/W2073758233",
+          "https://openalex.org/W2077235131",
+          "https://openalex.org/W2110779321",
+          "https://openalex.org/W2113358325",
+          "https://openalex.org/W2141216359",
+          "https://openalex.org/W2153731681",
+          "https://openalex.org/W2160223767",
+          "https://openalex.org/W2171641243",
+          "https://openalex.org/W2514282803",
+          "https://openalex.org/W2949867299",
+          "https://openalex.org/W2950954328",
+          "https://openalex.org/W2952317511",
+          "https://openalex.org/W2969180072",
+          "https://openalex.org/W2972411752",
+          "https://openalex.org/W2981689412",
+          "https://openalex.org/W2984894304",
+          "https://openalex.org/W2985961606",
+          "https://openalex.org/W2997234557",
+          "https://openalex.org/W2999044305",
+          "https://openalex.org/W3160144628",
+          "https://openalex.org/W3163965514",
+          "https://openalex.org/W3177828909",
+          "https://openalex.org/W3183475563",
+          "https://openalex.org/W3183921815",
+          "https://openalex.org/W3186179742",
+          "https://openalex.org/W3196998750",
+          "https://openalex.org/W3215243312",
+          "https://openalex.org/W3216930177",
+          "https://openalex.org/W4210279159",
+          "https://openalex.org/W4220745698",
+          "https://openalex.org/W4220824576",
+          "https://openalex.org/W4220887281",
+          "https://openalex.org/W4235787599",
+          "https://openalex.org/W4280513900"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "semantic: AlphaFold CASP14 results"
+        ],
+        "criteria": [],
+        "rrf": 0.044802742142132146,
+        "aliases": [
+          "https://openalex.org/W4365505983"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.13472,
+        "score": 2.13472
+      },
+      {
+        "id": "https://openalex.org/W4317661995",
+        "title": "Predicting protein flexibility with AlphaFold",
+        "doi": "https://doi.org/10.1002/prot.26471",
+        "year": 2023,
+        "abstract": "AlphaFold2 has revolutionized protein structure prediction from amino-acid sequence. In addition to protein structures, high-resolution dynamics information about various protein regions is important for understanding protein function. Although AlphaFold2 has neither been designed nor trained to predict protein dynamics, it is shown here how the information returned by AlphaFold2 can be used to predict dynamic protein regions at the individual residue level. The approach, which is termed cdsAF2, uses the 3D protein structure returned by AlphaFold2 to predict backbone NMR NH S2 order parameters using a local contact model that takes into account the contacts made by each peptide plane along the backbone with its environment. By combining for each residue AlphaFold2's pLDDT confidence score for the structure prediction accuracy with the predicted S2 value using the local contact model, an estimator is obtained that semi-quantitatively captures many of the dynamics features observed in experimental backbone NMR NH S2 order parameter profiles. The method is demonstrated for a set nine proteins of different sizes and variable amounts of dynamics and disorder.",
+        "authors": [
+          "Puyi Ma",
+          "Dawei Li",
+          "Rafael Brüschweiler"
+        ],
+        "venue": "Proteins Structure Function and Bioinformatics",
+        "citations": 82,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.26471",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/prot.26471",
+        "references": [
+          "https://openalex.org/W1575490641",
+          "https://openalex.org/W1842518224",
+          "https://openalex.org/W1859414330",
+          "https://openalex.org/W1963659157",
+          "https://openalex.org/W1968551119",
+          "https://openalex.org/W1998767084",
+          "https://openalex.org/W2000809907",
+          "https://openalex.org/W2025717854",
+          "https://openalex.org/W2028094900",
+          "https://openalex.org/W2037704831",
+          "https://openalex.org/W2039478144",
+          "https://openalex.org/W2066759906",
+          "https://openalex.org/W2080178091",
+          "https://openalex.org/W2085661131",
+          "https://openalex.org/W2094352784",
+          "https://openalex.org/W2098106418",
+          "https://openalex.org/W2098511780",
+          "https://openalex.org/W2098865709",
+          "https://openalex.org/W2126559590",
+          "https://openalex.org/W2139591268",
+          "https://openalex.org/W2140673705",
+          "https://openalex.org/W2156012420",
+          "https://openalex.org/W2171190723",
+          "https://openalex.org/W2188997977",
+          "https://openalex.org/W2807935163",
+          "https://openalex.org/W2898210859",
+          "https://openalex.org/W2968981376",
+          "https://openalex.org/W2987451562",
+          "https://openalex.org/W2997752046",
+          "https://openalex.org/W2999044305",
+          "https://openalex.org/W3084412490",
+          "https://openalex.org/W3115363175",
+          "https://openalex.org/W3164397421",
+          "https://openalex.org/W3165398695",
+          "https://openalex.org/W3177828909",
+          "https://openalex.org/W3178087467",
+          "https://openalex.org/W3188245269",
+          "https://openalex.org/W3195375135",
+          "https://openalex.org/W3198769796",
+          "https://openalex.org/W3198923619"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "keyword: AlphaFold CASP14 results"
+        ],
+        "criteria": [],
+        "rrf": 0.02210552027357108,
+        "aliases": [
+          "https://openalex.org/W4317661995"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.12346,
+        "score": 2.12346
+      },
+      {
+        "id": "https://openalex.org/W3164566829",
+        "title": "The breakthrough in protein structure prediction",
+        "doi": "https://doi.org/10.1042/bcj20200963",
+        "year": 2021,
+        "abstract": "Proteins are the essential agents of all living systems. Even though they are synthesized as linear chains of amino acids, they must assume specific three-dimensional structures in order to manifest their biological activity. These structures are fully specified in their amino acid sequences - and therefore in the nucleotide sequences of their genes. However, the relationship between sequence and structure, known as the protein folding problem, has remained elusive for half a century, despite sustained efforts. To measure progress on this problem, a series of doubly blind, biennial experiments called CASP (critical assessment of structure prediction) were established in 1994. We were part of the assessment team for the most recent CASP experiment, CASP14, where we witnessed an astonishing breakthrough by DeepMind, the leading artificial intelligence laboratory of Alphabet Inc. The models filed by DeepMind's structure prediction team using the program AlphaFold2 were often essentially indistinguishable from experimental structures, leading to a consensus in the community that the structure prediction problem for single protein chains has been solved. Here, we will review the path to CASP14, outline the method employed by AlphaFold2 to the extent revealed, and discuss the implications of this breakthrough for the life sciences.",
+        "authors": [
+          "Andrei N. Lupas",
+          "Joana Pereira",
+          "Vikram Alva",
+          "Felipe Merino",
+          "M.P. Coles",
+          "Marcus D. Hartmann"
+        ],
+        "venue": "Biochemical Journal",
+        "citations": 71,
+        "open_access": true,
+        "url": "https://doi.org/10.1042/bcj20200963",
+        "pdf_url": "https://portlandpress.com/biochemj/article-pdf/478/10/1885/912160/bcj-2020-0963c.pdf",
+        "references": [
+          "https://openalex.org/W1979762151",
+          "https://openalex.org/W1982939197",
+          "https://openalex.org/W1989415425",
+          "https://openalex.org/W1989777815",
+          "https://openalex.org/W2008545402",
+          "https://openalex.org/W2017285544",
+          "https://openalex.org/W2033496784",
+          "https://openalex.org/W2034100527",
+          "https://openalex.org/W2035066110",
+          "https://openalex.org/W2061042699",
+          "https://openalex.org/W2092598726",
+          "https://openalex.org/W2093352344",
+          "https://openalex.org/W2101220662",
+          "https://openalex.org/W2101298197",
+          "https://openalex.org/W2116441099",
+          "https://openalex.org/W2132820390",
+          "https://openalex.org/W2140992384",
+          "https://openalex.org/W2145165079",
+          "https://openalex.org/W2145268834",
+          "https://openalex.org/W2151831732",
+          "https://openalex.org/W2155972356",
+          "https://openalex.org/W2158714788",
+          "https://openalex.org/W2165890129",
+          "https://openalex.org/W2171641243",
+          "https://openalex.org/W2949867299",
+          "https://openalex.org/W2952317511",
+          "https://openalex.org/W2999044305",
+          "https://openalex.org/W3108943181",
+          "https://openalex.org/W3132448805",
+          "https://openalex.org/W4246356731"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14."
+        ],
+        "criteria": [],
+        "rrf": 0.026397515527950312,
+        "aliases": [
+          "https://openalex.org/W3164566829"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.11017,
+        "score": 2.11017
+      },
+      {
+        "id": "https://openalex.org/W3178087467",
+        "title": "High‐accuracy protein structure prediction in CASP14",
+        "doi": "https://doi.org/10.1002/prot.26171",
+        "year": 2021,
+        "abstract": "The application of state-of-the-art deep-learning approaches to the protein modeling problem has expanded the \"high-accuracy\" category in CASP14 to encompass all targets. Building on the metrics used for high-accuracy assessment in previous CASPs, we evaluated the performance of all groups that submitted models for at least 10 targets across all difficulty classes, and judged the usefulness of those produced by AlphaFold2 (AF2) as molecular replacement search models with AMPLE. Driven by the qualitative diversity of the targets submitted to CASP, we also introduce DipDiff as a new measure for the improvement in backbone geometry provided by a model versus available templates. Although a large leap in high-accuracy is seen due to AF2, the second-best method in CASP14 out-performed the best in CASP13, illustrating the role of community-based benchmarking in the development and evolution of the protein structure prediction field.",
+        "authors": [
+          "Joana Pereira",
+          "Adam J. Simpkin",
+          "Marcus D. Hartmann",
+          "Daniel John Rigden",
+          "Ronan M. Keegan",
+          "Andrei N. Lupas"
+        ],
+        "venue": "Proteins Structure Function and Bioinformatics",
+        "citations": 374,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.26171",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/prot.26171",
+        "references": [
+          "https://openalex.org/W1969672293",
+          "https://openalex.org/W1989777815",
+          "https://openalex.org/W2011658408",
+          "https://openalex.org/W2027189612",
+          "https://openalex.org/W2033703813",
+          "https://openalex.org/W2055779068",
+          "https://openalex.org/W2081897966",
+          "https://openalex.org/W2108921801",
+          "https://openalex.org/W2110483430",
+          "https://openalex.org/W2113267464",
+          "https://openalex.org/W2120132320",
+          "https://openalex.org/W2140673705",
+          "https://openalex.org/W2144281817",
+          "https://openalex.org/W2145268834",
+          "https://openalex.org/W2158996088",
+          "https://openalex.org/W2163341755",
+          "https://openalex.org/W2176135968",
+          "https://openalex.org/W2180229411",
+          "https://openalex.org/W2299697047",
+          "https://openalex.org/W2385735394",
+          "https://openalex.org/W2534288757",
+          "https://openalex.org/W2743257006",
+          "https://openalex.org/W2770936674",
+          "https://openalex.org/W2793427439",
+          "https://openalex.org/W2952811294",
+          "https://openalex.org/W2967999860",
+          "https://openalex.org/W2973518811",
+          "https://openalex.org/W2980272550",
+          "https://openalex.org/W2997234557",
+          "https://openalex.org/W3129322014",
+          "https://openalex.org/W3177814448",
+          "https://openalex.org/W3198923619",
+          "https://openalex.org/W3199387913",
+          "https://openalex.org/W3199799076",
+          "https://openalex.org/W3201606613",
+          "https://openalex.org/W4200268506"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "keyword: AlphaFold CASP14 results",
+          "semantic: AlphaFold CASP14 results"
+        ],
+        "criteria": [],
+        "rrf": 0.09071349797156247,
+        "aliases": [
+          "https://openalex.org/W3178087467",
+          "https://openalex.org/W7140249723"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.03402,
+        "score": 2.03402
+      },
+      {
+        "id": "https://openalex.org/W3198789071",
+        "title": "When homologous sequences meet structural decoys: Accurate contact prediction by tFold in CASP14 —(tFold for CASP14 contact prediction)",
+        "doi": "https://doi.org/10.1002/prot.26232",
+        "year": 2021,
+        "abstract": "In this paper, we report our tFold framework's performance on the inter-residue contact prediction task in the 14th Critical Assessment of protein Structure Prediction (CASP14). Our tFold framework seamlessly combines both homologous sequences and structural decoys under an ultra-deep network architecture. Squeeze-excitation and axial attention mechanisms are employed to effectively capture inter-residue interactions. In CASP14, our best predictor achieves 41.78% in the averaged top-L precision for long-range contacts for all the 22 free-modeling (FM) targets, and ranked 1st among all the 60 participating teams. The tFold web server is now freely available at: https://drug.ai.tencent.com/console/en/tfold.",
+        "authors": [
+          "Tao Shen",
+          "Jiaxiang Wu",
+          "Haidong Lan",
+          "Liangzhen Zheng",
+          "Jianguo Pei",
+          "Sheng Wang",
+          "Wei Liu",
+          "Junzhou Huang"
+        ],
+        "venue": "Proteins Structure Function and Bioinformatics",
+        "citations": 38,
+        "open_access": false,
+        "url": "https://doi.org/10.1002/prot.26232",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2013425283",
+          "https://openalex.org/W2102461176",
+          "https://openalex.org/W2114340287",
+          "https://openalex.org/W2135621733",
+          "https://openalex.org/W2140673705",
+          "https://openalex.org/W2147145103",
+          "https://openalex.org/W2147790590",
+          "https://openalex.org/W2158714788",
+          "https://openalex.org/W2166701319",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2557595285",
+          "https://openalex.org/W2593390416",
+          "https://openalex.org/W2752782242",
+          "https://openalex.org/W2765742208",
+          "https://openalex.org/W2770647690",
+          "https://openalex.org/W2778001245",
+          "https://openalex.org/W2807724242",
+          "https://openalex.org/W2944535254",
+          "https://openalex.org/W2944959599",
+          "https://openalex.org/W2949342052",
+          "https://openalex.org/W2949867299",
+          "https://openalex.org/W2949952216",
+          "https://openalex.org/W2953008890",
+          "https://openalex.org/W2953524386",
+          "https://openalex.org/W2971003495",
+          "https://openalex.org/W2971733377",
+          "https://openalex.org/W2972411752",
+          "https://openalex.org/W2977360892",
+          "https://openalex.org/W2981689412",
+          "https://openalex.org/W2984894304",
+          "https://openalex.org/W2997234557",
+          "https://openalex.org/W2998108143",
+          "https://openalex.org/W3010768098",
+          "https://openalex.org/W3097065222",
+          "https://openalex.org/W3106745904"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "semantic: AlphaFold CASP14 results"
+        ],
+        "criteria": [],
+        "rrf": 0.027799227799227798,
+        "aliases": [
+          "https://openalex.org/W3198789071"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.01481,
+        "score": 2.01481
+      },
+      {
+        "id": "https://openalex.org/W3186243460",
+        "title": "Assessment of protein model structure accuracy estimation in CASP14: Old and new challenges",
+        "doi": "https://doi.org/10.1002/prot.26192",
+        "year": 2021,
+        "abstract": "In CASP, blind testing of model accuracy estimation methods has been conducted on models submitted by tertiary structure prediction servers. In CASP14, model accuracy estimation results were evaluated in terms of both global and local structure accuracy, as in the previous CASPs. Unlike the previous CASPs that did not show pronounced improvements in performance, the best single-model method (from the Baker group) showed an improved performance in CASP14, particularly in evaluating global structure accuracy when compared to both the best single-model methods in previous CASPs and the best multi-model methods in the current CASP. Although the CASP14 experiment on model accuracy estimation did not deal with the structures generated by AlphaFold2, new challenges that have arisen due to the success of AlphaFold2 are discussed.",
+        "authors": [
+          "Sohee Kwon",
+          "Jonghun Won",
+          "Andriy Kryshtafovych",
+          "Chaok Seok"
+        ],
+        "venue": "Proteins Structure Function and Bioinformatics",
+        "citations": 66,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.26192",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2048290645",
+          "https://openalex.org/W2103986334",
+          "https://openalex.org/W2104879218",
+          "https://openalex.org/W2110483430",
+          "https://openalex.org/W2113267464",
+          "https://openalex.org/W2126711803",
+          "https://openalex.org/W2140574901",
+          "https://openalex.org/W2140673705",
+          "https://openalex.org/W2158707944",
+          "https://openalex.org/W2158996088",
+          "https://openalex.org/W2168321064",
+          "https://openalex.org/W2748374366",
+          "https://openalex.org/W2957531855",
+          "https://openalex.org/W2969735716",
+          "https://openalex.org/W3132153121",
+          "https://openalex.org/W3177814448",
+          "https://openalex.org/W3177828909",
+          "https://openalex.org/W3178087467",
+          "https://openalex.org/W3195593976",
+          "https://openalex.org/W3196998750"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "semantic: AlphaFold CASP14 results"
+        ],
+        "criteria": [],
+        "rrf": 0.030330882352941176,
+        "aliases": [
+          "https://openalex.org/W3186243460"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.99502,
+        "score": 1.99502
+      },
+      {
+        "id": "https://openalex.org/W4247190391",
+        "title": "Decision letter for \"Assessment of Prediction Methods for Protein Structures Determined by NMR in CASP14 : Impact of AlphaFold2\"",
+        "doi": "https://doi.org/10.1002/prot.26246/v1/decision1",
+        "year": 2021,
+        "abstract": "",
+        "authors": [],
+        "venue": "Publons reviews and discussion",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.26246/v1/decision1",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "semantic: AlphaFold CASP14 results"
+        ],
+        "criteria": [],
+        "rrf": 0.050653204819871483,
+        "aliases": [
+          "https://openalex.org/W4247190391",
+          "https://openalex.org/W4200325307"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.99067,
+        "score": 1.99067
+      },
+      {
+        "id": "https://openalex.org/W4388302761",
+        "title": "Critical assessment of methods of protein structure prediction (CASP)—Round XV",
+        "doi": "https://doi.org/10.1002/prot.26617",
+        "year": 2023,
+        "abstract": "Computing protein structure from amino acid sequence information has been a long-standing grand challenge. Critical assessment of structure prediction (CASP) conducts community experiments aimed at advancing solutions to this and related problems. Experiments are conducted every 2 years. The 2020 experiment (CASP14) saw major progress, with the second generation of deep learning methods delivering accuracy comparable with experiment for many single proteins. There is an expectation that these methods will have much wider application in computational structural biology. Here we summarize results from the most recent experiment, CASP15, in 2022, with an emphasis on new deep learning-driven progress. Other papers in this special issue of proteins provide more detailed analysis. For single protein structures, the AlphaFold2 deep learning method is still superior to other approaches, but there are two points of note. First, although AlphaFold2 was the core of all the most successful methods, there was a wide variety of implementation and combination with other methods. Second, using the standard AlphaFold2 protocol and default parameters only produces the highest quality result for about two thirds of the targets, and more extensive sampling is required for the others. The major advance in this CASP is the enormous increase in the accuracy of computed protein complexes, achieved by the use of deep learning methods, although overall these do not fully match the performance for single proteins. Here too, AlphaFold2 based method perform best, and again more extensive sampling than the defaults is often required. Also of note are the encouraging early results on the use of deep learning to compute ensembles of macromolecular structures. Critically for the usability of computed structures, for both single proteins and protein complexes, deep learning derived estimates of both local and global accuracy are of high quality, however the estimates in interface regions are slightly less reliable. CASP15 also included computation of RNA structures for the first time. Here, the classical approaches produced better agreement with experiment than the new deep learning ones, and accuracy is limited. Also, for the first time, CASP included the computation of protein-ligand complexes, an area of special interest for drug design. Here too, classical methods were still superior to deep learning ones. Many new approaches were discussed at the CASP conference, and it is clear methods will continue to advance.",
+        "authors": [
+          "Andriy Kryshtafovych",
+          "Torsten F. Schwede",
+          "Maya Topf",
+          "Krzysztof A. Fidelis",
+          "John Moult"
+        ],
+        "venue": "Proteins Structure Function and Bioinformatics",
+        "citations": 203,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.26617",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/prot.26617",
+        "references": [
+          "https://openalex.org/W2045777307",
+          "https://openalex.org/W2110483430",
+          "https://openalex.org/W2120796076",
+          "https://openalex.org/W2140673705",
+          "https://openalex.org/W2161151688",
+          "https://openalex.org/W2993552072",
+          "https://openalex.org/W3002363522",
+          "https://openalex.org/W3008323048",
+          "https://openalex.org/W3171848268",
+          "https://openalex.org/W3177828909",
+          "https://openalex.org/W3186179742",
+          "https://openalex.org/W3186243460",
+          "https://openalex.org/W3195820203",
+          "https://openalex.org/W3198923619",
+          "https://openalex.org/W3199799076",
+          "https://openalex.org/W3199883166",
+          "https://openalex.org/W3202105508",
+          "https://openalex.org/W3203459683",
+          "https://openalex.org/W4244597118",
+          "https://openalex.org/W4281790889",
+          "https://openalex.org/W4285392187",
+          "https://openalex.org/W4327550249",
+          "https://openalex.org/W4367176123",
+          "https://openalex.org/W4375858802",
+          "https://openalex.org/W4378212112",
+          "https://openalex.org/W4378782355",
+          "https://openalex.org/W4380291688",
+          "https://openalex.org/W4380577696",
+          "https://openalex.org/W4384664255",
+          "https://openalex.org/W4385263863",
+          "https://openalex.org/W4385684285",
+          "https://openalex.org/W4385740455",
+          "https://openalex.org/W4385798891",
+          "https://openalex.org/W4387002923",
+          "https://openalex.org/W4387357260",
+          "https://openalex.org/W4387798089",
+          "https://openalex.org/W4387798438",
+          "https://openalex.org/W4387893024",
+          "https://openalex.org/W4387931208",
+          "https://openalex.org/W4388034457"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14."
+        ],
+        "criteria": [],
+        "rrf": 0.015151515151515152,
+        "aliases": [
+          "https://openalex.org/W4388302761"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.97817,
+        "score": 1.97817
+      },
+      {
+        "id": "https://openalex.org/W3164905191",
+        "title": "Evaluation of model refinement in CASP14",
+        "doi": "https://doi.org/10.1002/prot.26185",
+        "year": 2021,
+        "abstract": "We report here an assessment of the model refinement category of the 14th round of Critical Assessment of Structure Prediction (CASP14). As before, predictors submitted up to five ranked refinements, along with associated residue-level error estimates, for targets that had a wide range of starting quality. The ability of groups to accurately rank their submissions and to predict coordinate error varied widely. Overall, only four groups out-performed a \"naïve predictor\" corresponding to the resubmission of the starting model. Among the top groups, there are interesting differences of approach and in the spread of improvements seen: some methods are more conservative, others more adventurous. Some targets were \"double-barreled\" for which predictors were offered a high-quality AlphaFold 2 (AF2)-derived prediction alongside another of lower quality. The AF2-derived models were largely unimprovable, many of their apparent errors being found to reside at domain and, especially, crystal lattice contacts. Refinement is shown to have a mixed impact overall on structure-based function annotation methods to predict nucleic acid binding, spot catalytic sites, and dock protein structures.",
+        "authors": [
+          "Adam J. Simpkin",
+          "Filomeno Sánchez Rodríguez",
+          "Shahram Mesdaghi",
+          "Andriy Kryshtafovych",
+          "Daniel John Rigden"
+        ],
+        "venue": "Proteins Structure Function and Bioinformatics",
+        "citations": 30,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.26185",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1785767033",
+          "https://openalex.org/W1932538671",
+          "https://openalex.org/W1939861820",
+          "https://openalex.org/W1987819535",
+          "https://openalex.org/W2018410079",
+          "https://openalex.org/W2018840610",
+          "https://openalex.org/W2053197719",
+          "https://openalex.org/W2065283382",
+          "https://openalex.org/W2081304107",
+          "https://openalex.org/W2100494857",
+          "https://openalex.org/W2110483430",
+          "https://openalex.org/W2120132320",
+          "https://openalex.org/W2132275076",
+          "https://openalex.org/W2140921226",
+          "https://openalex.org/W2142319132",
+          "https://openalex.org/W2145268834",
+          "https://openalex.org/W2147231326",
+          "https://openalex.org/W2154714625",
+          "https://openalex.org/W2156690214",
+          "https://openalex.org/W2158996088",
+          "https://openalex.org/W2167460177",
+          "https://openalex.org/W2402867410",
+          "https://openalex.org/W2572080171",
+          "https://openalex.org/W2748384357",
+          "https://openalex.org/W2766793957",
+          "https://openalex.org/W2767404215",
+          "https://openalex.org/W2911741628",
+          "https://openalex.org/W2964644761",
+          "https://openalex.org/W2987914137",
+          "https://openalex.org/W3132153121",
+          "https://openalex.org/W3151189542",
+          "https://openalex.org/W3173575423",
+          "https://openalex.org/W3175014854",
+          "https://openalex.org/W3188448537",
+          "https://openalex.org/W3199799076",
+          "https://openalex.org/W3203459683"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction"
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W3164905191"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.96009,
+        "score": 1.96009
+      },
+      {
+        "id": "https://openalex.org/W3205208140",
+        "title": "AI revolutions in biology: The joys and perils of AlphaFold",
+        "doi": "https://doi.org/10.15252/embr.202154046",
+        "year": 2021,
+        "abstract": "AlphaFold is the most ground-breaking application of AI in science so far; it will revolutionize structural biology, but caution is warranted.",
+        "authors": [
+          "Anastassis Perrakis",
+          "Titia K. Sixma"
+        ],
+        "venue": "EMBO Reports",
+        "citations": 239,
+        "open_access": true,
+        "url": "https://doi.org/10.15252/embr.202154046",
+        "pdf_url": "https://link.springer.com/content/pdf/10.15252/embr.202154046.pdf",
+        "references": [
+          "https://openalex.org/W1892158199",
+          "https://openalex.org/W1995808589",
+          "https://openalex.org/W2017285544",
+          "https://openalex.org/W2040295790",
+          "https://openalex.org/W2084221077",
+          "https://openalex.org/W2158614982",
+          "https://openalex.org/W2379073606",
+          "https://openalex.org/W2898210859",
+          "https://openalex.org/W2898364362",
+          "https://openalex.org/W3146167469",
+          "https://openalex.org/W3173575423",
+          "https://openalex.org/W3177828909",
+          "https://openalex.org/W3183475563",
+          "https://openalex.org/W3186179742",
+          "https://openalex.org/W3187563093",
+          "https://openalex.org/W3202105508"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold CASP14 results"
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W3205208140"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.92587,
+        "score": 1.92587
+      },
+      {
+        "id": "https://openalex.org/W4232768351",
+        "title": "Decision letter for \"Topology Evaluation of Models for Difficult Targets in the 14th Round of the Critical Assessment of Protein Structure Prediction ( CASP14 )\"",
+        "doi": "https://doi.org/10.1002/prot.26172/v1/decision1",
+        "year": 2021,
+        "abstract": "",
+        "authors": [],
+        "venue": "Publons reviews and discussion",
+        "citations": 0,
+        "open_access": false,
+        "url": "https://doi.org/10.1002/prot.26172/v1/decision1",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: AlphaFold CASP14 results"
+        ],
+        "criteria": [],
+        "rrf": 0.02259959141981614,
+        "aliases": [
+          "https://openalex.org/W4232768351",
+          "https://openalex.org/W4250314883"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.88793,
+        "score": 1.88793
+      },
+      {
+        "id": "https://openalex.org/W4242873347",
+        "title": "Review for \"High‐accuracy protein structure prediction in CASP14\"",
+        "doi": "https://doi.org/10.1002/prot.26171/v2/review1",
+        "year": 2021,
+        "abstract": "",
+        "authors": [],
+        "venue": "Publons reviews and discussion",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.26171/v2/review1",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14."
+        ],
+        "criteria": [],
+        "rrf": 0.031252260806655816,
+        "aliases": [
+          "https://openalex.org/W4242873347",
+          "https://openalex.org/W4250462174",
+          "https://openalex.org/W4205794789"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.88481,
+        "score": 1.88481
+      },
+      {
+        "id": "https://openalex.org/W3191418446",
+        "title": "Assessment of the CASP14 assembly predictions",
+        "doi": "https://doi.org/10.1002/prot.26199",
+        "year": 2021,
+        "abstract": "In CASP14, 39 research groups submitted more than 2500 3D models on 22 protein complexes. In general, the community performed well in predicting the fold of the assemblies (for 80% of the targets), although it faced significant challenges in reproducing the native contacts. This is especially the case for the complexes without whole-assembly templates. The leading predictor, BAKER-experimental, used a methodology combining classical techniques (template-based modeling, protein docking) with deep learning-based contact predictions and a fold-and-dock approach. The Venclovas team achieved the runner-up position with template-based modeling and docking. By analyzing the target interfaces, we showed that the complexes with depleted charged contacts or dominating hydrophobic interactions were the most challenging ones to predict. We also demonstrated that if AlphaFold2 predictions were at hand, the interface prediction challenge could be alleviated for most of the targets. All in all, it is evident that new approaches are needed for the accurate prediction of assemblies, which undoubtedly will expand on the significant improvements in the tertiary structure prediction field.",
+        "authors": [
+          "Burcu Ozden",
+          "Andriy Kryshtafovych",
+          "Ezgi Karaca"
+        ],
+        "venue": "Proteins Structure Function and Bioinformatics",
+        "citations": 45,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.26199",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1194601030",
+          "https://openalex.org/W1825653943",
+          "https://openalex.org/W1985790739",
+          "https://openalex.org/W1998594068",
+          "https://openalex.org/W2018410079",
+          "https://openalex.org/W2081444019",
+          "https://openalex.org/W2082667898",
+          "https://openalex.org/W2105321472",
+          "https://openalex.org/W2107867854",
+          "https://openalex.org/W2115540209",
+          "https://openalex.org/W2120836664",
+          "https://openalex.org/W2129414710",
+          "https://openalex.org/W2137167381",
+          "https://openalex.org/W2140673705",
+          "https://openalex.org/W2161151688",
+          "https://openalex.org/W2205143086",
+          "https://openalex.org/W2527710896",
+          "https://openalex.org/W2765262977",
+          "https://openalex.org/W2766157941",
+          "https://openalex.org/W2767509030",
+          "https://openalex.org/W2776989055",
+          "https://openalex.org/W2800648160",
+          "https://openalex.org/W2800871209",
+          "https://openalex.org/W2807972161",
+          "https://openalex.org/W2912457464",
+          "https://openalex.org/W2924863631",
+          "https://openalex.org/W2965708540",
+          "https://openalex.org/W2980678340",
+          "https://openalex.org/W2995502823",
+          "https://openalex.org/W2997234557",
+          "https://openalex.org/W3008323048",
+          "https://openalex.org/W3035471880",
+          "https://openalex.org/W3049406236",
+          "https://openalex.org/W3067701309",
+          "https://openalex.org/W3081286612",
+          "https://openalex.org/W3091479834",
+          "https://openalex.org/W3113163651",
+          "https://openalex.org/W3113363918",
+          "https://openalex.org/W3118697531",
+          "https://openalex.org/W3133540795"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+          "semantic: AlphaFold CASP14 results"
+        ],
+        "criteria": [],
+        "rrf": 0.02819138376017471,
+        "aliases": [
+          "https://openalex.org/W3191418446"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.8512,
+        "score": 1.8512
+      },
+      {
+        "id": "https://openalex.org/W3195593976",
+        "title": "Prediction of protein assemblies, the next frontier: The CASP14‐CAPRI experiment",
+        "doi": "https://doi.org/10.1002/prot.26222",
+        "year": 2021,
+        "abstract": "We present the results for CAPRI Round 50, the fourth joint CASP-CAPRI protein assembly prediction challenge. The Round comprised a total of twelve targets, including six dimers, three trimers, and three higher-order oligomers. Four of these were easy targets, for which good structural templates were available either for the full assembly, or for the main interfaces (of the higher-order oligomers). Eight were difficult targets for which only distantly related templates were found for the individual subunits. Twenty-five CAPRI groups including eight automatic servers submitted ~1250 models per target. Twenty groups including six servers participated in the CAPRI scoring challenge submitted ~190 models per target. The accuracy of the predicted models was evaluated using the classical CAPRI criteria. The prediction performance was measured by a weighted scoring scheme that takes into account the number of models of acceptable quality or higher submitted by each group as part of their five top-ranking models. Compared to the previous CASP-CAPRI challenge, top performing groups submitted such models for a larger fraction (70-75%) of the targets in this Round, but fewer of these models were of high accuracy. Scorer groups achieved stronger performance with more groups submitting correct models for 70-80% of the targets or achieving high accuracy predictions. Servers performed less well in general, except for the MDOCKPP and LZERD servers, who performed on par with human groups. In addition to these results, major advances in methodology are discussed, providing an informative overview of where the prediction of protein assemblies currently stands.",
+        "authors": [
+          "Marc Ferdinand Lensink",
+          "Guillaume Brysbaert",
+          "Théo Mauri",
+          "Nurul Nadzirin",
+          "Sameer S Velankar",
+          "Raphaël A. G. Chaleil",
+          "Tereza Clarence",
+          "Paul Andrew Bates",
+          "Ren Kong",
+          "Bin Liu",
+          "Guangbo Yang",
+          "Ming Liu",
+          "Hang Shi",
+          "Xufeng Lu",
+          "Shan Chang"
+        ],
+        "venue": "Proteins Structure Function and Bioinformatics",
+        "citations": 123,
+        "open_access": true,
+        "url": "https://doi.org/10.1002/prot.26222",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1550449038",
+          "https://openalex.org/W1551212125",
+          "https://openalex.org/W1565809263",
+          "https://openalex.org/W1982583124",
+          "https://openalex.org/W2014140912",
+          "https://openalex.org/W2018410079",
+          "https://openalex.org/W2021302435",
+          "https://openalex.org/W2024138709",
+          "https://openalex.org/W2027403155",
+          "https://openalex.org/W2032630890",
+          "https://openalex.org/W2047544230",
+          "https://openalex.org/W2051210555",
+          "https://openalex.org/W2054394841",
+          "https://openalex.org/W2057813163",
+          "https://openalex.org/W2059907401",
+          "https://openalex.org/W2061681936",
+          "https://openalex.org/W2062533676",
+          "https://openalex.org/W2072404529",
+          "https://openalex.org/W2074104861",
+          "https://openalex.org/W2075770210",
+          "https://openalex.org/W2078302553",
+          "https://openalex.org/W2083898222",
+          "https://openalex.org/W2093916754",
+          "https://openalex.org/W2097271989",
+          "https://openalex.org/W2100025044",
+          "https://openalex.org/W2101980405",
+          "https://openalex.org/W2112130467",
+          "https://openalex.org/W2114714512",
+          "https://openalex.org/W2125677968",
+          "https://openalex.org/W2136799255",
+          "https://openalex.org/W2140574901",
+          "https://openalex.org/W2144954642",
+          "https://openalex.org/W2150399099",
+          "https://openalex.org/W2154019529",
+          "https://openalex.org/W2154813243",
+          "https://openalex.org/W2160223767",
+          "https://openalex.org/W2162083477",
+          "https://openalex.org/W2163614321",
+          "https://openalex.org/W2165531467",
+          "https://openalex.org/W2170564629"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: AlphaFold 2 CASP14 protein structure prediction",
+          "keyword: AlphaFold CASP14 results"
+        ],
+        "criteria": [],
+        "rrf": 0.025893752088205813,
+        "aliases": [
+          "https://openalex.org/W3195593976"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.81111,
+        "score": 1.81111
+      }
+    ],
+    "usage": {
+      "api_calls": 7,
+      "cache_hits": 0,
+      "llm_calls": 4,
+      "models_used": [
+        "gemini-2.5-flash"
+      ]
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [],
+    "repaired": false,
+    "warnings": [],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W3203459683",
+        "target": "https://openalex.org/W3177828909"
+      },
+      {
+        "source": "https://openalex.org/W3203459683",
+        "target": "https://openalex.org/W3199246256"
+      },
+      {
+        "source": "https://arxiv.org/abs/2212.07702",
+        "target": "https://openalex.org/W3177828909"
+      },
+      {
+        "source": "https://openalex.org/W4387440403",
+        "target": "https://openalex.org/W3177828909"
+      },
+      {
+        "source": "https://openalex.org/W4387440403",
+        "target": "https://openalex.org/W3201869122"
+      },
+      {
+        "source": "https://openalex.org/W4387440403",
+        "target": "https://openalex.org/W3211795435"
+      },
+      {
+        "source": "https://openalex.org/W3215243312",
+        "target": "https://openalex.org/W3177828909"
+      },
+      {
+        "source": "https://openalex.org/W3211795435",
+        "target": "https://openalex.org/W3177828909"
+      },
+      {
+        "source": "https://openalex.org/W3211795435",
+        "target": "https://openalex.org/W3178087467"
+      },
+      {
+        "source": "https://openalex.org/W4310159409",
+        "target": "https://openalex.org/W3177828909"
+      },
+      {
+        "source": "https://openalex.org/W4310159409",
+        "target": "https://openalex.org/W3186243460"
+      },
+      {
+        "source": "https://openalex.org/W4365505983",
+        "target": "https://openalex.org/W3177828909"
+      },
+      {
+        "source": "https://openalex.org/W4365505983",
+        "target": "https://openalex.org/W3215243312"
+      },
+      {
+        "source": "https://openalex.org/W4317661995",
+        "target": "https://openalex.org/W3177828909"
+      },
+      {
+        "source": "https://openalex.org/W4317661995",
+        "target": "https://openalex.org/W3178087467"
+      },
+      {
+        "source": "https://openalex.org/W3178087467",
+        "target": "https://openalex.org/W3177814448"
+      },
+      {
+        "source": "https://openalex.org/W3178087467",
+        "target": "https://openalex.org/W4200268506"
+      },
+      {
+        "source": "https://openalex.org/W3186243460",
+        "target": "https://openalex.org/W3177814448"
+      },
+      {
+        "source": "https://openalex.org/W3186243460",
+        "target": "https://openalex.org/W3177828909"
+      },
+      {
+        "source": "https://openalex.org/W3186243460",
+        "target": "https://openalex.org/W3178087467"
+      },
+      {
+        "source": "https://openalex.org/W3186243460",
+        "target": "https://openalex.org/W3195593976"
+      },
+      {
+        "source": "https://openalex.org/W4388302761",
+        "target": "https://openalex.org/W3177828909"
+      },
+      {
+        "source": "https://openalex.org/W4388302761",
+        "target": "https://openalex.org/W3186243460"
+      },
+      {
+        "source": "https://openalex.org/W4388302761",
+        "target": "https://openalex.org/W3203459683"
+      },
+      {
+        "source": "https://openalex.org/W3164905191",
+        "target": "https://openalex.org/W3203459683"
+      },
+      {
+        "source": "https://openalex.org/W3205208140",
+        "target": "https://openalex.org/W3177828909"
+      },
+      {
+        "source": "https://openalex.org/W3205208140",
+        "target": "https://openalex.org/W3187563093"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W3203459683",
+        "https://openalex.org/W3177828909",
+        "https://openalex.org/W3178087467",
+        "https://openalex.org/W3201869122",
+        "https://openalex.org/W3198923619",
+        "https://openalex.org/W4388302761",
+        "https://openalex.org/W4365505983",
+        "https://openalex.org/W3186243460",
+        "https://openalex.org/W3164566829",
+        "https://openalex.org/W3199246256",
+        "https://openalex.org/W3177814448",
+        "https://openalex.org/W4387002923",
+        "https://openalex.org/W3191418446",
+        "https://openalex.org/W3198789071",
+        "https://openalex.org/W3200617478",
+        "https://openalex.org/W4387440403",
+        "https://openalex.org/W4311726456",
+        "https://openalex.org/W7140249723",
+        "https://openalex.org/W4200527140",
+        "https://openalex.org/W4247190391",
+        "https://openalex.org/W4200325307",
+        "https://openalex.org/W4414867950",
+        "https://openalex.org/W4250759904",
+        "https://openalex.org/W4205997937",
+        "https://openalex.org/W4226203311",
+        "https://openalex.org/W4237012881",
+        "https://openalex.org/W3189043203",
+        "https://openalex.org/W4404612204",
+        "https://openalex.org/W3193458537",
+        "https://openalex.org/W4230033367",
+        "https://openalex.org/W4241806353",
+        "https://openalex.org/W4205441081",
+        "https://openalex.org/W4200237564",
+        "https://openalex.org/W4360827698",
+        "https://openalex.org/W4242873347",
+        "https://openalex.org/W4250462174",
+        "https://openalex.org/W4205794789",
+        "https://openalex.org/W4205218397",
+        "https://openalex.org/W4241761289",
+        "https://openalex.org/W4393401725"
+      ],
+      "rrf": [
+        "https://openalex.org/W3178087467",
+        "https://openalex.org/W3199246256",
+        "https://openalex.org/W3203459683",
+        "https://openalex.org/W3177828909",
+        "https://openalex.org/W3201869122",
+        "https://arxiv.org/abs/2212.07702",
+        "https://openalex.org/W4247190391",
+        "https://openalex.org/W4250759904",
+        "https://openalex.org/W4200527140",
+        "https://openalex.org/W4365505983",
+        "https://openalex.org/W4414867950",
+        "https://openalex.org/W3211795435",
+        "https://openalex.org/W4211081511",
+        "https://openalex.org/W4205218397",
+        "https://openalex.org/W4382056850",
+        "https://openalex.org/W4242873347",
+        "https://openalex.org/W3186243460",
+        "https://openalex.org/W3202105508",
+        "https://openalex.org/W3177814448",
+        "https://openalex.org/W4200268506",
+        "https://openalex.org/W4387002923",
+        "https://openalex.org/W3208999135",
+        "https://openalex.org/W3191418446",
+        "https://openalex.org/W3198789071",
+        "https://openalex.org/W3187563093",
+        "https://openalex.org/W3164566829",
+        "https://openalex.org/W3186340132",
+        "https://openalex.org/W3195593976",
+        "https://openalex.org/W4230033367",
+        "https://openalex.org/W3158218950",
+        "https://openalex.org/W3193458537",
+        "https://openalex.org/W4310159409",
+        "https://openalex.org/W4237012881",
+        "https://openalex.org/W4232768351",
+        "https://openalex.org/W4404612204",
+        "https://openalex.org/W4317661995",
+        "https://openalex.org/W4241806353",
+        "https://openalex.org/W4206163351",
+        "https://openalex.org/W4256619273",
+        "https://openalex.org/W3215243312",
+        "https://openalex.org/W4393401725",
+        "https://openalex.org/W4231173220",
+        "https://openalex.org/W2011301426",
+        "https://openalex.org/W1985588649",
+        "https://openalex.org/W3173575423",
+        "https://openalex.org/W3198923619",
+        "https://openalex.org/W2102245393",
+        "https://openalex.org/W4388302761",
+        "https://openalex.org/W4387241968",
+        "https://openalex.org/W2102461176",
+        "https://openalex.org/W4285745000",
+        "https://openalex.org/W2014050554",
+        "https://openalex.org/W1991498388",
+        "https://openalex.org/W2140673705",
+        "https://openalex.org/W3164905191",
+        "https://openalex.org/W3205208140",
+        "https://openalex.org/W1599454686",
+        "https://openalex.org/W4401506292",
+        "https://openalex.org/W2110483430",
+        "https://openalex.org/W1898130445",
+        "https://openalex.org/W3200617478",
+        "https://openalex.org/W4387440403"
+      ],
+      "rerank": [
+        "https://openalex.org/W3203459683",
+        "https://openalex.org/W4387440403",
+        "https://openalex.org/W4414867950",
+        "https://openalex.org/W3201869122",
+        "https://openalex.org/W3215243312",
+        "https://openalex.org/W3177828909",
+        "https://openalex.org/W3187563093",
+        "https://openalex.org/W3199246256",
+        "https://openalex.org/W4200527140",
+        "https://openalex.org/W4200268506",
+        "https://openalex.org/W3211795435",
+        "https://openalex.org/W3177814448",
+        "https://openalex.org/W4387241968",
+        "https://openalex.org/W4241806353",
+        "https://arxiv.org/abs/2212.07702",
+        "https://openalex.org/W4310159409",
+        "https://openalex.org/W4365505983",
+        "https://openalex.org/W4317661995",
+        "https://openalex.org/W3164566829",
+        "https://openalex.org/W3178087467",
+        "https://openalex.org/W3198789071",
+        "https://openalex.org/W3186243460",
+        "https://openalex.org/W4247190391",
+        "https://openalex.org/W4388302761",
+        "https://openalex.org/W3164905191",
+        "https://openalex.org/W3205208140",
+        "https://openalex.org/W4232768351",
+        "https://openalex.org/W4242873347",
+        "https://openalex.org/W3191418446",
+        "https://openalex.org/W3195593976",
+        "https://openalex.org/W4285745000",
+        "https://openalex.org/W3200617478",
+        "https://openalex.org/W4211081511",
+        "https://openalex.org/W3202105508",
+        "https://openalex.org/W4250759904",
+        "https://openalex.org/W3208999135",
+        "https://openalex.org/W4237012881",
+        "https://openalex.org/W4387002923",
+        "https://openalex.org/W3193458537",
+        "https://openalex.org/W3198923619",
+        "https://openalex.org/W4205218397",
+        "https://openalex.org/W4393401725",
+        "https://openalex.org/W4382056850",
+        "https://openalex.org/W4230033367",
+        "https://openalex.org/W4401506292",
+        "https://openalex.org/W4256619273",
+        "https://openalex.org/W4231173220",
+        "https://openalex.org/W3186340132",
+        "https://openalex.org/W3173575423",
+        "https://openalex.org/W3158218950",
+        "https://openalex.org/W4404612204",
+        "https://openalex.org/W4206163351",
+        "https://openalex.org/W2102245393",
+        "https://openalex.org/W2140673705",
+        "https://openalex.org/W2110483430",
+        "https://openalex.org/W2014050554",
+        "https://openalex.org/W1898130445",
+        "https://openalex.org/W2102461176",
+        "https://openalex.org/W1599454686",
+        "https://openalex.org/W1985588649",
+        "https://openalex.org/W2011301426",
+        "https://openalex.org/W1991498388"
+      ]
+    },
+    "candidate_index": {
+      "https://arxiv.org/abs/2212.07702": {
+        "title": "Protein Structure Prediction until CASP15",
+        "year": 2022
+      },
+      "https://openalex.org/W3203459683": {
+        "title": "Applying and improving AlphaFold at CASP14",
+        "year": 2021
+      },
+      "https://openalex.org/W3178087467": {
+        "title": "High‐accuracy protein structure prediction in CASP14",
+        "year": 2021
+      },
+      "https://openalex.org/W3177828909": {
+        "title": "Highly accurate protein structure prediction with AlphaFold",
+        "year": 2021
+      },
+      "https://openalex.org/W3201869122": {
+        "title": "AlphaFold 2: Why It Works and Its Implications for Understanding the Relationships of Protein Sequence, Structure, and Function",
+        "year": 2021
+      },
+      "https://openalex.org/W3202105508": {
+        "title": "Protein complex prediction with AlphaFold-Multimer",
+        "year": 2021
+      },
+      "https://openalex.org/W3187563093": {
+        "title": "Protein structure prediction by AlphaFold 2: are attention and symmetries all you need?",
+        "year": 2021
+      },
+      "https://openalex.org/W3199246256": {
+        "title": "Assessment of prediction methods for protein structures determined by NMR in CASP14: Impact of AlphaFold2",
+        "year": 2021
+      },
+      "https://openalex.org/W4414867950": {
+        "title": "From CASP13 to the Nobel Prize: DeepMind’s AlphaFold Journey in Revolutionizing Protein Structure Prediction and Beyond",
+        "year": 2025
+      },
+      "https://openalex.org/W4365505983": {
+        "title": "Progress at protein structure prediction, as seen in CASP15",
+        "year": 2023
+      },
+      "https://openalex.org/W3164905191": {
+        "title": "Evaluation of model refinement in CASP14",
+        "year": 2021
+      },
+      "https://openalex.org/W3186340132": {
+        "title": "Improving protein tertiary structure prediction by deep learning and distance prediction in CASP14",
+        "year": 2021
+      },
+      "https://openalex.org/W3208999135": {
+        "title": "The AlphaFold Database of Protein Structures: A Biologist’s Guide",
+        "year": 2021
+      },
+      "https://openalex.org/W4229373389": {
+        "title": "The accuracy of protein structures in solution determined by AlphaFold and NMR",
+        "year": 2022
+      },
+      "https://openalex.org/W4200268506": {
+        "title": "Implications of AlphaFold 2 for crystallographic phasing by molecular replacement",
+        "year": 2022
+      },
+      "https://openalex.org/W4309153596": {
+        "title": "The impact of AlphaFold Protein Structure Database on the fields of life sciences",
+        "year": 2022
+      },
+      "https://openalex.org/W4376131109": {
+        "title": "De novo protein design by inversion of the AlphaFold structure prediction network",
+        "year": 2023
+      },
+      "https://openalex.org/W4388034457": {
+        "title": "Impact of AlphaFold on structure prediction of protein complexes: The CASP15‐CAPRI experiment",
+        "year": 2023
+      },
+      "https://openalex.org/W3158218950": {
+        "title": "Improving deep learning-based protein distance prediction in CASP14",
+        "year": 2021
+      },
+      "https://openalex.org/W3216044760": {
+        "title": "Applications of AlphaFold beyond Protein Structure Prediction",
+        "year": 2021
+      },
+      "https://openalex.org/W4280548378": {
+        "title": "AlphaFold 2 and NMR Spectroscopy: Partners to Understand Protein Structure, Dynamics and Function",
+        "year": 2022
+      },
+      "https://openalex.org/W4406063185": {
+        "title": "Proteins with alternative folds reveal blind spots in AlphaFold-based protein structure prediction",
+        "year": 2025
+      },
+      "https://openalex.org/W3195593976": {
+        "title": "Prediction of protein assemblies, the next frontier: The CASP14‐CAPRI experiment",
+        "year": 2021
+      },
+      "https://openalex.org/W4406714966": {
+        "title": "AlphaFold 2, but not AlphaFold 3, predicts confident but unrealistic β-solenoid structures for repeat proteins",
+        "year": 2025
+      },
+      "https://openalex.org/W3164566829": {
+        "title": "The breakthrough in protein structure prediction",
+        "year": 2021
+      },
+      "https://openalex.org/W4388303745": {
+        "title": "An automated pipeline integrating AlphaFold 2 and MODELLER for protein structure prediction",
+        "year": 2023
+      },
+      "https://openalex.org/W3211795435": {
+        "title": "AlphaFold Protein Structure Database: massively expanding the structural coverage of protein-sequence space with high-accuracy models",
+        "year": 2021
+      },
+      "https://openalex.org/W3183475563": {
+        "title": "Highly accurate protein structure prediction for the human proteome",
+        "year": 2021
+      },
+      "https://openalex.org/W4226320411": {
+        "title": "Real-time structure search and structure classification for AlphaFold protein models",
+        "year": 2022
+      },
+      "https://openalex.org/W4409451936": {
+        "title": "Emerging frontiers in protein structure prediction following the AlphaFold revolution",
+        "year": 2025
+      },
+      "https://openalex.org/W3174535061": {
+        "title": "ROPIUS0: A deep learning-based protocol for protein structure prediction and model selection and its performance in CASP14",
+        "year": 2021
+      },
+      "https://openalex.org/W4393133549": {
+        "title": "Protein Structure Prediction to Function Prediction Using AlphaFold",
+        "year": 2024
+      },
+      "https://openalex.org/W4317661995": {
+        "title": "Predicting protein flexibility with AlphaFold",
+        "year": 2023
+      },
+      "https://openalex.org/W3186179742": {
+        "title": "Accurate prediction of protein structures and interactions using a three-track neural network",
+        "year": 2021
+      },
+      "https://openalex.org/W4282840217": {
+        "title": "AlphaFold Models of Small Proteins Rival the Accuracy of Solution NMR Structures",
+        "year": 2022
+      },
+      "https://openalex.org/W3165545667": {
+        "title": "Deep Learning-Based Advances in Protein Structure Prediction",
+        "year": 2021
+      },
+      "https://openalex.org/W4241056497": {
+        "title": "Faculty Opinions recommendation of Highly accurate protein structure prediction with AlphaFold.",
+        "year": 2021
+      },
+      "https://openalex.org/W4387451333": {
+        "title": "A method for multiple-sequence-alignment-free protein structure prediction using a protein language model",
+        "year": 2023
+      },
+      "https://openalex.org/W3215243312": {
+        "title": "Evaluation of Deep Neural Network ProSPr for Accurate Protein Distance Predictions on CASP14 Targets",
+        "year": 2021
+      },
+      "https://openalex.org/W4224126566": {
+        "title": "AlphaFold Models Illuminate Half of Dark Human Proteins",
+        "year": 2021
+      },
+      "https://openalex.org/W4310159409": {
+        "title": "State-of-the-Art Estimation of Protein Model Accuracy Using AlphaFold",
+        "year": 2022
+      },
+      "https://openalex.org/W3198923619": {
+        "title": "Critical assessment of methods of protein structure prediction (CASP)—Round XIV",
+        "year": 2021
+      },
+      "https://openalex.org/W4388302761": {
+        "title": "Critical assessment of methods of protein structure prediction (CASP)—Round XV",
+        "year": 2023
+      },
+      "https://openalex.org/W3186243460": {
+        "title": "Assessment of protein model structure accuracy estimation in CASP14: Old and new challenges",
+        "year": 2021
+      },
+      "https://openalex.org/W3177814448": {
+        "title": "Topology evaluation of models for difficult targets in the 14th round of the critical assessment of protein structure prediction (CASP14)",
+        "year": 2021
+      },
+      "https://openalex.org/W4387002923": {
+        "title": "Tertiary structure assessment at CASP15",
+        "year": 2023
+      },
+      "https://openalex.org/W3191418446": {
+        "title": "Assessment of the CASP14 assembly predictions",
+        "year": 2021
+      },
+      "https://openalex.org/W3198789071": {
+        "title": "When homologous sequences meet structural decoys: Accurate contact prediction by tFold in CASP14 —(tFold for CASP14 contact prediction)",
+        "year": 2021
+      },
+      "https://openalex.org/W3200617478": {
+        "title": "Target highlights in CASP14: Analysis of models by structure providers",
+        "year": 2021
+      },
+      "https://openalex.org/W4387440403": {
+        "title": "AlphaFold2 in Molecular Discovery",
+        "year": 2023
+      },
+      "https://openalex.org/W4311726456": {
+        "title": "Protein Structure Prediction until CASP15",
+        "year": 2022
+      },
+      "https://openalex.org/W7140249723": {
+        "title": "High-accuracy protein structure prediction in CASP14",
+        "year": 2021
+      },
+      "https://openalex.org/W4200527140": {
+        "title": "Cover Image, Volume 89, Issue 12",
+        "year": 2021
+      },
+      "https://openalex.org/W4247190391": {
+        "title": "Decision letter for \"Assessment of Prediction Methods for Protein Structures Determined by NMR in CASP14 : Impact of AlphaFold2\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4200325307": {
+        "title": "Decision letter for \"Assessment of Prediction Methods for Protein Structures Determined by NMR in CASP14 : Impact of AlphaFold2\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4250759904": {
+        "title": "Decision letter for \"High‐accuracy protein structure prediction in CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4205997937": {
+        "title": "Decision letter for \"High‐accuracy protein structure prediction in CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4226203311": {
+        "title": "Assessment of prediction methods for protein structures determined by NMR in CASP14: impact of AlphaFold2",
+        "year": 2022
+      },
+      "https://openalex.org/W4237012881": {
+        "title": "Author response for \"High‐accuracy protein structure prediction in CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W3189043203": {
+        "title": "Protein oligomer structure prediction using GALAXY in CASP14",
+        "year": 2021
+      },
+      "https://openalex.org/W4404612204": {
+        "title": "AlphaFold2, SPINE-X, and Seder on Four Hard CASP Targets",
+        "year": 2024
+      },
+      "https://openalex.org/W3193458537": {
+        "title": "Assembly prediction in CASP14 with pyDock ab initio docking and scoring",
+        "year": 2021
+      },
+      "https://openalex.org/W4230033367": {
+        "title": "Author response for \"Applying and improving AlphaFold at CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4241806353": {
+        "title": "Review for \"Assessment of Prediction Methods for Protein Structures Determined by NMR in CASP14 : Impact of AlphaFold2\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4205441081": {
+        "title": "Review for \"Assessment of Prediction Methods for Protein Structures Determined by NMR in CASP14 : Impact of AlphaFold2\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4200237564": {
+        "title": "Cover Image, Volume 89, Issue 12",
+        "year": 2021
+      },
+      "https://openalex.org/W4360827698": {
+        "title": "An analysis of the mechanism and prospect of AlphaFold2 model based on machine learning and neural network",
+        "year": 2023
+      },
+      "https://openalex.org/W4242873347": {
+        "title": "Review for \"High‐accuracy protein structure prediction in CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4250462174": {
+        "title": "Review for \"High‐accuracy protein structure prediction in CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4205794789": {
+        "title": "Review for \"High‐accuracy protein structure prediction in CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4205218397": {
+        "title": "Decision letter for \"Applying and improving AlphaFold at CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4241761289": {
+        "title": "Decision letter for \"Applying and improving AlphaFold at CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4393401725": {
+        "title": "Improving AlphaFold2-based Protein Tertiary Structure Prediction with MULTICOM in CASP15",
+        "year": 2023
+      },
+      "https://openalex.org/W3173575423": {
+        "title": "Assessing the utility of CASP14 models for molecular replacement",
+        "year": 2021
+      },
+      "https://openalex.org/W4387241968": {
+        "title": "Evaluation of the Ability of AlphaFold to Predict the Three-Dimensional Structures of Antibodies and Epitopes",
+        "year": 2023
+      },
+      "https://openalex.org/W4285745000": {
+        "title": "An Overview of Alphafold's Breakthrough",
+        "year": 2022
+      },
+      "https://openalex.org/W3205208140": {
+        "title": "AI revolutions in biology: The joys and perils of AlphaFold",
+        "year": 2021
+      },
+      "https://openalex.org/W4401506292": {
+        "title": "AlphaFold two years on: Validation and impact",
+        "year": 2024
+      },
+      "https://openalex.org/W4285392187": {
+        "title": "Benchmarking AlphaFold for protein complex modeling reveals accuracy determinants",
+        "year": 2022
+      },
+      "https://openalex.org/W3207457994": {
+        "title": "AlphaFold heralds a data-driven revolution in biology and medicine",
+        "year": 2021
+      },
+      "https://openalex.org/W4306888844": {
+        "title": "Improved AlphaFold modeling with implicit experimental information",
+        "year": 2022
+      },
+      "https://openalex.org/W4391673325": {
+        "title": "AlphaFold Meets Flow Matching for Generating Protein Ensembles",
+        "year": 2024
+      },
+      "https://openalex.org/W4313367649": {
+        "title": "How good are AlphaFold models for docking-based virtual screening?",
+        "year": 2022
+      },
+      "https://openalex.org/W4386704695": {
+        "title": "When will RNA get its AlphaFold moment?",
+        "year": 2023
+      },
+      "https://openalex.org/W4327566741": {
+        "title": "Using AlphaFold to predict the impact of single mutations on protein stability and function",
+        "year": 2023
+      },
+      "https://openalex.org/W4366770815": {
+        "title": "Using AlphaFold Predictions in Viral Research",
+        "year": 2023
+      },
+      "https://openalex.org/W4285736182": {
+        "title": "The integration of AlphaFold-predicted and crystal structures of human trans -3-hydroxy- l -proline dehydratase reveals a regulatory catalytic mechanism",
+        "year": 2022
+      },
+      "https://openalex.org/W4312032102": {
+        "title": "DPAM: A domain parser for AlphaFold models",
+        "year": 2023
+      },
+      "https://openalex.org/W4389568864": {
+        "title": "Evaluation of AlphaFold antibody–antigen modeling with implications for improving predictive accuracy",
+        "year": 2023
+      },
+      "https://openalex.org/W4382056850": {
+        "title": "AlphaFold and the future of structural biology",
+        "year": 2023
+      },
+      "https://openalex.org/W4382010573": {
+        "title": "AlphaFold and the future of structural biology",
+        "year": 2023
+      },
+      "https://openalex.org/W4407568417": {
+        "title": "Rēs ipSAE loquuntur: What’s wrong with AlphaFold’s ipTM score and how to fix it",
+        "year": 2025
+      },
+      "https://openalex.org/W4206275111": {
+        "title": "Folding the unfoldable: using AlphaFold to explore spurious proteins",
+        "year": 2022
+      },
+      "https://openalex.org/W4225324634": {
+        "title": "Collective Variable for Metadynamics Derived From AlphaFold Output",
+        "year": 2022
+      },
+      "https://openalex.org/W4322485564": {
+        "title": "Accelerating crystal structure determination with iterative AlphaFold prediction",
+        "year": 2023
+      },
+      "https://openalex.org/W4382011630": {
+        "title": "AlphaFold and the future of structural biology",
+        "year": 2023
+      },
+      "https://openalex.org/W4410771926": {
+        "title": "Reliable protein–protein docking with AlphaFold, Rosetta, and replica exchange",
+        "year": 2025
+      },
+      "https://openalex.org/W4210805759": {
+        "title": "Has DeepMind’s AlphaFold Solved the Protein Folding Problem?",
+        "year": 2022
+      },
+      "https://openalex.org/W4400682983": {
+        "title": "Some comments on AlphaFold",
+        "year": 2020
+      },
+      "https://openalex.org/W4211081511": {
+        "title": "Review for \"Applying and improving AlphaFold at CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4214532833": {
+        "title": "Review for \"Applying and improving AlphaFold at CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4206537349": {
+        "title": "Review for \"Applying and improving AlphaFold at CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4232768351": {
+        "title": "Decision letter for \"Topology Evaluation of Models for Difficult Targets in the 14th Round of the Critical Assessment of Protein Structure Prediction ( CASP14 )\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4250314883": {
+        "title": "Decision letter for \"Topology Evaluation of Models for Difficult Targets in the 14th Round of the Critical Assessment of Protein Structure Prediction ( CASP14 )\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4394386672": {
+        "title": "GDT_TS for CASP14 candidate structures",
+        "year": 2021
+      },
+      "https://openalex.org/W4206163351": {
+        "title": "Decision letter for \"Assessment of protein model structure accuracy estimation in CASP14 : Old and new challenges\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4255063211": {
+        "title": "Decision letter for \"Assessment of protein model structure accuracy estimation in CASP14 : Old and new challenges\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4256619273": {
+        "title": "Decision letter for \"When Homologous Sequences Meet Structural Decoys: Accurate Contact Prediction by tFold in CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4206061810": {
+        "title": "Decision letter for \"When Homologous Sequences Meet Structural Decoys: Accurate Contact Prediction by tFold in CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4393789911": {
+        "title": "Alphafold decoys on CASP15 target Fasta Files",
+        "year": 2023
+      },
+      "https://openalex.org/W4231173220": {
+        "title": "Decision letter for \"Protein tertiary structure prediction and refinement using deep learning and Rosetta in CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W4210939302": {
+        "title": "Decision letter for \"Protein tertiary structure prediction and refinement using deep learning and Rosetta in CASP14\"",
+        "year": 2021
+      },
+      "https://openalex.org/W2011301426": {
+        "title": "Matplotlib: A 2D Graphics Environment",
+        "year": 2007
+      },
+      "https://openalex.org/W1985588649": {
+        "title": "Glide: A New Approach for Rapid, Accurate Docking and Scoring. 1. Method and Assessment of Docking Accuracy",
+        "year": 2004
+      },
+      "https://openalex.org/W2102245393": {
+        "title": "TM-align: a protein structure alignment algorithm based on the TM-score",
+        "year": 2005
+      },
+      "https://openalex.org/W2102461176": {
+        "title": "UniRef clusters: a comprehensive and scalable alternative for improving sequence similarity searches",
+        "year": 2014
+      },
+      "https://openalex.org/W2014050554": {
+        "title": "The Protein-Folding Problem, 50 Years On",
+        "year": 2012
+      },
+      "https://openalex.org/W1991498388": {
+        "title": "THE KINETICS OF FORMATION OF NATIVE RIBONUCLEASE DURING OXIDATION OF THE REDUCED POLYPEPTIDE CHAIN",
+        "year": 1961
+      },
+      "https://openalex.org/W2140673705": {
+        "title": "lDDT: a local superposition-free score for comparing protein structures and models using distance difference tests",
+        "year": 2013
+      },
+      "https://openalex.org/W1599454686": {
+        "title": "Modern hierarchical, agglomerative clustering algorithms",
+        "year": 2011
+      },
+      "https://openalex.org/W2110483430": {
+        "title": "LGA: a method for finding 3D similarities in protein structures",
+        "year": 2003
+      },
+      "https://openalex.org/W1898130445": {
+        "title": "Screen Savers of the World Unite!",
+        "year": 2000
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": false,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T03:47:25.629410+00:00",
+      "step": "retrieve",
+      "message": "1 papers from arXiv",
+      "query": "AlphaFold 2 CASP14 protein structure prediction",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:47:28.488388+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "AlphaFold 2 CASP14 protein structure prediction",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:47:31.455618+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Find the paper reporting AlphaFold 2 protein structure prediction results at CASP14.",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:47:32.362082+00:00",
+      "step": "retrieve",
+      "message": "1 papers from arXiv",
+      "query": "AlphaFold CASP14 results",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:47:34.488028+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "AlphaFold CASP14 results",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:47:37.196776+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "AlphaFold CASP14 results",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:48:06.516259+00:00",
+      "step": "rank",
+      "message": "Ranked 60 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:48:09.004589+00:00",
+      "step": "citations",
+      "message": "Explored 18 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T03:48:12.287025+00:00",
+      "step": "rank",
+      "message": "Ranked 62 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:48:12.299234+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:48:24.539564+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:48:33.213018+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:48:42.028034+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 0 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:48:42.051072+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T03:48:42.062700+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 77.45
+    }
+  ],
+  "feedback": {},
+  "task_id": "alphafold",
+  "elapsed_seconds": 80.45
+}

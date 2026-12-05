@@ -1,0 +1,3241 @@
+{
+  "id": "783e1123-184a-4afa-aaf5-c6f4d2a4f1a7",
+  "created_at": "2026-12-05T03:57:44.401519+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?",
+      "queries": [
+        "clinical text multiple input sources recurrent modules",
+        "clinical NLP multiple recurrent modules information sources"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "deals with multiple input sources in clinical text processing"
+        },
+        {
+          "id": "c2",
+          "text": "combines several recurrent modules"
+        },
+        {
+          "id": "c3",
+          "text": "each recurrent module is responsible for a single source of information"
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "gemini-2.5-flash"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W7223109509",
+        "title": "Exploring Recurrent-Depth Language Models for Multitask Clinical Text Processing",
+        "doi": "https://doi.org/10.48550/arxiv.2610.27559",
+        "year": 2026,
+        "abstract": "Clinical natural language processing includes diverse tasks such as information extraction, classification, and question answering. Developing one model for all tasks could simplify deployment and improve knowledge transfer. We evaluated whether small recurrent-depth language models can meet this need through joint fine-tuning and compared their performance with standard transformers. We fine-tuned Ouro1.4B-Thinking, Ouro-2.6B-Thinking, HRM-Text-1B, Qwen3-1.7B, and Qwen3-8B on 9 datasets covering information extraction, classification, inference, and question answering, and evaluated them on four additional datasets excluded from training. Across these 13 datasets, Ouro-1.4B-Thinking achieved higher performances than Qwen3-1.7B on 11 datasets; Ouro-2.6BThinking was competitive with Qwen3-8B on most tasks. Ouro models showed the largest gains on inference and question answering, whereas HRM-Text-1B showed mixed results. These findings support further study of recurrent-depth models for clinical tasks through controlled experiments to isolate architectural effects and investigate how recurrent computation influences reasoning, knowledge acquisition, and generalization.",
+        "authors": [
+          "Xi Yang",
+          "Guodong Liu",
+          "Cheng Peng",
+          "Kaleb Smith",
+          "Yingying Zhang",
+          "Xing He",
+          "Yi Guo",
+          "Jiang Bian",
+          "Haoteng Tang",
+          "Yonghui Wu"
+        ],
+        "venue": "arXiv",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2610.27559",
+        "pdf_url": "https://arxiv.org/pdf/2610.27559",
+        "references": [
+          "https://openalex.org/W2095588973",
+          "https://openalex.org/W2168041406",
+          "https://openalex.org/W2888120268",
+          "https://openalex.org/W2964110616",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2975249097",
+          "https://openalex.org/W2979250794",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W3094834348",
+          "https://openalex.org/W3110873124",
+          "https://openalex.org/W3162922479",
+          "https://openalex.org/W4312220150",
+          "https://openalex.org/W4321002059",
+          "https://openalex.org/W4381849850",
+          "https://openalex.org/W4385571479",
+          "https://openalex.org/W4386768656",
+          "https://openalex.org/W4387321091",
+          "https://openalex.org/W4394869910",
+          "https://openalex.org/W4406152279",
+          "https://openalex.org/W4407310640",
+          "https://openalex.org/W4411119577",
+          "https://openalex.org/W4413439801",
+          "https://openalex.org/W4414850566",
+          "https://openalex.org/W4414939355",
+          "https://openalex.org/W4415796274",
+          "https://openalex.org/W4416283104",
+          "https://openalex.org/W4416374889",
+          "https://openalex.org/W4416830692",
+          "https://openalex.org/W7102671386",
+          "https://openalex.org/W7128742332",
+          "https://openalex.org/W7133224126",
+          "https://openalex.org/W7133228637",
+          "https://openalex.org/W7140086163",
+          "https://openalex.org/W7141312831",
+          "https://openalex.org/W7162039219"
+        ],
+        "arxiv_id": "2610.27559",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: clinical text multiple input sources recurrent modules",
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?",
+          "keyword: clinical NLP multiple recurrent modules information sources",
+          "coverage repair: each recurrent module is responsible for a single source of information"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.05118867100666879,
+        "aliases": [
+          "https://openalex.org/W7223109509"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.11249,
+        "score": 2.11249
+      },
+      {
+        "id": "https://openalex.org/W4376617747",
+        "title": "Optimizing healthcare system by amalgamation of text processing and deep learning: a systematic review",
+        "doi": "https://doi.org/10.1007/s11042-023-15539-y",
+        "year": 2023,
+        "abstract": "",
+        "authors": [
+          "Somiya Rani",
+          "Amita Jain"
+        ],
+        "venue": "Multimedia Tools and Applications",
+        "citations": 13,
+        "open_access": true,
+        "url": "https://doi.org/10.1007/s11042-023-15539-y",
+        "pdf_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10183315/pdf/11042_2023_Article_15539.pdf",
+        "references": [
+          "https://openalex.org/W73284561",
+          "https://openalex.org/W1614298861",
+          "https://openalex.org/W1988494453",
+          "https://openalex.org/W2002110661",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2072128103",
+          "https://openalex.org/W2090705041",
+          "https://openalex.org/W2123442489",
+          "https://openalex.org/W2157331557",
+          "https://openalex.org/W2163922914",
+          "https://openalex.org/W2286551681",
+          "https://openalex.org/W2409767563",
+          "https://openalex.org/W2477490855",
+          "https://openalex.org/W2518582440",
+          "https://openalex.org/W2524445538",
+          "https://openalex.org/W2552603742",
+          "https://openalex.org/W2599901939",
+          "https://openalex.org/W2620073730",
+          "https://openalex.org/W2621075239",
+          "https://openalex.org/W2623881437",
+          "https://openalex.org/W2625625371",
+          "https://openalex.org/W2651948199",
+          "https://openalex.org/W2736476613",
+          "https://openalex.org/W2740782465",
+          "https://openalex.org/W2742491462",
+          "https://openalex.org/W2750557731",
+          "https://openalex.org/W2753068549",
+          "https://openalex.org/W2754624511",
+          "https://openalex.org/W2757643185",
+          "https://openalex.org/W2771477360",
+          "https://openalex.org/W2783918093",
+          "https://openalex.org/W2786554073",
+          "https://openalex.org/W2787560479",
+          "https://openalex.org/W2798859316",
+          "https://openalex.org/W2805089815",
+          "https://openalex.org/W2805211535",
+          "https://openalex.org/W2806790384",
+          "https://openalex.org/W2886646161",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2898155085"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013333333333333334,
+        "aliases": [
+          "https://openalex.org/W4376617747"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.94314,
+        "score": 1.94314
+      },
+      {
+        "id": "https://openalex.org/W2398152448",
+        "title": "Natural Language Processing and Data Mining for Clinical Text",
+        "doi": null,
+        "year": 2015,
+        "abstract": "",
+        "authors": [
+          "Kalpana Raja",
+          "Siddhartha Jonnalagadda"
+        ],
+        "venue": null,
+        "citations": 15,
+        "open_access": false,
+        "url": "https://dblp.uni-trier.de/db/books/collections/healthcare2015.html#RajaJ15",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W7126071",
+          "https://openalex.org/W26990398",
+          "https://openalex.org/W28711288",
+          "https://openalex.org/W40385435",
+          "https://openalex.org/W50158085",
+          "https://openalex.org/W70066085",
+          "https://openalex.org/W72448761",
+          "https://openalex.org/W96342457",
+          "https://openalex.org/W114486185",
+          "https://openalex.org/W122802539",
+          "https://openalex.org/W133035964",
+          "https://openalex.org/W178134144",
+          "https://openalex.org/W182767159",
+          "https://openalex.org/W187362671",
+          "https://openalex.org/W305864598",
+          "https://openalex.org/W1425787433",
+          "https://openalex.org/W1480287196",
+          "https://openalex.org/W1495981708",
+          "https://openalex.org/W1497603085",
+          "https://openalex.org/W1512170015",
+          "https://openalex.org/W1523160384",
+          "https://openalex.org/W1526116830",
+          "https://openalex.org/W1540478817",
+          "https://openalex.org/W1549026077",
+          "https://openalex.org/W1550258693",
+          "https://openalex.org/W1550784029",
+          "https://openalex.org/W1550946049",
+          "https://openalex.org/W1594995996",
+          "https://openalex.org/W1595714231",
+          "https://openalex.org/W1739897536",
+          "https://openalex.org/W1901174480",
+          "https://openalex.org/W1956885672",
+          "https://openalex.org/W1968750695",
+          "https://openalex.org/W1975937116",
+          "https://openalex.org/W1980774081",
+          "https://openalex.org/W1984291951",
+          "https://openalex.org/W1988995507",
+          "https://openalex.org/W2002514548",
+          "https://openalex.org/W2004763266",
+          "https://openalex.org/W2015620729"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.026132699813337858,
+        "aliases": [
+          "https://openalex.org/W2398152448",
+          "https://openalex.org/W3006436363"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.93411,
+        "score": 1.93411
+      },
+      {
+        "id": "https://openalex.org/W2947903144",
+        "title": "A study of deep learning approaches for medication and adverse drug event extraction from clinical text",
+        "doi": "https://doi.org/10.1093/jamia/ocz063",
+        "year": 2019,
+        "abstract": "OBJECTIVE: This article presents our approaches to extraction of medications and associated adverse drug events (ADEs) from clinical documents, which is the second track of the 2018 National NLP Clinical Challenges (n2c2) shared task. MATERIALS AND METHODS: The clinical corpus used in this study was from the MIMIC-III database and the organizers annotated 303 documents for training and 202 for testing. Our system consists of 2 components: a named entity recognition (NER) and a relation classification (RC) component. For each component, we implemented deep learning-based approaches (eg, BI-LSTM-CRF) and compared them with traditional machine learning approaches, namely, conditional random fields for NER and support vector machines for RC, respectively. In addition, we developed a deep learning-based joint model that recognizes ADEs and their relations to medications in 1 step using a sequence labeling approach. To further improve the performance, we also investigated different ensemble approaches to generating optimal performance by combining outputs from multiple approaches. RESULTS: Our best-performing systems achieved F1 scores of 93.45% for NER, 96.30% for RC, and 89.05% for end-to-end evaluation, which ranked #2, #1, and #1 among all participants, respectively. Additional evaluations show that the deep learning-based approaches did outperform traditional machine learning algorithms in both NER and RC. The joint model that simultaneously recognizes ADEs and their relations to medications also achieved the best performance on RC, indicating its promise for relation extraction. CONCLUSION: In this study, we developed deep learning approaches for extracting medications and their attributes such as ADEs, and demonstrated its superior performance compared with traditional machine learning algorithms, indicating its uses in broader NER and RC tasks in the medical domain.",
+        "authors": [
+          "Qiang Wei",
+          "Zongcheng Ji",
+          "Zhiheng Li",
+          "Jingcheng Du",
+          "Jingqi Wang",
+          "Jun Mei Xu",
+          "Yang Xiang",
+          "Firat Tiryaki",
+          "Stephen Wu",
+          "Yaoyun Zhang",
+          "Cui Tao",
+          "Hua Xu"
+        ],
+        "venue": "Journal of the American Medical Informatics Association",
+        "citations": 161,
+        "open_access": true,
+        "url": "https://doi.org/10.1093/jamia/ocz063",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W192495716",
+          "https://openalex.org/W2007138823",
+          "https://openalex.org/W2022388542",
+          "https://openalex.org/W2024862171",
+          "https://openalex.org/W2096951189",
+          "https://openalex.org/W2101013878",
+          "https://openalex.org/W2101728836",
+          "https://openalex.org/W2107556918",
+          "https://openalex.org/W2114039834",
+          "https://openalex.org/W2114668172",
+          "https://openalex.org/W2121111666",
+          "https://openalex.org/W2159636537",
+          "https://openalex.org/W2160194473",
+          "https://openalex.org/W2396881363",
+          "https://openalex.org/W2488984245",
+          "https://openalex.org/W2621075239",
+          "https://openalex.org/W2651948199",
+          "https://openalex.org/W2729101176",
+          "https://openalex.org/W2769851464",
+          "https://openalex.org/W2908840510",
+          "https://openalex.org/W2910199035",
+          "https://openalex.org/W2910485119",
+          "https://openalex.org/W4232478844"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: clinical text multiple input sources recurrent modules"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://openalex.org/W2947903144"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.78638,
+        "score": 1.78638
+      },
+      {
+        "id": "https://openalex.org/W2415646068",
+        "title": "Closing the Gap between NLP Research and Clinical Practice",
+        "doi": "https://doi.org/10.1055/s-0038-1625341",
+        "year": 2010,
+        "abstract": "",
+        "authors": [
+          "Wendy W. Chapman"
+        ],
+        "venue": "Methods of Information in Medicine",
+        "citations": 9,
+        "open_access": false,
+        "url": "https://doi.org/10.1055/s-0038-1625341",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W19710400",
+          "https://openalex.org/W27189800",
+          "https://openalex.org/W1499823815",
+          "https://openalex.org/W1540834533",
+          "https://openalex.org/W1752649312",
+          "https://openalex.org/W1770662828",
+          "https://openalex.org/W1868822484",
+          "https://openalex.org/W1870686808",
+          "https://openalex.org/W2007674814",
+          "https://openalex.org/W2030110494",
+          "https://openalex.org/W2075236735",
+          "https://openalex.org/W2076082939",
+          "https://openalex.org/W3021148850"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: clinical NLP multiple recurrent modules information sources"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://openalex.org/W2415646068"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.74595,
+        "score": 1.74595
+      },
+      {
+        "id": "https://openalex.org/W2999623015",
+        "title": "Dual-module Inference for Efficient Recurrent Neural Networks",
+        "doi": null,
+        "year": 2019,
+        "abstract": "",
+        "authors": [
+          "Liu Liu",
+          "Lei Deng",
+          "Shuangchen Li",
+          "Jingwei Zhang",
+          "Yi-Hua Edward Yang",
+          "Zhenyu Gu",
+          "Yufei Ding",
+          "Yuan Xie"
+        ],
+        "venue": null,
+        "citations": 0,
+        "open_access": false,
+        "url": "https://openreview.net/pdf?id=SJe3KCNKPr",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "coverage repair: each recurrent module is responsible for a single source of information"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015151515151515152,
+        "aliases": [
+          "https://openalex.org/W2999623015"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.70389,
+        "score": 1.70389
+      },
+      {
+        "id": "https://openalex.org/W2890473174",
+        "title": "Consulting with NLP: Neuro-Linguistic Programming in the Medical Consultation",
+        "doi": null,
+        "year": 2002,
+        "abstract": "",
+        "authors": [
+          "Lewis Walker"
+        ],
+        "venue": null,
+        "citations": 8,
+        "open_access": false,
+        "url": "https://openlibrary.org/books/OL9001059M/Consulting_With_NLP_Neuro-linguistic_Programming_in_the_Medical_Consultation",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: clinical NLP multiple recurrent modules information sources"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.01639344262295082,
+        "aliases": [
+          "https://openalex.org/W2890473174"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.68009,
+        "score": 1.68009
+      },
+      {
+        "id": "https://openalex.org/W2564408440",
+        "title": "Information Extraction from Clinical Text using NLP and Machine Learning: Issues and Opportunities",
+        "doi": null,
+        "year": 2016,
+        "abstract": "",
+        "authors": [
+          "M. Srıdevı",
+          "B. Arunkumar"
+        ],
+        "venue": null,
+        "citations": 4,
+        "open_access": true,
+        "url": "https://research.ijcaonline.org/ncrtit2016/number2/ncrtit201628.pdf",
+        "pdf_url": "https://research.ijcaonline.org/ncrtit2016/number2/ncrtit201628.pdf",
+        "references": [
+          "https://openalex.org/W19235523",
+          "https://openalex.org/W182767159",
+          "https://openalex.org/W1262131959",
+          "https://openalex.org/W1425787433",
+          "https://openalex.org/W1550946049",
+          "https://openalex.org/W1863940422",
+          "https://openalex.org/W1968750695",
+          "https://openalex.org/W2002514548",
+          "https://openalex.org/W2004910511",
+          "https://openalex.org/W2078294053",
+          "https://openalex.org/W2101891738",
+          "https://openalex.org/W2115474809",
+          "https://openalex.org/W2138031922",
+          "https://openalex.org/W2142786899",
+          "https://openalex.org/W2160987310",
+          "https://openalex.org/W2168062679",
+          "https://openalex.org/W2425617182"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.0136986301369863,
+        "aliases": [
+          "https://openalex.org/W2564408440"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.64943,
+        "score": 1.64943
+      },
+      {
+        "id": "https://openalex.org/W4241698358",
+        "title": "Integration of Multiple Sources of Information in Language Processing",
+        "doi": "https://doi.org/10.7551/mitpress/1479.003.0027",
+        "year": 1996,
+        "abstract": "",
+        "authors": [
+          "Dominic W. Massaro"
+        ],
+        "venue": "The MIT Press eBooks",
+        "citations": 11,
+        "open_access": false,
+        "url": "https://doi.org/10.7551/mitpress/1479.003.0027",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013888888888888888,
+        "aliases": [
+          "https://openalex.org/W4241698358"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.64542,
+        "score": 1.64542
+      },
+      {
+        "id": "https://openalex.org/W3213905624",
+        "title": "Interacting Knowledge Sources, Inspection and Analysis: Case-studies on Biomedical text processing",
+        "doi": "https://doi.org/10.18653/v1/2021.blackboxnlp-1.35",
+        "year": 2021,
+        "abstract": "In this paper we investigate the recently proposed multi-input RIM for inspectability. This framework follows an encapsulation paradigm, where external knowledge sources are encoded as largely independent modules, enabling transparency for model inspection.",
+        "authors": [
+          "Parsa Bagherzadeh",
+          "Sabine Bergler"
+        ],
+        "venue": "BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP (BlackboxNLP)",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.blackboxnlp-1.35",
+        "pdf_url": "https://aclanthology.org/2021.blackboxnlp-1.35.pdf",
+        "references": [
+          "https://openalex.org/W90362830",
+          "https://openalex.org/W2141599568",
+          "https://openalex.org/W2154142897",
+          "https://openalex.org/W2251771443",
+          "https://openalex.org/W2516255829",
+          "https://openalex.org/W2767891136",
+          "https://openalex.org/W2899771611",
+          "https://openalex.org/W2911489562",
+          "https://openalex.org/W2934842096",
+          "https://openalex.org/W2948140294",
+          "https://openalex.org/W2951559648",
+          "https://openalex.org/W2968210605",
+          "https://openalex.org/W2970986510",
+          "https://openalex.org/W2976023236",
+          "https://openalex.org/W3035419191",
+          "https://openalex.org/W3036469117",
+          "https://openalex.org/W3100132974",
+          "https://openalex.org/W3116423158",
+          "https://openalex.org/W3119446431",
+          "https://openalex.org/W3169083502",
+          "https://openalex.org/W3172540971"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?",
+          "coverage repair: each recurrent module is responsible for a single source of information"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "Biomedical text processing",
+            "quote_verified": true,
+            "reason": "The abstract mentions processing biomedical text with multiple input sources."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "supported",
+            "quote": "external knowledge sources are encoded as largely independent modules",
+            "quote_verified": true,
+            "reason": "The abstract states that modules are used for external knowledge sources, each corresponding to a source."
+          }
+        ],
+        "rrf": 0.021298289339526454,
+        "aliases": [
+          "https://openalex.org/W3213905624"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.63409,
+        "score": 1.63409
+      },
+      {
+        "id": "https://openalex.org/W2990422126",
+        "title": "Towards unstructured mortality prediction with free-text clinical notes",
+        "doi": "https://doi.org/10.1016/j.jbi.2020.103489",
+        "year": 2020,
+        "abstract": "",
+        "authors": [
+          "Mohammad Hashir",
+          "Rapinder Singh Sawhney"
+        ],
+        "venue": "Journal of Biomedical Informatics",
+        "citations": 59,
+        "open_access": true,
+        "url": "https://doi.org/10.1016/j.jbi.2020.103489",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1936750108",
+          "https://openalex.org/W1979180429",
+          "https://openalex.org/W2011848711",
+          "https://openalex.org/W2011861268",
+          "https://openalex.org/W2030498706",
+          "https://openalex.org/W2076576881",
+          "https://openalex.org/W2082302018",
+          "https://openalex.org/W2106867191",
+          "https://openalex.org/W2120156715",
+          "https://openalex.org/W2128349740",
+          "https://openalex.org/W2157331557",
+          "https://openalex.org/W2159989582",
+          "https://openalex.org/W2167032822",
+          "https://openalex.org/W2289625907",
+          "https://openalex.org/W2396881363",
+          "https://openalex.org/W2470673105",
+          "https://openalex.org/W2493916176",
+          "https://openalex.org/W2560359632",
+          "https://openalex.org/W2597505554",
+          "https://openalex.org/W2605409611",
+          "https://openalex.org/W2606201306",
+          "https://openalex.org/W2624697962",
+          "https://openalex.org/W2625625371",
+          "https://openalex.org/W2666912893",
+          "https://openalex.org/W2738162306",
+          "https://openalex.org/W2745673637",
+          "https://openalex.org/W2753968605",
+          "https://openalex.org/W2764165920",
+          "https://openalex.org/W2785328981",
+          "https://openalex.org/W2785523195",
+          "https://openalex.org/W2787810682",
+          "https://openalex.org/W2793760051",
+          "https://openalex.org/W2795884566",
+          "https://openalex.org/W2797980608",
+          "https://openalex.org/W2804652621",
+          "https://openalex.org/W2805422302",
+          "https://openalex.org/W2806031239",
+          "https://openalex.org/W2810633754",
+          "https://openalex.org/W2911583982",
+          "https://openalex.org/W2940573101"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: clinical text multiple input sources recurrent modules"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://openalex.org/W2990422126"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.62996,
+        "score": 1.62996
+      },
+      {
+        "id": "https://openalex.org/W3080945644",
+        "title": "Relation Extraction From Biomedical and Clinical Text: Unified Multitask Learning Framework",
+        "doi": "https://doi.org/10.1109/tcbb.2020.3020016",
+        "year": 2020,
+        "abstract": "MOTIVATION: To minimize the accelerating amount of time invested on the biomedical literature search, numerous approaches for automated knowledge extraction have been proposed. Relation extraction is one such task where semantic relations between the entities are identified from the free text. In the biomedical domain, extraction of regulatory pathways, metabolic processes, adverse drug reaction or disease models necessitates knowledge from the individual relations, for example, physical or regulatory interactions between genes, proteins, drugs, chemical, disease or phenotype. RESULTS: In this paper, we study the relation extraction task from three major biomedical and clinical tasks, namely drug-drug interaction, protein-protein interaction, and medical concept relation extraction. Towards this, we model the relation extraction problem in a multi-task learning (MTL)framework, and introduce for the first time the concept of structured self-attentive network complemented with the adversarial learning approach for the prediction of relationships from the biomedical and clinical text. The fundamental notion of MTL is to simultaneously learn multiple problems together by utilizing the concepts of the shared representation. Additionally, we also generate the highly efficient single task model which exploits the shortest dependency path embedding learned over the attentive gated recurrent unit to compare our proposed MTL models. The framework we propose significantly improves over all the baselines (deep learning techniques)and single-task models for predicting the relationships, without compromising on the performance of all the tasks.",
+        "authors": [
+          "Shweta Yadav",
+          "Srivatsa Ramesh Jayashree",
+          "Sriparna Saha",
+          "Asif Ekbal"
+        ],
+        "venue": "IEEE Transactions on Computational Biology and Bioinformatics",
+        "citations": 56,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/tcbb.2020.3020016",
+        "pdf_url": "https://arxiv.org/pdf/2009.09509",
+        "references": [
+          "https://openalex.org/W151685798",
+          "https://openalex.org/W1493270114",
+          "https://openalex.org/W1604685658",
+          "https://openalex.org/W1882958252",
+          "https://openalex.org/W1986704581",
+          "https://openalex.org/W1987170279",
+          "https://openalex.org/W2024862171",
+          "https://openalex.org/W2036935277",
+          "https://openalex.org/W2046844528",
+          "https://openalex.org/W2048059249",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2064695567",
+          "https://openalex.org/W2067704478",
+          "https://openalex.org/W2098551466",
+          "https://openalex.org/W2104381725",
+          "https://openalex.org/W2109070394",
+          "https://openalex.org/W2110279753",
+          "https://openalex.org/W2121844933",
+          "https://openalex.org/W2129367118",
+          "https://openalex.org/W2132288458",
+          "https://openalex.org/W2136437513",
+          "https://openalex.org/W2138627627",
+          "https://openalex.org/W2148488766",
+          "https://openalex.org/W2152269015",
+          "https://openalex.org/W2152698860",
+          "https://openalex.org/W2155699197",
+          "https://openalex.org/W2160238006",
+          "https://openalex.org/W2162965868",
+          "https://openalex.org/W2166034984",
+          "https://openalex.org/W2166111585",
+          "https://openalex.org/W2166474856",
+          "https://openalex.org/W2168041406",
+          "https://openalex.org/W2182852176",
+          "https://openalex.org/W2185066109",
+          "https://openalex.org/W2250619635",
+          "https://openalex.org/W2251104810",
+          "https://openalex.org/W2251454071",
+          "https://openalex.org/W2251756410",
+          "https://openalex.org/W2251936311",
+          "https://openalex.org/W2251957306"
+        ],
+        "arxiv_id": "2009.09509",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: clinical text multiple input sources recurrent modules"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014492753623188406,
+        "aliases": [
+          "https://openalex.org/W3080945644"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.62967,
+        "score": 1.62967
+      },
+      {
+        "id": "https://openalex.org/W4404341722",
+        "title": "NLP for Analyzing Electronic Health Records and Clinical Notes in Cancer Research: A Review",
+        "doi": "https://doi.org/10.1016/j.jpainsymman.2025.01.019",
+        "year": 2025,
+        "abstract": "",
+        "authors": [
+          "Muhammad Bilal",
+          "Ameer Hamza",
+          "Nadia Malik"
+        ],
+        "venue": "Journal of Pain and Symptom Management",
+        "citations": 47,
+        "open_access": true,
+        "url": "https://doi.org/10.1016/j.jpainsymman.2025.01.019",
+        "pdf_url": "https://arxiv.org/pdf/2410.22180",
+        "references": [
+          "https://openalex.org/W2004910511",
+          "https://openalex.org/W2151608510",
+          "https://openalex.org/W2588904016",
+          "https://openalex.org/W2735580341",
+          "https://openalex.org/W2805852466",
+          "https://openalex.org/W2888620177",
+          "https://openalex.org/W2891254288",
+          "https://openalex.org/W2897376593",
+          "https://openalex.org/W2907299393",
+          "https://openalex.org/W2908110597",
+          "https://openalex.org/W2911605224",
+          "https://openalex.org/W2927032858",
+          "https://openalex.org/W2934187270",
+          "https://openalex.org/W2934645253",
+          "https://openalex.org/W2936894186",
+          "https://openalex.org/W2937669142",
+          "https://openalex.org/W2938908583",
+          "https://openalex.org/W2946355579",
+          "https://openalex.org/W2960609559",
+          "https://openalex.org/W2962933759",
+          "https://openalex.org/W2963469601",
+          "https://openalex.org/W2966220012",
+          "https://openalex.org/W2966346124",
+          "https://openalex.org/W2967614847",
+          "https://openalex.org/W2969619220",
+          "https://openalex.org/W2973398987",
+          "https://openalex.org/W2979356470",
+          "https://openalex.org/W2988671387",
+          "https://openalex.org/W2990377124",
+          "https://openalex.org/W2992192848",
+          "https://openalex.org/W2992706359",
+          "https://openalex.org/W3007548705",
+          "https://openalex.org/W3026439258",
+          "https://openalex.org/W3027036540",
+          "https://openalex.org/W3042528607",
+          "https://openalex.org/W3081518866",
+          "https://openalex.org/W3082790878",
+          "https://openalex.org/W3099905215",
+          "https://openalex.org/W3109405655",
+          "https://openalex.org/W3110979873"
+        ],
+        "arxiv_id": "2410.22180",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: clinical NLP multiple recurrent modules information sources"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W4404341722"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.62402,
+        "score": 1.62402
+      },
+      {
+        "id": "https://openalex.org/W2552603742",
+        "title": "Clinical Natural Language Processing in 2015: Leveraging the Variety of Texts of Clinical Interest",
+        "doi": "https://doi.org/10.15265/iy-2016-049",
+        "year": 2016,
+        "abstract": "OBJECTIVE: To summarize recent research and present a selection of the best papers published in 2015 in the field of clinical Natural Language Processing (NLP). METHOD: A systematic review of the literature was performed by the two section editors of the IMIA Yearbook NLP section by searching bibliographic databases with a focus on NLP efforts applied to clinical texts or aimed at a clinical outcome. Section editors first selected a shortlist of candidate best papers that were then peer-reviewed by independent external reviewers. RESULTS: The clinical NLP best paper selection shows that clinical NLP is making use of a variety of texts of clinical interest to contribute to the analysis of clinical information and the building of a body of clinical knowledge. The full review process highlighted five papers analyzing patient-authored texts or seeking to connect and aggregate multiple sources of information. They provide a contribution to the development of methods, resources, applications, and sometimes a combination of these aspects. CONCLUSIONS: The field of clinical NLP continues to thrive through the contributions of both NLP researchers and healthcare professionals interested in applying NLP techniques to impact clinical practice. Foundational progress in the field makes it possible to leverage a larger variety of texts of clinical interest for healthcare purposes.",
+        "authors": [
+          "Pierre Zweigenbaum",
+          "Aurélie Névéol",
+          "Section Editors for the IMIA Yearbook Section on Natural Language Processing"
+        ],
+        "venue": "Yearbook of Medical Informatics",
+        "citations": 36,
+        "open_access": true,
+        "url": "https://doi.org/10.15265/iy-2016-049",
+        "pdf_url": "https://www.thieme-connect.de/products/ejournals/pdf/10.15265/IY-2016-049.pdf",
+        "references": [
+          "https://openalex.org/W997324903",
+          "https://openalex.org/W1501578663",
+          "https://openalex.org/W1537431711",
+          "https://openalex.org/W1655376847",
+          "https://openalex.org/W1862599395",
+          "https://openalex.org/W1902025218",
+          "https://openalex.org/W1907355364",
+          "https://openalex.org/W1922167300",
+          "https://openalex.org/W1934253021",
+          "https://openalex.org/W1944671275",
+          "https://openalex.org/W1976330285",
+          "https://openalex.org/W2064362294",
+          "https://openalex.org/W2081955728",
+          "https://openalex.org/W2083216144",
+          "https://openalex.org/W2096252540",
+          "https://openalex.org/W2104321900",
+          "https://openalex.org/W2105637130",
+          "https://openalex.org/W2109651326",
+          "https://openalex.org/W2116446440",
+          "https://openalex.org/W2124996938",
+          "https://openalex.org/W2125117006",
+          "https://openalex.org/W2125555727",
+          "https://openalex.org/W2145314547",
+          "https://openalex.org/W2168301550",
+          "https://openalex.org/W2169704124",
+          "https://openalex.org/W2171469118",
+          "https://openalex.org/W2181445435",
+          "https://openalex.org/W2184534773",
+          "https://openalex.org/W2337688041",
+          "https://openalex.org/W2557060223"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014925373134328358,
+        "aliases": [
+          "https://openalex.org/W2552603742"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.61697,
+        "score": 1.61697
+      },
+      {
+        "id": "https://openalex.org/W2417315832",
+        "title": "Free text processing in clinical documentation.",
+        "doi": null,
+        "year": 1982,
+        "abstract": "",
+        "authors": [
+          "G. Gell"
+        ],
+        "venue": "PubMed",
+        "citations": 3,
+        "open_access": false,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10256718",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.012987012987012988,
+        "aliases": [
+          "https://openalex.org/W2417315832"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.61492,
+        "score": 1.61492
+      },
+      {
+        "id": "https://openalex.org/W2329305497",
+        "title": "An automated knowledge-based textual summarization system for longitudinal, multivariate clinical data",
+        "doi": "https://doi.org/10.1016/j.jbi.2016.03.022",
+        "year": 2016,
+        "abstract": "",
+        "authors": [
+          "Ayelet Goldstein",
+          "Yuval Shahar"
+        ],
+        "venue": "Journal of Biomedical Informatics",
+        "citations": 56,
+        "open_access": true,
+        "url": "https://doi.org/10.1016/j.jbi.2016.03.022",
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1532046416300156/pdf",
+        "references": [
+          "https://openalex.org/W24835790",
+          "https://openalex.org/W37919794",
+          "https://openalex.org/W1169217727",
+          "https://openalex.org/W1488258299",
+          "https://openalex.org/W1494043295",
+          "https://openalex.org/W1496523069",
+          "https://openalex.org/W1545780902",
+          "https://openalex.org/W1554812815",
+          "https://openalex.org/W1569506251",
+          "https://openalex.org/W1570915786",
+          "https://openalex.org/W1590033665",
+          "https://openalex.org/W1606760774",
+          "https://openalex.org/W1967931674",
+          "https://openalex.org/W1969563890",
+          "https://openalex.org/W1985235331",
+          "https://openalex.org/W1990100773",
+          "https://openalex.org/W1995933144",
+          "https://openalex.org/W2004682523",
+          "https://openalex.org/W2016449808",
+          "https://openalex.org/W2027268193",
+          "https://openalex.org/W2056880888",
+          "https://openalex.org/W2059970246",
+          "https://openalex.org/W2062185614",
+          "https://openalex.org/W2080306828",
+          "https://openalex.org/W2090818911",
+          "https://openalex.org/W2100673063",
+          "https://openalex.org/W2101599218",
+          "https://openalex.org/W2111272490",
+          "https://openalex.org/W2112824353",
+          "https://openalex.org/W2113738313",
+          "https://openalex.org/W2115786504",
+          "https://openalex.org/W2124201978",
+          "https://openalex.org/W2141608913",
+          "https://openalex.org/W2151397068",
+          "https://openalex.org/W2154568233",
+          "https://openalex.org/W2163487757",
+          "https://openalex.org/W2169273023",
+          "https://openalex.org/W7097196970"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?"
+        ],
+        "criteria": [],
+        "rrf": 0.015151515151515152,
+        "aliases": [
+          "https://openalex.org/W2329305497"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.6103,
+        "score": 1.6103
+      },
+      {
+        "id": "https://openalex.org/W2286263438",
+        "title": "Reconstruction of Regulatory Modules Based on Heterogeneous Data Sources (Reconstructie van regulatorische modules op basis van heterogene databronnen)",
+        "doi": null,
+        "year": 2008,
+        "abstract": "",
+        "authors": [
+          "Karen Lemmens"
+        ],
+        "venue": null,
+        "citations": 0,
+        "open_access": false,
+        "url": "https://lirias.kuleuven.be/bitstream/1979/1904/2/Final_KarenLemmens.pdf",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "coverage repair: each recurrent module is responsible for a single source of information"
+        ],
+        "criteria": [],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W2286263438"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.59354,
+        "score": 1.59354
+      },
+      {
+        "id": "https://openalex.org/W2621240664",
+        "title": "Clinical Word Sense Disambiguation with Interactive Search and Classification.",
+        "doi": null,
+        "year": 2016,
+        "abstract": "Resolving word ambiguity in clinical text is critical for many natural language processing applications. Effective word sense disambiguation (WSD) systems rely on training a machine learning based classifier with abundant clinical text that is accurately annotated, the creation of which can be costly and time-consuming. We describe a double-loop interactive machine learning process, named ReQ-ReC (ReQuery-ReClassify), and demonstrate its effectiveness on multiple evaluation corpora. Using ReQ-ReC, a human expert first uses her domain knowledge to include sense-specific contextual words into the ReQuery loops and searches for instances relevant to the senses. Then, in the ReClassify loops, the expert only annotates the most ambiguous instances found by the current WSD model. Even with machine-generated queries only, the framework is comparable with or faster than current active learning methods in building WSD models. The process can be further accelerated when human experts use their domain knowledge to guide the search process.",
+        "authors": [
+          "Yue Wang",
+          "Kai Zheng",
+          "Hua Xu",
+          "Qiaozhu Mei"
+        ],
+        "venue": "PubMed Central",
+        "citations": 19,
+        "open_access": true,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5333264/",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W195729069",
+          "https://openalex.org/W1485174548",
+          "https://openalex.org/W1512170015",
+          "https://openalex.org/W1656666520",
+          "https://openalex.org/W1731244441",
+          "https://openalex.org/W1756650108",
+          "https://openalex.org/W1869958975",
+          "https://openalex.org/W1871067837",
+          "https://openalex.org/W1930458234",
+          "https://openalex.org/W1970194176",
+          "https://openalex.org/W1984293430",
+          "https://openalex.org/W1993068388",
+          "https://openalex.org/W2027233318",
+          "https://openalex.org/W2028102159",
+          "https://openalex.org/W2094834818",
+          "https://openalex.org/W2095588973",
+          "https://openalex.org/W2118585731",
+          "https://openalex.org/W2118978333",
+          "https://openalex.org/W2155290553",
+          "https://openalex.org/W2162234949",
+          "https://openalex.org/W2163141833",
+          "https://openalex.org/W2164547069",
+          "https://openalex.org/W2164551773",
+          "https://openalex.org/W2168041406",
+          "https://openalex.org/W2296186035",
+          "https://openalex.org/W2435251607",
+          "https://openalex.org/W2903158431",
+          "https://openalex.org/W4240913316"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?"
+        ],
+        "criteria": [],
+        "rrf": 0.014492753623188406,
+        "aliases": [
+          "https://openalex.org/W2621240664"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.57745,
+        "score": 1.57745
+      },
+      {
+        "id": "https://openalex.org/W169849560",
+        "title": "Recurrent Neural Networks",
+        "doi": "https://doi.org/10.1007/978-1-4471-5571-3_11",
+        "year": 2013,
+        "abstract": "",
+        "authors": [
+          "Ke-Lin Du",
+          "M. N. S. Swamy"
+        ],
+        "venue": "Springer eBooks",
+        "citations": 34,
+        "open_access": false,
+        "url": "https://doi.org/10.1007/978-1-4471-5571-3_11",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1538883567",
+          "https://openalex.org/W1565702327",
+          "https://openalex.org/W1586011820",
+          "https://openalex.org/W1674799117",
+          "https://openalex.org/W1824921430",
+          "https://openalex.org/W1881179843",
+          "https://openalex.org/W1972948535",
+          "https://openalex.org/W1995946082",
+          "https://openalex.org/W2007431958",
+          "https://openalex.org/W2016589492",
+          "https://openalex.org/W2018698390",
+          "https://openalex.org/W2028629011",
+          "https://openalex.org/W2031880835",
+          "https://openalex.org/W2035404622",
+          "https://openalex.org/W2046073851",
+          "https://openalex.org/W2051412785",
+          "https://openalex.org/W2052886853",
+          "https://openalex.org/W2058580716",
+          "https://openalex.org/W2061043032",
+          "https://openalex.org/W2066815061",
+          "https://openalex.org/W2067374747",
+          "https://openalex.org/W2067619114",
+          "https://openalex.org/W2084171026",
+          "https://openalex.org/W2087204344",
+          "https://openalex.org/W2101791369",
+          "https://openalex.org/W2103179919",
+          "https://openalex.org/W2110485445",
+          "https://openalex.org/W2112090702",
+          "https://openalex.org/W2112124574",
+          "https://openalex.org/W2117671523",
+          "https://openalex.org/W2120632836",
+          "https://openalex.org/W2122357350",
+          "https://openalex.org/W2124503759",
+          "https://openalex.org/W2131231339",
+          "https://openalex.org/W2133702739",
+          "https://openalex.org/W2134342468",
+          "https://openalex.org/W2138050454",
+          "https://openalex.org/W2138244240",
+          "https://openalex.org/W2139191896",
+          "https://openalex.org/W2139894521"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "coverage repair: each recurrent module is responsible for a single source of information"
+        ],
+        "criteria": [],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W169849560"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.56222,
+        "score": 1.56222
+      },
+      {
+        "id": "https://openalex.org/W2888120268",
+        "title": "Lessons from Natural Language Inference in the Clinical Domain",
+        "doi": "https://doi.org/10.18653/v1/d18-1187",
+        "year": 2018,
+        "abstract": "State of the art models using deep neural networks have become very good in learning an accurate mapping from inputs to outputs. However, they still lack generalization capabilities in conditions that differ from the ones encountered during training. This is even more challenging in specialized, and knowledge intensive domains, where training data is limited. To address this gap, we introduce MedNLI - a dataset annotated by doctors, performing a natural language inference task (NLI), grounded in the medical history of patients. We present strategies to: 1) leverage transfer learning using datasets from the open domain, (e.g. SNLI) and 2) incorporate domain knowledge from external data and lexical sources (e.g. medical terminologies). Our results demonstrate performance gains using both strategies.",
+        "authors": [
+          "Alexey Romanov",
+          "Chaitanya Shivade"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 326,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/d18-1187",
+        "pdf_url": "https://www.aclweb.org/anthology/D18-1187.pdf",
+        "references": [
+          "https://openalex.org/W1503259811",
+          "https://openalex.org/W1552847225",
+          "https://openalex.org/W1655376847",
+          "https://openalex.org/W1840435438",
+          "https://openalex.org/W1869752048",
+          "https://openalex.org/W1981208470",
+          "https://openalex.org/W2084377579",
+          "https://openalex.org/W2093157872",
+          "https://openalex.org/W2107463225",
+          "https://openalex.org/W2114388055",
+          "https://openalex.org/W2118707092",
+          "https://openalex.org/W2122402213",
+          "https://openalex.org/W2130158090",
+          "https://openalex.org/W2153579005",
+          "https://openalex.org/W2156387975",
+          "https://openalex.org/W2493916176",
+          "https://openalex.org/W2608787653",
+          "https://openalex.org/W2612953412",
+          "https://openalex.org/W2748806578",
+          "https://openalex.org/W2770241596",
+          "https://openalex.org/W2964199361",
+          "https://openalex.org/W4294214983",
+          "https://openalex.org/W7097023696"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "citation neighbors of top-ranked papers"
+        ],
+        "criteria": [],
+        "rrf": 0.014492753623188406,
+        "aliases": [
+          "https://openalex.org/W2888120268"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.56148,
+        "score": 1.56148
+      },
+      {
+        "id": "https://openalex.org/W3165345393",
+        "title": "Modern Clinical Text Mining: A Guide and Review",
+        "doi": "https://doi.org/10.1146/annurev-biodatasci-030421-030931",
+        "year": 2021,
+        "abstract": "Electronic health records (EHRs) are becoming a vital source of data for healthcare quality improvement, research, and operations. However, much of the most valuable information contained in EHRs remains buried in unstructured text. The field of clinical text mining has advanced rapidly in recent years, transitioning from rule-based approaches to machine learning and, more recently, deep learning. With new methods come new challenges, however, especially for those new to the field. This review provides an overview of clinical text mining for those who are encountering it for the first time (e.g., physician researchers, operational analytics teams, machine learning scientists from other domains). While not a comprehensive survey, this review describes the state of the art, with a particular focus on new tasks and methods developed over the past few years. It also identifies key barriers between these remarkable technical advances and the practical realities of implementation in health systems and in industry.",
+        "authors": [
+          "Bethany Percha"
+        ],
+        "venue": "Annual Review of Biomedical Data Science",
+        "citations": 99,
+        "open_access": true,
+        "url": "https://doi.org/10.1146/annurev-biodatasci-030421-030931",
+        "pdf_url": "https://www.preprints.org/manuscript/202010.0649/v2/download",
+        "references": [
+          "https://openalex.org/W144923133",
+          "https://openalex.org/W153173462",
+          "https://openalex.org/W168564468",
+          "https://openalex.org/W1022151902",
+          "https://openalex.org/W1504212872",
+          "https://openalex.org/W1541954861",
+          "https://openalex.org/W1596932914",
+          "https://openalex.org/W1662133657",
+          "https://openalex.org/W1672757658",
+          "https://openalex.org/W1775813496",
+          "https://openalex.org/W1779612606",
+          "https://openalex.org/W1869282115",
+          "https://openalex.org/W1940872118",
+          "https://openalex.org/W1956471287",
+          "https://openalex.org/W1996211074",
+          "https://openalex.org/W2022020282",
+          "https://openalex.org/W2025428542",
+          "https://openalex.org/W2027233318",
+          "https://openalex.org/W2096252540",
+          "https://openalex.org/W2100676408",
+          "https://openalex.org/W2107934484",
+          "https://openalex.org/W2114361266",
+          "https://openalex.org/W2122402213",
+          "https://openalex.org/W2122825543",
+          "https://openalex.org/W2123442489",
+          "https://openalex.org/W2125117006",
+          "https://openalex.org/W2129367118",
+          "https://openalex.org/W2137407193",
+          "https://openalex.org/W2137767404",
+          "https://openalex.org/W2138162199",
+          "https://openalex.org/W2139865360",
+          "https://openalex.org/W2142016317",
+          "https://openalex.org/W2143966396",
+          "https://openalex.org/W2146089916",
+          "https://openalex.org/W2148563768",
+          "https://openalex.org/W2153579005",
+          "https://openalex.org/W2156235098",
+          "https://openalex.org/W2159583324",
+          "https://openalex.org/W2162364899",
+          "https://openalex.org/W2168041406"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: clinical text multiple input sources recurrent modules"
+        ],
+        "criteria": [],
+        "rrf": 0.01639344262295082,
+        "aliases": [
+          "https://openalex.org/W3165345393"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.5431,
+        "score": 1.5431
+      },
+      {
+        "id": "https://openalex.org/W2241687848",
+        "title": "A corpus for research in text processing for evidence based medicine",
+        "doi": "https://doi.org/10.1007/s10579-015-9327-2",
+        "year": 2015,
+        "abstract": "",
+        "authors": [
+          "Diego Mollá",
+          "María Elena Santiago-Martínez",
+          "Abeed Sarker",
+          "Cécile L. Paris"
+        ],
+        "venue": "Language Resources and Evaluation",
+        "citations": 26,
+        "open_access": false,
+        "url": "https://doi.org/10.1007/s10579-015-9327-2",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W123403989",
+          "https://openalex.org/W300133322",
+          "https://openalex.org/W1969585600",
+          "https://openalex.org/W1989335536",
+          "https://openalex.org/W2016568784",
+          "https://openalex.org/W2054070929",
+          "https://openalex.org/W2056325010",
+          "https://openalex.org/W2106952837",
+          "https://openalex.org/W2134568263",
+          "https://openalex.org/W2147994374",
+          "https://openalex.org/W2166010605",
+          "https://openalex.org/W2202432293",
+          "https://openalex.org/W2243269722",
+          "https://openalex.org/W2250190068",
+          "https://openalex.org/W2250967955",
+          "https://openalex.org/W2251365686",
+          "https://openalex.org/W2251871297",
+          "https://openalex.org/W2252006133",
+          "https://openalex.org/W2413121557"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?"
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W2241687848"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.53917,
+        "score": 1.53917
+      },
+      {
+        "id": "https://openalex.org/W2740114211",
+        "title": "Learning local and global contexts using a convolutional recurrent network model for relation classification in biomedical text",
+        "doi": "https://doi.org/10.18653/v1/k17-1032",
+        "year": 2017,
+        "abstract": "The task of relation classification in the biomedical domain is complex due to the presence of samples obtained from heterogeneous sources such as research articles, discharge summaries, or electronic health records. It is also a constraint for classifiers which employ manual feature engineering. In this paper, we propose a convolutional recurrent neural network (CRNN) architecture that combines RNNs and CNNs in sequence to solve this problem. The rationale behind our approach is that CNNs can effectively identify coarse-grained local features in a sentence, while RNNs are more suited for long-term dependencies. We compare our CRNN model with several baselines on two biomedical datasets, namely the i2b2-2010 clinical relation extraction challenge dataset, and the SemEval-2013 DDI extraction dataset. We also evaluate an attentive pooling technique and report its performance in comparison with the conventional max pooling method. Our results indicate that the proposed model achieves state-of-the-art performance on both datasets.",
+        "authors": [
+          "Desh Raj",
+          "Sunil Kumar Sahu",
+          "Ashish Anand"
+        ],
+        "venue": "Conference on Computational Natural Language Learning",
+        "citations": 42,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/k17-1032",
+        "pdf_url": "https://www.aclweb.org/anthology/K17-1032.pdf",
+        "references": [
+          "https://openalex.org/W174427690",
+          "https://openalex.org/W1514535095",
+          "https://openalex.org/W1810499140",
+          "https://openalex.org/W1810943226",
+          "https://openalex.org/W1832693441",
+          "https://openalex.org/W1895577753",
+          "https://openalex.org/W1940872118",
+          "https://openalex.org/W1947481528",
+          "https://openalex.org/W2030408698",
+          "https://openalex.org/W2044461694",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2107598941",
+          "https://openalex.org/W2115633168",
+          "https://openalex.org/W2117130368",
+          "https://openalex.org/W2118615399",
+          "https://openalex.org/W2122585011",
+          "https://openalex.org/W2128272608",
+          "https://openalex.org/W2129367118",
+          "https://openalex.org/W2133564696",
+          "https://openalex.org/W2137407193",
+          "https://openalex.org/W2138627627",
+          "https://openalex.org/W2140636749",
+          "https://openalex.org/W2152211274",
+          "https://openalex.org/W2163362093",
+          "https://openalex.org/W2166034984",
+          "https://openalex.org/W2240668419",
+          "https://openalex.org/W2250521169",
+          "https://openalex.org/W2250539671",
+          "https://openalex.org/W2251157338",
+          "https://openalex.org/W2251622960",
+          "https://openalex.org/W2252215182",
+          "https://openalex.org/W2254361154",
+          "https://openalex.org/W2264517602",
+          "https://openalex.org/W2271840356",
+          "https://openalex.org/W2466511670",
+          "https://openalex.org/W2470673105",
+          "https://openalex.org/W2513378248",
+          "https://openalex.org/W2517194566",
+          "https://openalex.org/W2571563030"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: clinical text multiple input sources recurrent modules"
+        ],
+        "criteria": [],
+        "rrf": 0.014925373134328358,
+        "aliases": [
+          "https://openalex.org/W2740114211"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.53897,
+        "score": 1.53897
+      },
+      {
+        "id": "https://openalex.org/W2043955863",
+        "title": "Multinomial processing models of source monitoring.",
+        "doi": "https://doi.org/10.1037/0033-295x.97.4.548",
+        "year": 1990,
+        "abstract": "",
+        "authors": [
+          "William H. Batchelder",
+          "David M. Riefer"
+        ],
+        "venue": "Psychological Review",
+        "citations": 427,
+        "open_access": false,
+        "url": "https://doi.org/10.1037/0033-295x.97.4.548",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W127386183",
+          "https://openalex.org/W175606814",
+          "https://openalex.org/W1784695092",
+          "https://openalex.org/W1964052265",
+          "https://openalex.org/W1968110241",
+          "https://openalex.org/W1968302161",
+          "https://openalex.org/W1968873345",
+          "https://openalex.org/W1973593332",
+          "https://openalex.org/W1976275046",
+          "https://openalex.org/W1979382723",
+          "https://openalex.org/W1987405541",
+          "https://openalex.org/W1988032351",
+          "https://openalex.org/W1988158640",
+          "https://openalex.org/W1990588084",
+          "https://openalex.org/W1992805541",
+          "https://openalex.org/W2004138834",
+          "https://openalex.org/W2004211614",
+          "https://openalex.org/W2008936587",
+          "https://openalex.org/W2017456225",
+          "https://openalex.org/W2021953997",
+          "https://openalex.org/W2025816955",
+          "https://openalex.org/W2032260779",
+          "https://openalex.org/W2034068715",
+          "https://openalex.org/W2049633694",
+          "https://openalex.org/W2050676280",
+          "https://openalex.org/W2051078418",
+          "https://openalex.org/W2052710532",
+          "https://openalex.org/W2054164926",
+          "https://openalex.org/W2055894841",
+          "https://openalex.org/W2057674957",
+          "https://openalex.org/W2063473058",
+          "https://openalex.org/W2064206747",
+          "https://openalex.org/W2065734778",
+          "https://openalex.org/W2065898692",
+          "https://openalex.org/W2069031501",
+          "https://openalex.org/W2070306780",
+          "https://openalex.org/W2074673068",
+          "https://openalex.org/W2081985429",
+          "https://openalex.org/W2085724973",
+          "https://openalex.org/W2089235012"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?",
+          "coverage repair: each recurrent module is responsible for a single source of information"
+        ],
+        "criteria": [],
+        "rrf": 0.03252247488101534,
+        "aliases": [
+          "https://openalex.org/W2043955863"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.52331,
+        "score": 1.52331
+      },
+      {
+        "id": "https://openalex.org/W3201324897",
+        "title": "Temporal Relation Extraction in Clinical Texts: A Systematic Review",
+        "doi": "https://doi.org/10.1145/3462475",
+        "year": 2021,
+        "abstract": "Unstructured data in electronic health records, represented by clinical texts, are a vast source of healthcare information because they describe a patient's journey, including clinical findings, procedures, and information about the continuity of care. The publication of several studies on temporal relation extraction from clinical texts during the last decade and the realization of multiple shared tasks highlight the importance of this research theme. Therefore, we propose a review of temporal relation extraction in clinical texts. We analyzed 105 articles and verified that relations between events and document creation time, a coarse temporality type, were addressed with traditional machine learning–based models with few recent initiatives to push the state-of-the-art with deep learning–based models. For temporal relations between entities (event and temporal expressions) in the document, factors such as dataset imbalance because of candidate pair generation and task complexity directly affect the system's performance. The state-of-the-art resides on attention-based models, with contextualized word representations being fine-tuned for temporal relation extraction. However, further experiments and advances in the research topic are required until real-time clinical domain applications are released. Furthermore, most of the publications mainly reside on the same dataset, hindering the need for new annotation projects that provide datasets for different medical specialties, clinical text types, and even languages.",
+        "authors": [
+          "Yohan Bonescki Gumiel",
+          "Lucas Emanuel Silva e Oliveira",
+          "Vincent Claveau",
+          "Natalia Grabar",
+          "Emerson Cabrera Paraíso",
+          "Claudia Maria Cabral Moro",
+          "Déborah Ribeiro Carvalho"
+        ],
+        "venue": "ACM Computing Surveys",
+        "citations": 46,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3462475",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3462475",
+        "references": [
+          "https://openalex.org/W24127423",
+          "https://openalex.org/W55631637",
+          "https://openalex.org/W142564969",
+          "https://openalex.org/W283797413",
+          "https://openalex.org/W311004003",
+          "https://openalex.org/W758421572",
+          "https://openalex.org/W833343209",
+          "https://openalex.org/W942379102",
+          "https://openalex.org/W1126062418",
+          "https://openalex.org/W1152166452",
+          "https://openalex.org/W1451372127",
+          "https://openalex.org/W1550258693",
+          "https://openalex.org/W1557670553",
+          "https://openalex.org/W1594588115",
+          "https://openalex.org/W1628282653",
+          "https://openalex.org/W1656216251",
+          "https://openalex.org/W1674043708",
+          "https://openalex.org/W1737136247",
+          "https://openalex.org/W1744985803",
+          "https://openalex.org/W1752751552",
+          "https://openalex.org/W1850785958",
+          "https://openalex.org/W1890275775",
+          "https://openalex.org/W1897351414",
+          "https://openalex.org/W1913805045",
+          "https://openalex.org/W1944671275",
+          "https://openalex.org/W1964625659",
+          "https://openalex.org/W1974396003",
+          "https://openalex.org/W2004910511",
+          "https://openalex.org/W2011959271",
+          "https://openalex.org/W2013147209",
+          "https://openalex.org/W2016266742",
+          "https://openalex.org/W2018397720",
+          "https://openalex.org/W2042370452",
+          "https://openalex.org/W2048157132",
+          "https://openalex.org/W2057905685",
+          "https://openalex.org/W2065659988",
+          "https://openalex.org/W2099486982",
+          "https://openalex.org/W2101386052",
+          "https://openalex.org/W2104170928",
+          "https://openalex.org/W2108862644"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: clinical text multiple input sources recurrent modules"
+        ],
+        "criteria": [],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W3201324897"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.47217,
+        "score": 1.47217
+      },
+      {
+        "id": "https://openalex.org/W2769851464",
+        "title": "CLAMP – a toolkit for efficiently building customized clinical natural language processing pipelines",
+        "doi": "https://doi.org/10.1093/jamia/ocx132",
+        "year": 2017,
+        "abstract": "Existing general clinical natural language processing (NLP) systems such as MetaMap and Clinical Text Analysis and Knowledge Extraction System have been successfully applied to information extraction from clinical text. However, end users often have to customize existing systems for their individual tasks, which can require substantial NLP skills. Here we present CLAMP (Clinical Language Annotation, Modeling, and Processing), a newly developed clinical NLP toolkit that provides not only state-of-the-art NLP components, but also a user-friendly graphic user interface that can help users quickly build customized NLP pipelines for their individual applications. Our evaluation shows that the CLAMP default pipeline achieved good performance on named entity recognition and concept encoding. We also demonstrate the efficiency of the CLAMP graphic user interface in building customized, high-performance NLP pipelines with 2 use cases, extracting smoking status and lab test values. CLAMP is publicly available for research use, and we believe it is a unique asset for the clinical NLP community.",
+        "authors": [
+          "Ergin Soysal",
+          "Jingqi Wang",
+          "Min Jiang",
+          "Yonghui Wu",
+          "Serguei Pakhomov",
+          "Hongfang Liu",
+          "Hua Xu"
+        ],
+        "venue": "Journal of the American Medical Informatics Association",
+        "citations": 422,
+        "open_access": true,
+        "url": "https://doi.org/10.1093/jamia/ocx132",
+        "pdf_url": "https://academic.oup.com/jamia/article-pdf/25/3/331/24152062/ocx132.pdf",
+        "references": [
+          "https://openalex.org/W8550301",
+          "https://openalex.org/W34678172",
+          "https://openalex.org/W152117303",
+          "https://openalex.org/W191029809",
+          "https://openalex.org/W997324903",
+          "https://openalex.org/W1523813553",
+          "https://openalex.org/W1607983314",
+          "https://openalex.org/W1666538313",
+          "https://openalex.org/W1929032064",
+          "https://openalex.org/W2002514548",
+          "https://openalex.org/W2096252540",
+          "https://openalex.org/W2108454922",
+          "https://openalex.org/W2109206523",
+          "https://openalex.org/W2110866393",
+          "https://openalex.org/W2114039834",
+          "https://openalex.org/W2122402213",
+          "https://openalex.org/W2123545714",
+          "https://openalex.org/W2139865360",
+          "https://openalex.org/W2143902665",
+          "https://openalex.org/W2146089916",
+          "https://openalex.org/W2148349752",
+          "https://openalex.org/W2159636537",
+          "https://openalex.org/W2160987310",
+          "https://openalex.org/W2162364899",
+          "https://openalex.org/W2168041406",
+          "https://openalex.org/W2190333735",
+          "https://openalex.org/W2252051187",
+          "https://openalex.org/W2350106363",
+          "https://openalex.org/W2397636431",
+          "https://openalex.org/W2433185791",
+          "https://openalex.org/W2514033258",
+          "https://openalex.org/W2516535623",
+          "https://openalex.org/W2572083425",
+          "https://openalex.org/W2582146834",
+          "https://openalex.org/W2614459432"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: clinical NLP multiple recurrent modules information sources"
+        ],
+        "criteria": [],
+        "rrf": 0.014492753623188406,
+        "aliases": [
+          "https://openalex.org/W2769851464"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.46917,
+        "score": 1.46917
+      },
+      {
+        "id": "https://openalex.org/W2914069378",
+        "title": "Separate the grain from the chaff: make the best use of language and knowledge technologies to model textual medical data extracted from electronic health records",
+        "doi": null,
+        "year": 2013,
+        "abstract": "",
+        "authors": [
+          "Marie Dupuch",
+          "Frédérique Segond",
+          "André Bittar",
+          "Luca Dini",
+          "Lina Fatima Soualmia",
+          "Stéfan Jacques Darmoni",
+          "Quentin Gicquel",
+          "Marie-Hélène Metzger"
+        ],
+        "venue": null,
+        "citations": 7,
+        "open_access": false,
+        "url": "https://dissem.in/p/93052391/separate-the-grain-from-the-chaff-make-the-best-use-of-language-and-knowledge-technologies-to-model-textual-medical-data-extracted-from-electronic-health-records",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?"
+        ],
+        "criteria": [],
+        "rrf": 0.012658227848101266,
+        "aliases": [
+          "https://openalex.org/W2914069378"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.46682,
+        "score": 1.46682
+      },
+      {
+        "id": "https://openalex.org/W2787132559",
+        "title": "Explainable Prediction of Medical Codes from Clinical Text",
+        "doi": "https://doi.org/10.18653/v1/n18-1100",
+        "year": 2018,
+        "abstract": "Clinical notes are text documents that are created by clinicians for each patient encounter. They are typically accompanied by medical codes, which describe the diagnosis and treatment. Annotating these codes is labor intensive and error prone; furthermore, the connection between the codes and the text is not annotated, obscuring the reasons and details behind specific diagnoses and treatments. We present an attentional convolutional network that predicts medical codes from clinical text. Our method aggregates information across the document using a convolutional neural network, and uses an attention mechanism to select the most relevant segments for each of the thousands of possible codes. The method is accurate, achieving precision@8 of 0.71 and a Micro-F1 of 0.54, which are both better than the prior state of the art. Furthermore, through an interpretability evaluation by a physician, we show that the attention mechanism identifies meaningful explanations for each code assignment.",
+        "authors": [
+          "James Mullenbach",
+          "Sarah Wiegreffe",
+          "Jon D Duke",
+          "Jimeng Sun",
+          "Jacob Eisenstein"
+        ],
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "citations": 902,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/n18-1100",
+        "pdf_url": "https://www.aclweb.org/anthology/N18-1100.pdf",
+        "references": [
+          "https://openalex.org/W1775813496",
+          "https://openalex.org/W1832693441",
+          "https://openalex.org/W1843891098",
+          "https://openalex.org/W1974957625",
+          "https://openalex.org/W2012487908",
+          "https://openalex.org/W2113105800",
+          "https://openalex.org/W2113145584",
+          "https://openalex.org/W2113501338",
+          "https://openalex.org/W2118463056",
+          "https://openalex.org/W2131241448",
+          "https://openalex.org/W2153579005",
+          "https://openalex.org/W2211192759",
+          "https://openalex.org/W2251255855",
+          "https://openalex.org/W2257123346",
+          "https://openalex.org/W2260168650",
+          "https://openalex.org/W2264105282",
+          "https://openalex.org/W2282821441",
+          "https://openalex.org/W2396881363",
+          "https://openalex.org/W2402632249",
+          "https://openalex.org/W2440159969",
+          "https://openalex.org/W2470673105",
+          "https://openalex.org/W2509591188",
+          "https://openalex.org/W2576012086",
+          "https://openalex.org/W2617980815",
+          "https://openalex.org/W2737929083",
+          "https://openalex.org/W2751106951",
+          "https://openalex.org/W2755247101",
+          "https://openalex.org/W2757643185",
+          "https://openalex.org/W2768948924",
+          "https://openalex.org/W2769265955",
+          "https://openalex.org/W2900874631",
+          "https://openalex.org/W2963970792",
+          "https://openalex.org/W2964006392",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2964159778",
+          "https://openalex.org/W7097023696",
+          "https://openalex.org/W7098875388"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: clinical text multiple input sources recurrent modules"
+        ],
+        "criteria": [],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W2787132559"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.44191,
+        "score": 1.44191
+      },
+      {
+        "id": "https://openalex.org/W2168062679",
+        "title": "High throughput modularized NLP system for clinical text",
+        "doi": "https://doi.org/10.3115/1225753.1225760",
+        "year": 2005,
+        "abstract": "This paper presents the results of the development of a high throughput, real time modularized text analysis and information retrieval system that identifies clinically relevant entities in clinical notes, maps the entities to several standardized nomenclatures and makes them available for subsequent information retrieval and data mining. The performance of the system was validated on a small collection of 351 documents partitioned into 4 query topics and manually examined by 3 physicians and 3 nurse abstractors for relevance to the query topics. We find that simple key phrase searching results in 73% recall and 77% precision. A combination of NLP approaches to indexing improve the recall to 92%, while lowering the precision to 67%.",
+        "authors": [
+          "Serguei Pakhomov",
+          "James D. Buntrock",
+          "Patrick H. Duffy"
+        ],
+        "venue": null,
+        "citations": 30,
+        "open_access": true,
+        "url": "https://doi.org/10.3115/1225753.1225760",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.3115/1225753.1225760",
+        "references": [
+          "https://openalex.org/W152117303",
+          "https://openalex.org/W1504212872",
+          "https://openalex.org/W1950048153",
+          "https://openalex.org/W1967866551",
+          "https://openalex.org/W2007367068",
+          "https://openalex.org/W2164777277"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?"
+        ],
+        "criteria": [],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W2168062679"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.40908,
+        "score": 1.40908
+      },
+      {
+        "id": "https://openalex.org/W3017330637",
+        "title": "Protected Health Information filter (Philter): accurately and securely de-identifying free-text clinical notes",
+        "doi": "https://doi.org/10.1038/s41746-020-0258-y",
+        "year": 2020,
+        "abstract": "There is a great and growing need to ascertain what exactly is the state of a patient, in terms of disease progression, actual care practices, pathology, adverse events, and much more, beyond the paucity of data available in structured medical record data. Ascertaining these harder-to-reach data elements is now critical for the accurate phenotyping of complex traits, detection of adverse outcomes, efficacy of off-label drug use, and longitudinal patient surveillance. Clinical notes often contain the most detailed and relevant digital information about individual patients, the nuances of their diseases, the treatment strategies selected by physicians, and the resulting outcomes. However, notes remain largely unused for research because they contain Protected Health Information (PHI), which is synonymous with individually identifying data. Previous clinical note de-identification approaches have been rigid and still too inaccurate to see any substantial real-world use, primarily because they have been trained with too small medical text corpora. To build a new de-identification tool, we created the largest manually annotated clinical note corpus for PHI and develop a customizable open-source de-identification software called Philter (\"Protected Health Information filter\"). Here we describe the design and evaluation of Philter, and show how it offers substantial real-world improvements over prior methods.",
+        "authors": [
+          "Beau Norgeot",
+          "Kathleen Muenzen",
+          "Thomas A. Peterson",
+          "Xuancheng Fan",
+          "Benjamin Scott Glicksberg",
+          "Gundolf Schenk",
+          "Eugenia Rutenberg",
+          "Boris Oskotsky",
+          "Marina Sirota",
+          "Jinoos Yazdany",
+          "Gabriela Schmajuk",
+          "Dana Ludwig",
+          "Theodore C. Goldstein",
+          "Atul Janardhan Butte"
+        ],
+        "venue": "npj Digital Medicine",
+        "citations": 158,
+        "open_access": true,
+        "url": "https://doi.org/10.1038/s41746-020-0258-y",
+        "pdf_url": "https://www.nature.com/articles/s41746-020-0258-y.pdf",
+        "references": [
+          "https://openalex.org/W1034374084",
+          "https://openalex.org/W1995228216",
+          "https://openalex.org/W1997057722",
+          "https://openalex.org/W2013770071",
+          "https://openalex.org/W2015620729",
+          "https://openalex.org/W2065784179",
+          "https://openalex.org/W2096797897",
+          "https://openalex.org/W2115792042",
+          "https://openalex.org/W2146089916",
+          "https://openalex.org/W2151376632",
+          "https://openalex.org/W2160987310",
+          "https://openalex.org/W2161880183",
+          "https://openalex.org/W2162800060",
+          "https://openalex.org/W2164695063",
+          "https://openalex.org/W2190333735",
+          "https://openalex.org/W2317648909",
+          "https://openalex.org/W2327091741",
+          "https://openalex.org/W2346834216",
+          "https://openalex.org/W2433185791",
+          "https://openalex.org/W2621075239",
+          "https://openalex.org/W2767344512",
+          "https://openalex.org/W2786925566",
+          "https://openalex.org/W2906311950"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: clinical text multiple input sources recurrent modules"
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W3017330637"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.40037,
+        "score": 1.40037
+      }
+    ],
+    "usage": {
+      "api_calls": 8,
+      "cache_hits": 0,
+      "llm_calls": 6,
+      "models_used": [
+        "gemini-2.5-flash"
+      ]
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [
+      {
+        "id": "c2",
+        "text": "combines several recurrent modules"
+      }
+    ],
+    "repaired": true,
+    "warnings": [],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W7223109509",
+        "target": "https://openalex.org/W2888120268"
+      },
+      {
+        "source": "https://openalex.org/W4376617747",
+        "target": "https://openalex.org/W2552603742"
+      },
+      {
+        "source": "https://openalex.org/W2947903144",
+        "target": "https://openalex.org/W2769851464"
+      },
+      {
+        "source": "https://openalex.org/W2564408440",
+        "target": "https://openalex.org/W2168062679"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W2146089916",
+        "https://openalex.org/W2043955863",
+        "https://openalex.org/W256669079",
+        "https://openalex.org/W1495385950",
+        "https://openalex.org/W2168062679",
+        "https://openalex.org/W2329305497",
+        "https://openalex.org/W2552603742",
+        "https://openalex.org/W898365131",
+        "https://openalex.org/W2621240664",
+        "https://openalex.org/W2241687848",
+        "https://openalex.org/W2398152448",
+        "https://openalex.org/W4241698358",
+        "https://openalex.org/W2564408440",
+        "https://openalex.org/W2605194494",
+        "https://openalex.org/W4376617747",
+        "https://openalex.org/W1488358696",
+        "https://openalex.org/W2417315832",
+        "https://openalex.org/W306272353",
+        "https://openalex.org/W2914069378",
+        "https://openalex.org/W2412872104",
+        "https://openalex.org/W2203718738",
+        "https://openalex.org/W2126606354",
+        "https://openalex.org/W3006436363",
+        "https://openalex.org/W1589987964",
+        "https://openalex.org/W2804407992",
+        "https://openalex.org/W1446551804",
+        "https://openalex.org/W7115905422",
+        "https://openalex.org/W7149684708",
+        "https://openalex.org/W1510982661",
+        "https://openalex.org/W2612179579",
+        "https://openalex.org/W2336584121",
+        "https://openalex.org/W2804807351",
+        "https://openalex.org/W2275314631",
+        "https://openalex.org/W2766190233",
+        "https://openalex.org/W7239411378",
+        "https://openalex.org/W420810762",
+        "https://openalex.org/W3213905624",
+        "https://openalex.org/W7138893679",
+        "https://openalex.org/W1568906437",
+        "https://openalex.org/W7223109509"
+      ],
+      "rrf": [
+        "https://openalex.org/W7223109509",
+        "https://openalex.org/W2398152448",
+        "https://openalex.org/W2582664174",
+        "https://openalex.org/W198856637",
+        "https://openalex.org/W2612179579",
+        "https://openalex.org/W3165345393",
+        "https://openalex.org/W2146089916",
+        "https://openalex.org/W3003406981",
+        "https://openalex.org/W2890473174",
+        "https://openalex.org/W2064675550",
+        "https://openalex.org/W2990422126",
+        "https://openalex.org/W2043955863",
+        "https://openalex.org/W2988346595",
+        "https://openalex.org/W2415646068",
+        "https://openalex.org/W2970971581",
+        "https://openalex.org/W2787132559",
+        "https://openalex.org/W256669079",
+        "https://openalex.org/W4404341722",
+        "https://openalex.org/W328050751",
+        "https://openalex.org/W1614298861",
+        "https://openalex.org/W1495385950",
+        "https://openalex.org/W4286567174",
+        "https://openalex.org/W574716753",
+        "https://openalex.org/W2964110616",
+        "https://openalex.org/W3201324897",
+        "https://openalex.org/W2168062679",
+        "https://openalex.org/W4415357498",
+        "https://openalex.org/W7110481273",
+        "https://openalex.org/W1988494453",
+        "https://openalex.org/W3198980621",
+        "https://openalex.org/W2329305497",
+        "https://openalex.org/W4412933617",
+        "https://openalex.org/W62436715",
+        "https://openalex.org/W2168041406",
+        "https://openalex.org/W2740114211",
+        "https://openalex.org/W2552603742",
+        "https://openalex.org/W4200447348",
+        "https://openalex.org/W2072128103",
+        "https://openalex.org/W2947903144",
+        "https://openalex.org/W898365131",
+        "https://openalex.org/W4313558932",
+        "https://openalex.org/W4200421883",
+        "https://openalex.org/W73284561",
+        "https://openalex.org/W3080945644",
+        "https://openalex.org/W2621240664",
+        "https://openalex.org/W2769851464",
+        "https://openalex.org/W2073363049",
+        "https://openalex.org/W2888120268",
+        "https://openalex.org/W3017330637",
+        "https://openalex.org/W2241687848",
+        "https://openalex.org/W4367843743",
+        "https://openalex.org/W2911306751",
+        "https://openalex.org/W7126071",
+        "https://openalex.org/W2912324667",
+        "https://openalex.org/W4285128076",
+        "https://openalex.org/W7237285686",
+        "https://openalex.org/W2975249097",
+        "https://openalex.org/W4241698358",
+        "https://openalex.org/W4416953129",
+        "https://openalex.org/W185812877",
+        "https://openalex.org/W2564408440",
+        "https://openalex.org/W2605194494",
+        "https://openalex.org/W4376617747",
+        "https://openalex.org/W1488358696",
+        "https://openalex.org/W2417315832",
+        "https://openalex.org/W306272353",
+        "https://openalex.org/W2914069378",
+        "https://openalex.org/W2412872104"
+      ],
+      "rerank": [
+        "https://openalex.org/W7223109509",
+        "https://openalex.org/W4376617747",
+        "https://openalex.org/W2398152448",
+        "https://openalex.org/W2947903144",
+        "https://openalex.org/W2415646068",
+        "https://openalex.org/W2912324667",
+        "https://openalex.org/W2890473174",
+        "https://openalex.org/W2564408440",
+        "https://openalex.org/W4241698358",
+        "https://openalex.org/W2990422126",
+        "https://openalex.org/W3080945644",
+        "https://openalex.org/W4404341722",
+        "https://openalex.org/W2552603742",
+        "https://openalex.org/W2417315832",
+        "https://openalex.org/W2329305497",
+        "https://openalex.org/W2621240664",
+        "https://openalex.org/W2888120268",
+        "https://openalex.org/W3165345393",
+        "https://openalex.org/W2241687848",
+        "https://openalex.org/W2740114211",
+        "https://openalex.org/W2911306751",
+        "https://openalex.org/W2043955863",
+        "https://openalex.org/W4416953129",
+        "https://openalex.org/W3201324897",
+        "https://openalex.org/W2769851464",
+        "https://openalex.org/W2914069378",
+        "https://openalex.org/W2787132559",
+        "https://openalex.org/W2168062679",
+        "https://openalex.org/W3017330637",
+        "https://openalex.org/W898365131",
+        "https://openalex.org/W2412872104",
+        "https://openalex.org/W2605194494",
+        "https://openalex.org/W256669079",
+        "https://openalex.org/W2612179579",
+        "https://openalex.org/W2168041406",
+        "https://openalex.org/W3198980621",
+        "https://openalex.org/W306272353",
+        "https://openalex.org/W1495385950",
+        "https://openalex.org/W328050751",
+        "https://openalex.org/W2146089916",
+        "https://openalex.org/W4412933617",
+        "https://openalex.org/W198856637",
+        "https://openalex.org/W1488358696",
+        "https://openalex.org/W574716753",
+        "https://openalex.org/W3003406981",
+        "https://openalex.org/W2582664174",
+        "https://openalex.org/W62436715",
+        "https://openalex.org/W4367843743",
+        "https://openalex.org/W4200421883",
+        "https://openalex.org/W4286567174",
+        "https://openalex.org/W2975249097",
+        "https://openalex.org/W7110481273",
+        "https://openalex.org/W7237285686",
+        "https://openalex.org/W7126071",
+        "https://openalex.org/W185812877",
+        "https://openalex.org/W4313558932",
+        "https://openalex.org/W4415357498",
+        "https://openalex.org/W2072128103",
+        "https://openalex.org/W1988494453",
+        "https://openalex.org/W2964110616",
+        "https://openalex.org/W2064675550",
+        "https://openalex.org/W2073363049",
+        "https://openalex.org/W2988346595",
+        "https://openalex.org/W73284561",
+        "https://openalex.org/W4200447348",
+        "https://openalex.org/W1614298861",
+        "https://openalex.org/W2970971581",
+        "https://openalex.org/W4285128076"
+      ]
+    },
+    "candidate_index": {
+      "https://openalex.org/W3165345393": {
+        "title": "Modern Clinical Text Mining: A Guide and Review",
+        "year": 2021
+      },
+      "https://openalex.org/W2990422126": {
+        "title": "Towards unstructured mortality prediction with free-text clinical notes",
+        "year": 2020
+      },
+      "https://openalex.org/W2787132559": {
+        "title": "Explainable Prediction of Medical Codes from Clinical Text",
+        "year": 2018
+      },
+      "https://openalex.org/W7223109509": {
+        "title": "Exploring Recurrent-Depth Language Models for Multitask Clinical Text Processing",
+        "year": 2026
+      },
+      "https://openalex.org/W3201324897": {
+        "title": "Temporal Relation Extraction in Clinical Texts: A Systematic Review",
+        "year": 2021
+      },
+      "https://openalex.org/W3198980621": {
+        "title": "A Survey on Recent Named Entity Recognition and Relationship Extraction Techniques on Clinical Texts",
+        "year": 2021
+      },
+      "https://openalex.org/W2740114211": {
+        "title": "Learning local and global contexts using a convolutional recurrent network model for relation classification in biomedical text",
+        "year": 2017
+      },
+      "https://openalex.org/W2947903144": {
+        "title": "A study of deep learning approaches for medication and adverse drug event extraction from clinical text",
+        "year": 2019
+      },
+      "https://openalex.org/W3080945644": {
+        "title": "Relation Extraction From Biomedical and Clinical Text: Unified Multitask Learning Framework",
+        "year": 2020
+      },
+      "https://openalex.org/W3017330637": {
+        "title": "Protected Health Information filter (Philter): accurately and securely de-identifying free-text clinical notes",
+        "year": 2020
+      },
+      "https://openalex.org/W2912324667": {
+        "title": "Integrating shortest dependency path and sentence sequence into a deep learning framework for relation extraction in clinical text",
+        "year": 2019
+      },
+      "https://openalex.org/W2582664174": {
+        "title": "Natural language processing in mental health applications using non-clinical texts",
+        "year": 2017
+      },
+      "https://openalex.org/W3043393490": {
+        "title": "Extraction of temporal relations from clinical free text: A systematic review of current approaches",
+        "year": 2020
+      },
+      "https://openalex.org/W198856637": {
+        "title": "DEVELOPING A CLINICAL LINGUISTIC FRAMEWORK FOR PROBLEM LIST GENERATION FROM CLINICAL TEXT",
+        "year": 2014
+      },
+      "https://openalex.org/W4392976136": {
+        "title": "De-identification of clinical free text using natural language processing: A systematic review of current approaches",
+        "year": 2024
+      },
+      "https://openalex.org/W2928459335": {
+        "title": "Automatically extracting relations between clinical findingand treatment from clinical texts",
+        "year": 2019
+      },
+      "https://openalex.org/W4223898079": {
+        "title": "TAAM: Topic-aware abstractive arabic text summarisation using deep recurrent neural networks",
+        "year": 2022
+      },
+      "https://openalex.org/W2899959358": {
+        "title": "Evaluation of Named Entity Recognition Algorithms Using Clinical Text Data",
+        "year": 2018
+      },
+      "https://openalex.org/W4408558912": {
+        "title": "Clinical Text Generation: Are We There Yet?",
+        "year": 2025
+      },
+      "https://openalex.org/W4391094305": {
+        "title": "Extraction of Medication and Temporal Relation from Clinical Text using Neural Language Models",
+        "year": 2023
+      },
+      "https://openalex.org/W2144940507": {
+        "title": "Mutual exclusivity analysis identifies oncogenic network modules",
+        "year": 2011
+      },
+      "https://openalex.org/W3123984549": {
+        "title": "Hybrid Deep Learning for Medication-Related Information Extraction From Clinical Texts in French: MedExt Algorithm Development Study",
+        "year": 2021
+      },
+      "https://openalex.org/W4389814305": {
+        "title": "Beyond Accuracy: Automated De-Identification of Large Real-World Clinical Text Datasets",
+        "year": 2023
+      },
+      "https://openalex.org/W4293790350": {
+        "title": "Textwash -- automated open-source text anonymisation",
+        "year": 2022
+      },
+      "https://openalex.org/W4383911975": {
+        "title": "The Value of Numbers in Clinical Text Classification",
+        "year": 2023
+      },
+      "https://openalex.org/W4361011561": {
+        "title": "An End-to-End Natural Language Processing System for Automatically Extracting Radiation Therapy Events From Clinical Texts",
+        "year": 2023
+      },
+      "https://openalex.org/W2946276693": {
+        "title": "Categorization of free-text drug orders using character-level recurrent neural networks",
+        "year": 2019
+      },
+      "https://openalex.org/W2564757993": {
+        "title": "Low-resource OCR error detection and correction in French Clinical Texts",
+        "year": 2016
+      },
+      "https://openalex.org/W3095092693": {
+        "title": "Clinical concept extraction using transformers",
+        "year": 2020
+      },
+      "https://openalex.org/W2898916575": {
+        "title": "Self-training improves Recurrent Neural Networks performance for Temporal Relation Extraction",
+        "year": 2018
+      },
+      "https://openalex.org/W4404815081": {
+        "title": "This Patient Looks Like That Patient: Prototypical Networks for Interpretable Diagnosis Prediction from Clinical Text",
+        "year": 2022
+      },
+      "https://openalex.org/W2612179579": {
+        "title": "Methods and techniques for clinical text modeling and analytics",
+        "year": 2017
+      },
+      "https://openalex.org/W3165758739": {
+        "title": "Hybrid deep learning model using recurrent neural network and gated recurrent unit for heart disease prediction",
+        "year": 2021
+      },
+      "https://openalex.org/W2993436875": {
+        "title": "Applying a deep learning-based sequence labeling approach to detect attributes of medical concepts in clinical text",
+        "year": 2019
+      },
+      "https://openalex.org/W4412094200": {
+        "title": "A recurrent multimodal sparse transformer framework for gastrointestinal disease classification",
+        "year": 2025
+      },
+      "https://openalex.org/W4402683887": {
+        "title": "Overview of the First Shared Task on Clinical Text Generation: RRG24 and “Discharge Me!”",
+        "year": 2024
+      },
+      "https://openalex.org/W3086767710": {
+        "title": "Clinical Context–Aware Biomedical Text Summarization Using Deep Neural Network: Model Development and Validation",
+        "year": 2020
+      },
+      "https://openalex.org/W2152858728": {
+        "title": "An integrative characterization of recurrent molecular aberrations in glioblastoma genomes",
+        "year": 2013
+      },
+      "https://openalex.org/W4223929255": {
+        "title": "A Comparative Evaluation Of Transformer Models For De-Identification Of Clinical Text Data",
+        "year": 2022
+      },
+      "https://openalex.org/W4376959317": {
+        "title": "Knowledge guided multi-filter residual convolutional neural network for ICD coding from clinical text",
+        "year": 2023
+      },
+      "https://openalex.org/W2146089916": {
+        "title": "Mayo clinical Text Analysis and Knowledge Extraction System (cTAKES): architecture, component evaluation and applications",
+        "year": 2010
+      },
+      "https://openalex.org/W2043955863": {
+        "title": "Multinomial processing models of source monitoring.",
+        "year": 1990
+      },
+      "https://openalex.org/W256669079": {
+        "title": "Evaluating measures of redundancy in clinical texts.",
+        "year": 2011
+      },
+      "https://openalex.org/W1495385950": {
+        "title": "Mining free-text medical records.",
+        "year": 2001
+      },
+      "https://openalex.org/W2168062679": {
+        "title": "High throughput modularized NLP system for clinical text",
+        "year": 2005
+      },
+      "https://openalex.org/W2329305497": {
+        "title": "An automated knowledge-based textual summarization system for longitudinal, multivariate clinical data",
+        "year": 2016
+      },
+      "https://openalex.org/W2552603742": {
+        "title": "Clinical Natural Language Processing in 2015: Leveraging the Variety of Texts of Clinical Interest",
+        "year": 2016
+      },
+      "https://openalex.org/W898365131": {
+        "title": "Open Source Clinical NLP - More than Any Single System.",
+        "year": 2014
+      },
+      "https://openalex.org/W2621240664": {
+        "title": "Clinical Word Sense Disambiguation with Interactive Search and Classification.",
+        "year": 2016
+      },
+      "https://openalex.org/W2241687848": {
+        "title": "A corpus for research in text processing for evidence based medicine",
+        "year": 2015
+      },
+      "https://openalex.org/W2398152448": {
+        "title": "Natural Language Processing and Data Mining for Clinical Text",
+        "year": 2015
+      },
+      "https://openalex.org/W4241698358": {
+        "title": "Integration of Multiple Sources of Information in Language Processing",
+        "year": 1996
+      },
+      "https://openalex.org/W2564408440": {
+        "title": "Information Extraction from Clinical Text using NLP and Machine Learning: Issues and Opportunities",
+        "year": 2016
+      },
+      "https://openalex.org/W2605194494": {
+        "title": "An Ensemble Model of Clinical Information Extraction and Information Retrieval for Clinical Decision Support.",
+        "year": 2016
+      },
+      "https://openalex.org/W4376617747": {
+        "title": "Optimizing healthcare system by amalgamation of text processing and deep learning: a systematic review",
+        "year": 2023
+      },
+      "https://openalex.org/W1488358696": {
+        "title": "From Text to Knowledge: a Unifying Document-Centered View of Analyzed Medical Language",
+        "year": 1998
+      },
+      "https://openalex.org/W2417315832": {
+        "title": "Free text processing in clinical documentation.",
+        "year": 1982
+      },
+      "https://openalex.org/W306272353": {
+        "title": "Modular Text Processing System Based on the SPECIALIST Lexicon and Lexical Tools",
+        "year": 1998
+      },
+      "https://openalex.org/W2914069378": {
+        "title": "Separate the grain from the chaff: make the best use of language and knowledge technologies to model textual medical data extracted from electronic health records",
+        "year": 2013
+      },
+      "https://openalex.org/W2412872104": {
+        "title": "Combining menus with natural language processing in recording medical data.",
+        "year": 1988
+      },
+      "https://openalex.org/W2203718738": {
+        "title": "Integration of Sequence of Computational Modules Dedicated to Text Analysis: A Combinatory Typed Approach",
+        "year": 2013
+      },
+      "https://openalex.org/W2126606354": {
+        "title": "Techniques for managing collections of interrelated text modules",
+        "year": 1999
+      },
+      "https://openalex.org/W3006436363": {
+        "title": "Natural Language Processing and Data Mining for Clinical Text",
+        "year": 2015
+      },
+      "https://openalex.org/W1589987964": {
+        "title": "Natural Language Processingwith Modular Neural Networks and Distributed Lexicon",
+        "year": 1991
+      },
+      "https://openalex.org/W2804407992": {
+        "title": "Applications of Clinical Text Mining",
+        "year": 2018
+      },
+      "https://openalex.org/W1446551804": {
+        "title": "Extraction of Medical Information from Textual Sources: A Statistical Variant of the Boundary Word Method",
+        "year": 1997
+      },
+      "https://openalex.org/W7115905422": {
+        "title": "Improving Natural Language Processing Methods for Unstructured Clinical Data Reuse",
+        "year": 2025
+      },
+      "https://openalex.org/W7149684708": {
+        "title": "Utilisation secondaire des données textuelles hospitalières : le défi des biais et de la reproductibilité",
+        "year": 2020
+      },
+      "https://openalex.org/W1510982661": {
+        "title": "A toolset for medical text processing.",
+        "year": 2000
+      },
+      "https://openalex.org/W2336584121": {
+        "title": "Medical language processing applied to extract clinical information from Dutch medical documents.",
+        "year": 1998
+      },
+      "https://openalex.org/W2804807351": {
+        "title": "Basic Building Blocks for Clinical Text Processing",
+        "year": 2018
+      },
+      "https://openalex.org/W2275314631": {
+        "title": "Importance of Sources using the Repeated Fusion Method",
+        "year": 2015
+      },
+      "https://openalex.org/W2766190233": {
+        "title": "A Multi API approach for Natural Language Processing in Unstructured Clinical Documents",
+        "year": 2017
+      },
+      "https://openalex.org/W7239411378": {
+        "title": "Extraction et représentation de la connaissance tirée de textes médicaux",
+        "year": 1994
+      },
+      "https://openalex.org/W420810762": {
+        "title": "Extraction of Clinical Information from Narrative Medical Records Using Natural Language Processing",
+        "year": 1997
+      },
+      "https://openalex.org/W3213905624": {
+        "title": "Interacting Knowledge Sources, Inspection and Analysis: Case-studies on Biomedical text processing",
+        "year": 2021
+      },
+      "https://openalex.org/W7138893679": {
+        "title": "A Comprehensive Survey of Multimodal Reasoning Techniques for Medical Diagnosis and Clinical Decision Support",
+        "year": 2026
+      },
+      "https://openalex.org/W1568906437": {
+        "title": "A framework to extract, interpret and structure clinical information from free-texts",
+        "year": 2007
+      },
+      "https://openalex.org/W3003406981": {
+        "title": "SemClinBr - a multi-institutional and multi-specialty semantically annotated corpus for Portuguese clinical NLP tasks",
+        "year": 2022
+      },
+      "https://openalex.org/W2988346595": {
+        "title": "ERASER: A Benchmark to Evaluate Rationalized NLP Models",
+        "year": 2020
+      },
+      "https://openalex.org/W4404341722": {
+        "title": "NLP for Analyzing Electronic Health Records and Clinical Notes in Cancer Research: A Review",
+        "year": 2025
+      },
+      "https://openalex.org/W4286567174": {
+        "title": "“Note Bloat” impacts deep learning-based NLP models for clinical prediction tasks",
+        "year": 2022
+      },
+      "https://openalex.org/W4415357498": {
+        "title": "The Role of Natural Language Processing (NLP) in Business Intelligence (BI) for Clinical Decision Support",
+        "year": 2019
+      },
+      "https://openalex.org/W4412933617": {
+        "title": "NLP-driven extraction of clinical insights from unstructured EHR data",
+        "year": 2021
+      },
+      "https://openalex.org/W4313558932": {
+        "title": "End-to-End Transformer-Based Models in Textual-Based NLP",
+        "year": 2023
+      },
+      "https://openalex.org/W2769851464": {
+        "title": "CLAMP – a toolkit for efficiently building customized clinical natural language processing pipelines",
+        "year": 2017
+      },
+      "https://openalex.org/W4367843743": {
+        "title": "Heart disease risk factors detection from electronic health records using advanced NLP and deep learning techniques",
+        "year": 2023
+      },
+      "https://openalex.org/W4285128076": {
+        "title": "Proceedings of NLP Power! The First Workshop on Efficient Benchmarking in NLP",
+        "year": 2022
+      },
+      "https://openalex.org/W4416953129": {
+        "title": "Statistical NLP for Optimization of Clinical Trial Success Prediction in Pharmaceutical R&D",
+        "year": 2025
+      },
+      "https://openalex.org/W4385571311": {
+        "title": "Replace and Report: NLP Assisted Radiology Report Generation",
+        "year": 2023
+      },
+      "https://openalex.org/W7203453052": {
+        "title": "Development and open-source release of a multi-cancer module for structuring pathology reports",
+        "year": 2026
+      },
+      "https://openalex.org/W7239494533": {
+        "title": "AUEB NLP Group at ImageCLEFmedical Caption 2025",
+        "year": 2025
+      },
+      "https://openalex.org/W4281263550": {
+        "title": "Negation and Speculation in NLP: A Survey, Corpora, Methods, and Applications",
+        "year": 2022
+      },
+      "https://openalex.org/W2125741437": {
+        "title": "Applying Natural Language Processing to Clinical Information Retrieval",
+        "year": 2014
+      },
+      "https://openalex.org/W4411119742": {
+        "title": "On Behalf of the Stakeholders: Trends in NLP Model Interpretability in the Era of LLMs",
+        "year": 2025
+      },
+      "https://openalex.org/W7115094321": {
+        "title": "Transforming Unstructured Clinical Data into Structured Form Using NLP For Predictive Cardiovascular Disease Diagnostics",
+        "year": 2025
+      },
+      "https://openalex.org/W4414829596": {
+        "title": "Social Media Misinformation Detection NLP Approaches for Risk",
+        "year": 2024
+      },
+      "https://openalex.org/W4385571622": {
+        "title": "The Decades Progress on Code-Switching Research in NLP: A Systematic Survey on Trends and Challenges",
+        "year": 2023
+      },
+      "https://openalex.org/W2799520455": {
+        "title": "Biomedical Term Extraction: NLP Techniques in Computational Medicine",
+        "year": 2019
+      },
+      "https://openalex.org/W4414317303": {
+        "title": "The word and the way: strategies for domain-specific BERT pre-training in German medical NLP",
+        "year": 2026
+      },
+      "https://openalex.org/W4224250031": {
+        "title": "NLP Review: Architectures, Techniques, Applications and Challenges",
+        "year": 2022
+      },
+      "https://openalex.org/W7128449701": {
+        "title": "Twitter Sentimental Analysis Using NLP",
+        "year": 2026
+      },
+      "https://openalex.org/W7224172703": {
+        "title": "Proceedings of the 10th Widening NLP Workshop",
+        "year": 2026
+      },
+      "https://openalex.org/W4407124164": {
+        "title": "Explainability in Practice: A Survey of Explainable NLP Across Various Domains",
+        "year": 2025
+      },
+      "https://openalex.org/W4379057112": {
+        "title": "Research on named entity recognition of adverse drug reactions based on NLP and deep learning",
+        "year": 2023
+      },
+      "https://openalex.org/W7166829786": {
+        "title": "Opportunities and Challenges of LLMs in Education: An NLP Perspective",
+        "year": 2026
+      },
+      "https://openalex.org/W4417457716": {
+        "title": "Balancing Model Complexity and Clinical Deployability in Deep Learning for Sociodemographic Information Extraction",
+        "year": 2025
+      },
+      "https://openalex.org/W7128538740": {
+        "title": "DISEASE DETECTION AND PREVENTION USING NLP AND BIG DATA ANALYTICS",
+        "year": 2025
+      },
+      "https://openalex.org/W4229633262": {
+        "title": "Proceedings of the Workshop on Deep Learning Approaches for Low-Resource NLP",
+        "year": 2018
+      },
+      "https://openalex.org/W2799607375": {
+        "title": "Deep Bidirectional Recurrent Neural Networks as End-To-End Models for Smoking Status Extraction from Clinical Notes in Spanish",
+        "year": 2018
+      },
+      "https://openalex.org/W4385574284": {
+        "title": "Proceedings of the Second Workshop on NLP for Positive Impact (NLP4PI)",
+        "year": 2022
+      },
+      "https://openalex.org/W4292372243": {
+        "title": "Analysis of Bias in NLP Models With Regression and Effect Sizes",
+        "year": 2022
+      },
+      "https://openalex.org/W7153294318": {
+        "title": "NLP-Driven Benefits Interpretation Engine for Personalized Member Communication",
+        "year": 2022
+      },
+      "https://openalex.org/W4386056906": {
+        "title": "A cross-institutional evaluation on breast cancer phenotyping NLP algorithms on electronic health records",
+        "year": 2023
+      },
+      "https://openalex.org/W7162034005": {
+        "title": "AI-Powered Prediction System Using NLP and Deep Learning",
+        "year": 2026
+      },
+      "https://openalex.org/W2890473174": {
+        "title": "Consulting with NLP: Neuro-Linguistic Programming in the Medical Consultation",
+        "year": 2002
+      },
+      "https://openalex.org/W2415646068": {
+        "title": "Closing the Gap between NLP Research and Clinical Practice",
+        "year": 2010
+      },
+      "https://openalex.org/W328050751": {
+        "title": "From learning modules to clinical practice.",
+        "year": 1977
+      },
+      "https://openalex.org/W574716753": {
+        "title": "The Clinical Effectiveness of Neurolinguistic Programming: A Critical Appraisal",
+        "year": 2013
+      },
+      "https://openalex.org/W7110481273": {
+        "title": "Clinician Training",
+        "year": 2021
+      },
+      "https://openalex.org/W62436715": {
+        "title": "Modules in child nursing instruction.",
+        "year": 1975
+      },
+      "https://openalex.org/W4200447348": {
+        "title": "The rationale for a clinical evidence base",
+        "year": 2021
+      },
+      "https://openalex.org/W4200421883": {
+        "title": "Neurolinguistic Programming in Clinical Settings: Theory and Evidence-Based Practice",
+        "year": 2021
+      },
+      "https://openalex.org/W2073363049": {
+        "title": "The Neuro-Linguistic Programming Treatment Approach",
+        "year": 1987
+      },
+      "https://openalex.org/W2911306751": {
+        "title": "Clinical NLP and the data dilemma",
+        "year": 2012
+      },
+      "https://openalex.org/W7237285686": {
+        "title": "Neuro-Linguistic Programming for the Treatment of Adults with Post-Traumatic Stress Disorder, General Anxiety Disorder, or Depression: A Review of Clinical Effectiveness and Guidelines",
+        "year": 2014
+      },
+      "https://openalex.org/W185812877": {
+        "title": "Neurolinguistic programming: a systematic approach to change.",
+        "year": 1984
+      },
+      "https://openalex.org/W2411997935": {
+        "title": "Consulting with NLP: Neuro-linguistic programming in the medical consultationConsulting with NLP: Neuro-linguistic programming in the medical consultation Lewis Walker Radcliffe medical press £27.50 300 1857759958 1857759958",
+        "year": 2004
+      },
+      "https://openalex.org/W4391983715": {
+        "title": "Evidence-based simulation: Fostering competency through structured and multisource feedback",
+        "year": 2024
+      },
+      "https://openalex.org/W64444736": {
+        "title": "Neurolinguistisches Programmieren (NLP)",
+        "year": 2000
+      },
+      "https://openalex.org/W2162694621": {
+        "title": "NEURO‐LINGUISTIC PROGRAMMING™ AND FAMILY THERAPY*",
+        "year": 1983
+      },
+      "https://openalex.org/W2399409328": {
+        "title": "Helping staff nurses use learning modules.",
+        "year": 1983
+      },
+      "https://openalex.org/W2410338933": {
+        "title": "A model for psychiatric nurses in working with clients who have multiple personality disorder (MPD).",
+        "year": 1988
+      },
+      "https://openalex.org/W1553313": {
+        "title": "An Introduction to Underlying Concepts of Neuro-Linguistic Programming™",
+        "year": 1985
+      },
+      "https://openalex.org/W4297948328": {
+        "title": "Modular nursing.",
+        "year": 1978
+      },
+      "https://openalex.org/W196168648": {
+        "title": "NLP communication model (neurolinguistic programming)--practical application. Opening up inner power sources and helping others with it",
+        "year": 1991
+      },
+      "https://openalex.org/W2412352608": {
+        "title": "A clinical ladder for NNPs.",
+        "year": 1998
+      },
+      "https://openalex.org/W4200010425": {
+        "title": "How clients 'do' their problems: NLP can help you do the \"briefest\" therapy",
+        "year": 2007
+      },
+      "https://openalex.org/W4233714526": {
+        "title": "Treatment Modules",
+        "year": 2002
+      },
+      "https://openalex.org/W2319619283": {
+        "title": "Neurology/Psychiatry Clerkship Cases: “I Need More Vicodin!”",
+        "year": 2007
+      },
+      "https://openalex.org/W4200520387": {
+        "title": "The future of NLP research",
+        "year": 2021
+      },
+      "https://openalex.org/W2413741619": {
+        "title": "A module system in nurse education.",
+        "year": 1973
+      },
+      "https://openalex.org/W265751366": {
+        "title": "A Modular Access Database for Psychiatry.",
+        "year": 1996
+      },
+      "https://openalex.org/W2196382120": {
+        "title": "E-learning Modules for Clinical Teachers.",
+        "year": 2010
+      },
+      "https://openalex.org/W1512386781": {
+        "title": "Mesa redonda sobre Neurolépticos (NLP) de larga acción",
+        "year": 1978
+      },
+      "https://openalex.org/W7240512564": {
+        "title": "Clinical studies of recurrent nerve paralysis",
+        "year": 1982
+      },
+      "https://openalex.org/W70082846": {
+        "title": "Ich sage doch nur, was ich meine ...",
+        "year": 2004
+      },
+      "https://openalex.org/W4290010872": {
+        "title": "MANIFEST AND LATENT CONTENT IN COMMUNICATION: genesis of an instructional module in psychiatric nursing",
+        "year": 1978
+      },
+      "https://openalex.org/W7220300594": {
+        "title": "Neuro-Linguistic Programming: A Low-Risk, Patient-Centered Adjunct for 21st -Century Rehabilitation: Patient-Centered NLP in Rehabilitation",
+        "year": 2025
+      },
+      "https://openalex.org/W2326676474": {
+        "title": "Modular nursing: partners in professional practice.",
+        "year": 1990
+      },
+      "https://openalex.org/W2967437129": {
+        "title": "Addictions. Clinical psychology: a modular course.",
+        "year": 2012
+      },
+      "https://openalex.org/W2282242873": {
+        "title": "Neuro-linguistic programming (NLP)",
+        "year": 2011
+      },
+      "https://openalex.org/W2799975355": {
+        "title": "University Library: Health Research Readiness Modules: Module A: Sources of Information",
+        "year": 2018
+      },
+      "https://openalex.org/W617058422": {
+        "title": "16-152 NLP (Neuro-Linguistic Programming : 神経言語プ口グラミング)スキルの臨床応用とその効果についての研究(養育不全・ネグレクト・虐待,一般演題(ポスター発表),近未来医療を担う心身医学,第1回日本心身医学5学会合同集会)",
+        "year": 2009
+      },
+      "https://openalex.org/W2376039072": {
+        "title": "Neuro-linguistic Programming:A Model of Communication",
+        "year": 2004
+      },
+      "https://openalex.org/W2064675550": {
+        "title": "Long Short-Term Memory",
+        "year": 1997
+      },
+      "https://openalex.org/W2970971581": {
+        "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+        "year": 2019
+      },
+      "https://openalex.org/W1614298861": {
+        "title": "Efficient Estimation of Word Representations in Vector Space",
+        "year": 2013
+      },
+      "https://openalex.org/W2964110616": {
+        "title": "Transformer-XL: Attentive Language Models beyond a Fixed-Length Context",
+        "year": 2019
+      },
+      "https://openalex.org/W1988494453": {
+        "title": "The Parkinson Progression Marker Initiative (PPMI)",
+        "year": 2011
+      },
+      "https://openalex.org/W2168041406": {
+        "title": "2010 i2b2/VA challenge on concepts, assertions, and relations in clinical text",
+        "year": 2011
+      },
+      "https://openalex.org/W2072128103": {
+        "title": "Learning Deep Architectures for AI",
+        "year": 2009
+      },
+      "https://openalex.org/W73284561": {
+        "title": "The healthcare cost and utilization project: an overview.",
+        "year": 2002
+      },
+      "https://openalex.org/W2888120268": {
+        "title": "Lessons from Natural Language Inference in the Clinical Domain",
+        "year": 2018
+      },
+      "https://openalex.org/W7126071": {
+        "title": "Interface Terminologies: Facilitating Direct Entry of Clinical Data into Electronic Health Record Systems",
+        "year": 2006
+      },
+      "https://openalex.org/W2975249097": {
+        "title": "Cohort selection for clinical trials: n2c2 2018 shared task track 1",
+        "year": 2019
+      },
+      "https://openalex.org/W169849560": {
+        "title": "Recurrent Neural Networks",
+        "year": 2013
+      },
+      "https://openalex.org/W154724608": {
+        "title": "The logical and extrinsic sources of modularity.",
+        "year": 1992
+      },
+      "https://openalex.org/W2286263438": {
+        "title": "Reconstruction of Regulatory Modules Based on Heterogeneous Data Sources (Reconstructie van regulatorische modules op basis van heterogene databronnen)",
+        "year": 2008
+      },
+      "https://openalex.org/W2999623015": {
+        "title": "Dual-module Inference for Efficient Recurrent Neural Networks",
+        "year": 2019
+      },
+      "https://openalex.org/W804345607": {
+        "title": "The modular ghost in the recurrent connection machine: Where is the modular mind in a brain full of recurrent connectivity?",
+        "year": 2010
+      },
+      "https://openalex.org/W2750916472": {
+        "title": "Thalamus Gated Recurrent Modules",
+        "year": 2017
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": true,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T03:57:45.369025+00:00",
+      "step": "retrieve",
+      "message": "0 papers from arXiv",
+      "query": "clinical text multiple input sources recurrent modules",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:57:48.106592+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "clinical text multiple input sources recurrent modules",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:57:50.767954+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Can you suggest research that deals with the multiple input sources in clinical text processing by combining several recurrent modules which are each responsible for a single source of information?",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:57:51.747859+00:00",
+      "step": "retrieve",
+      "message": "0 papers from arXiv",
+      "query": "clinical NLP multiple recurrent modules information sources",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:57:54.335296+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "clinical NLP multiple recurrent modules information sources",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:57:57.023347+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "clinical NLP multiple recurrent modules information sources",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:58:26.311251+00:00",
+      "step": "rank",
+      "message": "Ranked 65 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:58:28.124253+00:00",
+      "step": "citations",
+      "message": "Explored 18 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T03:58:34.258658+00:00",
+      "step": "rank",
+      "message": "Ranked 68 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:58:34.271699+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:58:43.162645+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:58:50.254644+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:58:58.585798+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:59:02.667843+00:00",
+      "step": "repair",
+      "message": "Targeted a criterion with no supported match: each recurrent module is responsible for a single source of information",
+      "query": "clinical text multiple input sources recurrent modules each recurrent module is responsible for a single source of information",
+      "candidates": 40
+    },
+    {
+      "at": "2026-12-05T03:59:03.480612+00:00",
+      "step": "rank",
+      "message": "Ranked 69 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:59:03.492640+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:59:03.503153+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:59:07.958379+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:59:16.185578+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:59:16.214736+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T03:59:16.231907+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 91.8
+    }
+  ],
+  "feedback": {},
+  "task_id": "litsearch-111",
+  "elapsed_seconds": 96.66
+}

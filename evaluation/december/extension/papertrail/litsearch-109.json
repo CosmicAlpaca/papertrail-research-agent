@@ -1,0 +1,3837 @@
+{
+  "id": "b170a7a9-bb4d-4937-af8a-821ac3d0e9d3",
+  "created_at": "2026-12-05T03:56:01.719101+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?",
+      "queries": [
+        "automatic prompt engineering input output",
+        "LLM prompt optimization input output pairs",
+        "LLM template generation input output"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "Uses an LLM to generate or optimize prompts or templates"
+        },
+        {
+          "id": "c2",
+          "text": "Uses task input/output pairs to generate prompts"
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "gemini-3.6-flash"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://arxiv.org/abs/2506.19773",
+        "arxiv_id": "2506.19773",
+        "title": "Automatic Prompt Optimization for Knowledge Graph Construction: Insights from an Empirical Study",
+        "abstract": "A KG represents a network of entities and illustrates relationships between them. KGs are used for various applications, including semantic search and discovery, reasoning, decision-making, natural language processing, machine learning, and recommendation systems. Triple (subject-relation-object) extraction from text is the fundamental building block of KG construction and has been widely studied, for example, in early benchmarks such as ACE 2002 to more recent ones, such as WebNLG 2020, REBEL and SynthIE. While the use of LLMs is explored for KG construction, handcrafting reasonable task-specific prompts for LLMs is a labour-intensive exercise and can be brittle due to subtle changes in the LLM models employed. Recent work in NLP tasks (e.g. autonomy generation) uses automatic prompt optimization/engineering to address this challenge by generating optimal or near-optimal task-specific prompts given input-output examples. This empirical study explores the application of automatic prompt optimization for the triple extraction task using experimental benchmarking. We evaluate different settings by changing (a) the prompting strategy, (b) the LLM being used for prompt optimization and task execution, (c) the number of canonical relations in the schema (schema complexity), (d) the length and diversity of input text, (e) the metric used to drive the prompt optimization, and (f) the dataset being used for training and testing. We evaluate three different automatic prompt optimizers, namely, DSPy, APE, and TextGrad and use two different triple extraction datasets, SynthIE and REBEL. Through rigorous empirical evaluation, our main contribution highlights that automatic prompt optimization techniques can generate reasonable prompts similar to humans for triple extraction. In turn, these optimized prompts achieve improved results, particularly with increasing schema complexity and text size.",
+        "year": 2025,
+        "published": "2025-06-24T16:38:49Z",
+        "authors": [
+          "Nandana Mihindukulasooriya",
+          "Niharika S. D'Souza",
+          "Faisal Chowdhury",
+          "Horst Samulowitz"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2506.19773",
+        "pdf_url": "https://arxiv.org/pdf/2506.19773",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: automatic prompt engineering input output"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "Recent work in NLP tasks (e.g. autonomy generation) uses automatic prompt optimization/engineering to address this challenge by generating optimal or near-optimal task-specific prompts given input-output examples.",
+            "quote_verified": true,
+            "reason": "The paper discusses automatic prompt optimization to generate task-specific prompts."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Recent work in NLP tasks (e.g. autonomy generation) uses automatic prompt optimization/engineering to address this challenge by generating optimal or near-optimal task-specific prompts given input-output examples.",
+            "quote_verified": true,
+            "reason": "The text explicitly mentions generating prompts given input-output examples."
+          }
+        ],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://arxiv.org/abs/2506.19773"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 2.27442,
+        "score": 2.27442
+      },
+      {
+        "id": "https://openalex.org/W4417262486",
+        "title": "Promptomatix: An Automatic Prompt Optimization Framework for Large Language Models",
+        "doi": "https://doi.org/10.48550/arxiv.2507.14241",
+        "year": 2025,
+        "abstract": "Large Language Models (LLMs) perform best with well-crafted prompts, yet prompt engineering remains manual, inconsistent, and inaccessible to non-experts. We introduce Promptomatix, an automatic prompt optimization framework that transforms natural language task descriptions into high-quality prompts without requiring manual tuning or domain expertise. Promptomatix supports both a lightweight meta-prompt-based optimizer and a DSPy-powered compiler, with modular design enabling future extension to more advanced frameworks. The system analyzes user intent, generates synthetic training data, selects prompting strategies, and refines prompts using cost-aware objectives. Evaluated across 5 task categories, Promptomatix achieves competitive or superior performance compared to existing libraries, while reducing prompt length and computational overhead making prompt optimization scalable and efficient.",
+        "authors": [
+          "Rithesh Murthy",
+          "Ming Qiao Zhu",
+          "Liangwei Yang",
+          "Jielin Qiu",
+          "Juntao Tan",
+          "Shelby Heinecke",
+          "Caiming Xiong",
+          "Silvio Savarese",
+          "Huan Wang"
+        ],
+        "venue": "arXiv",
+        "citations": 24,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2507.14241",
+        "pdf_url": "https://arxiv.org/pdf/2507.14241",
+        "references": [
+          "https://openalex.org/W2604763608",
+          "https://openalex.org/W3002104146",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3130319171",
+          "https://openalex.org/W3132736064",
+          "https://openalex.org/W3156470785",
+          "https://openalex.org/W3157005959",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W3196731672",
+          "https://openalex.org/W3198002980",
+          "https://openalex.org/W4221055872",
+          "https://openalex.org/W4221161695",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4281483047",
+          "https://openalex.org/W4303441863",
+          "https://openalex.org/W4304195432",
+          "https://openalex.org/W4308244910",
+          "https://openalex.org/W4309591663",
+          "https://openalex.org/W4309953112",
+          "https://openalex.org/W4313483544",
+          "https://openalex.org/W4320003957",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4378509427",
+          "https://openalex.org/W4384807827",
+          "https://openalex.org/W4385569771",
+          "https://openalex.org/W4391136507",
+          "https://openalex.org/W4399152147",
+          "https://openalex.org/W4399597451",
+          "https://openalex.org/W4410160438",
+          "https://openalex.org/W4410202262",
+          "https://openalex.org/W6941243218",
+          "https://openalex.org/W7133209886",
+          "https://openalex.org/W7133211296",
+          "https://openalex.org/W7133211372",
+          "https://openalex.org/W7133222210",
+          "https://openalex.org/W7133224126",
+          "https://openalex.org/W7133225605"
+        ],
+        "arxiv_id": "2507.14241",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?",
+          "semantic: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.028370221327967807,
+        "aliases": [
+          "https://openalex.org/W4417262486"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.55691,
+        "score": 2.55691
+      },
+      {
+        "id": "https://openalex.org/W7119489481",
+        "title": "Enhancing LLM Instruction Following: An Evaluation-Driven Multi-Agentic Workflow for Prompt Instructions Optimization",
+        "doi": "https://doi.org/10.48550/arxiv.2601.03359",
+        "year": 2026,
+        "abstract": "Large Language Models (LLMs) often generate substantively relevant content but fail to adhere to formal constraints, leading to outputs that are conceptually correct but procedurally flawed. Traditional prompt refinement approaches focus on rephrasing the description of the primary task an LLM has to perform, neglecting the granular constraints that function as acceptance criteria for its response. We propose a novel multi-agentic workflow that decouples optimization of the primary task description from its constraints, using quantitative scores as feedback to iteratively rewrite and improve them. Our evaluation demonstrates this method produces revised prompts that yield significantly higher compliance scores from models like Llama 3.1 8B and Mixtral-8x 7B.",
+        "authors": [
+          "Alberto Purpura",
+          "Li Wang",
+          "Sahil Badyal",
+          "Eugenio Beaufrand",
+          "Adam Faulkner"
+        ],
+        "venue": "arXiv",
+        "citations": 4,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2601.03359",
+        "pdf_url": "https://arxiv.org/pdf/2601.03359",
+        "references": [
+          "https://openalex.org/W4226023695",
+          "https://openalex.org/W4285149215",
+          "https://openalex.org/W4311991106",
+          "https://openalex.org/W4377372007",
+          "https://openalex.org/W4385572634",
+          "https://openalex.org/W4387963849",
+          "https://openalex.org/W4388514997",
+          "https://openalex.org/W4402670307",
+          "https://openalex.org/W4402671231",
+          "https://openalex.org/W4402684226",
+          "https://openalex.org/W4403578769",
+          "https://openalex.org/W4404342049",
+          "https://openalex.org/W4404781874",
+          "https://openalex.org/W4416035357",
+          "https://openalex.org/W7133211372",
+          "https://openalex.org/W7133236450"
+        ],
+        "arxiv_id": "2601.03359",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?",
+          "semantic: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.025003906860446942,
+        "aliases": [
+          "https://openalex.org/W7119489481"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.55164,
+        "score": 2.55164
+      },
+      {
+        "id": "https://openalex.org/W7160033959",
+        "title": "How to get better results from LLMs",
+        "doi": "https://doi.org/10.5281/zenodo.20028192",
+        "year": 2026,
+        "abstract": "[v1] of a guiding document for effective LLM prompting. The goal of this work is educational, aiming at LLM novices to get familiar with LLM-based prompting. It involves a recipe for the key components of an effective prompt, good and bad prompting examples, as well as \"copy & paste\" prompt templates.",
+        "authors": [
+          "Richard Hohensinner"
+        ],
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.5281/zenodo.20028192",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?",
+          "semantic: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.024127906976744187,
+        "aliases": [
+          "https://openalex.org/W7160033959"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.52784,
+        "score": 2.52784
+      },
+      {
+        "id": "https://openalex.org/W4386839807",
+        "title": "EvoPrompt: Connecting LLMs with Evolutionary Algorithms Yields Powerful Prompt Optimizers",
+        "doi": "https://doi.org/10.48550/arxiv.2309.08532",
+        "year": 2024,
+        "abstract": "Large Language Models (LLMs) excel in various tasks, but they rely on carefully crafted prompts that often demand substantial human effort. To automate this process, in this paper, we propose a novel framework for discrete prompt optimization, called EvoPrompt, which borrows the idea of evolutionary algorithms (EAs) as they exhibit good performance and fast convergence. To enable EAs to work on discrete prompts, which are natural language expressions that need to be coherent and human-readable, we connect LLMs with EAs. This approach allows us to simultaneously leverage the powerful language processing capabilities of LLMs and the efficient optimization performance of EAs. Specifically, abstaining from any gradients or parameters, EvoPrompt starts from a population of prompts and iteratively generates new prompts with LLMs based on the evolutionary operators, improving the population based on the development set. We optimize prompts for both closed- and open-source LLMs including GPT-3.5 and Alpaca, on 31 datasets covering language understanding, generation tasks, as well as BIG-Bench Hard (BBH) tasks. EvoPrompt significantly outperforms human-engineered prompts and existing methods for automatic prompt generation (e.g., up to 25% on BBH). Furthermore, EvoPrompt demonstrates that connecting LLMs with EAs creates synergies, which could inspire further research on the combination of LLMs and conventional algorithms.",
+        "authors": [
+          "Qingyan Guo",
+          "Wang, Rui",
+          "Junliang Guo",
+          "Bei Li",
+          "Kaitao Song",
+          "Xu Tan",
+          "Guoqing Liu",
+          "Jiang Bian",
+          "Yujiu Yang"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 568,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2309.08532",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/9156b0f6dfa9bbd18c79cc459ef5d61c-Paper-Conference.pdf",
+        "references": [
+          "https://openalex.org/W181733065",
+          "https://openalex.org/W758372786",
+          "https://openalex.org/W1497256448",
+          "https://openalex.org/W1595159159",
+          "https://openalex.org/W1708394971",
+          "https://openalex.org/W1965969360",
+          "https://openalex.org/W2028175314",
+          "https://openalex.org/W2097571405",
+          "https://openalex.org/W2114524997",
+          "https://openalex.org/W2152195021",
+          "https://openalex.org/W2154929945",
+          "https://openalex.org/W2155529731",
+          "https://openalex.org/W2156194072",
+          "https://openalex.org/W2160660844",
+          "https://openalex.org/W2160960847",
+          "https://openalex.org/W2162145193",
+          "https://openalex.org/W2170240176",
+          "https://openalex.org/W2251939518",
+          "https://openalex.org/W2310612427",
+          "https://openalex.org/W2534253848",
+          "https://openalex.org/W2930433535",
+          "https://openalex.org/W2952186591",
+          "https://openalex.org/W2970290563",
+          "https://openalex.org/W2989743967",
+          "https://openalex.org/W2991382858",
+          "https://openalex.org/W3002104146",
+          "https://openalex.org/W3006746595",
+          "https://openalex.org/W3022915354",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3139080614",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W3196642073",
+          "https://openalex.org/W3196731672",
+          "https://openalex.org/W3198963017",
+          "https://openalex.org/W3205068155",
+          "https://openalex.org/W3205270560",
+          "https://openalex.org/W4226023695",
+          "https://openalex.org/W4229005866"
+        ],
+        "arxiv_id": "2309.08532",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "iteratively generates new prompts with LLMs based on the evolutionary operators",
+            "quote_verified": true,
+            "reason": "The abstract explicitly states that the framework iteratively generates new prompts using LLMs."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://openalex.org/W4386839807"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.46805,
+        "score": 2.46805
+      },
+      {
+        "id": "https://openalex.org/W4411600737",
+        "title": "From Manual to Automated Prompt Engineering: Evolving LLM Prompts with Genetic Algorithms",
+        "doi": "https://doi.org/10.1109/cec65147.2025.11043059",
+        "year": 2025,
+        "abstract": "Large Language Models (LLMs) have proven to be one of the most innovative and capable techniques in modern Artificial Intelligence (AI). However, the efficacy and consistency of LLMs still rely on the structure and quality of prompts (i.e., their input instructions). In real-world applications, the need for specialized prompt engineering, qualified staff, and domain knowledge often results in suboptimal performance and increased development costs. This paper explores the application of Genetic Algorithms (GAs) in generating and optimizing prompts for LLMs, with the aim of enhancing their performance across various tasks tackled by diversely skilled teams. Here, we customize a standard GA implementation to work with textual individuals, which are initialized and manipulated by LLM-defined crossover and mutation operators to evolve candidate prompts. This approach enables the automated discovery of LLM-based solutions across a broad range of problems with minimal human effort. This process allows LLMs to achieve optimized outputs that are comparable to or even superior to those obtained through expert, costly labor. We test our approach on four modern LLMs by OpenAI, Meta, and Mistral, and four domain-specific problems. Our results demonstrate quantitative improvements in both accuracy and efficiency compared to human prompt engineers. Achieving an average accuracy 24% higher than that of manual crafted prompts, our results also prove the viability and potential of autonomous optimization tools to discover high-performing prompt configurations, reducing the need for extensive human intervention and trial-and-error methods.",
+        "authors": [
+          "Leandro Augusto Loss",
+          "Pratikkumar Dhuvad"
+        ],
+        "venue": "IEEE Congress on Evolutionary Computation (CEC)",
+        "citations": 10,
+        "open_access": false,
+        "url": "https://doi.org/10.1109/cec65147.2025.11043059",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1497256448",
+          "https://openalex.org/W1639032689",
+          "https://openalex.org/W2097571405",
+          "https://openalex.org/W2217550386",
+          "https://openalex.org/W2251939518",
+          "https://openalex.org/W2507278300",
+          "https://openalex.org/W2561856575",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2983049545",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3121904249",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W4200037136",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4361866125",
+          "https://openalex.org/W4366736191",
+          "https://openalex.org/W4385521210",
+          "https://openalex.org/W4385573003",
+          "https://openalex.org/W4386554921",
+          "https://openalex.org/W4386839807",
+          "https://openalex.org/W4386875765",
+          "https://openalex.org/W4387293261",
+          "https://openalex.org/W4387389783",
+          "https://openalex.org/W4387633173",
+          "https://openalex.org/W4387799916",
+          "https://openalex.org/W4388139328",
+          "https://openalex.org/W4389518888",
+          "https://openalex.org/W4389519841",
+          "https://openalex.org/W4389520756",
+          "https://openalex.org/W4394597559",
+          "https://openalex.org/W4395667411",
+          "https://openalex.org/W4401416311",
+          "https://openalex.org/W4402270921",
+          "https://openalex.org/W4402667158",
+          "https://openalex.org/W4402670045",
+          "https://openalex.org/W4402671743",
+          "https://openalex.org/W4411403346",
+          "https://openalex.org/W4413209139"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "initialized and manipulated by LLM-defined crossover and mutation operators to evolve candidate prompts",
+            "quote_verified": true,
+            "reason": "The abstract explicitly states that LLM-defined operators manipulate and evolve candidate prompts."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.012658227848101266,
+        "aliases": [
+          "https://openalex.org/W4411600737"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.39222,
+        "score": 2.39222
+      },
+      {
+        "id": "https://openalex.org/W4308244910",
+        "title": "Large Language Models Are Human-Level Prompt Engineers",
+        "doi": "https://doi.org/10.48550/arxiv.2211.01910",
+        "year": 2023,
+        "abstract": "By conditioning on natural language instructions, large language models (LLMs) have displayed impressive capabilities as general-purpose computers. However, task performance depends significantly on the quality of the prompt used to steer the model, and most effective prompts have been handcrafted by humans. Inspired by classical program synthesis and the human approach to prompt engineering, we propose Automatic Prompt Engineer (APE) for automatic instruction generation and selection. In our method, we treat the instruction as the \"program,\" optimized by searching over a pool of instruction candidates proposed by an LLM in order to maximize a chosen score function. To evaluate the quality of the selected instruction, we evaluate the zero-shot performance of another LLM following the selected instruction. Experiments on 24 NLP tasks show that our automatically generated instructions outperform the prior LLM baseline by a large margin and achieve better or comparable performance to the instructions generated by human annotators on 19/24 tasks. We conduct extensive qualitative and quantitative analyses to explore the performance of APE. We show that APE-engineered prompts can be applied to steer models toward truthfulness and/or informativeness, as well as to improve few-shot learning performance by simply prepending them to standard in-context learning prompts. Please check out our webpage at https://sites.google.com/view/automatic-prompt-engineer.",
+        "authors": [
+          "Yongchao Zhou",
+          "Andrei Ioan Muresanu",
+          "Ziwen Han",
+          "Keiran Paster",
+          "Silviu Pitis",
+          "Harris Chan",
+          "Jimmy Lei Ba"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 2207,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2211.01910",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2125447377",
+          "https://openalex.org/W2131257014",
+          "https://openalex.org/W2158615804",
+          "https://openalex.org/W2251935656",
+          "https://openalex.org/W2753590656",
+          "https://openalex.org/W2891902226",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2970161131",
+          "https://openalex.org/W2973379954",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2991382858",
+          "https://openalex.org/W3001279689",
+          "https://openalex.org/W3002104146",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3130319171",
+          "https://openalex.org/W3136035550",
+          "https://openalex.org/W3139080614",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3156470785",
+          "https://openalex.org/W3166846774",
+          "https://openalex.org/W3169733213",
+          "https://openalex.org/W3173777717",
+          "https://openalex.org/W3174357804",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3195140297",
+          "https://openalex.org/W3197485521",
+          "https://openalex.org/W3198002980",
+          "https://openalex.org/W3198599617",
+          "https://openalex.org/W3201174429",
+          "https://openalex.org/W3205068155",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W3212554815",
+          "https://openalex.org/W3212870931",
+          "https://openalex.org/W3215529831",
+          "https://openalex.org/W3215698779",
+          "https://openalex.org/W4224035735",
+          "https://openalex.org/W4224912544",
+          "https://openalex.org/W4225590069",
+          "https://openalex.org/W4226278401",
+          "https://openalex.org/W4226287673"
+        ],
+        "arxiv_id": "2211.01910",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "we propose Automatic Prompt Engineer (APE) for automatic instruction generation and selection. In our method, we treat the instruction as the \"program,\" optimized by searching over a pool of instruction candidates proposed by an LLM",
+            "quote_verified": true,
+            "reason": "The paper uses an LLM to propose instruction candidates to automatically generate and optimize prompts."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.01639344262295082,
+        "aliases": [
+          "https://openalex.org/W4308244910"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.38752,
+        "score": 2.38752
+      },
+      {
+        "id": "https://openalex.org/W4399794854",
+        "title": "RePrompt: Planning by Automatic Prompt Engineering for Large Language Models Agents",
+        "doi": "https://doi.org/10.48550/arxiv.2406.11132",
+        "year": 2024,
+        "abstract": "In the past year, large language models (LLMs) have had remarkable success in domains outside the traditional natural language processing, and their capacity is further expanded into the so-called LLM agents when connected with external tools. In all domains, the prompt to the LLMs has been shown to make a big difference in what the LLM would generate and thus affect the performance of the LLM agents. Therefore, automatic prompt engineering (APE) has become an important question for many researchers and users of LLMs. However, previous works in APE rely on a final checker to evaluate the performance of the given prompt -- a requirement that is hard to meet in the case of LLM agents, where intermediate feedback is easier to obtain, and the final evaluation could be expensive, inaccurate, or even missing. In this paper, we propose a novel method, \\textsc{RePrompt}, which does a ``gradient descent\"-like approach to optimize the step-by-step instructions in the prompts given to LLM agents, based on the chat history obtained from interactions and reflections with LLM agents. By leveraging intermediate feedback, \\textsc{RePrompt} can optimize the prompt without the need for a final solution checker. We evaluate our approach on PDDL generation, TravelPlanner, and Meeting Planning to show that our method could generally improve performance for different reasoning tasks.",
+        "authors": [
+          "Chen, Weizhe",
+          "Sven Koenig",
+          "Bistra Dilkina"
+        ],
+        "venue": "arXiv",
+        "citations": 37,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2406.11132",
+        "pdf_url": "https://arxiv.org/pdf/2406.11132",
+        "references": [
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3166846774",
+          "https://openalex.org/W4304195432",
+          "https://openalex.org/W4308244910",
+          "https://openalex.org/W4365205411",
+          "https://openalex.org/W4366736191",
+          "https://openalex.org/W4385572634",
+          "https://openalex.org/W4385573003",
+          "https://openalex.org/W4386185625",
+          "https://openalex.org/W4387963849",
+          "https://openalex.org/W4388890653",
+          "https://openalex.org/W4389520756",
+          "https://openalex.org/W4389764468",
+          "https://openalex.org/W4390723614",
+          "https://openalex.org/W4391591592",
+          "https://openalex.org/W4393160302",
+          "https://openalex.org/W4399511704",
+          "https://openalex.org/W4404783241",
+          "https://openalex.org/W4405766390",
+          "https://openalex.org/W4407951437",
+          "https://openalex.org/W4409362909",
+          "https://openalex.org/W4414281281",
+          "https://openalex.org/W7103374186",
+          "https://openalex.org/W7133188479",
+          "https://openalex.org/W7133208667",
+          "https://openalex.org/W7133209886",
+          "https://openalex.org/W7133210150",
+          "https://openalex.org/W7133220405",
+          "https://openalex.org/W7133222210",
+          "https://openalex.org/W7133224126",
+          "https://openalex.org/W7133236450",
+          "https://openalex.org/W7133237354"
+        ],
+        "arxiv_id": "2406.11132",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014492753623188406,
+        "aliases": [
+          "https://openalex.org/W4399794854"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.37148,
+        "score": 2.37148
+      },
+      {
+        "id": "https://openalex.org/W7166816797",
+        "title": "LLM Prompt Duel Optimizer: Efficient Label-Free Prompt Optimization",
+        "doi": "https://doi.org/10.18653/v1/2026.findings-acl.490",
+        "year": 2026,
+        "abstract": "Large language models (LLMs) are highly sensitive to prompts, but most automatic prompt optimization (APO) methods assume access to ground-truth references (e.g., labeled validation data) that are costly to obtain. We propose the Prompt Duel Optimizer (PDO), a sample-efficient framework for label-free prompt optimization based on pairwise preference feedback from an LLM judge. PDO casts prompt selection as a dueling-bandit problem and combines (i) Double Thompson Sampling to prioritize informative comparisons under a fixed judge budget, with (ii) top-performer guided mutation to expand the candidate pool while pruning weak prompts. Experiments on BIG-bench Hard (BBH) and MS MARCO show that PDO consistently identifies stronger prompts than label-free baselines, while offering favorable quality--cost trade-offs under constrained comparison budgets.",
+        "authors": [
+          "Yuanchen Wu",
+          "Saurabh Verma",
+          "Justin Lee",
+          "Fangzhou Xiong",
+          "Poppy Zhang",
+          "Amel Awadelkarim",
+          "Xu Chen",
+          "Yubai Yuan",
+          "Shawndra Hill"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "citations": 3,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2026.findings-acl.490",
+        "pdf_url": "https://aclanthology.org/2026.findings-acl.490.pdf",
+        "references": [
+          "https://openalex.org/W1518788040",
+          "https://openalex.org/W2015236210",
+          "https://openalex.org/W2115519224",
+          "https://openalex.org/W2769041395",
+          "https://openalex.org/W2883737864",
+          "https://openalex.org/W2951534261",
+          "https://openalex.org/W4306808908",
+          "https://openalex.org/W4308244910",
+          "https://openalex.org/W4381573334",
+          "https://openalex.org/W4385570088",
+          "https://openalex.org/W4386839807",
+          "https://openalex.org/W4387293261",
+          "https://openalex.org/W4389519254",
+          "https://openalex.org/W4389520756",
+          "https://openalex.org/W4393247764",
+          "https://openalex.org/W4399597451",
+          "https://openalex.org/W4404782958",
+          "https://openalex.org/W4404783241",
+          "https://openalex.org/W4411550383",
+          "https://openalex.org/W4412887721",
+          "https://openalex.org/W4414087287",
+          "https://openalex.org/W4415796232",
+          "https://openalex.org/W4416034776",
+          "https://openalex.org/W4416035346",
+          "https://openalex.org/W7098749886",
+          "https://openalex.org/W7120088840",
+          "https://openalex.org/W7133224126",
+          "https://openalex.org/W7133239970"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: LLM prompt optimization input output pairs",
+          "semantic: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We propose the Prompt Duel Optimizer (PDO), a sample-efficient framework for label-free prompt optimization based on pairwise preference feedback from an LLM judge.",
+            "quote_verified": true,
+            "reason": "The method uses an LLM judge to optimize prompts."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03509803921568628,
+        "aliases": [
+          "https://openalex.org/W7166816797",
+          "https://openalex.org/W7169177135"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.2772,
+        "score": 2.2772
+      },
+      {
+        "id": "https://openalex.org/W4404792952",
+        "title": "Extracting Prompts by Inverting LLM Outputs",
+        "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.819",
+        "year": 2024,
+        "abstract": "We consider the problem of language model inversion: given outputs of a language model, we seek to extract the prompt that generated these outputs. We develop a new black-box method, output2prompt, that extracts prompts without access to the model’s logits and without adversarial or jailbreaking queries. Unlike previous methods, output2prompt only needs outputs of normal user queries. To improve memory efficiency, output2prompt employs a new sparse encoding techique. We measure the efficacy of output2prompt on a variety of user and system prompts and demonstrate zero-shot transferability across different LLMs.",
+        "authors": [
+          "Collin Zhang",
+          "John X. Morris",
+          "Vitaly Shmatikov"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 94,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.emnlp-main.819",
+        "pdf_url": "https://aclanthology.org/2024.emnlp-main.819.pdf",
+        "references": [
+          "https://openalex.org/W1915485278",
+          "https://openalex.org/W2101105183",
+          "https://openalex.org/W2273348943",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W3011199529",
+          "https://openalex.org/W3096738375",
+          "https://openalex.org/W4384390290",
+          "https://openalex.org/W4389072033",
+          "https://openalex.org/W4389520346",
+          "https://openalex.org/W4389713766",
+          "https://openalex.org/W4392012779",
+          "https://openalex.org/W4392736117",
+          "https://openalex.org/W4395064792",
+          "https://openalex.org/W4399554484",
+          "https://openalex.org/W4404783211"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?",
+          "keyword: LLM prompt optimization input output pairs",
+          "semantic: LLM prompt optimization input output pairs",
+          "keyword: LLM template generation input output"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.0573576449152486,
+        "aliases": [
+          "https://openalex.org/W4404792952"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.23673,
+        "score": 2.23673
+      },
+      {
+        "id": "https://openalex.org/W4386554921",
+        "title": "Large Language Models as Optimizers",
+        "doi": "https://doi.org/10.48550/arxiv.2309.03409",
+        "year": 2024,
+        "abstract": "Optimization is ubiquitous. While derivative-based algorithms have been powerful tools for various problems, the absence of gradient imposes challenges on many real-world applications. In this work, we propose Optimization by PROmpting (OPRO), a simple and effective approach to leverage large language models (LLMs) as optimizers, where the optimization task is described in natural language. In each optimization step, the LLM generates new solutions from the prompt that contains previously generated solutions with their values, then the new solutions are evaluated and added to the prompt for the next optimization step. We first showcase OPRO on linear regression and traveling salesman problems, then move on to our main application in prompt optimization, where the goal is to find instructions that maximize the task accuracy. With a variety of LLMs, we demonstrate that the best prompts optimized by OPRO outperform human-designed prompts by up to 8% on GSM8K, and by up to 50% on Big-Bench Hard tasks. Code at https://github.com/google-deepmind/opro.",
+        "authors": [
+          "Chengrun Yang",
+          "Xuezhi Wang",
+          "Yifeng Lu",
+          "Liu, Hanxiao",
+          "Quoc Viet Le",
+          "Denny Zhou",
+          "Xinyun Chen"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 2175,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2309.03409",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3339f19c5fcee3ad74502947a32be9e6-Paper-Conference.pdf",
+        "references": [
+          "https://openalex.org/W1559215823",
+          "https://openalex.org/W1571087346",
+          "https://openalex.org/W1596059437",
+          "https://openalex.org/W1972385709",
+          "https://openalex.org/W1980287119",
+          "https://openalex.org/W2020009149",
+          "https://openalex.org/W2034996255",
+          "https://openalex.org/W2160960847",
+          "https://openalex.org/W2251935656",
+          "https://openalex.org/W2787189213",
+          "https://openalex.org/W2805798351",
+          "https://openalex.org/W2912555327",
+          "https://openalex.org/W2956015669",
+          "https://openalex.org/W2962800603",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2970706905",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3130319171",
+          "https://openalex.org/W3132736064",
+          "https://openalex.org/W3139080614",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3156470785",
+          "https://openalex.org/W3166846774",
+          "https://openalex.org/W3173777717",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4221161695",
+          "https://openalex.org/W4226023695",
+          "https://openalex.org/W4281483047",
+          "https://openalex.org/W4281690148",
+          "https://openalex.org/W4296415404",
+          "https://openalex.org/W4306808908",
+          "https://openalex.org/W4311991106",
+          "https://openalex.org/W4321162379",
+          "https://openalex.org/W4323697341",
+          "https://openalex.org/W4361807047",
+          "https://openalex.org/W4362707120",
+          "https://openalex.org/W4365205411",
+          "https://openalex.org/W4367000491",
+          "https://openalex.org/W4377121468"
+        ],
+        "arxiv_id": "2309.03409",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "we propose Optimization by PROmpting (OPRO), a simple and effective approach to leverage large language models (LLMs) as optimizers, where the optimization task is described in natural language. In each optimization step, the LLM generates new solutions from the prompt",
+            "quote_verified": true,
+            "reason": "The paper explicitly proposes using LLMs as optimizers to generate new solutions from a prompt."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.01639344262295082,
+        "aliases": [
+          "https://openalex.org/W4386554921"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.22724,
+        "score": 2.22724
+      },
+      {
+        "id": "https://openalex.org/W4379087871",
+        "title": "Deliberate then Generate: Enhanced Prompting Framework for Text Generation",
+        "doi": "https://doi.org/10.48550/arxiv.2305.19835",
+        "year": 2023,
+        "abstract": "Large language models (LLMs) have shown remarkable success across a wide range of natural language generation tasks, where proper prompt designs make great impacts. While existing prompting methods are normally restricted to providing correct information, in this paper, we encourage the model to deliberate by proposing a novel Deliberate then Generate (DTG) prompting framework, which consists of error detection instructions and candidates that may contain errors. DTG is a simple yet effective technique that can be applied to various text generation tasks with minimal modifications. We conduct extensive experiments on 20+ datasets across 7 text generation tasks, including summarization, translation, dialogue, and more. We show that DTG consistently outperforms existing prompting methods and achieves state-of-the-art performance on multiple text generation tasks. We also provide in-depth analyses to reveal the underlying mechanisms of DTG, which may inspire future research on prompting for LLMs.",
+        "authors": [
+          "Bei Li",
+          "Rui Wang",
+          "Junliang Guo",
+          "Kaitao Song",
+          "Xu Tan",
+          "Hany Hassan",
+          "Arul Menezes",
+          "Tong Xiao",
+          "Bian, Jiang",
+          "Jingbo Zhu"
+        ],
+        "venue": "arXiv",
+        "citations": 31,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2305.19835",
+        "pdf_url": "https://arxiv.org/pdf/2305.19835",
+        "references": [
+          "https://openalex.org/W2152496361",
+          "https://openalex.org/W2154652894",
+          "https://openalex.org/W2534253848",
+          "https://openalex.org/W2794365787",
+          "https://openalex.org/W2798362442",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2964321064",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2989743967",
+          "https://openalex.org/W3002104146",
+          "https://openalex.org/W3007759824",
+          "https://openalex.org/W3016254928",
+          "https://openalex.org/W3022915354",
+          "https://openalex.org/W3023710830",
+          "https://openalex.org/W3035008906",
+          "https://openalex.org/W3133792007",
+          "https://openalex.org/W3153637831",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3173777717",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3175218683",
+          "https://openalex.org/W3176400576",
+          "https://openalex.org/W3198002980",
+          "https://openalex.org/W3205068155",
+          "https://openalex.org/W4306802991",
+          "https://openalex.org/W4308244910",
+          "https://openalex.org/W4317547647",
+          "https://openalex.org/W4321177597",
+          "https://openalex.org/W4321472057",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4323717348",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4360584537",
+          "https://openalex.org/W4360891289",
+          "https://openalex.org/W4366565380",
+          "https://openalex.org/W4385571264",
+          "https://openalex.org/W4385572225",
+          "https://openalex.org/W4385574265",
+          "https://openalex.org/W4389519254"
+        ],
+        "arxiv_id": "2305.19835",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W4379087871"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.21837,
+        "score": 2.21837
+      },
+      {
+        "id": "https://openalex.org/W4398191687",
+        "title": "Prompt Exploration with Prompt Regression",
+        "doi": "https://doi.org/10.48550/arxiv.2405.11083",
+        "year": 2024,
+        "abstract": "In the advent of democratized usage of large language models (LLMs), there is a growing desire to systematize LLM prompt creation and selection processes beyond iterative trial-and-error. Prior works majorly focus on searching the space of prompts without accounting for relations between prompt variations. Here we propose a framework, Prompt Exploration with Prompt Regression (PEPR), to predict the effect of prompt combinations given results for individual prompt elements as well as a simple method to select an effective prompt for a given use-case. We evaluate our approach with open-source LLMs of different sizes on several different tasks.",
+        "authors": [
+          "Michael Feffer",
+          "Ronald Xu",
+          "Yuekai Sun",
+          "Mikhail Yurochkin"
+        ],
+        "venue": "arXiv",
+        "citations": 7,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2405.11083",
+        "pdf_url": "https://arxiv.org/pdf/2405.11083",
+        "references": [
+          "https://openalex.org/W43928053",
+          "https://openalex.org/W1940683939",
+          "https://openalex.org/W1963703166",
+          "https://openalex.org/W2156577211",
+          "https://openalex.org/W2936695845",
+          "https://openalex.org/W2991382858",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3120042896",
+          "https://openalex.org/W3122241445",
+          "https://openalex.org/W3132736064",
+          "https://openalex.org/W3196731672",
+          "https://openalex.org/W4226023695",
+          "https://openalex.org/W4311991106",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4387799916",
+          "https://openalex.org/W4389518931",
+          "https://openalex.org/W4415796232",
+          "https://openalex.org/W7133211372",
+          "https://openalex.org/W7133218729",
+          "https://openalex.org/W7133220405"
+        ],
+        "arxiv_id": "2405.11083",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013513513513513514,
+        "aliases": [
+          "https://openalex.org/W4398191687"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.19977,
+        "score": 2.19977
+      },
+      {
+        "id": "https://openalex.org/W4416381525",
+        "title": "CoolPrompt: Automatic Prompt Optimization Framework for Large Language Models",
+        "doi": "https://doi.org/10.23919/fruct67853.2025.11239071",
+        "year": 2025,
+        "abstract": "The effectiveness of Large Language Models (LLMs) is highly dependent on the design of input prompts. Manual prompt engineering requires a domain expertise and prompting techniques knowledge that leads to a complex, time-consuming, subjective, and often suboptimal process. We introduce Cool-Prompt as a novel framework for automatic prompt optimization. It provides a complete zero-configuration workflow, which includes automatic task and metric selection, also splits the input dataset or generates synthetic data when annotations are missing, and final feedback collection of prompt optimization results. Our framework provides three new prompt optimization algorithms ReflectivePrompt and DistillPrompt that have demonstrated effectiveness compared to similar optimization algorithms, and a flexible meta-prompting approach called HyPE for rapid optimization. Competitive and experimental results demonstrate the effectiveness of CoolPrompt over other solutions.",
+        "authors": [
+          "Nikita Kulin",
+          "V. N. Zhuravlev",
+          "Artur Khairullin",
+          "Alena N. Sitkina",
+          "Sergey Muravyov"
+        ],
+        "venue": "Conference of Open Innovations Association (FRUCT)",
+        "citations": 4,
+        "open_access": false,
+        "url": "https://doi.org/10.23919/fruct67853.2025.11239071",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3033190121",
+          "https://openalex.org/W3034942609",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3156470785",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W4285429195",
+          "https://openalex.org/W4287891024",
+          "https://openalex.org/W4289600032",
+          "https://openalex.org/W4303448941",
+          "https://openalex.org/W4304195432",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4323651349",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4385565351",
+          "https://openalex.org/W4385567149",
+          "https://openalex.org/W4385572406",
+          "https://openalex.org/W4385573003",
+          "https://openalex.org/W4386839807",
+          "https://openalex.org/W4387293261",
+          "https://openalex.org/W4387635284",
+          "https://openalex.org/W4387963849",
+          "https://openalex.org/W4389519254",
+          "https://openalex.org/W4389520756",
+          "https://openalex.org/W4391136507",
+          "https://openalex.org/W4391828195",
+          "https://openalex.org/W4392931630",
+          "https://openalex.org/W4393160302",
+          "https://openalex.org/W4394994587",
+          "https://openalex.org/W4399152147",
+          "https://openalex.org/W4399597451",
+          "https://openalex.org/W4400677507",
+          "https://openalex.org/W4402346183",
+          "https://openalex.org/W4402670429",
+          "https://openalex.org/W4402671013",
+          "https://openalex.org/W4402727038",
+          "https://openalex.org/W4404782323",
+          "https://openalex.org/W4404782438",
+          "https://openalex.org/W4404782689"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?",
+          "semantic: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We introduce Cool-Prompt as a novel framework for automatic prompt optimization.",
+            "quote_verified": true,
+            "reason": "The paper introduces a framework for automatic prompt optimization."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.026279628993473032,
+        "aliases": [
+          "https://openalex.org/W4416381525"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.1851,
+        "score": 2.1851
+      },
+      {
+        "id": "https://openalex.org/W4404783241",
+        "title": "PRompt Optimization in Multi-Step Tasks (PROMST): Integrating Human Feedback and Heuristic-based Sampling",
+        "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.226",
+        "year": 2024,
+        "abstract": "Prompt optimization aims to find the best prompt to a large language model (LLM) for a given task. LLMs have been successfully used to help find and improve prompt candidates for single-step tasks. However, realistic tasks for agents are multi-step and introduce new challenges: (1) Prompt content is likely to be more extensive and complex, making it more difficult for LLMs to analyze errors, (2) the impact of an individual step is difficult to evaluate, and (3) different people may have varied preferences about task execution. While humans struggle to optimize prompts, they are good at providing feedback about LLM outputs; we therefore introduce a new LLM-driven discrete prompt optimization framework PROMST that incorporates human-designed feedback rules to automatically offer direct suggestions for improvement. We also use an extra learned heuristic model that predicts prompt performance to efficiently sample from prompt candidates. This approach significantly outperforms both human-engineered prompts and several other prompt optimization methods across 11 representative multi-step tasks (an average 10.6%-29.3% improvement to current best methods on five LLMs respectively). We believe our work can serve as a benchmark for automatic prompt optimization for LLM-driven multi-step tasks.",
+        "authors": [
+          "Yongchao Chen",
+          "Jacob Arkin",
+          "Yilun Hao",
+          "Yang Zhang",
+          "Nicholas Roy",
+          "Chuchu Fan"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 85,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.emnlp-main.226",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2251935656",
+          "https://openalex.org/W3126325318",
+          "https://openalex.org/W4221161476",
+          "https://openalex.org/W4308014717",
+          "https://openalex.org/W4361021201",
+          "https://openalex.org/W4385474529",
+          "https://openalex.org/W4385572830",
+          "https://openalex.org/W4385965642",
+          "https://openalex.org/W4386554921",
+          "https://openalex.org/W4387963849",
+          "https://openalex.org/W4393160795",
+          "https://openalex.org/W4401042580",
+          "https://openalex.org/W4402667158",
+          "https://openalex.org/W7133222210",
+          "https://openalex.org/W7133224126",
+          "https://openalex.org/W7133237354"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "we therefore introduce a new LLM-driven discrete prompt optimization framework PROMST",
+            "quote_verified": true,
+            "reason": "The paper introduces an LLM-driven prompt optimization framework."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://openalex.org/W4404783241"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.1648,
+        "score": 2.1648
+      },
+      {
+        "id": "https://openalex.org/W4392270586",
+        "title": "LangGPT: Rethinking Structured Reusable Prompt Design Framework for LLMs from the Programming Language",
+        "doi": "https://doi.org/10.48550/arxiv.2402.16929",
+        "year": 2024,
+        "abstract": "LLMs have demonstrated commendable performance across diverse domains. Nevertheless, formulating high-quality prompts to instruct LLMs proficiently poses a challenge for non-AI experts. Existing research in prompt engineering suggests somewhat scattered optimization principles and designs empirically dependent prompt optimizers. Unfortunately, these endeavors lack a structured design template, incurring high learning costs and resulting in low reusability. In addition, it is not conducive to the iterative updating of prompts. Inspired by structured reusable programming languages, we propose LangGPT, a dual-layer prompt design framework as the programming language for LLMs. LangGPT has an easy-to-learn normative structure and provides an extended structure for migration and reuse. Experiments illustrate that LangGPT significantly enhances the performance of LLMs. Moreover, the case study shows that LangGPT leads LLMs to generate higher-quality responses. Furthermore, we analyzed the ease of use and reusability of LangGPT through a user survey in our online community.",
+        "authors": [
+          "Ming Wang",
+          "Yuanzhong Liu",
+          "Xiaoyu Liang",
+          "Songlian Li",
+          "Yijie Huang",
+          "Xiaoming Zhang",
+          "Sijia Shen",
+          "Chaofeng Guan",
+          "Daling Wang",
+          "Shi Feng",
+          "Huaiwen Zhang",
+          "Yifei Zhang",
+          "Minghui Zheng",
+          "Zhang, Chi"
+        ],
+        "venue": "arXiv",
+        "citations": 56,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2402.16929",
+        "pdf_url": "https://arxiv.org/pdf/2402.16929",
+        "references": [
+          "https://openalex.org/W1509843845",
+          "https://openalex.org/W1994584977",
+          "https://openalex.org/W2341844252",
+          "https://openalex.org/W2794325560",
+          "https://openalex.org/W2950700477",
+          "https://openalex.org/W2996908057",
+          "https://openalex.org/W3083410900",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3199400376",
+          "https://openalex.org/W3201174429",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4224863589",
+          "https://openalex.org/W4300655963",
+          "https://openalex.org/W4307079201",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4366198844",
+          "https://openalex.org/W4366341216",
+          "https://openalex.org/W4366548330",
+          "https://openalex.org/W4381930847",
+          "https://openalex.org/W4383648497",
+          "https://openalex.org/W4384616038",
+          "https://openalex.org/W4385571124",
+          "https://openalex.org/W4385848337",
+          "https://openalex.org/W4385963839",
+          "https://openalex.org/W4385965642",
+          "https://openalex.org/W4386644471",
+          "https://openalex.org/W4386839807",
+          "https://openalex.org/W4386867830",
+          "https://openalex.org/W4387225871",
+          "https://openalex.org/W4387835442",
+          "https://openalex.org/W4387963849",
+          "https://openalex.org/W4389520756",
+          "https://openalex.org/W4389523912",
+          "https://openalex.org/W4389764468",
+          "https://openalex.org/W4390307319",
+          "https://openalex.org/W4390690464",
+          "https://openalex.org/W4393157087",
+          "https://openalex.org/W4402667093",
+          "https://openalex.org/W4402671743",
+          "https://openalex.org/W4406800520"
+        ],
+        "arxiv_id": "2402.16929",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?",
+          "semantic: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [],
+        "rrf": 0.03007688828584351,
+        "aliases": [
+          "https://openalex.org/W4392270586"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.14989,
+        "score": 2.14989
+      },
+      {
+        "id": "https://arxiv.org/abs/2510.18162",
+        "arxiv_id": "2510.18162",
+        "title": "Automatic Prompt Generation via Adaptive Selection of Prompting Techniques",
+        "abstract": "Prompt engineering is crucial for achieving reliable and effective outputs from large language models (LLMs), but its design requires specialized knowledge of prompting techniques and a deep understanding of target tasks. To address this challenge, we propose a novel method that adaptively selects task-appropriate prompting techniques based on users' abstract task descriptions and automatically generates high-quality prompts without relying on pre-existing templates or frameworks. The proposed method constructs a knowledge base that associates task clusters, characterized by semantic similarity across diverse tasks, with their corresponding prompting techniques. When users input task descriptions, the system assigns them to the most relevant task cluster and dynamically generates prompts by integrating techniques drawn from the knowledge base. An experimental evaluation of the proposed method on 23 tasks from BIG-Bench Extra Hard (BBEH) demonstrates superior performance compared with standard prompts and existing automatic prompt-generation tools, as measured by both arithmetic and harmonic mean scores. This research establishes a foundation for streamlining and standardizing prompt creation, enabling non-experts to effectively leverage LLMs.",
+        "year": 2025,
+        "published": "2025-10-20T23:28:23Z",
+        "authors": [
+          "Yohei Ikenoue",
+          "Hitomi Tashiro",
+          "Shigeru Kuroyanagi"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2510.18162",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2510.18162",
+        "pdf_url": "https://arxiv.org/pdf/2510.18162",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W1956559956",
+          "https://openalex.org/W1987971958",
+          "https://openalex.org/W2127218421",
+          "https://openalex.org/W2303043072",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3215529831",
+          "https://openalex.org/W4281483047",
+          "https://openalex.org/W4303441863",
+          "https://openalex.org/W4306808908",
+          "https://openalex.org/W4308244910",
+          "https://openalex.org/W4385291101",
+          "https://openalex.org/W4385436532",
+          "https://openalex.org/W4385570088",
+          "https://openalex.org/W4385946786",
+          "https://openalex.org/W4388748053",
+          "https://openalex.org/W4401042136",
+          "https://openalex.org/W4401042880",
+          "https://openalex.org/W4409346768",
+          "https://openalex.org/W4411119912",
+          "https://openalex.org/W4411560279",
+          "https://openalex.org/W4416043725",
+          "https://openalex.org/W4416083056",
+          "https://openalex.org/W7133224126"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: automatic prompt engineering input output",
+          "keyword: automatic prompt engineering input output",
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?"
+        ],
+        "criteria": [],
+        "rrf": 0.041985422244889284,
+        "aliases": [
+          "https://arxiv.org/abs/2510.18162",
+          "https://openalex.org/W4415967301"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.14335,
+        "score": 2.14335
+      },
+      {
+        "id": "https://openalex.org/W7163519571",
+        "title": "How to Ask the AI: A User Perspective Survey for Large Language Model Prompting",
+        "doi": "https://doi.org/10.1109/tai.2026.3700136",
+        "year": 2026,
+        "abstract": "AI tools like ChatGPT and DeepSeek, powered by Large Language Models (LLMs), allow users to obtain instant and effective content responses simply by typing requests, such as “plan a three-day Vienna trip”, “solve the attached mathematical problem”, “draft an email to inquire review progress”, etc., which are also known as LLM prompts. Crafting clear and wellstructured prompts leads to more appropriate LLM feedback, which effectively bridges human-LLM interaction. Although prompting appears accessible to non-expert users, precisely organizing effective prompts is a highly systematic and skillful process, presenting potential challenges even for experienced users. This survey explores the principles, taxonomy, and organization of prompts from a user-centered perspective. Differing from the existing surveys that primarily focus on technical principles and application scenarios of LLMs, this paper provides actionable guidelines for formulating effective LLM prompts across diverse real-world tasks and specifically contributes by: 1) developing an intuitive evaluation strategy for prompt efficacy, 2) providing prompting workflow demonstrations on representative applications, and 3) maintaining a dynamically updated open-source project to ensure the core takeaways remain up-to-date. These measures lower the threshold for users to correctly understand and craft prompts that align with evolving application scenarios. This work will be maintained as a living GitHub projecthere.",
+        "authors": [
+          "Y Zhang",
+          "Yunfan Zhang",
+          "Mingjie Zhao",
+          "Sen Feng",
+          "Yiu‐ming Cheung"
+        ],
+        "venue": "IEEE Transactions on Artificial Intelligence",
+        "citations": 42,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/tai.2026.3700136",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1592982685",
+          "https://openalex.org/W1985364607",
+          "https://openalex.org/W2004560737",
+          "https://openalex.org/W2111273501",
+          "https://openalex.org/W2897177701",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W3027879771",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3044960932",
+          "https://openalex.org/W3085177480",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3132736064",
+          "https://openalex.org/W3155807546",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W3195577433",
+          "https://openalex.org/W3198963017",
+          "https://openalex.org/W3210068794",
+          "https://openalex.org/W3211582110",
+          "https://openalex.org/W4221161695",
+          "https://openalex.org/W4285247752",
+          "https://openalex.org/W4308244910",
+          "https://openalex.org/W4319453286",
+          "https://openalex.org/W4322766882",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4362515116",
+          "https://openalex.org/W4366548330",
+          "https://openalex.org/W4378509441",
+          "https://openalex.org/W4385570088",
+          "https://openalex.org/W4385570584",
+          "https://openalex.org/W4390098547",
+          "https://openalex.org/W4390638022",
+          "https://openalex.org/W4390956858",
+          "https://openalex.org/W4391136507",
+          "https://openalex.org/W4391334917",
+          "https://openalex.org/W4391673253",
+          "https://openalex.org/W4391766565",
+          "https://openalex.org/W4391903579"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?"
+        ],
+        "criteria": [],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://openalex.org/W7163519571"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.13925,
+        "score": 2.13925
+      },
+      {
+        "id": "https://openalex.org/W4412944546",
+        "title": "ADO: Automatic Data Optimization for Inputs in LLM Prompts",
+        "doi": "https://doi.org/10.18653/v1/2025.findings-acl.1340",
+        "year": 2025,
+        "abstract": "This study explores a novel approach to enhance the performance of Large Language Models (LLMs) through the optimization of input data within prompts. While previous research has primarily focused on refining instruction components and augmenting input data with in-context examples, our work investigates the potential benefits of optimizing the input data itself. We introduce a two-pronged strategy for input data optimization: content engineering and structural reformulation. Content engineering involves imputing missing values, removing irrelevant attributes, and enriching profiles by generating additional information inferred from existing attributes. Subsequent to content engineering, structural reformulation is applied to optimize the presentation of the modified content to LLMs, given their sensitivity to input format. Our findings suggest that these optimizations can significantly improve the performance of LLMs in various tasks, offering a promising avenue for future research in prompt engineering. The source code is available at https://github.com/glin2229/Automatic-Data-Optimization.",
+        "authors": [
+          "Sam Lin",
+          "Wenyue Hua",
+          "Lingyao Li",
+          "Zhenting Wang",
+          "Yongfeng Zhang"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "citations": 6,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2025.findings-acl.1340",
+        "pdf_url": "https://aclanthology.org/2025.findings-acl.1340.pdf",
+        "references": [
+          "https://openalex.org/W2025847116",
+          "https://openalex.org/W2247440048",
+          "https://openalex.org/W2760741440",
+          "https://openalex.org/W2993464084",
+          "https://openalex.org/W3016569858",
+          "https://openalex.org/W3198858656",
+          "https://openalex.org/W3202897922",
+          "https://openalex.org/W3211887167",
+          "https://openalex.org/W4296591867",
+          "https://openalex.org/W4306808680",
+          "https://openalex.org/W4307123578",
+          "https://openalex.org/W4308244910",
+          "https://openalex.org/W4313483544",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4323697341",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4361866125",
+          "https://openalex.org/W4378509427",
+          "https://openalex.org/W4385571689",
+          "https://openalex.org/W4386554921",
+          "https://openalex.org/W4386728881",
+          "https://openalex.org/W4387799916",
+          "https://openalex.org/W4387848745",
+          "https://openalex.org/W4388994228",
+          "https://openalex.org/W4389520756",
+          "https://openalex.org/W4390041933",
+          "https://openalex.org/W4390307319",
+          "https://openalex.org/W4390529036",
+          "https://openalex.org/W4390638022",
+          "https://openalex.org/W4391505406",
+          "https://openalex.org/W4392425549",
+          "https://openalex.org/W4394737196",
+          "https://openalex.org/W4396738493",
+          "https://openalex.org/W4400531852",
+          "https://openalex.org/W4401416311",
+          "https://openalex.org/W4401834466",
+          "https://openalex.org/W4402538491",
+          "https://openalex.org/W4402667158",
+          "https://openalex.org/W4402672103",
+          "https://openalex.org/W4402684228"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: automatic prompt engineering input output",
+          "keyword: LLM prompt optimization input output pairs",
+          "semantic: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [],
+        "rrf": 0.042553917553917554,
+        "aliases": [
+          "https://openalex.org/W4412944546"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.1325,
+        "score": 2.1325
+      },
+      {
+        "id": "https://arxiv.org/abs/2307.07415",
+        "arxiv_id": "2307.07415",
+        "title": "AutoHint: Automatic Prompt Optimization with Hint Generation",
+        "abstract": "This paper presents AutoHint, a novel framework for automatic prompt engineering and optimization for Large Language Models (LLM). While LLMs have demonstrated remarkable ability in achieving high-quality annotation in various tasks, the key to applying this ability to specific tasks lies in developing high-quality prompts. Thus we propose a framework to inherit the merits of both in-context learning and zero-shot learning by incorporating enriched instructions derived from input-output demonstrations to optimize original prompt. We refer to the enrichment as the hint and propose a framework to automatically generate the hint from labeled data. More concretely, starting from an initial prompt, our method first instructs a LLM to deduce new hints for selected samples from incorrect predictions, and then summarizes from per-sample hints and adds the results back to the initial prompt to form a new, enriched instruction. The proposed method is evaluated on the BIG-Bench Instruction Induction dataset for both zero-shot and few-short prompts, where experiments demonstrate our method is able to significantly boost accuracy for multiple tasks.",
+        "year": 2023,
+        "published": "2023-07-13T00:49:27Z",
+        "authors": [
+          "Hong Sun",
+          "Xue Li",
+          "Yinchuan Xu",
+          "Youkow Homma",
+          "Qi Cao",
+          "Min Wu",
+          "Jian Jiao",
+          "Denis Charles"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2307.07415",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2307.07415",
+        "pdf_url": "https://arxiv.org/pdf/2307.07415",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3156470785",
+          "https://openalex.org/W3166846774",
+          "https://openalex.org/W3203321135",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4281483047",
+          "https://openalex.org/W4298184221",
+          "https://openalex.org/W4376653732",
+          "https://openalex.org/W4377111635",
+          "https://openalex.org/W4384662964",
+          "https://openalex.org/W4385571789",
+          "https://openalex.org/W4385572634",
+          "https://openalex.org/W4385573003",
+          "https://openalex.org/W4389520756",
+          "https://openalex.org/W7133208667",
+          "https://openalex.org/W7133211372",
+          "https://openalex.org/W7133231369"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: automatic prompt engineering input output",
+          "keyword: automatic prompt engineering input output"
+        ],
+        "criteria": [],
+        "rrf": 0.032266458495966696,
+        "aliases": [
+          "https://arxiv.org/abs/2307.07415",
+          "https://openalex.org/W4384616038"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.13136,
+        "score": 2.13136
+      },
+      {
+        "id": "https://openalex.org/W7155906632",
+        "title": "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT",
+        "doi": "https://doi.org/10.64346/plop2023p05",
+        "year": 2024,
+        "abstract": "Prompt engineering is an increasingly important skill set needed to converse effectively with large language models (LLMs), such as ChatGPT. Prompts are instructions given to an LLM to enforce rules, automate processes, and ensure specific qualities (and quantities) of generated output. Prompts are also a form of programming that can customize the outputs and interactions with an LLM. This paper describes a catalog of prompt engineering techniques presented in pattern form that have been applied to solve common problems when conversing with LLMs. Prompt patterns are a knowledge transfer method analogous to software patterns since they provide reusable solutions to common problems faced in a particular context, i.e., output generation and interaction when working with LLMs. This paper provides the following contributions to research on prompt engineering that apply LLMs to automate software development tasks. First, it provides a framework for documenting patterns for structuring prompts to solve a range of problems so that they can be adapted to different domains. Second, it presents a catalog of patterns that have been applied successfully to improve the outputs of LLM conversations. Third, it explains how prompts can be built from multiple patterns and illustrates prompt patterns that benefit from combination with other prompt patterns.",
+        "authors": [
+          "Jules White",
+          "Quchen Fu",
+          "Sam Hays",
+          "Michael Sandborn",
+          "Carlos Olea",
+          "Henry Gilbert",
+          "Ashraf Elnashar",
+          "Jesse B. Spencer-Smith",
+          "Douglas C. Schmidt"
+        ],
+        "venue": "Conference on Pattern Languages of Programs",
+        "citations": 3508,
+        "open_access": true,
+        "url": "https://doi.org/10.64346/plop2023p05",
+        "pdf_url": "https://arxiv.org/pdf/2302.11382",
+        "references": [
+          "https://openalex.org/W241117969",
+          "https://openalex.org/W2626119796",
+          "https://openalex.org/W2908704987",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3130319171",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W3195577433",
+          "https://openalex.org/W3199400376",
+          "https://openalex.org/W4281483047",
+          "https://openalex.org/W4283026156",
+          "https://openalex.org/W4288057765",
+          "https://openalex.org/W4293768859",
+          "https://openalex.org/W4308244910",
+          "https://openalex.org/W4309811444",
+          "https://openalex.org/W4318902699",
+          "https://openalex.org/W4319083882",
+          "https://openalex.org/W4382498938",
+          "https://openalex.org/W4384641573",
+          "https://openalex.org/W4385572965",
+          "https://openalex.org/W4386982649",
+          "https://openalex.org/W4392669753",
+          "https://openalex.org/W7133223925",
+          "https://openalex.org/W7133224126"
+        ],
+        "arxiv_id": "2302.11382",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: automatic prompt engineering input output"
+        ],
+        "criteria": [],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://openalex.org/W7155906632"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.12454,
+        "score": 2.12454
+      },
+      {
+        "id": "https://openalex.org/W7235359468",
+        "title": "Automated prompt generation with a task-oriented approach",
+        "doi": "https://doi.org/10.55730/1300-0632.4295",
+        "year": 2026,
+        "abstract": "With the introduction and fast growth of large language models (LLMs), designing detailed and effective prompts has become critical. Human-designed prompts are often time-consuming to produce and error-prone. Designing and developing prompts automatically with the help of LLMs has the potential to facilitate this process with improved results. Achieving fast and high-quality prompt development and integrating with the content generation process of LLMs is an important milestone in LLM-based content generation. In this paper, we use a content development framework, HybridGen, to generate prompts automatically based on given objectives. HybridGen is a multiagent framework with parametric setup and with a shared workbench. We use a novel iterative approach with the aim of creating a detailed multisection prompt converging to given objectives. We assess the proposed approach using both quality evaluation and task-based evaluation. The results show that the automatically generated prompts perform better than the manual prompts and increase the performance of small-size LLMs making them comparable to larger LLMs.",
+        "authors": [
+          "Fatih Öǧün",
+          "Tunga Güngör"
+        ],
+        "venue": "TURKISH JOURNAL OF ELECTRICAL ENGINEERING & COMPUTER SCIENCES",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.55730/1300-0632.4295",
+        "pdf_url": "https://journals.tubitak.gov.tr/cgi/viewcontent.cgi?article=4295&context=elektrik",
+        "references": [
+          "https://openalex.org/W2129250947",
+          "https://openalex.org/W2154652894",
+          "https://openalex.org/W2963206148",
+          "https://openalex.org/W2970641574",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W4221144361",
+          "https://openalex.org/W4287889468",
+          "https://openalex.org/W4379087871",
+          "https://openalex.org/W4384616038",
+          "https://openalex.org/W4385572068",
+          "https://openalex.org/W4387561528",
+          "https://openalex.org/W4389520756",
+          "https://openalex.org/W4390872376",
+          "https://openalex.org/W4395474395",
+          "https://openalex.org/W4399597451",
+          "https://openalex.org/W4401042929",
+          "https://openalex.org/W4401044057",
+          "https://openalex.org/W4401306886",
+          "https://openalex.org/W4401306979",
+          "https://openalex.org/W4402671223",
+          "https://openalex.org/W4402671276",
+          "https://openalex.org/W4402769626",
+          "https://openalex.org/W4403753192",
+          "https://openalex.org/W4405903187",
+          "https://openalex.org/W4407209014",
+          "https://openalex.org/W4407449342",
+          "https://openalex.org/W4411453026",
+          "https://openalex.org/W6941243218",
+          "https://openalex.org/W6947991961",
+          "https://openalex.org/W7155906632"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?"
+        ],
+        "criteria": [],
+        "rrf": 0.01282051282051282,
+        "aliases": [
+          "https://openalex.org/W7235359468"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.10942,
+        "score": 2.10942
+      },
+      {
+        "id": "https://openalex.org/W4388584642",
+        "title": "Prompt Sketching for Large Language Models",
+        "doi": "https://doi.org/10.48550/arxiv.2311.04954",
+        "year": 2024,
+        "abstract": "Many recent prompting strategies for large language models (LLMs) query the model multiple times sequentially -- first to produce intermediate results and then the final answer. However, using these methods, both decoder and model are unaware of potential follow-up prompts, leading to disconnected and undesirably wordy intermediate responses. In this work, we address this issue by proposing prompt sketching, a new prompting paradigm in which an LLM does not only respond by completing a prompt, but by predicting values for multiple variables in a template. This way, sketching grants users more control over the generation process, e.g., by providing a reasoning framework via intermediate instructions, leading to better overall results. The key idea enabling sketching with existing, autoregressive models is to adapt the decoding procedure to also score follow-up instructions during text generation, thus optimizing overall template likelihood in inference. Our experiments show that in a zero-shot setting, prompt sketching outperforms existing, sequential prompting schemes such as direct asking or chain-of-thought on 7 out of 8 LLM benchmarking tasks, including state tracking, arithmetic reasoning, and general question answering. To facilitate future use, we release a number of generic, yet effective sketches applicable to many tasks, and an open source library called dclib, powering our sketch-aware decoders.",
+        "authors": [
+          "Luca Beurer-Kellner",
+          "Mark Niklas Müller",
+          "Fischer, Marc",
+          "Martin Vechev"
+        ],
+        "venue": "International Conference on Machine Learning",
+        "citations": 9,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2311.04954",
+        "pdf_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/beurer-kellner24b/beurer-kellner24b.pdf",
+        "references": [
+          "https://openalex.org/W2137591261",
+          "https://openalex.org/W2525778437",
+          "https://openalex.org/W2530647954",
+          "https://openalex.org/W2797297135",
+          "https://openalex.org/W2810346659",
+          "https://openalex.org/W2938704169",
+          "https://openalex.org/W2945735543",
+          "https://openalex.org/W2962800603",
+          "https://openalex.org/W2964029788",
+          "https://openalex.org/W3091784310",
+          "https://openalex.org/W3130319171",
+          "https://openalex.org/W3132736064",
+          "https://openalex.org/W3159959439",
+          "https://openalex.org/W3198002980",
+          "https://openalex.org/W4221159404",
+          "https://openalex.org/W4221161695",
+          "https://openalex.org/W4226242393",
+          "https://openalex.org/W4281690148",
+          "https://openalex.org/W4285178342",
+          "https://openalex.org/W4287854402",
+          "https://openalex.org/W4304195432",
+          "https://openalex.org/W4308244910",
+          "https://openalex.org/W4320858367",
+          "https://openalex.org/W4323572061",
+          "https://openalex.org/W4367185264",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385571018",
+          "https://openalex.org/W4385571894",
+          "https://openalex.org/W4390041933",
+          "https://openalex.org/W4390723197",
+          "https://openalex.org/W7133211372",
+          "https://openalex.org/W7133214447",
+          "https://openalex.org/W7133224126",
+          "https://openalex.org/W7133231369"
+        ],
+        "arxiv_id": "2311.04954",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?"
+        ],
+        "criteria": [],
+        "rrf": 0.013157894736842105,
+        "aliases": [
+          "https://openalex.org/W4388584642"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.09952,
+        "score": 2.09952
+      },
+      {
+        "id": "https://openalex.org/W4409348285",
+        "title": "Beyond Prompt Engineering: A Reinforced Token-Level Input Refinement for Large Language Models",
+        "doi": "https://doi.org/10.1609/aaai.v39i22.34586",
+        "year": 2025,
+        "abstract": "In the rapidly developing field of automatic text generation and understanding, the quality of input data has been shown to be a key factor affecting the efficiency and accuracy of large language model (LLM) output. With the advent of advanced tools such as ChatGPT, input refinement work has mainly focused on prompt engineering. However, existing methods are often too dependent on specific contexts and are easily affected by individual expert experience and potential biases, limiting their wide applicability in diverse real-world applications. To address this problem, this study develops an Reinforced Token-Level Input Refinement, called RTLIR. We choose to optimize the input data at the fine-grained level of tokens, cleverly preserving the original text structure. Operationally, each state is defined by the token set of the current text, and each action is a binary decision process to decide whether to retain a specific token information. The agent automatically calculates and determines the selection probability of each token based on the current state, thereby optimizing the entire decision process. Through continuous exploration and learning, the agent can autonomously learn to identify the key inputs that have the greatest impact on the generation results and achieve refinement of the input data. In addition, RTLIR is a plug-and-play, LLM-agnostic module that can be used for a wide range of tasks and models. Experimental results show that RTLIR improves the performance of LLM in various input scenarios and tasks, with an average accuracy increase of 6%.",
+        "authors": [
+          "Guang Shun Huang",
+          "Yanan Xiao",
+          "Lu Jiang",
+          "Minghao Yin",
+          "Pengyang Wang"
+        ],
+        "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "citations": 19,
+        "open_access": true,
+        "url": "https://doi.org/10.1609/aaai.v39i22.34586",
+        "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/34586/36741",
+        "references": [
+          "https://openalex.org/W1584444527",
+          "https://openalex.org/W2100677568",
+          "https://openalex.org/W2101786389",
+          "https://openalex.org/W2107726111",
+          "https://openalex.org/W2580175322",
+          "https://openalex.org/W2932893307",
+          "https://openalex.org/W2971869958",
+          "https://openalex.org/W3100366369",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W3195113607",
+          "https://openalex.org/W4224985436",
+          "https://openalex.org/W4298110867",
+          "https://openalex.org/W4321448364",
+          "https://openalex.org/W4321472415",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4361866125",
+          "https://openalex.org/W4366492979",
+          "https://openalex.org/W4382998379",
+          "https://openalex.org/W4383737134",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4386395478",
+          "https://openalex.org/W4387355694",
+          "https://openalex.org/W4389523675",
+          "https://openalex.org/W4390638022",
+          "https://openalex.org/W4393159709",
+          "https://openalex.org/W4398234485",
+          "https://openalex.org/W4401306886",
+          "https://openalex.org/W4401306979",
+          "https://openalex.org/W4401386758",
+          "https://openalex.org/W4401660192",
+          "https://openalex.org/W4406272066",
+          "https://openalex.org/W4414014501",
+          "https://openalex.org/W6893809404",
+          "https://openalex.org/W7133231369",
+          "https://openalex.org/W7133239970",
+          "https://openalex.org/W7155906632"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: automatic prompt engineering input output"
+        ],
+        "criteria": [],
+        "rrf": 0.015151515151515152,
+        "aliases": [
+          "https://openalex.org/W4409348285"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.09687,
+        "score": 2.09687
+      },
+      {
+        "id": "https://openalex.org/W4413268015",
+        "title": "From Prompts to Templates: A Systematic Prompt Template Analysis for Real-world LLMapps",
+        "doi": "https://doi.org/10.1145/3696630.3728533",
+        "year": 2025,
+        "abstract": "Large Language Models (LLMs) have revolutionized human-AI interaction by enabling intuitive task execution through natural language prompts. Despite their potential, designing effective prompts remains a significant challenge, as small variations in structure or wording can result in substantial differences in output. To address these challenges, LLM-powered applications (LLMapps) rely on prompt templates to simplify interactions, enhance usability, and support specialized tasks such as document analysis, creative content generation, and code synthesis. However, current practices heavily depend on individual expertise and iterative trial-and-error processes, underscoring the need for systematic methods to optimize prompt template design in LLMapps. This paper presents a comprehensive analysis of prompt templates in practical LLMapps. We construct a dataset of real-world templates from open-source LLMapps, including those from leading companies like Uber and Microsoft. Through a combination of LLM-driven analysis and human review, we categorize template components and placeholders, analyze their distributions, and identify frequent co-occurrence patterns. Additionally, we evaluate the impact of identified patterns on LLMs' instruction-following performance through sample testing. Our findings provide practical insights on prompt template design for developers, supporting the broader adoption and optimization of LLMapps in industrial settings.",
+        "authors": [
+          "Yuetian Mao",
+          "Junjie He",
+          "Chunyang Chen"
+        ],
+        "venue": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+        "citations": 89,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3696630.3728533",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W220935706",
+          "https://openalex.org/W2404313524",
+          "https://openalex.org/W2536441188",
+          "https://openalex.org/W2729462384",
+          "https://openalex.org/W2913352150",
+          "https://openalex.org/W3024531173",
+          "https://openalex.org/W3031696893",
+          "https://openalex.org/W3090533092",
+          "https://openalex.org/W3130319171",
+          "https://openalex.org/W3132736064",
+          "https://openalex.org/W3210314098",
+          "https://openalex.org/W4317716303",
+          "https://openalex.org/W4321636575",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4365600667",
+          "https://openalex.org/W4366548330",
+          "https://openalex.org/W4380353722",
+          "https://openalex.org/W4383180610",
+          "https://openalex.org/W4384345649",
+          "https://openalex.org/W4384345684",
+          "https://openalex.org/W4385572845",
+          "https://openalex.org/W4387799916",
+          "https://openalex.org/W4389217618",
+          "https://openalex.org/W4391376033",
+          "https://openalex.org/W4391724817",
+          "https://openalex.org/W4392270593",
+          "https://openalex.org/W4392866831",
+          "https://openalex.org/W4393145569",
+          "https://openalex.org/W4393152682",
+          "https://openalex.org/W4393160280",
+          "https://openalex.org/W4399026238",
+          "https://openalex.org/W4399597451",
+          "https://openalex.org/W4399850854",
+          "https://openalex.org/W4400174821",
+          "https://openalex.org/W4400582690",
+          "https://openalex.org/W4401042259",
+          "https://openalex.org/W4402457243",
+          "https://openalex.org/W4402665833",
+          "https://openalex.org/W4402667081"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?",
+          "semantic: LLM template generation input output"
+        ],
+        "criteria": [],
+        "rrf": 0.032018442622950824,
+        "aliases": [
+          "https://openalex.org/W4413268015"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.09298,
+        "score": 2.09298
+      },
+      {
+        "id": "https://arxiv.org/abs/2405.20404",
+        "arxiv_id": "2405.20404",
+        "title": "JoPA:Explaining Large Language Model's Generation via Joint Prompt Attribution",
+        "abstract": "Large Language Models (LLMs) have demonstrated impressive performances in complex text generation tasks. However, the contribution of the input prompt to the generated content still remains obscure to humans, underscoring the necessity of understanding the causality between input and output pairs. Existing works for providing prompt-specific explanation often confine model output to be classification or next-word prediction. Few initial attempts aiming to explain the entire language generation often treat input prompt texts independently, ignoring their combinatorial effects on the follow-up generation. In this study, we introduce a counterfactual explanation framework based on Joint Prompt Attribution, JoPA, which aims to explain how a few prompt texts collaboratively influences the LLM's complete generation. Particularly, we formulate the task of prompt attribution for generation interpretation as a combinatorial optimization problem, and introduce a probabilistic algorithm to search for the casual input combination in the discrete space. We define and utilize multiple metrics to evaluate the produced explanations, demonstrating both the faithfulness and efficiency of our framework.",
+        "year": 2024,
+        "published": "2024-05-30T18:16:41Z",
+        "authors": [
+          "Yurui Chang",
+          "Bochuan Cao",
+          "Yujia Wang",
+          "Jinghui Chen",
+          "Lu Lin"
+        ],
+        "doi": "https://doi.org/10.18653/v1/2025.acl-long.1074",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2405.20404",
+        "pdf_url": "https://arxiv.org/pdf/2405.20404",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://arxiv.org/abs/2405.20404"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 2.07902,
+        "score": 2.07902
+      },
+      {
+        "id": "https://openalex.org/W4416034776",
+        "title": "Self-Supervised Prompt Optimization",
+        "doi": "https://doi.org/10.18653/v1/2025.findings-emnlp.479",
+        "year": 2025,
+        "abstract": "Well-designed prompts are crucial for enhancing Large language models’ (LLMs) reasoning capabilities while aligning their outputs with task requirements across diverse domains. However, manually designed prompts require expertise and iterative experimentation. While existing prompt optimization methods aim to automate this process, they rely heavily on external references such as ground truth or by humans, limiting their applicability in real-world scenarios where such data is unavailable or costly to obtain. To address this, we propose Self-Supervised Prompt Optimization (SPO), a cost-efficient framework that discovers effective prompts for both closed and open-ended tasks without requiring external reference. Motivated by the observations that prompt quality manifests directly in LLM outputs and LLMs can effectively assess adherence to task requirements, we derive evaluation and optimization signals purely from output comparisons. Specifically, SPO selects superior prompts through pairwise output comparisons evaluated by an LLM evaluator, followed by an LLM optimizer that aligns outputs with task requirements. Extensive experiments demonstrate that SPO outperforms state-of-the-art prompt optimization methods, achieving comparable or superior results with significantly lower costs (e.g., 1.1% to 5.6% of existing methods) and fewer samples (e.g., three samples).",
+        "authors": [
+          "Jinyu Xiang",
+          "Jiayi Zhang",
+          "Zhu Liang Yu",
+          "Xinbing Liang",
+          "Fengwei Teng",
+          "Jinhao Tu",
+          "Fashen Ren",
+          "Xiangru Tang",
+          "Sirui Hong",
+          "Chenglin Wu",
+          "Yuyu Luo"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+        "citations": 82,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.479",
+        "pdf_url": "https://aclanthology.org/2025.findings-emnlp.479.pdf",
+        "references": [
+          "https://openalex.org/W2611921107",
+          "https://openalex.org/W4308244910",
+          "https://openalex.org/W4378505261",
+          "https://openalex.org/W4385571157",
+          "https://openalex.org/W4385963839",
+          "https://openalex.org/W4386554921",
+          "https://openalex.org/W4387293261",
+          "https://openalex.org/W4387430850",
+          "https://openalex.org/W4387560733",
+          "https://openalex.org/W4387963849",
+          "https://openalex.org/W4388514997",
+          "https://openalex.org/W4388926373",
+          "https://openalex.org/W4389520756",
+          "https://openalex.org/W4390963096",
+          "https://openalex.org/W4392492277",
+          "https://openalex.org/W4393739747",
+          "https://openalex.org/W4396851234",
+          "https://openalex.org/W4399115112",
+          "https://openalex.org/W4399655920",
+          "https://openalex.org/W4400434161",
+          "https://openalex.org/W4401023556",
+          "https://openalex.org/W4401023650",
+          "https://openalex.org/W4401042689",
+          "https://openalex.org/W4402042542",
+          "https://openalex.org/W4403447711",
+          "https://openalex.org/W4403571374",
+          "https://openalex.org/W4403853635",
+          "https://openalex.org/W4404569914",
+          "https://openalex.org/W4404780940",
+          "https://openalex.org/W4404781729",
+          "https://openalex.org/W4404783213",
+          "https://openalex.org/W4404783241",
+          "https://openalex.org/W4404783376",
+          "https://openalex.org/W4405096496",
+          "https://openalex.org/W4405268623",
+          "https://openalex.org/W4405902055",
+          "https://openalex.org/W4406231153",
+          "https://openalex.org/W4406302175",
+          "https://openalex.org/W4406779483",
+          "https://openalex.org/W4409362613"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [],
+        "rrf": 0.02607709750566893,
+        "aliases": [
+          "https://openalex.org/W4416034776",
+          "https://openalex.org/W7106835929"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.06798,
+        "score": 2.06798
+      },
+      {
+        "id": "https://arxiv.org/abs/2312.02614",
+        "arxiv_id": "2312.02614",
+        "title": "Prompt Optimization via Adversarial In-Context Learning",
+        "abstract": "We propose a new method, Adversarial In-Context Learning (adv-ICL), to optimize prompt for in-context learning (ICL) by employing one LLM as a generator, another as a discriminator, and a third as a prompt modifier. As in traditional adversarial learning, adv-ICL is implemented as a two-player game between the generator and discriminator, where the generator tries to generate realistic enough output to fool the discriminator. In each round, given an input prefixed by task instructions and several exemplars, the generator produces an output. The discriminator is then tasked with classifying the generator input-output pair as model-generated or real data. Based on the discriminator loss, the prompt modifier proposes possible edits to the generator and discriminator prompts, and the edits that most improve the adversarial loss are selected. We show that adv-ICL results in significant improvements over state-of-the-art prompt optimization techniques for both open and closed-source models on 11 generation and classification tasks including summarization, arithmetic reasoning, machine translation, data-to-text generation, and the MMLU and big-bench hard benchmarks. In addition, because our method uses pre-trained models and updates only prompts rather than model parameters, it is computationally efficient, easy to extend to any LLM and task, and effective in low-resource settings.",
+        "year": 2023,
+        "published": "2023-12-05T09:44:45Z",
+        "authors": [
+          "Xuan Long Do",
+          "Yiran Zhao",
+          "Hannah Brown",
+          "Yuxi Xie",
+          "James Xu Zhao",
+          "Nancy F. Chen",
+          "Kenji Kawaguchi",
+          "Michael Shieh",
+          "Junxian He"
+        ],
+        "doi": "https://doi.org/10.18653/v1/2024.acl-long.395",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2312.02614",
+        "pdf_url": "https://arxiv.org/pdf/2312.02614",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W1673923490",
+          "https://openalex.org/W2125389028",
+          "https://openalex.org/W2145755360",
+          "https://openalex.org/W2154652894",
+          "https://openalex.org/W2170240176",
+          "https://openalex.org/W2173520492",
+          "https://openalex.org/W2412320034",
+          "https://openalex.org/W2516574342",
+          "https://openalex.org/W2546563948",
+          "https://openalex.org/W2593768305",
+          "https://openalex.org/W2617214882",
+          "https://openalex.org/W2732004306",
+          "https://openalex.org/W2739748921",
+          "https://openalex.org/W2739874095",
+          "https://openalex.org/W2758609995",
+          "https://openalex.org/W2938704169",
+          "https://openalex.org/W2946232455",
+          "https://openalex.org/W2950787360",
+          "https://openalex.org/W2952942550",
+          "https://openalex.org/W2963823140",
+          "https://openalex.org/W2963929190",
+          "https://openalex.org/W2964085268",
+          "https://openalex.org/W2985884876",
+          "https://openalex.org/W2996851481",
+          "https://openalex.org/W3017003177",
+          "https://openalex.org/W3103836116",
+          "https://openalex.org/W3121904249",
+          "https://openalex.org/W3138392969",
+          "https://openalex.org/W3139080614",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3154863804",
+          "https://openalex.org/W3166846774",
+          "https://openalex.org/W3184000894",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W3198848114",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4285254250",
+          "https://openalex.org/W4298184221",
+          "https://openalex.org/W4298289240"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: LLM prompt optimization input output pairs",
+          "keyword: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [],
+        "rrf": 0.031054405392392875,
+        "aliases": [
+          "https://arxiv.org/abs/2312.02614",
+          "https://openalex.org/W4402671583"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.06716,
+        "score": 2.06716
+      },
+      {
+        "id": "https://arxiv.org/abs/2409.08775",
+        "arxiv_id": "2409.08775",
+        "title": "What Should We Engineer in Prompts? Training Humans in Requirement-Driven LLM Use",
+        "abstract": "Prompting LLMs for complex tasks (e.g., building a trip advisor chatbot) needs humans to clearly articulate customized requirements (e.g., \"start the response with a tl;dr\"). However, existing prompt engineering instructions often lack focused training on requirement articulation and instead tend to emphasize increasingly automatable strategies (e.g., tricks like adding role-plays and \"think step-by-step\"). To address the gap, we introduce Requirement-Oriented Prompt Engineering (ROPE), a paradigm that focuses human attention on generating clear, complete requirements during prompting. We implement ROPE through an assessment and training suite that provides deliberate practice with LLM-generated feedback. In a randomized controlled experiment with 30 novices, ROPE significantly outperforms conventional prompt engineering training (20% vs. 1% gains), a gap that automatic prompt optimization cannot close. Furthermore, we demonstrate a direct correlation between the quality of input requirements and LLM outputs. Our work paves the way to empower more end-users to build complex LLM applications.",
+        "year": 2024,
+        "published": "2024-09-13T12:34:14Z",
+        "authors": [
+          "Qianou Ma",
+          "Weirui Peng",
+          "Chenyang Yang",
+          "Hua Shen",
+          "Kenneth Koedinger",
+          "Tongshuang Wu"
+        ],
+        "doi": "https://doi.org/10.1145/3731756",
+        "venue": "TOCHI 2025",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2409.08775",
+        "pdf_url": "https://arxiv.org/pdf/2409.08775",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W1482632800",
+          "https://openalex.org/W1979606755",
+          "https://openalex.org/W2009039335",
+          "https://openalex.org/W2020229731",
+          "https://openalex.org/W2069844167",
+          "https://openalex.org/W2093495548",
+          "https://openalex.org/W2110263522",
+          "https://openalex.org/W2125497800",
+          "https://openalex.org/W2129289644",
+          "https://openalex.org/W2327037637",
+          "https://openalex.org/W2583689529",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2793350103",
+          "https://openalex.org/W2885013639",
+          "https://openalex.org/W2991382858",
+          "https://openalex.org/W3013179033",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3153389197",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W3199400376",
+          "https://openalex.org/W3203321135",
+          "https://openalex.org/W4211199319",
+          "https://openalex.org/W4213006144",
+          "https://openalex.org/W4220962633",
+          "https://openalex.org/W4224993409",
+          "https://openalex.org/W4225120919",
+          "https://openalex.org/W4226278401",
+          "https://openalex.org/W4250799730",
+          "https://openalex.org/W4281483047",
+          "https://openalex.org/W4285178342",
+          "https://openalex.org/W4291238279",
+          "https://openalex.org/W4365601419",
+          "https://openalex.org/W4366548330",
+          "https://openalex.org/W4386099272",
+          "https://openalex.org/W4386867830",
+          "https://openalex.org/W4387430850",
+          "https://openalex.org/W4387963614",
+          "https://openalex.org/W4388718089",
+          "https://openalex.org/W4389524488"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: automatic prompt engineering input output",
+          "keyword: automatic prompt engineering input output",
+          "semantic: Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?"
+        ],
+        "criteria": [],
+        "rrf": 0.04129554655870445,
+        "aliases": [
+          "https://arxiv.org/abs/2409.08775",
+          "https://openalex.org/W4409735743"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.06629,
+        "score": 2.06629
+      },
+      {
+        "id": "https://openalex.org/W4405183113",
+        "title": "Optimization-based Prompt Injection Attack to LLM-as-a-Judge",
+        "doi": "https://doi.org/10.1145/3658644.3690291",
+        "year": 2024,
+        "abstract": "LLM-as-a-Judge uses a large language model (LLM) to select the best response from a set of candidates for a given question. LLM-as-a-Judge has many applications such as LLM-powered search, reinforcement learning with AI feedback (RLAIF), and tool selection. In this work, we propose JudgeDeceiver, an optimization-based prompt injection attack to LLM-as-a-Judge. JudgeDeceiver injects a carefully crafted sequence into an attacker-controlled candidate response such that LLM-as-a-Judge selects the candidate response for an attacker-chosen question no matter what other candidate responses are. Specifically, we formulate finding such sequence as an optimization problem and propose a gradient based method to approximately solve it. Our extensive evaluation shows that JudgeDeceive is highly effective, and is much more effective than existing prompt injection attacks that manually craft the injected sequences and jailbreak attacks when extended to our problem. We also show the effectiveness of JudgeDeceiver in three case studies, i.e., LLM-powered search, RLAIF, and tool selection. Moreover, we consider defenses including known-answer detection, perplexity detection, and perplexity windowed detection. Our results show these defenses are insufficient, highlighting the urgent need for developing new defense strategies.",
+        "authors": [
+          "Jiawen Shi",
+          "Zenghui Yuan",
+          "Yinuo Liu",
+          "Yue Huang",
+          "Pan Zhou",
+          "Lichao Sun",
+          "Neil Zhenqiang Gong"
+        ],
+        "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+        "citations": 299,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3658644.3690291",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3658644.3690291",
+        "references": [
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2799194071",
+          "https://openalex.org/W3011279327",
+          "https://openalex.org/W3037932902",
+          "https://openalex.org/W3098267758",
+          "https://openalex.org/W3189812816",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4294962858",
+          "https://openalex.org/W4309395891",
+          "https://openalex.org/W4322760121",
+          "https://openalex.org/W4323709479",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4353007316",
+          "https://openalex.org/W4367000527",
+          "https://openalex.org/W4376653782",
+          "https://openalex.org/W4380136478",
+          "https://openalex.org/W4381586491",
+          "https://openalex.org/W4384812233",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385374425",
+          "https://openalex.org/W4385571232",
+          "https://openalex.org/W4385572293",
+          "https://openalex.org/W4385889721",
+          "https://openalex.org/W4385963839",
+          "https://openalex.org/W4385970120",
+          "https://openalex.org/W4386270999",
+          "https://openalex.org/W4386436506",
+          "https://openalex.org/W4386437475",
+          "https://openalex.org/W4387427530",
+          "https://openalex.org/W4387559087",
+          "https://openalex.org/W4387560040",
+          "https://openalex.org/W4387561528",
+          "https://openalex.org/W4387596586",
+          "https://openalex.org/W4387839052",
+          "https://openalex.org/W4387929776",
+          "https://openalex.org/W4387994739",
+          "https://openalex.org/W4388748438",
+          "https://openalex.org/W4388886073",
+          "https://openalex.org/W4391097696",
+          "https://openalex.org/W4391673253"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: LLM prompt optimization input output pairs"
+        ],
+        "criteria": [],
+        "rrf": 0.01639344262295082,
+        "aliases": [
+          "https://openalex.org/W4405183113"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.06144,
+        "score": 2.06144
+      }
+    ],
+    "usage": {
+      "api_calls": 9,
+      "cache_hits": 0,
+      "llm_calls": 4,
+      "models_used": [
+        "gemini-3.6-flash",
+        "gemini-2.5-flash"
+      ]
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [],
+    "repaired": false,
+    "warnings": [],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W4417262486",
+        "target": "https://openalex.org/W4308244910"
+      },
+      {
+        "source": "https://openalex.org/W4411600737",
+        "target": "https://openalex.org/W4386554921"
+      },
+      {
+        "source": "https://openalex.org/W4411600737",
+        "target": "https://openalex.org/W4386839807"
+      },
+      {
+        "source": "https://openalex.org/W4399794854",
+        "target": "https://openalex.org/W4308244910"
+      },
+      {
+        "source": "https://openalex.org/W4399794854",
+        "target": "https://openalex.org/W4404783241"
+      },
+      {
+        "source": "https://openalex.org/W7166816797",
+        "target": "https://openalex.org/W4308244910"
+      },
+      {
+        "source": "https://openalex.org/W7166816797",
+        "target": "https://openalex.org/W4386839807"
+      },
+      {
+        "source": "https://openalex.org/W7166816797",
+        "target": "https://openalex.org/W4404783241"
+      },
+      {
+        "source": "https://openalex.org/W7166816797",
+        "target": "https://openalex.org/W4416034776"
+      },
+      {
+        "source": "https://openalex.org/W4379087871",
+        "target": "https://openalex.org/W4308244910"
+      },
+      {
+        "source": "https://openalex.org/W4416381525",
+        "target": "https://openalex.org/W4386839807"
+      },
+      {
+        "source": "https://openalex.org/W4404783241",
+        "target": "https://openalex.org/W4386554921"
+      },
+      {
+        "source": "https://openalex.org/W4392270586",
+        "target": "https://arxiv.org/abs/2307.07415"
+      },
+      {
+        "source": "https://openalex.org/W4392270586",
+        "target": "https://openalex.org/W4386839807"
+      },
+      {
+        "source": "https://arxiv.org/abs/2510.18162",
+        "target": "https://openalex.org/W4308244910"
+      },
+      {
+        "source": "https://openalex.org/W7163519571",
+        "target": "https://openalex.org/W4308244910"
+      },
+      {
+        "source": "https://openalex.org/W4412944546",
+        "target": "https://openalex.org/W4308244910"
+      },
+      {
+        "source": "https://openalex.org/W4412944546",
+        "target": "https://openalex.org/W4386554921"
+      },
+      {
+        "source": "https://openalex.org/W7155906632",
+        "target": "https://openalex.org/W4308244910"
+      },
+      {
+        "source": "https://openalex.org/W7235359468",
+        "target": "https://openalex.org/W4379087871"
+      },
+      {
+        "source": "https://openalex.org/W7235359468",
+        "target": "https://arxiv.org/abs/2307.07415"
+      },
+      {
+        "source": "https://openalex.org/W7235359468",
+        "target": "https://openalex.org/W7155906632"
+      },
+      {
+        "source": "https://openalex.org/W4388584642",
+        "target": "https://openalex.org/W4308244910"
+      },
+      {
+        "source": "https://openalex.org/W4409348285",
+        "target": "https://openalex.org/W7155906632"
+      },
+      {
+        "source": "https://openalex.org/W4416034776",
+        "target": "https://openalex.org/W4308244910"
+      },
+      {
+        "source": "https://openalex.org/W4416034776",
+        "target": "https://openalex.org/W4386554921"
+      },
+      {
+        "source": "https://openalex.org/W4416034776",
+        "target": "https://openalex.org/W4404783241"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W4308244910",
+        "https://openalex.org/W4303648559",
+        "https://openalex.org/W4389523721",
+        "https://openalex.org/W4413268015",
+        "https://openalex.org/W4409735743",
+        "https://openalex.org/W4404792952",
+        "https://openalex.org/W4392270586",
+        "https://openalex.org/W7163519571",
+        "https://openalex.org/W4399794854",
+        "https://openalex.org/W4379087871",
+        "https://openalex.org/W4417262486",
+        "https://openalex.org/W4403967576",
+        "https://openalex.org/W4417298827",
+        "https://openalex.org/W4398191687",
+        "https://openalex.org/W4403758550",
+        "https://openalex.org/W4388584642",
+        "https://openalex.org/W4391317373",
+        "https://openalex.org/W7235359468",
+        "https://openalex.org/W4411600737",
+        "https://openalex.org/W7160033959",
+        "https://openalex.org/W7119489481",
+        "https://openalex.org/W4416381525",
+        "https://openalex.org/W4394906363",
+        "https://openalex.org/W4413474006",
+        "https://openalex.org/W7124440681",
+        "https://openalex.org/W7223569139",
+        "https://openalex.org/W4403789144",
+        "https://openalex.org/W4415967301",
+        "https://openalex.org/W7170038525",
+        "https://openalex.org/W7166829076",
+        "https://openalex.org/W7172416639",
+        "https://openalex.org/W4416290380",
+        "https://openalex.org/W7172260499",
+        "https://openalex.org/W4416050177",
+        "https://openalex.org/W7160944375",
+        "https://openalex.org/W7165872742",
+        "https://openalex.org/W7222825772",
+        "https://openalex.org/W7166061446",
+        "https://openalex.org/W7161848677",
+        "https://openalex.org/W7116903972"
+      ],
+      "rrf": [
+        "https://openalex.org/W4404792952",
+        "https://openalex.org/W4412944546",
+        "https://arxiv.org/abs/2510.18162",
+        "https://arxiv.org/abs/2409.08775",
+        "https://openalex.org/W4416779554",
+        "https://openalex.org/W7166816797",
+        "https://arxiv.org/abs/2307.07415",
+        "https://openalex.org/W4413268015",
+        "https://arxiv.org/abs/2510.10517",
+        "https://arxiv.org/abs/2312.02614",
+        "https://openalex.org/W4392270586",
+        "https://openalex.org/W4389523721",
+        "https://openalex.org/W4417262486",
+        "https://arxiv.org/abs/2509.03533",
+        "https://openalex.org/W4403334020",
+        "https://openalex.org/W4416381525",
+        "https://openalex.org/W4416034776",
+        "https://arxiv.org/abs/2410.01724",
+        "https://openalex.org/W4408615073",
+        "https://openalex.org/W7119489481",
+        "https://openalex.org/W4417009996",
+        "https://openalex.org/W4412944801",
+        "https://openalex.org/W7160033959",
+        "https://openalex.org/W4416036906",
+        "https://openalex.org/W7222825772",
+        "https://openalex.org/W7170038525",
+        "https://openalex.org/W4402667158",
+        "https://openalex.org/W4308244910",
+        "https://openalex.org/W4405183113",
+        "https://openalex.org/W4386554921",
+        "https://openalex.org/W4416037109",
+        "https://openalex.org/W3030163527",
+        "https://openalex.org/W7155906632",
+        "https://openalex.org/W4303648559",
+        "https://openalex.org/W4391725269",
+        "https://openalex.org/W4399531040",
+        "https://openalex.org/W4399194544",
+        "https://openalex.org/W2604763608",
+        "https://arxiv.org/abs/2311.09684",
+        "https://openalex.org/W4415798413",
+        "https://openalex.org/W7162872903",
+        "https://openalex.org/W4311991106",
+        "https://arxiv.org/abs/2506.19773",
+        "https://openalex.org/W4399597451",
+        "https://arxiv.org/abs/2405.20404",
+        "https://openalex.org/W4386839807",
+        "https://openalex.org/W4404783241",
+        "https://openalex.org/W4416034190",
+        "https://openalex.org/W7211937387",
+        "https://openalex.org/W4385572634",
+        "https://openalex.org/W4407719106",
+        "https://arxiv.org/abs/2603.23140",
+        "https://openalex.org/W4399115112",
+        "https://openalex.org/W4416036410",
+        "https://openalex.org/W7118015576",
+        "https://openalex.org/W3098267758",
+        "https://arxiv.org/abs/2503.05070",
+        "https://openalex.org/W4409348285",
+        "https://openalex.org/W4407571718",
+        "https://openalex.org/W7161818493",
+        "https://openalex.org/W7163519571",
+        "https://openalex.org/W4399794854",
+        "https://openalex.org/W4379087871",
+        "https://openalex.org/W4403967576",
+        "https://openalex.org/W4417298827",
+        "https://openalex.org/W4398191687",
+        "https://openalex.org/W4403758550",
+        "https://openalex.org/W4388584642",
+        "https://openalex.org/W4391317373",
+        "https://openalex.org/W7235359468",
+        "https://openalex.org/W4411600737"
+      ],
+      "rerank": [
+        "https://openalex.org/W4417262486",
+        "https://openalex.org/W7119489481",
+        "https://openalex.org/W7160033959",
+        "https://openalex.org/W4386839807",
+        "https://openalex.org/W4411600737",
+        "https://openalex.org/W4308244910",
+        "https://openalex.org/W4399794854",
+        "https://openalex.org/W7166816797",
+        "https://arxiv.org/abs/2506.19773",
+        "https://openalex.org/W4404792952",
+        "https://openalex.org/W4386554921",
+        "https://openalex.org/W4379087871",
+        "https://openalex.org/W4398191687",
+        "https://openalex.org/W4416381525",
+        "https://openalex.org/W4404783241",
+        "https://openalex.org/W4392270586",
+        "https://arxiv.org/abs/2510.18162",
+        "https://openalex.org/W7163519571",
+        "https://openalex.org/W4412944546",
+        "https://arxiv.org/abs/2307.07415",
+        "https://openalex.org/W7155906632",
+        "https://openalex.org/W7235359468",
+        "https://openalex.org/W4388584642",
+        "https://openalex.org/W4409348285",
+        "https://openalex.org/W4413268015",
+        "https://arxiv.org/abs/2405.20404",
+        "https://openalex.org/W4416034776",
+        "https://arxiv.org/abs/2312.02614",
+        "https://arxiv.org/abs/2409.08775",
+        "https://openalex.org/W4405183113",
+        "https://arxiv.org/abs/2510.10517",
+        "https://openalex.org/W4303648559",
+        "https://openalex.org/W4403758550",
+        "https://openalex.org/W4399115112",
+        "https://openalex.org/W7170038525",
+        "https://openalex.org/W4417009996",
+        "https://openalex.org/W4416034190",
+        "https://openalex.org/W4417298827",
+        "https://openalex.org/W7161818493",
+        "https://openalex.org/W4416036410",
+        "https://openalex.org/W4403967576",
+        "https://openalex.org/W4399194544",
+        "https://arxiv.org/abs/2311.09684",
+        "https://openalex.org/W7211937387",
+        "https://openalex.org/W4391725269",
+        "https://openalex.org/W4389523721",
+        "https://arxiv.org/abs/2503.05070",
+        "https://openalex.org/W4399531040",
+        "https://openalex.org/W4415798413",
+        "https://openalex.org/W3098267758",
+        "https://openalex.org/W4416779554",
+        "https://arxiv.org/abs/2509.03533",
+        "https://openalex.org/W7222825772",
+        "https://openalex.org/W7118015576",
+        "https://arxiv.org/abs/2410.01724",
+        "https://openalex.org/W4403334020",
+        "https://openalex.org/W4412944801",
+        "https://openalex.org/W4407571718",
+        "https://openalex.org/W4416037109",
+        "https://openalex.org/W4391317373",
+        "https://openalex.org/W4416036906",
+        "https://openalex.org/W4399597451",
+        "https://openalex.org/W4408615073",
+        "https://openalex.org/W4402667158",
+        "https://openalex.org/W4385572634",
+        "https://openalex.org/W4407719106",
+        "https://openalex.org/W7162872903",
+        "https://arxiv.org/abs/2603.23140",
+        "https://openalex.org/W3030163527",
+        "https://openalex.org/W4311991106",
+        "https://openalex.org/W2604763608"
+      ]
+    },
+    "candidate_index": {
+      "https://arxiv.org/abs/2307.07415": {
+        "title": "AutoHint: Automatic Prompt Optimization with Hint Generation",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2510.18162": {
+        "title": "Automatic Prompt Generation via Adaptive Selection of Prompting Techniques",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2311.09684": {
+        "title": "Do Physicians Know How to Prompt? The Need for Automatic Prompt Optimization Help in Clinical Note Generation",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2506.19773": {
+        "title": "Automatic Prompt Optimization for Knowledge Graph Construction: Insights from an Empirical Study",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2409.08775": {
+        "title": "What Should We Engineer in Prompts? Training Humans in Requirement-Driven LLM Use",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2503.05070": {
+        "title": "PromptPex: Automatic Test Generation for Language Model Prompts",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2406.15708": {
+        "title": "Teach Better or Show Smarter? On Instructions and Exemplars in Automatic Prompt Optimization",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2506.23138": {
+        "title": "VisualPrompter: Semantic-Aware Prompt Optimization with Visual Feedback for Text-to-Image Synthesis",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2504.21117": {
+        "title": "Beyond One-Size-Fits-All: Inversion Learning for Highly Effective NLG Evaluation Prompts",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2110.04525": {
+        "title": "Generating Disentangled Arguments with Prompts: A Simple Event Extraction Framework that Works",
+        "year": 2021
+      },
+      "https://arxiv.org/abs/2609.08371": {
+        "title": "Authority Is Not a String: A Capability-Scoped Harness for Prompt-Injection-Resistant Coding Agents",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2607.04582": {
+        "title": "Finetuning Lightweight LLMs for Control Flow Graph Generation",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2605.00410": {
+        "title": "Agent Capsules: Quality-Gated Granularity Control for Multi-Agent LLM Pipelines",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2605.05842": {
+        "title": "Taklif.AI: LLM-Powered Platform for Interest-Based Personalized College Assignments",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2609.11092": {
+        "title": "Downstream-Task-Aware Unified Source Separation",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2509.00543": {
+        "title": "Text-to-Layout: A Generative Workflow for Drafting Architectural Floor Plans Using LLMs",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2611.23339": {
+        "title": "Optimize the Cob, Then the Kernel: Optimizing Beam Search for Generative Recommendation Inference",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2404.09956": {
+        "title": "Tango 2: Aligning Diffusion-based Text-to-Audio Generations through Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2604.25650": {
+        "title": "Using Large Language Models for Black-Box Testing of FMU-Based Simulations",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2309.10524": {
+        "title": "Harnessing the Zero-Shot Power of Instruction-Tuned Large Language Model in End-to-End Speech Recognition",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2503.14281": {
+        "title": "XOXO: Stealthy Cross-Origin Context Poisoning Attacks against AI Coding Assistants",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2310.01688": {
+        "title": "One model to rule them all ? Towards End-to-End Joint Speaker Diarization and Speech Recognition",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2506.06509": {
+        "title": "Private GPTs for LLM-driven testing in software development and machine learning",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2504.01248": {
+        "title": "Automated Factual Benchmarking for In-Car Conversational Systems using Large Language Models",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2310.20329": {
+        "title": "InstructCoder: Instruction Tuning Large Language Models for Code Editing",
+        "year": 2023
+      },
+      "https://openalex.org/W4402667158": {
+        "title": "Prompt Engineering a Prompt Engineer",
+        "year": 2024
+      },
+      "https://openalex.org/W7155906632": {
+        "title": "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT",
+        "year": 2024
+      },
+      "https://openalex.org/W4384616038": {
+        "title": "AutoHint: Automatic Prompt Optimization with Hint Generation",
+        "year": 2023
+      },
+      "https://openalex.org/W4399597451": {
+        "title": "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques",
+        "year": 2024
+      },
+      "https://openalex.org/W4407719106": {
+        "title": "A Survey of Automatic Prompt Engineering: An Optimization Perspective",
+        "year": 2025
+      },
+      "https://openalex.org/W4409348285": {
+        "title": "Beyond Prompt Engineering: A Reinforced Token-Level Input Refinement for Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4401075978": {
+        "title": "Prompt Engineering in Healthcare",
+        "year": 2024
+      },
+      "https://openalex.org/W7119487580": {
+        "title": "Enhancing Language Model Performance Through Input Engineering: Strategies for Designing Effective Prompts",
+        "year": 2026
+      },
+      "https://openalex.org/W4415967301": {
+        "title": "Automatic Prompt Generation via Adaptive Selection of Prompting Techniques",
+        "year": 2025
+      },
+      "https://openalex.org/W4416542771": {
+        "title": "Prompt engineering for healthcare: Methodologies and applications",
+        "year": 2025
+      },
+      "https://openalex.org/W4386424132": {
+        "title": "Prompting meaning: a hermeneutic approach to optimising prompt engineering with ChatGPT",
+        "year": 2023
+      },
+      "https://openalex.org/W4410202262": {
+        "title": "Unleashing the potential of prompt engineering for large language models",
+        "year": 2025
+      },
+      "https://openalex.org/W4402671276": {
+        "title": "Do Clinicians Know How to Prompt? The Need for Automatic Prompt Optimization Help in Clinical Note Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4412944546": {
+        "title": "ADO: Automatic Data Optimization for Inputs in LLM Prompts",
+        "year": 2025
+      },
+      "https://openalex.org/W3199400376": {
+        "title": "Design Guidelines for Prompt Engineering Text-to-Image Generative Models",
+        "year": 2022
+      },
+      "https://openalex.org/W4389524329": {
+        "title": "BeautifulPrompt: Towards Automatic Prompt Engineering for Text-to-Image Synthesis",
+        "year": 2023
+      },
+      "https://openalex.org/W4391334917": {
+        "title": "Prompt Design and Engineering: Introduction and Advanced Methods",
+        "year": 2024
+      },
+      "https://openalex.org/W4414480977": {
+        "title": "AIPO: Automatic Instruction Prompt Optimization by model itself with “Gradient Ascent”",
+        "year": 2025
+      },
+      "https://openalex.org/W4399418643": {
+        "title": "Towards a Catalog of Prompt Patterns to Enhance the Discipline of Prompt Engineering",
+        "year": 2024
+      },
+      "https://openalex.org/W4416035346": {
+        "title": "A Systematic Survey of Automatic Prompt Optimization Techniques",
+        "year": 2025
+      },
+      "https://openalex.org/W4394745253": {
+        "title": "Automatic Semantic Augmentation of Language Model Prompts (for Code Summarization)",
+        "year": 2024
+      },
+      "https://openalex.org/W4410636349": {
+        "title": "APEER : Automatic Prompt Engineering Enhances Large Language Model Reranking",
+        "year": 2025
+      },
+      "https://openalex.org/W4387934929": {
+        "title": "PromptMagician: Interactive Prompt Engineering for Text-to-Image Creation",
+        "year": 2023
+      },
+      "https://openalex.org/W4404858203": {
+        "title": "Prompt engineering as a new 21st century skill",
+        "year": 2024
+      },
+      "https://openalex.org/W4388654530": {
+        "title": "Prompt Engineering: a methodology for optimizing interactions with AI-Language Models in the field of engineering",
+        "year": 2023
+      },
+      "https://openalex.org/W4404649648": {
+        "title": "From Prompt Engineering to Prompt Craft",
+        "year": 2025
+      },
+      "https://openalex.org/W4399203760": {
+        "title": "Requirements Engineering Using Generative AI: Prompts and Prompting Patterns",
+        "year": 2024
+      },
+      "https://openalex.org/W4404839867": {
+        "title": "Prompt Engineering for Automatic Short Answer Grading in Brazilian Portuguese",
+        "year": 2024
+      },
+      "https://openalex.org/W4415427990": {
+        "title": "Magic Mirror on the Wall, Which Is the Fairest Prompt of All? A Survey on Automatic Prompt Learning",
+        "year": 2025
+      },
+      "https://openalex.org/W4385262478": {
+        "title": "A Systematic Survey of Prompt Engineering on Vision-Language Foundation Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4413121726": {
+        "title": "Prompt Engineering in Education: A Systematic Review of Approaches and Educational Applications",
+        "year": 2025
+      },
+      "https://openalex.org/W4391971084": {
+        "title": "Prompt engineering in consistency and reliability with the evidence-based guideline for LLMs",
+        "year": 2024
+      },
+      "https://openalex.org/W7208835288": {
+        "title": "Prompt Engineering: Techniques, Empirical Study, and Future Directions",
+        "year": 2026
+      },
+      "https://openalex.org/W4413074098": {
+        "title": "Prompt Alchemy: Automatic Prompt Refinement for Enhancing Code Generation",
+        "year": 2025
+      },
+      "https://openalex.org/W4409735743": {
+        "title": "What Should We Engineer in Prompts? Training Humans in Requirement-Driven LLM Use",
+        "year": 2025
+      },
+      "https://openalex.org/W4409568327": {
+        "title": "Privacy Preserving Prompt Engineering: A Survey",
+        "year": 2025
+      },
+      "https://openalex.org/W4400484590": {
+        "title": "A Hitchhiker’s Guide to Jailbreaking ChatGPT via Prompt Engineering",
+        "year": 2024
+      },
+      "https://openalex.org/W7131666539": {
+        "title": "Framing Prompts as User Stories: Effects on the Output Quality of Generative AI",
+        "year": 2025
+      },
+      "https://openalex.org/W4392019652": {
+        "title": "The Unreasonable Effectiveness of Eccentric Automatic Prompts",
+        "year": 2024
+      },
+      "https://openalex.org/W7171491768": {
+        "title": "Enterprise Prompt Engineering Frameworks for Reliable Generative AI Outputs",
+        "year": 2026
+      },
+      "https://openalex.org/W4308244910": {
+        "title": "Large Language Models Are Human-Level Prompt Engineers",
+        "year": 2023
+      },
+      "https://openalex.org/W4303648559": {
+        "title": "Ask Me Anything: A simple strategy for prompting language models",
+        "year": 2023
+      },
+      "https://openalex.org/W4389523721": {
+        "title": "TELeR: A General Taxonomy of LLM Prompts for Benchmarking Complex Tasks",
+        "year": 2023
+      },
+      "https://openalex.org/W4413268015": {
+        "title": "From Prompts to Templates: A Systematic Prompt Template Analysis for Real-world LLMapps",
+        "year": 2025
+      },
+      "https://openalex.org/W4404792952": {
+        "title": "Extracting Prompts by Inverting LLM Outputs",
+        "year": 2024
+      },
+      "https://openalex.org/W4392270586": {
+        "title": "LangGPT: Rethinking Structured Reusable Prompt Design Framework for LLMs from the Programming Language",
+        "year": 2024
+      },
+      "https://openalex.org/W7163519571": {
+        "title": "How to Ask the AI: A User Perspective Survey for Large Language Model Prompting",
+        "year": 2026
+      },
+      "https://openalex.org/W4399794854": {
+        "title": "RePrompt: Planning by Automatic Prompt Engineering for Large Language Models Agents",
+        "year": 2024
+      },
+      "https://openalex.org/W4379087871": {
+        "title": "Deliberate then Generate: Enhanced Prompting Framework for Text Generation",
+        "year": 2023
+      },
+      "https://openalex.org/W4417262486": {
+        "title": "Promptomatix: An Automatic Prompt Optimization Framework for Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4403967576": {
+        "title": "Conversational Prompt Engineering",
+        "year": 2024
+      },
+      "https://openalex.org/W4417298827": {
+        "title": "PRL: Prompts from Reinforcement Learning",
+        "year": 2026
+      },
+      "https://openalex.org/W4398191687": {
+        "title": "Prompt Exploration with Prompt Regression",
+        "year": 2024
+      },
+      "https://openalex.org/W4403758550": {
+        "title": "Minstrel: Structural Prompt Generation with Multi-Agents Coordination for Non-AI Experts",
+        "year": 2024
+      },
+      "https://openalex.org/W4388584642": {
+        "title": "Prompt Sketching for Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4391317373": {
+        "title": "Prompt Engineering: User Prompt Meta Model for GPT Based Models",
+        "year": 2024
+      },
+      "https://openalex.org/W7235359468": {
+        "title": "Automated prompt generation with a task-oriented approach",
+        "year": 2026
+      },
+      "https://openalex.org/W4411600737": {
+        "title": "From Manual to Automated Prompt Engineering: Evolving LLM Prompts with Genetic Algorithms",
+        "year": 2025
+      },
+      "https://openalex.org/W7160033959": {
+        "title": "How to get better results from LLMs",
+        "year": 2026
+      },
+      "https://openalex.org/W7119489481": {
+        "title": "Enhancing LLM Instruction Following: An Evaluation-Driven Multi-Agentic Workflow for Prompt Instructions Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W4416381525": {
+        "title": "CoolPrompt: Automatic Prompt Optimization Framework for Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4394906363": {
+        "title": "When Emotional Stimuli meet Prompt Designing: An Auto-Prompt Graphical Paradigm",
+        "year": 2024
+      },
+      "https://openalex.org/W4413474006": {
+        "title": "Advanced Techniques for Prompts",
+        "year": 2025
+      },
+      "https://openalex.org/W7124440681": {
+        "title": "LLM Buddy: A Computer-Aided Method Engineering Tool for LLM-Augmented Research",
+        "year": 2026
+      },
+      "https://openalex.org/W7223569139": {
+        "title": "llmexer",
+        "year": 2026
+      },
+      "https://openalex.org/W4403789144": {
+        "title": "Task-oriented Prompt Enhancement via Script Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W7170038525": {
+        "title": "Prompts in the Wild: A Large Analyzed Collection of Transactional Prompts in Code",
+        "year": 2026
+      },
+      "https://openalex.org/W7166829076": {
+        "title": "Prompts in the Wild: A Large Analyzed Collection of Transactional Prompts in Code",
+        "year": 2026
+      },
+      "https://openalex.org/W7172416639": {
+        "title": "Smart Prompt Analyzer and Recommendation System: An Ollama-Based Local LLM Platform for Prompt Quality Analysis and Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W4416290380": {
+        "title": "PromptPilot: Autonomous Prompt Optimization via Genetic Particle Filtering and Dynamic Exploration",
+        "year": 2025
+      },
+      "https://openalex.org/W7172260499": {
+        "title": "TAPR: Enhancing LLM Performance with a Task-Aware Prompt Rewriter",
+        "year": 2026
+      },
+      "https://openalex.org/W4416050177": {
+        "title": "Prompt Engineering for Controlling LLM Behavior: A Practical Framework and Case Study Evaluation",
+        "year": 2025
+      },
+      "https://openalex.org/W7160944375": {
+        "title": "LLARS: Enabling Domain Expert & Developer Collaboration for LLM Prompting, Generation and Evaluation",
+        "year": 2026
+      },
+      "https://openalex.org/W7165872742": {
+        "title": "Toward Fully Automated Prompting: An LLM-Powered Genetic Algorithm for Prompt Generation, Optimization, and Self-Evaluation",
+        "year": 2026
+      },
+      "https://openalex.org/W7222825772": {
+        "title": "Evaluation of Automated Prompt Optimization Systems for Novice LLM Users",
+        "year": 2025
+      },
+      "https://openalex.org/W7166061446": {
+        "title": "Introducing HALC: A general pipeline for the systematic and reliable construction of prompts",
+        "year": 2025
+      },
+      "https://openalex.org/W7161848677": {
+        "title": "Less Back-and-Forth: A Comparative Study of Structured Prompting",
+        "year": 2026
+      },
+      "https://openalex.org/W7116903972": {
+        "title": "Integrating LLMs into Research Workflows: A Practical Overview",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2510.10517": {
+        "title": "ECO: Enhanced Code Optimization via Performance-Aware Prompting for Code-LLMs",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2312.02614": {
+        "title": "Prompt Optimization via Adversarial In-Context Learning",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2410.01724": {
+        "title": "Auto-Demo Prompting: Leveraging Generated Outputs as Demonstrations for Enhanced Batch Prompting",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2405.20404": {
+        "title": "JoPA:Explaining Large Language Model's Generation via Joint Prompt Attribution",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2603.23140": {
+        "title": "DAK-UCB: Diversity-Aware Prompt Routing for LLMs and Generative Models",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2509.03533": {
+        "title": "Topic Identification in LLM Input-Output Pairs through the Lens of Information Bottleneck",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2607.22969": {
+        "title": "When Does Few-Shot Prompting Help? A Systematic Empirical Study of Shot-Count Effects Across Model Scale, Architecture, and Output Parsing Robustness",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2501.02997": {
+        "title": "CALM: Curiosity-Driven Auditing for Large Language Models",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2406.13632": {
+        "title": "DoubleDipper: Improving Long-Context LLMs via Context Recycling",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2510.08489": {
+        "title": "Implementing Semantic Join Operators Efficiently",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2610.22640": {
+        "title": "SAFETYEDIT: Sparse Internal Targets with Prompt-Wide Control for LLM Jailbreak Backdoors",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2310.03331": {
+        "title": "Fine-tune Language Models to Approximate Unbiased In-context Learning",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2607.01239": {
+        "title": "Breaking Safety at the Token Boundary: How BPE Tokenization Creates Exploitable Gaps in LLM Alignment",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2509.01185": {
+        "title": "Modular Techniques for Synthetic Long-Context Data Generation in Language Model Training and Evaluation",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2609.02275": {
+        "title": "Do Large Language Models Capture the Diversity in their Training Data?",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2506.07963": {
+        "title": "SUDER: Self-Improving Unified Large Multimodal Models for Understanding and Generation with Dual Self-Rewards",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2512.21999": {
+        "title": "Look Closer! An Adversarial Parametric Editing Framework for Hallucination Mitigation in VLMs",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2309.07900": {
+        "title": "Ambiguity-Aware In-Context Learning with Large Language Models",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2311.00871": {
+        "title": "Pretraining Data Mixtures Enable Narrow Model Selection Capabilities in Transformer Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4405183113": {
+        "title": "Optimization-based Prompt Injection Attack to LLM-as-a-Judge",
+        "year": 2024
+      },
+      "https://openalex.org/W4391725269": {
+        "title": "DeGPT: Optimizing Decompiler Output with LLM",
+        "year": 2024
+      },
+      "https://openalex.org/W4386839807": {
+        "title": "EvoPrompt: Connecting LLMs with Evolutionary Algorithms Yields Powerful Prompt Optimizers",
+        "year": 2024
+      },
+      "https://openalex.org/W4417100327": {
+        "title": "ECO: Enhanced Code Optimization via Performance-Aware Prompting for Code-LLMs",
+        "year": 2025
+      },
+      "https://openalex.org/W4402671583": {
+        "title": "Prompt Optimization via Adversarial In-Context Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W4399759253": {
+        "title": "A Better LLM Evaluator for Text Generation: The Impact of Prompt Output Sequencing and Optimization",
+        "year": 2024
+      },
+      "https://openalex.org/W7133202500": {
+        "title": "Joint Prompt Optimization of Stacked LLMs using Variational Inference",
+        "year": 2023
+      },
+      "https://openalex.org/W4396239636": {
+        "title": "AdvPrompter: Fast Adaptive Adversarial Prompting for LLMs",
+        "year": 2025
+      },
+      "https://openalex.org/W4412944801": {
+        "title": "IOPO: Empowering LLMs with Complex Instruction Following via Input-Output Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4387848745": {
+        "title": "Prompt Distillation for Efficient LLM-based Recommendation",
+        "year": 2023
+      },
+      "https://openalex.org/W4380353722": {
+        "title": "Prompt Injection attack against LLM-integrated Applications",
+        "year": 2023
+      },
+      "https://openalex.org/W4403334020": {
+        "title": "Who Validates the Validators? Aligning LLM-Assisted Evaluation of LLM Outputs with Human Preferences",
+        "year": 2024
+      },
+      "https://openalex.org/W7166816797": {
+        "title": "LLM Prompt Duel Optimizer: Efficient Label-Free Prompt Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W7134227680": {
+        "title": "Revisiting the Discrete System-Prompt Optimization in LLM",
+        "year": 2025
+      },
+      "https://openalex.org/W4414173458": {
+        "title": "Topic Identification in LLM Input-Output Pairs through the Lens of Information Bottleneck",
+        "year": 2025
+      },
+      "https://openalex.org/W7161032443": {
+        "title": "Prompt Injection Attack to Tool Selection in LLM Agents",
+        "year": 2026
+      },
+      "https://openalex.org/W7165510733": {
+        "title": "Use of Auto-Prompting for LLM Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W4415192193": {
+        "title": "Optimizing Prompt Sequences using Monte Carlo Tree Search for LLM-Based Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4409656093": {
+        "title": "Augmented and Programmatically Optimized LLM Prompts Reduce Chemical Hallucinations",
+        "year": 2025
+      },
+      "https://openalex.org/W4415798641": {
+        "title": "Efficient multi-prompt evaluation of LLMs",
+        "year": 2024
+      },
+      "https://openalex.org/W4409362081": {
+        "title": "Align-Pro: A Principled Approach to Prompt Optimization for LLM Alignment",
+        "year": 2025
+      },
+      "https://openalex.org/W4366548330": {
+        "title": "Why Johnny Can’t Prompt: How Non-AI Experts Try (and Fail) to Design LLM Prompts",
+        "year": 2023
+      },
+      "https://openalex.org/W4404569914": {
+        "title": "Does Prompt Formatting Have Any Impact on LLM Performance?",
+        "year": 2024
+      },
+      "https://openalex.org/W4404352823": {
+        "title": "Autoformulation of Mathematical Optimization Models Using LLMs",
+        "year": 2025
+      },
+      "https://openalex.org/W4408615073": {
+        "title": "Limitations of the LLM-as-a-Judge Approach for Evaluating LLM Outputs in Expert Knowledge Tasks",
+        "year": 2025
+      },
+      "https://openalex.org/W7158236657": {
+        "title": "Adaptive Prompt Embedding Optimization for LLM Jailbreaking",
+        "year": 2026
+      },
+      "https://openalex.org/W7134904406": {
+        "title": "LLM Based Bayesian Optimization for Prompt Search",
+        "year": 2025
+      },
+      "https://openalex.org/W4415959379": {
+        "title": "Black-box Optimization of LLM Outputs by Asking for Directions",
+        "year": 2025
+      },
+      "https://openalex.org/W4404784442": {
+        "title": "Unveiling the Lexical Sensitivity of LLMs: Combinatorial Optimization for Prompt Enhancement",
+        "year": 2024
+      },
+      "https://openalex.org/W7225355529": {
+        "title": "Analysing Differences in LLM Outputs for Adversarial Prompts",
+        "year": 2026
+      },
+      "https://openalex.org/W4389500718": {
+        "title": "A Survey on Prompting Techniques in LLMs",
+        "year": 2023
+      },
+      "https://openalex.org/W4411113002": {
+        "title": "Attention Tracker: Detecting Prompt Injection Attacks in LLMs",
+        "year": 2025
+      },
+      "https://openalex.org/W4411552029": {
+        "title": "Search-Based LLMs for Code Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4392181656": {
+        "title": "CliqueParcel: An Approach For Batching LLM Prompts That Jointly Optimizes Efficiency And Faithfulness",
+        "year": 2024
+      },
+      "https://openalex.org/W4387891897": {
+        "title": "An LLM can Fool Itself: A Prompt-Based Adversarial Attack",
+        "year": 2024
+      },
+      "https://openalex.org/W7131088652": {
+        "title": "ADAPT: Hybrid Prompt Optimization for LLM Feature Visualization",
+        "year": 2026
+      },
+      "https://openalex.org/W4403852066": {
+        "title": "Auto-Demo Prompting: Leveraging Generated Outputs as Demonstrations for Enhanced Batch Prompting",
+        "year": 2024
+      },
+      "https://openalex.org/W4386554921": {
+        "title": "Large Language Models as Optimizers",
+        "year": 2024
+      },
+      "https://openalex.org/W4416034776": {
+        "title": "Self-Supervised Prompt Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4404783241": {
+        "title": "PRompt Optimization in Multi-Step Tasks (PROMST): Integrating Human Feedback and Heuristic-based Sampling",
+        "year": 2024
+      },
+      "https://openalex.org/W4399115112": {
+        "title": "Prompt Optimization with Human Feedback",
+        "year": 2026
+      },
+      "https://openalex.org/W4412889747": {
+        "title": "SEE: Strategic Exploration and Exploitation for Cohesive In-Context Prompt Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4417098256": {
+        "title": "System Prompt Optimization with Meta-Learning",
+        "year": 2025
+      },
+      "https://openalex.org/W4409362909": {
+        "title": "Unleashing the Potential of Large Language Models as Prompt Optimizers: Analogical Analysis with Gradient-based Model Optimizers",
+        "year": 2025
+      },
+      "https://openalex.org/W4403781093": {
+        "title": "Learning from Contrastive Prompts: Automated Optimization and Adaptation",
+        "year": 2024
+      },
+      "https://openalex.org/W4416705231": {
+        "title": "Better by Comparison: Retrieval-Augmented Contrastive Reasoning for Automatic Prompt Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4409907585": {
+        "title": "A Particle Swarm Optimization‐Based Approach Coupled With Large Language Models for Prompt Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4412888200": {
+        "title": "P3: Prompts Promote Prompting",
+        "year": 2025
+      },
+      "https://openalex.org/W4413394319": {
+        "title": "GradPromptOpt: An Enhanced Prompt Optimization Method to Improve Performance of LLMs",
+        "year": 2025
+      },
+      "https://openalex.org/W4417009996": {
+        "title": "promptolution: A Unified, Modular Framework for Prompt Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4415344841": {
+        "title": "Is It Time to Treat Prompts as Code? A Multi-use Case Study for Prompt Optimization Using DSPy",
+        "year": 2026
+      },
+      "https://openalex.org/W7140092603": {
+        "title": "Are My Optimized Prompts Compromised? Exploring Vulnerabilities of LLM-based Optimizers",
+        "year": 2026
+      },
+      "https://openalex.org/W4406011552": {
+        "title": "A Bayesian Approach for Prompt Optimization in LLMs",
+        "year": 2025
+      },
+      "https://openalex.org/W7140120597": {
+        "title": "promptolution: A Unified, Modular Framework for Prompt Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W4416036906": {
+        "title": "Demystifying optimized prompts in language models",
+        "year": 2025
+      },
+      "https://openalex.org/W7168151962": {
+        "title": "A reproducible optimisation protocol for calibrating prompt-based large language model workflows in evidence synthesis",
+        "year": 2026
+      },
+      "https://openalex.org/W7165813353": {
+        "title": "PROMPTOPTIX: A DEFECT-AWARE MULTI-AGENT FRAMEWORK FOR AUTOMATED PROMPT OPTIMIZATION IN LARGE LANGUAGE MODELS",
+        "year": 2026
+      },
+      "https://openalex.org/W7106794889": {
+        "title": "Demystifying optimized prompts in language models",
+        "year": 2025
+      },
+      "https://openalex.org/W7199336992": {
+        "title": "Meta-prompts for LLM Prompt Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W7125751465": {
+        "title": "Optimizing Prompts for Large Language Models: A Causal Approach",
+        "year": 2026
+      },
+      "https://openalex.org/W7155111233": {
+        "title": "Optimización de prompts en modelos de lenguaje usando estructuras semánticas",
+        "year": 2025
+      },
+      "https://openalex.org/W4417104314": {
+        "title": "LatentPrompt: Optimizing Promts in Latent Space",
+        "year": 2025
+      },
+      "https://openalex.org/W4408355466": {
+        "title": "Exploring Meta Evidence for Prompt Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W7147501952": {
+        "title": "Prompt Optimization Framework for Enhancing Large Language Model Response Accuracy",
+        "year": 2026
+      },
+      "https://openalex.org/W7236522013": {
+        "title": "Pareto Prompt Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W7106835929": {
+        "title": "Self-Supervised Prompt Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4405735790": {
+        "title": "CSPO: Chain-Structured Prompt Optimisation for Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W7169177135": {
+        "title": "LLM Prompt Duel Optimizer: Efficient Label-Free Prompt Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W4416037109": {
+        "title": "From Generation to Judgment: Opportunities and Challenges of LLM-as-a-judge",
+        "year": 2025
+      },
+      "https://openalex.org/W4399531040": {
+        "title": "LLMs for Test Input Generation for Semantic Applications",
+        "year": 2024
+      },
+      "https://openalex.org/W4415798413": {
+        "title": "SnapKV: LLM Knows What You are Looking for Before Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4416034190": {
+        "title": "The Price of Format: Diversity Collapse in LLMs",
+        "year": 2025
+      },
+      "https://openalex.org/W4416036410": {
+        "title": "G2: Guided Generation for Enhanced Output Diversity in LLMs",
+        "year": 2025
+      },
+      "https://openalex.org/W4407571718": {
+        "title": "CRANE: Reasoning with constrained LLM generation",
+        "year": 2025
+      },
+      "https://openalex.org/W7155183063": {
+        "title": "Artifact for \"Clotho: Measuring Task-Specific Pre-Generation Test Adequacy for LLM Inputs\"",
+        "year": 2026
+      },
+      "https://openalex.org/W4393970811": {
+        "title": "Jamplate: Exploring LLM-Enhanced Templates for Idea Reflection",
+        "year": 2024
+      },
+      "https://openalex.org/W4402684073": {
+        "title": "On LLMs-Driven Synthetic Data Generation, Curation, and Evaluation: A Survey",
+        "year": 2024
+      },
+      "https://openalex.org/W4377371580": {
+        "title": "LLM-CXR: Instruction-Finetuned LLM for CXR Image Understanding and Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4392498330": {
+        "title": "SynCode: LLM Generation with Grammar Augmentation",
+        "year": 2025
+      },
+      "https://openalex.org/W4416373053": {
+        "title": "Decoupling Task-Solving and Output Formatting in LLM Generation",
+        "year": 2026
+      },
+      "https://openalex.org/W4416107662": {
+        "title": "Intelligent Document Automation: Integrating LLMs for Dynamic Template Generation",
+        "year": 2025
+      },
+      "https://openalex.org/W4407359594": {
+        "title": "ReasonFlux: Hierarchical LLM Reasoning via Scaling Thought Templates",
+        "year": 2025
+      },
+      "https://openalex.org/W4382239980": {
+        "title": "Repair Is Nearly Generation: Multilingual Program Repair with LLMs",
+        "year": 2023
+      },
+      "https://openalex.org/W7169885617": {
+        "title": "LLM-Based Directed Input Generation for Repositories",
+        "year": 2026
+      },
+      "https://openalex.org/W4415795407": {
+        "title": "RankRAG: Unifying Context Ranking with Retrieval-Augmented Generation in LLMs",
+        "year": 2024
+      },
+      "https://openalex.org/W4412030659": {
+        "title": "On the Effectiveness of LLM-as-a-Judge for Code Generation and Summarization",
+        "year": 2025
+      },
+      "https://openalex.org/W4389156632": {
+        "title": "ChartLlama: A Multimodal LLM for Chart Understanding and Generation",
+        "year": 2023
+      },
+      "https://openalex.org/W4416034823": {
+        "title": "A Survey on LLMs for Story Generation",
+        "year": 2025
+      },
+      "https://openalex.org/W4415796039": {
+        "title": "HaloScope: Harnessing Unlabeled LLM Generations for Hallucination Detection",
+        "year": 2024
+      },
+      "https://openalex.org/W4402699337": {
+        "title": "Systematic Evaluation of LLM-as-a-Judge in LLM Alignment Tasks: Explainable Metrics and Diverse Prompt Templates",
+        "year": 2024
+      },
+      "https://openalex.org/W7120088840": {
+        "title": "A survey on LLM-as-a-judge",
+        "year": 2026
+      },
+      "https://openalex.org/W4398217596": {
+        "title": "LLM Based Multi-agent Generation of Semi-structured Documents from Semantic Templates in the Public Administration Domain",
+        "year": 2024
+      },
+      "https://openalex.org/W4405253355": {
+        "title": "LLMs-as-Judges: A Comprehensive Survey on LLM-based Evaluation Methods",
+        "year": 2024
+      },
+      "https://openalex.org/W4388713229": {
+        "title": "R2GenGPT: Radiology Report Generation with frozen LLMs",
+        "year": 2023
+      },
+      "https://openalex.org/W4402409840": {
+        "title": "LLM-based and Retrieval-Augmented Control Code Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W4385436532": {
+        "title": "Skeleton-of-Thought: Prompting LLMs for Efficient Parallel Generation",
+        "year": 2023
+      },
+      "https://openalex.org/W4416777403": {
+        "title": "Dynamic Template Selection for Output Token Generation Optimization: MLP-Based and Transformer Approaches",
+        "year": 2025
+      },
+      "https://openalex.org/W4414588192": {
+        "title": "StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs",
+        "year": 2026
+      },
+      "https://openalex.org/W7140176569": {
+        "title": "Semantic Alignment and Output Constrained Generation for Reliable LLM-based Classification",
+        "year": 2026
+      },
+      "https://openalex.org/W4413785803": {
+        "title": "Echoes in AI: Quantifying lack of plot diversity in LLM outputs",
+        "year": 2025
+      },
+      "https://openalex.org/W7154502141": {
+        "title": "TEMPLATEFUZZ: Fine-Grained Chat Template Fuzzing for Jailbreaking and Red Teaming LLMs",
+        "year": 2026
+      },
+      "https://openalex.org/W4390188013": {
+        "title": "LLM for Test Script Generation and Migration: Challenges, Capabilities, and Opportunities",
+        "year": 2023
+      },
+      "https://openalex.org/W4392425549": {
+        "title": "Large Language Models(LLMs) on Tabular Data: Prediction, Generation, and Understanding -- A Survey",
+        "year": 2024
+      },
+      "https://openalex.org/W4399198763": {
+        "title": "LLMs Meet Multimodal Generation and Editing: A Survey",
+        "year": 2024
+      },
+      "https://openalex.org/W4399194544": {
+        "title": "Towards Taming Large Language Models with Prompt Templates for Legal GRL Modeling",
+        "year": 2024
+      },
+      "https://openalex.org/W7162872903": {
+        "title": "LLM-Output",
+        "year": 2026
+      },
+      "https://openalex.org/W7211937387": {
+        "title": "Customizing LLMs and Their Output",
+        "year": 2024
+      },
+      "https://openalex.org/W7118015576": {
+        "title": "Prompt Templates: The Communication Experts That Structure Interactions with the LLM",
+        "year": 2025
+      },
+      "https://openalex.org/W7161818493": {
+        "title": "AN APPROACH TO DOCUMENT TEMPLATE GENERATION USING LLM AGENTS",
+        "year": 2026
+      },
+      "https://openalex.org/W7214069375": {
+        "title": "Generating Structured Outputs",
+        "year": 2026
+      },
+      "https://openalex.org/W7153071857": {
+        "title": "AI generates well-liked but templatic empathic responses",
+        "year": 2026
+      },
+      "https://openalex.org/W4416779554": {
+        "title": "Asking the right questions: Benchmarking large language models in the development of clinical consultation templates",
+        "year": 2025
+      },
+      "https://openalex.org/W3201625454": {
+        "title": "Template-Based Natural Language Generation in Interpreting Laboratory Blood Test",
+        "year": 2021
+      },
+      "https://openalex.org/W7224634067": {
+        "title": "TImA97/ADEMP-PreReg-for-LLMs: Template version 2.0",
+        "year": 2026
+      },
+      "https://openalex.org/W7139128801": {
+        "title": "TriGenDT Open Artefact Package v1.2 — TRIZ, Design Thinking, and Generative AI Framework for Healthcare MIS Innovation",
+        "year": 2026
+      },
+      "https://openalex.org/W7134895367": {
+        "title": "The Impact of Input Structure on Creating Quality Requirements: A Gemini Case",
+        "year": 2026
+      },
+      "https://openalex.org/W7162836873": {
+        "title": "Master Thesis_ The Impact of LLM Design on the Structural and Semantic Consistency of Generated Outputs_Gerli Veeleid",
+        "year": 2026
+      },
+      "https://openalex.org/W4411015066": {
+        "title": "GraphSynth: Synthesis of Network Configuration Templates Using Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4417312634": {
+        "title": "Asking the Right Questions: Benchmarking Large Language Models in the Development of Clinical Consultation Templates",
+        "year": 2025
+      },
+      "https://openalex.org/W4417098473": {
+        "title": "Asking the Right Questions: Benchmarking Large Language Models in the Development of Clinical Consultation Templates",
+        "year": 2025
+      },
+      "https://openalex.org/W7218604380": {
+        "title": "ChatFlavors",
+        "year": 2026
+      },
+      "https://openalex.org/W7204864889": {
+        "title": "LLMpathy Unpacked: Large Language Models generate well-liked but templatic empathic responses",
+        "year": 2026
+      },
+      "https://openalex.org/W7154541633": {
+        "title": "LLM question formulation",
+        "year": 2026
+      },
+      "https://openalex.org/W7155055641": {
+        "title": "When Agents Go Quiet: Output Generation Capacity and Format-Cost Separation for LLM Document Synthesis",
+        "year": 2026
+      },
+      "https://openalex.org/W7165756676": {
+        "title": "SOFTWARE IMPLEMENTATION OF A PIPELINE FOR AUTOMATED GENERATION OF TEST MATERIALS BASED ON LLMS",
+        "year": 2026
+      },
+      "https://openalex.org/W7225242377": {
+        "title": "RDMO-Ansichten generieren mit LLMs. Erfahrungsbericht aus dem Projekt CARDS",
+        "year": 2026
+      },
+      "https://openalex.org/W4407179628": {
+        "title": "LLM-IE Base on Prompt Enhance",
+        "year": 2025
+      },
+      "https://openalex.org/W7166297331": {
+        "title": "Using Distinct LLMs to Generate an Initial Software Functional Requirements List in Multiple Interactions",
+        "year": 2026
+      },
+      "https://openalex.org/W3155861604": {
+        "title": "Code generation from language-compliant templates",
+        "year": 2019
+      },
+      "https://openalex.org/W7166809450": {
+        "title": "Supplement file of \"EcoreGenTL: A Hybrid Approach Fusing MDE Template-Based and LLM-Driven Code Generation\"",
+        "year": 2026
+      },
+      "https://openalex.org/W7220746751": {
+        "title": "templar: agentic induction and evolution of standardized radiology reporting templates from large-scale clinical corpora",
+        "year": 2026
+      },
+      "https://openalex.org/W7211933819": {
+        "title": "LLMs for Creative Writing",
+        "year": 2023
+      },
+      "https://openalex.org/W7128562011": {
+        "title": "Fine-tuning d’un LLM pour la Génération de Spécifications OpenAPI Résumé",
+        "year": 2025
+      },
+      "https://openalex.org/W7113582502": {
+        "title": "gpt4kids",
+        "year": 2024
+      },
+      "https://openalex.org/W7141571261": {
+        "title": "Artifact for Fully Automating Template Polyhedral Analysis by Leveraging LLMs",
+        "year": 2026
+      },
+      "https://openalex.org/W7222238360": {
+        "title": "Disrupting convergence in large language model generation",
+        "year": 2026
+      },
+      "https://openalex.org/W7160416982": {
+        "title": "Large Language Models(LLMs)",
+        "year": 2026
+      },
+      "https://openalex.org/W7166341585": {
+        "title": "zmarty.online -Konzeption und technische Architektur eines LLM-gestützten Tools zur Förderzielformulierung",
+        "year": 2026
+      },
+      "https://openalex.org/W7239646101": {
+        "title": "Terminology Augmented Generation: A Systematic Review of Terminology Formats for In-Context Learning in LLMs",
+        "year": 2025
+      },
+      "https://openalex.org/W7166842314": {
+        "title": "Supplement File of EcoreGenTL",
+        "year": 2026
+      },
+      "https://openalex.org/W2066035516": {
+        "title": "UNA APLICACIÓN INFORMÁTICA PARA LA GESTIÓN DE LAS PLANTILLAS LÉXICAS DEL MODELO-LÉXICO CONSTRUCCIONAL",
+        "year": 2011
+      },
+      "https://openalex.org/W4411239095": {
+        "title": "Geração de Dicas de Próximo Passo utilizando Large Language Models (LLMs)",
+        "year": 2025
+      },
+      "https://openalex.org/W4414322389": {
+        "title": "A Large Language Model Driven Intelligent Generation Method of Report Template",
+        "year": 2025
+      },
+      "https://openalex.org/W3030163527": {
+        "title": "Language Models are Few-Shot Learners",
+        "year": 2020
+      },
+      "https://openalex.org/W2604763608": {
+        "title": "Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks",
+        "year": 2017
+      },
+      "https://openalex.org/W4311991106": {
+        "title": "Constitutional AI: Harmlessness from AI Feedback",
+        "year": 2022
+      },
+      "https://openalex.org/W4385572634": {
+        "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+        "year": 2023
+      },
+      "https://openalex.org/W3098267758": {
+        "title": "AutoPrompt: Eliciting Knowledge from Language Models with Automatically Generated Prompts",
+        "year": 2020
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": false,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T03:56:02.977232+00:00",
+      "step": "retrieve",
+      "message": "25 papers from arXiv",
+      "query": "automatic prompt engineering input output",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:56:05.865092+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "automatic prompt engineering input output",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:56:10.102234+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Can you recommend research that uses an LLM to generate better prompts/tempates given task input/output?",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:56:11.264445+00:00",
+      "step": "retrieve",
+      "message": "19 papers from arXiv",
+      "query": "LLM prompt optimization input output pairs",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:56:13.571708+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "LLM prompt optimization input output pairs",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:56:16.410906+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "LLM prompt optimization input output pairs",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:56:19.036328+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "LLM template generation input output",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:56:21.958486+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "LLM template generation input output",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:56:55.390928+00:00",
+      "step": "rank",
+      "message": "Ranked 71 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:56:57.536582+00:00",
+      "step": "citations",
+      "message": "Explored 12 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T03:57:00.138947+00:00",
+      "step": "rank",
+      "message": "Ranked 71 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:57:00.150462+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:57:23.212921+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:57:32.094554+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:57:39.110559+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 0 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:57:39.142756+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T03:57:39.159364+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 97.42
+    }
+  ],
+  "feedback": {},
+  "task_id": "litsearch-109",
+  "elapsed_seconds": 102.17
+}

@@ -50,7 +50,7 @@ def _complete(system: str, payload: dict) -> dict:
             errors.append(f'{model}: temporarily cooling down')
             continue
         try:
-            delay=3.1-(time.monotonic()-_last_request)
+            delay=max(3.1,settings.llm_min_interval)-(time.monotonic()-_last_request)
             if delay>0:time.sleep(delay)
             _last_request=time.monotonic()
             attempts += 1
@@ -71,6 +71,8 @@ def _complete(system: str, payload: dict) -> dict:
                 result = json.loads(content)
                 if not isinstance(result, dict): raise ValueError('Expected object')
                 result['_model'], result['_attempts'] = model, attempts
+                usage=response.json().get('usage') or {}
+                result['_usage']={k:usage[k] for k in ['prompt_tokens','completion_tokens','total_tokens'] if isinstance(usage.get(k),int)}
                 return result
         except Exception as exc:
             _cooldowns[model]=time.monotonic()+120

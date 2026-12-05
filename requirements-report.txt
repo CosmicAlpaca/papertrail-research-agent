@@ -1,0 +1,4 @@
+reportlab>=4,<5
+matplotlib>=3.9,<4
+pypdf>=5,<7
+imageio-ffmpeg>=0.5,<1

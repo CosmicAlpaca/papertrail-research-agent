@@ -1,0 +1,7 @@
+{
+  "frozen_at": "2026-12-05T04:01:27.101797+00:00",
+  "motivation": "On the six diagnostic known-item tasks, every target was present in the candidate pool. Criteria-first ordering reduced known-target reciprocal rank relative to original semantic retrieval.",
+  "policy": "For explicit specific-paper wording (which paper/work/study or find the paper/study/article), order non-contradicted candidates by their original semantic list position, matching merged aliases; retain final neural order as fallback. Explicit user mode overrides automatic detection. Discovery ordering remains unchanged.",
+  "evaluation": "Replay preserved final candidate rows with the new sorting only. Report known-item development results separately from the eight frozen LitSearch extension queries, whose results have not yet been inspected. No new retrieval or assessment is performed by replay; do not label this a new end-to-end trial.",
+  "limitations": "Coverage cannot improve if target was not retrieved; semantic retrieval also fails. This policy is a transparent heuristic, not a learned intent classifier."
+}

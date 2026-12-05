@@ -1,0 +1,3451 @@
+{
+  "id": "6adf128b-72d0-444d-bd9f-f9de9e67039f",
+  "created_at": "2026-12-05T04:04:13.930590+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Is there a paper that takes a mixed machine learning and solver based approach to code translation?",
+      "queries": [
+        "mixed machine learning solver code translation",
+        "neural program translation constraint solver",
+        "neuro-symbolic source-to-source translation"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "Combines machine learning and solver-based approaches"
+        },
+        {
+          "id": "c2",
+          "text": "Applies the approach to code translation or program translation"
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "gemini-2.5-flash"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W4404355671",
+        "title": "AlphaTrans: A Neuro-Symbolic Compositional Approach for Repository-Level Code Translation and Validation",
+        "doi": "https://doi.org/10.1145/3729379",
+        "year": 2025,
+        "abstract": "Code translation transforms programs from one programming language (PL) to another. One prominent use case is application modernization to enhance maintainability and reliability. Several rule-based transpilers have been designed to automate code translation between different pairs of PLs. However, the rules can become obsolete as the PLs evolve and cannot generalize to other PLs. Recent studies have explored the automation of code translation using Large Language Models (LLMs). One key observation is that such techniques may work well for crafted benchmarks but fail to generalize to the scale and complexity of real-world projects with inter- and intra-class dependencies, custom types, PL-specific features, etc. We propose AlphaTrans, a neuro-symbolic approach to automate repository-level code translation. AlphaTrans translates both source and test code, and employs multiple levels of validation to ensure the translation preserves the functionality of the source program. To break down the problem for LLMs, AlphaTrans leverages program analysis to decompose the program into fragments and translates them in the reverse call order. We leveraged AlphaTrans to translate ten real-world open-source projects consisting of ⟨836, 8575, 2719⟩ (application and test) classes, (application and test) methods, and unit tests. AlphaTrans breaks down these projects into 17874 fragments and translates the entire repository. 96.40 % of the translated fragments are syntactically correct, and AlphaTrans validates the translations’ runtime behavior and functional correctness for 27.03 % and 25.14 % of the application method fragments. On average, integrated translation and validation takes 34 hours (min=3, max=121) to translate a project, showing its scalability in practice. For the syntactically or semantically incorrect translations, AlphaTrans generates a report including existing translation, stack trace, test errors, or assertion failures. We provided these artifacts to two developers to fix the translation bugs in four projects. They fixed the issues in 20.1 hours on average (5.5 hours for the smallest and 34 hours for the largest project) and achieved all passing tests. Without AlphaTrans, translating and validating such big projects could take weeks, if not months.",
+        "authors": [
+          "Ali Reza Ibrahimzada",
+          "Kaiyao Ke",
+          "Mrigank Pawagi",
+          "Muhammad Salman Abid",
+          "Rangeet Pan",
+          "Saurabh Sinha",
+          "Reyhaneh Jabbarvand"
+        ],
+        "venue": "Proceedings of the ACM on software engineering.",
+        "citations": 117,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3729379",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1854636086",
+          "https://openalex.org/W1971650562",
+          "https://openalex.org/W1972141422",
+          "https://openalex.org/W1994649009",
+          "https://openalex.org/W2025957611",
+          "https://openalex.org/W2044375292",
+          "https://openalex.org/W2078483536",
+          "https://openalex.org/W2094269821",
+          "https://openalex.org/W2122103021",
+          "https://openalex.org/W2139608544",
+          "https://openalex.org/W2247864914",
+          "https://openalex.org/W2786865417",
+          "https://openalex.org/W2808498532",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W3207298656",
+          "https://openalex.org/W3209657960",
+          "https://openalex.org/W4283799640",
+          "https://openalex.org/W4324143681",
+          "https://openalex.org/W4385571480",
+          "https://openalex.org/W4388502443",
+          "https://openalex.org/W4389386718",
+          "https://openalex.org/W4389438938",
+          "https://openalex.org/W4389518960",
+          "https://openalex.org/W4391272793",
+          "https://openalex.org/W4391876619",
+          "https://openalex.org/W4392241456",
+          "https://openalex.org/W4394629159",
+          "https://openalex.org/W4394769102",
+          "https://openalex.org/W4396821253",
+          "https://openalex.org/W4398239264",
+          "https://openalex.org/W4399197902",
+          "https://openalex.org/W4399214196",
+          "https://openalex.org/W4400582609",
+          "https://openalex.org/W4400600893",
+          "https://openalex.org/W4405600964",
+          "https://openalex.org/W4405627314",
+          "https://openalex.org/W4409733273",
+          "https://openalex.org/W4411267085",
+          "https://openalex.org/W6893099341"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?",
+          "keyword: neuro-symbolic source-to-source translation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "AlphaTrans, a neuro-symbolic approach to automate repository-level code translation. AlphaTrans translates both source and test code, and employs multiple levels of validation to ensure the translation preserves the functionality of the source program. To break down the problem for LLMs, AlphaTrans leverages program analysis to decompose the program into fragments",
+            "quote_verified": true,
+            "reason": "The paper combines machine learning (Large Language Models) and solver-based/program-analysis approaches."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Code translation transforms programs from one programming language (PL) to another.",
+            "quote_verified": true,
+            "reason": "The paper explicitly applies the approach to code translation."
+          }
+        ],
+        "rrf": 0.032018442622950824,
+        "aliases": [
+          "https://openalex.org/W4404355671"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.06542,
+        "score": 2.06542
+      },
+      {
+        "id": "https://arxiv.org/abs/2504.04661",
+        "arxiv_id": "2504.04661",
+        "title": "N-TORC: Native Tensor Optimizer for Real-time Constraints",
+        "abstract": "Compared to overlay-based tensor architectures like VTA or Gemmini, compilers that directly translate machine learning models into a dataflow architecture as HLS code, such as HLS4ML and FINN, generally can achieve lower latency by generating customized matrix-vector multipliers and memory structures tailored to the specific fundamental tensor operations required by each layer. However, this approach has significant drawbacks: the compilation process is highly time-consuming and the resulting deployments have unpredictable area and latency, making it impractical to constrain the latency while simultaneously minimizing area. Currently, no existing methods address this type of optimization. In this paper, we present N-TORC (Native Tensor Optimizer for Real-Time Constraints), a novel approach that utilizes data-driven performance and resource models to optimize individual layers of a dataflow architecture. When combined with model hyperparameter optimization, N-TORC can quickly generate architectures that satisfy latency constraints while simultaneously optimizing for both accuracy and resource cost (i.e. offering a set of optimal trade-offs between cost and accuracy). To demonstrate its effectiveness, we applied this framework to a cyber-physical application, DROPBEAR (Dynamic Reproduction of Projectiles in Ballistic Environments for Advanced Research). N-TORC's HLS4ML performance and resource models achieve higher accuracy than prior efforts, and its Mixed Integer Program (MIP)-based solver generates equivalent solutions to a stochastic search in 1000X less time.",
+        "year": 2025,
+        "published": "2025-04-07T01:13:48Z",
+        "authors": [
+          "Suyash Vardhan Singh",
+          "Iftakhar Ahmad",
+          "David Andrews",
+          "Miaoqing Huang",
+          "Austin R. J. Downey",
+          "Jason D. Bakos"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2504.04661",
+        "pdf_url": "https://arxiv.org/pdf/2504.04661",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: mixed machine learning solver code translation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "its Mixed Integer Program (MIP)-based solver generates equivalent solutions to a stochastic search",
+            "quote_verified": true,
+            "reason": "The paper uses data-driven models (machine learning) and a Mixed Integer Program-based solver."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.01639344262295082,
+        "aliases": [
+          "https://arxiv.org/abs/2504.04661"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 2.05423,
+        "score": 2.05423
+      },
+      {
+        "id": "https://openalex.org/W4411552547",
+        "title": "INTERTRANS: Leveraging Transitive Intermediate Translations to Enhance LLM-Based Code Translation",
+        "doi": "https://doi.org/10.1109/icse55347.2025.00236",
+        "year": 2025,
+        "abstract": "Code translation aims to convert a program from one programming language (PL) to another. This long-standing software engineering task is crucial for modernizing legacy systems, ensuring cross-platform compatibility, enhancing performance, and more. However, automating this process remains challenging due to many syntactic and semantic differences between PLs. Recent studies show that even advanced techniques such as large language models (LLMs), especially open-source LLMs, still struggle with the task. Currently, code LLMs are trained with source code from multiple programming languages, thus presenting multilingual capabilities. In this paper, we investigate whether such capabilities can be harnessed to enhance code translation. To achieve this goal, we introduce INTERTRANS, an LLM-based automated code translation approach that, in contrast to existing approaches, leverages intermediate translations to bridge the syntactic and semantic gaps between source and target PLs. INTERTRANS contains two stages. It first utilizes a novel Tree of Code Translation (ToCT) algorithm to plan transitive intermediate translation sequences between a given source and target PL, then validates them in a specific order. We evaluate INTERTRANS with three open LLMs on three benchmarks (i.e., CodeNet, HumanEval-X, and TransCoder) involving six PLs. Results show an absolute improvement of 18.3% to 43.3% in Computation Accuracy (CA) for INTERTRANS over Direct Translation with 10 attempts. The best-performing variant of INTERTRANS (with the Magicoder LLM) achieved an average CA of 87.3%-95.4% on three benchmarks.",
+        "authors": [
+          "Marcos Macedo",
+          "Yuan Tian",
+          "Pengyu Nie",
+          "Filipe R. Cogo",
+          "Bram Adams"
+        ],
+        "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+        "citations": 67,
+        "open_access": true,
+        "url": "https://doi.org/10.1109/icse55347.2025.00236",
+        "pdf_url": "https://arxiv.org/pdf/2411.01063",
+        "references": [
+          "https://openalex.org/W1972141422",
+          "https://openalex.org/W2074032109",
+          "https://openalex.org/W2090878800",
+          "https://openalex.org/W2111666304",
+          "https://openalex.org/W2397688729",
+          "https://openalex.org/W2786865417",
+          "https://openalex.org/W2970109976",
+          "https://openalex.org/W2980282514",
+          "https://openalex.org/W3033638351",
+          "https://openalex.org/W3167303983",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3195140297",
+          "https://openalex.org/W3207298656",
+          "https://openalex.org/W3211962263",
+          "https://openalex.org/W4226485558",
+          "https://openalex.org/W4246166885",
+          "https://openalex.org/W4285024991",
+          "https://openalex.org/W4366204357",
+          "https://openalex.org/W4385562549",
+          "https://openalex.org/W4386185625",
+          "https://openalex.org/W4387321091",
+          "https://openalex.org/W4388483108",
+          "https://openalex.org/W4388502443",
+          "https://openalex.org/W4389364446",
+          "https://openalex.org/W4389524484",
+          "https://openalex.org/W4391800812",
+          "https://openalex.org/W4392414327",
+          "https://openalex.org/W4393284497",
+          "https://openalex.org/W4394664141",
+          "https://openalex.org/W4394769102",
+          "https://openalex.org/W4399657103",
+          "https://openalex.org/W4400582609",
+          "https://openalex.org/W6967084484",
+          "https://openalex.org/W7131786218",
+          "https://openalex.org/W7133233472",
+          "https://openalex.org/W7151510318"
+        ],
+        "arxiv_id": "2411.01063",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Code translation aims to convert a program from one programming language (PL) to another.",
+            "quote_verified": true,
+            "reason": "The paper is applied to code translation between programming languages."
+          }
+        ],
+        "rrf": 0.015151515151515152,
+        "aliases": [
+          "https://openalex.org/W4411552547"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.98105,
+        "score": 1.98105
+      },
+      {
+        "id": "https://openalex.org/W4389518618",
+        "title": "Enhancing Code-mixed Text Generation Using Synthetic Data Filtering in Neural Machine Translation",
+        "doi": "https://doi.org/10.18653/v1/2023.conll-1.15",
+        "year": 2023,
+        "abstract": "Code-Mixing, the act of mixing two or more languages, is a common communicative phenomenon in multi-lingual societies. The lack of quality in code-mixed data is a bottleneck for NLP systems. On the other hand, Monolingual systems perform well due to ample high-quality data. To bridge the gap, creating coherent translations of monolingual sentences to their code-mixed counterparts can improve accuracy in code-mixed settings for NLP downstream tasks. In this paper, we propose a neural machine translation approach to generate high-quality code-mixed sentences by leveraging human judgements. We train filters based on human judgements to identify natural code-mixed sentences from a larger synthetically generated code-mixed corpus, resulting in a three-way silver parallel corpus between monolingual English, monolingual Indian language and code-mixed English with an Indian language. Using these corpora, we fine-tune multi-lingual encoder-decoder models viz, mT5 and mBART, for the translation task. Our results indicate that our approach of using filtered data for training outperforms the current systems for code-mixed generation in Hindi-English. Apart from Hindi-English, the approach performs well when applied to Telugu, a low-resource language, to generate Telugu-English code-mixed sentences.",
+        "authors": [
+          "Dama Sravani",
+          "Radhika Mamidi"
+        ],
+        "venue": "Conference on Computational Natural Language Learning",
+        "citations": 13,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2023.conll-1.15",
+        "pdf_url": "https://aclanthology.org/2023.conll-1.15.pdf",
+        "references": [
+          "https://openalex.org/W2048512899",
+          "https://openalex.org/W2604662085",
+          "https://openalex.org/W2747481658",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W3001434439",
+          "https://openalex.org/W3004587659",
+          "https://openalex.org/W3016254928",
+          "https://openalex.org/W3088665616",
+          "https://openalex.org/W3093517588",
+          "https://openalex.org/W3151392651",
+          "https://openalex.org/W3153869297",
+          "https://openalex.org/W3156404059",
+          "https://openalex.org/W3161994961",
+          "https://openalex.org/W3171500670",
+          "https://openalex.org/W3178733115",
+          "https://openalex.org/W3212259839",
+          "https://openalex.org/W4221142760",
+          "https://openalex.org/W4294862481"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.01282051282051282,
+        "aliases": [
+          "https://openalex.org/W4389518618"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.97817,
+        "score": 1.97817
+      },
+      {
+        "id": "https://openalex.org/W3171500670",
+        "title": "CoMeT: Towards Code-Mixed Translation Using Parallel Monolingual Sentences",
+        "doi": "https://doi.org/10.18653/v1/2021.calcs-1.7",
+        "year": 2021,
+        "abstract": "Code-mixed languages are very popular in multilingual societies around the world, yet the resources lag behind to enable robust systems on such languages. A major contributing factor is the informal nature of these languages which makes it difficult to collect code-mixed data. In this paper, we propose our system for Task 1 of CACLS 2021 to generate a machine translation system for English to Hinglish in a supervised setting. Translating in the given direction can help expand the set of resources for several tasks by translating valuable datasets from high resource languages. We propose to use mBART, a pre-trained multilingual sequence-to-sequence model, and fully utilize the pre-training of the model by transliterating the roman Hindi words in the code-mixed sentences to Devanagri script. We evaluate how expanding the input by concatenating Hindi translations of the English sentences improves mBART’s performance. Our system gives a BLEU score of 12.22 on test set. Further, we perform a detailed error analysis of our proposed systems and explore the limitations of the provided dataset and metrics.",
+        "authors": [
+          "Devansh Gautam",
+          "Prashant Kodali",
+          "Kshitij Gupta",
+          "Anmol Goel",
+          "Manish Shrivastava",
+          "Ponnurangam Kumaraguru"
+        ],
+        "venue": "Workshop on Computational Approaches to Code Switching",
+        "citations": 52,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.calcs-1.7",
+        "pdf_url": "https://aclanthology.org/2021.calcs-1.7.pdf",
+        "references": [
+          "https://openalex.org/W44716798",
+          "https://openalex.org/W1521626219",
+          "https://openalex.org/W1753482797",
+          "https://openalex.org/W2061272101",
+          "https://openalex.org/W2068130800",
+          "https://openalex.org/W2101105183",
+          "https://openalex.org/W2251149908",
+          "https://openalex.org/W2278252977",
+          "https://openalex.org/W2525778437",
+          "https://openalex.org/W2571593272",
+          "https://openalex.org/W2574141175",
+          "https://openalex.org/W2576126797",
+          "https://openalex.org/W2604662085",
+          "https://openalex.org/W2763176669",
+          "https://openalex.org/W2790009703",
+          "https://openalex.org/W2790142169",
+          "https://openalex.org/W2798093537",
+          "https://openalex.org/W2798348125",
+          "https://openalex.org/W2798362442",
+          "https://openalex.org/W2886146035",
+          "https://openalex.org/W2887116241",
+          "https://openalex.org/W2896314770",
+          "https://openalex.org/W2922709902",
+          "https://openalex.org/W2933138175",
+          "https://openalex.org/W2944815030",
+          "https://openalex.org/W2949513503",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2970049541",
+          "https://openalex.org/W2972702443",
+          "https://openalex.org/W2973730088",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W3029760648",
+          "https://openalex.org/W3088665616",
+          "https://openalex.org/W3098670961",
+          "https://openalex.org/W3103037747",
+          "https://openalex.org/W3115081393",
+          "https://openalex.org/W3153869297",
+          "https://openalex.org/W3160233719",
+          "https://openalex.org/W4237155282"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W3171500670"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.93639,
+        "score": 1.93639
+      },
+      {
+        "id": "https://openalex.org/W4399197902",
+        "title": "SpecTra: Enhancing the Code Translation Ability of Language Models by Generating Multi-Modal Specifications",
+        "doi": "https://doi.org/10.48550/arxiv.2405.18574",
+        "year": 2024,
+        "abstract": "Large language models (LLMs) are increasingly being used for the task of automated code translation, which has important real-world applications. However, most existing approaches use only the source code of a program as an input to an LLM, and do not consider the different kinds of specifications that can be extracted from a program. In this paper, we propose SpecTra, a multi-stage approach that uses a novel self-consistency filter to first generate high-quality static specifications, test cases, and natural language descriptions from a given program, and then uses these along with the source code to improve the quality of LLM-generated translations. We evaluate SpecTra on three code translation tasks - C to Rust, C to Go, and JavaScript to TypeScript - and show that it can enhance the performance of six popular LLMs on these tasks by up to a relative improvement of 46%. We also present a case study on extending this approach to handle translation of a full C project to Rust. Our research suggests that generating high-quality specifications could be a promising and efficient way to improve the performance of LLMs for code translation.",
+        "authors": [
+          "Vikram Nitin",
+          "Rahul Krishna",
+          "Baishakhi Ray"
+        ],
+        "venue": "arXiv",
+        "citations": 43,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2405.18574",
+        "pdf_url": "https://arxiv.org/pdf/2405.18574",
+        "references": [
+          "https://openalex.org/W2081656192",
+          "https://openalex.org/W2111543139",
+          "https://openalex.org/W2223115626",
+          "https://openalex.org/W2509822438",
+          "https://openalex.org/W3006491415",
+          "https://openalex.org/W3033638351",
+          "https://openalex.org/W3159616622",
+          "https://openalex.org/W3177492177",
+          "https://openalex.org/W3198677173",
+          "https://openalex.org/W3207298656",
+          "https://openalex.org/W3216651985",
+          "https://openalex.org/W4221162678",
+          "https://openalex.org/W4246166885",
+          "https://openalex.org/W4248574992",
+          "https://openalex.org/W4251326898",
+          "https://openalex.org/W4286750487",
+          "https://openalex.org/W4312994886",
+          "https://openalex.org/W4386435778",
+          "https://openalex.org/W4386566814",
+          "https://openalex.org/W4387928804",
+          "https://openalex.org/W4389520032",
+          "https://openalex.org/W4391876619",
+          "https://openalex.org/W4394664141",
+          "https://openalex.org/W4394769102",
+          "https://openalex.org/W4400582518",
+          "https://openalex.org/W4400582609",
+          "https://openalex.org/W4403702870",
+          "https://openalex.org/W4404355671",
+          "https://openalex.org/W4405173210",
+          "https://openalex.org/W4405627314",
+          "https://openalex.org/W4409310733",
+          "https://openalex.org/W4411267085",
+          "https://openalex.org/W4417170249",
+          "https://openalex.org/W7133198585",
+          "https://openalex.org/W7133208738",
+          "https://openalex.org/W7133224126"
+        ],
+        "arxiv_id": "2405.18574",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "automated code translation",
+            "quote_verified": true,
+            "reason": "The paper explicitly applies its approach to automated code translation."
+          }
+        ],
+        "rrf": 0.014492753623188406,
+        "aliases": [
+          "https://openalex.org/W4399197902"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.93066,
+        "score": 1.93066
+      },
+      {
+        "id": "https://openalex.org/W7126459863",
+        "title": "Gui at MixMT 2022 : English-Hinglish : An MT Approach for Translation of Code Mixed Data",
+        "doi": "https://doi.org/10.18653/v1/2022.wmt-1.112",
+        "year": 2022,
+        "abstract": "Code-mixed machine translation has become an important task in multilingual communities and extending the task of machine translation to code mixed data has become a common task for these languages. In the shared tasks of EMNLP 2022, we try to tackle the same for both English + Hindi to Hinglish and Hinglish to English. The first task dealt with both Roman and Devanagari script as we had monolingual data in both English and Hindi whereas the second task only had data in Roman script. To our knowledge, we achieved one of the top ROUGE-L and WER scores for the first task of Monolingual to Code-Mixed machine translation. In this paper, we discuss the use of mBART with some special pre-processing and post-processing (transliteration from Devanagari to Roman) for the first task in detail and the experiments that we performed for the second task of translating code-mixed Hinglish to monolingual English.",
+        "authors": [
+          "Akshat Gahoi",
+          "Jayant Duneja",
+          "Anshul Padhi",
+          "Shivam Mangale",
+          "Saransh Rajput",
+          "Tanvi Kamble",
+          "Dipti Sharma",
+          "Vasudev Varma"
+        ],
+        "venue": "Conference on Machine Translation (WMT)",
+        "citations": 10,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2022.wmt-1.112",
+        "pdf_url": "https://aclanthology.org/2022.wmt-1.112.pdf",
+        "references": [
+          "https://openalex.org/W2061272101",
+          "https://openalex.org/W2101845847",
+          "https://openalex.org/W2763176669",
+          "https://openalex.org/W2972702443",
+          "https://openalex.org/W2973730088",
+          "https://openalex.org/W3029760648",
+          "https://openalex.org/W3082928416",
+          "https://openalex.org/W3093517588",
+          "https://openalex.org/W3103037747",
+          "https://openalex.org/W3153869297",
+          "https://openalex.org/W3160233719",
+          "https://openalex.org/W3182993912",
+          "https://openalex.org/W4285255685"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.0136986301369863,
+        "aliases": [
+          "https://openalex.org/W7126459863"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.93027,
+        "score": 1.93027
+      },
+      {
+        "id": "https://openalex.org/W4285024991",
+        "title": "Code Translation with Compiler Representations",
+        "doi": "https://doi.org/10.48550/arxiv.2207.03578",
+        "year": 2023,
+        "abstract": "In this paper, we leverage low-level compiler intermediate representations (IR) to improve code translation. Traditional transpilers rely on syntactic information and handcrafted rules, which limits their applicability and produces unnatural-looking code. Applying neural machine translation (NMT) approaches to code has successfully broadened the set of programs on which one can get a natural-looking translation. However, they treat the code as sequences of text tokens, and still do not differentiate well enough between similar pieces of code which have different semantics in different languages. The consequence is low quality translation, reducing the practicality of NMT, and stressing the need for an approach significantly increasing its accuracy. Here we propose to augment code translation with IRs, specifically LLVM IR, with results on the C++, Java, Rust, and Go languages. Our method improves upon the state of the art for unsupervised code translation, increasing the number of correct translations by 11% on average, and up to 79% for the Java -> Rust pair with greedy decoding. We extend previous test sets for code translation, by adding hundreds of Go and Rust functions. Additionally, we train models with high performance on the problem of IR decompilation, generating programming source code from IR, and study using IRs as intermediary pivot for translation.",
+        "authors": [
+          "Marc Szafraniec",
+          "Baptiste Rozière",
+          "Hugh Leather",
+          "François Charton",
+          "Patrick Labatut",
+          "Gabriel Synnaeve"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 152,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2207.03578",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W246421128",
+          "https://openalex.org/W1522301498",
+          "https://openalex.org/W1846534677",
+          "https://openalex.org/W1972141422",
+          "https://openalex.org/W1982590417",
+          "https://openalex.org/W2065496085",
+          "https://openalex.org/W2130942839",
+          "https://openalex.org/W2133564696",
+          "https://openalex.org/W2147118954",
+          "https://openalex.org/W2284660317",
+          "https://openalex.org/W2765961751",
+          "https://openalex.org/W2786865417",
+          "https://openalex.org/W2890007195",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2945057371",
+          "https://openalex.org/W2950621612",
+          "https://openalex.org/W2963206679",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2970049541",
+          "https://openalex.org/W2971324691",
+          "https://openalex.org/W3033638351",
+          "https://openalex.org/W3034549508",
+          "https://openalex.org/W3086007799",
+          "https://openalex.org/W3098605233",
+          "https://openalex.org/W3148399464",
+          "https://openalex.org/W3152266692",
+          "https://openalex.org/W3161644134",
+          "https://openalex.org/W3170092793",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3198685994",
+          "https://openalex.org/W3211962263",
+          "https://openalex.org/W4221015471",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4226401743",
+          "https://openalex.org/W4241006348",
+          "https://openalex.org/W4246166885",
+          "https://openalex.org/W4255427036",
+          "https://openalex.org/W4394664141",
+          "https://openalex.org/W7098411583"
+        ],
+        "arxiv_id": "2207.03578",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: mixed machine learning solver code translation",
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Code Translation with Compiler Representations",
+            "quote_verified": true,
+            "reason": "The title and abstract explicitly discuss code translation."
+          }
+        ],
+        "rrf": 0.029116045245077504,
+        "aliases": [
+          "https://openalex.org/W4285024991"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.92669,
+        "score": 1.92669
+      },
+      {
+        "id": "https://arxiv.org/abs/2611.17067",
+        "arxiv_id": "2611.17067",
+        "title": "An Invariant Neural-Network Eddy-Viscosity Closure with Iterative Solver Coupling for Molten Salt Fast Reactor Thermal-Hydraulics",
+        "abstract": "System thermal-hydraulics codes such as the System Analysis Module (SAM) close turbulence on coarse meshes with algebraic zero-equation mixing-length models. These models cannot represent the non-equilibrium turbulence, flow separation, and large-scale recirculation of open-cavity advanced reactors. We develop an invariant neural-network eddy-viscosity closure for SAM and apply it to the Molten Salt Fast Reactor (MSFR). The closure predicts the turbulent kinetic energy and timescale of each element from the flow and geometry of its neighbors, without solving turbulence transport equations. The resulting non-negative eddy viscosity enters the implicit diffusive operator, which keeps the momentum equations well conditioned. We prove that the closure is exactly invariant to translation, Galilean boost, rotation, reflection, and neighbor ordering. A network trained on high-order Nek5000 fields sees a different feature distribution on the coarse SAM mesh. We remove this covariate shift by iteratively retraining the network on SAM flow states against fixed Nek5000 targets. For a held-out steady state, the coupled closure reproduces the single recirculation cell and eddy-viscosity plume of the Nek5000 reference. In a 120 s pump-coastdown transient, it halves the velocity error of the mixing-length model, from 37.6% to 17.7%, and matches the Nek5000 eddy viscosity with a time-averaged relative error of 12%. The remaining velocity error comes from the coarse mesh. The coupled transient takes about 0.2 core-hours, compared with about 330 core-hours for Nek5000. The results show that the closure can recover two-equation RANS turbulence behavior in a coarse-mesh system code at a small fraction of the CFD cost.",
+        "year": 2026,
+        "published": "2026-11-12T16:41:34Z",
+        "authors": [
+          "Zaid Abulawi",
+          "William Oliveira",
+          "Akzhol Almukhametov",
+          "Jun Fang",
+          "Ling Zou",
+          "Rui Hu",
+          "Stefano Lorenzi",
+          "Yang Liu"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2611.17067",
+        "pdf_url": "https://arxiv.org/pdf/2611.17067",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: mixed machine learning solver code translation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We develop an invariant neural-network eddy-viscosity closure for SAM and apply it to the Molten Salt Fast Reactor (MSFR). The closure predicts the turbulent kinetic energy and timescale of each element from the flow and geometry of its neighbors, without solving turbulence transport equations. The resulting non-negative eddy viscosity enters the implicit diffusive operator, which keeps the momentum equations well conditioned.",
+            "quote_verified": true,
+            "reason": "The paper combines a neural network with a system thermal-hydraulics solver/operator."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://arxiv.org/abs/2611.17067"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 1.90198,
+        "score": 1.90198
+      },
+      {
+        "id": "https://openalex.org/W4396753646",
+        "title": "FeaMix: Feature Mix With Memory Batch Based on Self-Consistency Learning for Code Generation and Code Translation",
+        "doi": "https://doi.org/10.1109/tetci.2024.3395531",
+        "year": 2024,
+        "abstract": "Data augmentation algorithms, such as back translation, have shown to be effective in various deep-learning tasks. Despite their remarkable success, there has been a hurdle to applying data augmentation algorithms to code-related tasks since code consists of discrete tokens with uniqueness and certainty. In this work, we propose FeaMix, a novel yet simple data augmentation approach designed for the feature mix with memory batch based on self-consistency learning. FeaMix has a couple of uniqueness. First, it specially selects the samples to be mixed by memory batch to guarantee that the generated features are in the same spatial distribution as the mixed features. Second, it extends the self-consistency learning technique to optimize the language model for code-related tasks. With extensive experiments, we empirically validate that our method outperforms several baseline models and traditional data augmentation methods on code generation and code translation. It is noteworthy that we achieve state-of-the-art results in the CoNaLa and CodeTrans benchmarks, with a significant improvement of 1.9% in the Exact Match accuracy metric for code translation tasks.",
+        "authors": [
+          "Shuai Zhao",
+          "Jie Tian",
+          "Jie Fu",
+          "Jie Chen",
+          "Jinming Wen"
+        ],
+        "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+        "citations": 18,
+        "open_access": false,
+        "url": "https://doi.org/10.1109/tetci.2024.3395531",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2142112143",
+          "https://openalex.org/W2170240176",
+          "https://openalex.org/W2759104452",
+          "https://openalex.org/W2759764766",
+          "https://openalex.org/W2765407302",
+          "https://openalex.org/W2905463374",
+          "https://openalex.org/W2946411231",
+          "https://openalex.org/W2949215742",
+          "https://openalex.org/W2962728167",
+          "https://openalex.org/W2964315653",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2971296908",
+          "https://openalex.org/W2985735720",
+          "https://openalex.org/W2997847174",
+          "https://openalex.org/W3017094847",
+          "https://openalex.org/W3032238270",
+          "https://openalex.org/W3035542229",
+          "https://openalex.org/W3086007799",
+          "https://openalex.org/W3089307846",
+          "https://openalex.org/W3098605233",
+          "https://openalex.org/W3105966348",
+          "https://openalex.org/W3106031848",
+          "https://openalex.org/W3111099392",
+          "https://openalex.org/W3120948048",
+          "https://openalex.org/W3126675481",
+          "https://openalex.org/W3156636935",
+          "https://openalex.org/W3157648965",
+          "https://openalex.org/W3162734203",
+          "https://openalex.org/W3169506265",
+          "https://openalex.org/W3170092793",
+          "https://openalex.org/W3171492007",
+          "https://openalex.org/W3174199721",
+          "https://openalex.org/W3175362188",
+          "https://openalex.org/W3176868790",
+          "https://openalex.org/W3187071356",
+          "https://openalex.org/W3194195934",
+          "https://openalex.org/W3196750896",
+          "https://openalex.org/W3197319555",
+          "https://openalex.org/W3197836096"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.012658227848101266,
+        "aliases": [
+          "https://openalex.org/W4396753646"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.88375,
+        "score": 1.88375
+      },
+      {
+        "id": "https://openalex.org/W2222949842",
+        "title": "Multi-Source Neural Translation",
+        "doi": "https://doi.org/10.18653/v1/n16-1004",
+        "year": 2016,
+        "abstract": "We build a multi-source machine translation model and train it to maximize the probability of a target English string given French and German sources. Using the neural encoderdecoder framework, we explore several combination methods and report up to +4.8 Bleu increases on top of a very strong attentionbased neural translation model.",
+        "authors": [
+          "Barret Zoph",
+          "Kevin K. Knight"
+        ],
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "citations": 376,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/n16-1004",
+        "pdf_url": "https://www.aclweb.org/anthology/N16-1004.pdf",
+        "references": [
+          "https://openalex.org/W87617161",
+          "https://openalex.org/W174441170",
+          "https://openalex.org/W204945112",
+          "https://openalex.org/W1489181569",
+          "https://openalex.org/W1513168562",
+          "https://openalex.org/W1591801644",
+          "https://openalex.org/W1902237438",
+          "https://openalex.org/W1965306495",
+          "https://openalex.org/W2015983366",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2104246439",
+          "https://openalex.org/W2107628162",
+          "https://openalex.org/W2130942839",
+          "https://openalex.org/W2133564696",
+          "https://openalex.org/W2150355110",
+          "https://openalex.org/W2168103042",
+          "https://openalex.org/W2172166122",
+          "https://openalex.org/W2172589779",
+          "https://openalex.org/W2251743902",
+          "https://openalex.org/W2294547722",
+          "https://openalex.org/W2727254520",
+          "https://openalex.org/W2785456784",
+          "https://openalex.org/W7018160392",
+          "https://openalex.org/W7097023696"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: neuro-symbolic source-to-source translation"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://openalex.org/W2222949842"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.84802,
+        "score": 1.84802
+      },
+      {
+        "id": "https://openalex.org/W3160155705",
+        "title": "Neural program repair with execution-based backpropagation",
+        "doi": "https://doi.org/10.1145/3510003.3510222",
+        "year": 2022,
+        "abstract": "Neural machine translation (NMT) architectures have achieved promising results for automatic program repair. Yet, they have the limitation of generating low-quality patches (e.g., not compilable patches). This is because the existing works only optimize a purely syntactic loss function based on characters and tokens without incorporating program-specific information during neural network weight optimization. In this paper, we propose a novel program repair model called RewardRepair. The core novelty of RewardRepair is to improve NMT-based program repair with a loss function based on program compilation and test execution information, rewarding the network to produce patches that compile and that do not overfit. We conduct several experiments to evaluate RewardRepair showing that it is feasible and effective to use compilation and test execution results to optimize the underlying neural repair model. RewardRepair correctly repairs 207 bugs over four benchmarks. we report on repair success for 121 bugs that are fixed for the first time in the literature. Also, RewardRepair produces up to 45.3% of compilable patches, an improvement over the 39% by the state-of-the-art.",
+        "authors": [
+          "He Ye",
+          "Matías Martínez",
+          "Martin Monperrus"
+        ],
+        "venue": "ACM/IEEE International Conference on Software Engineering: Companion Proceedings (ICSE-Companion)",
+        "citations": 265,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3510003.3510222",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3510003.3510222",
+        "references": [
+          "https://openalex.org/W1484769199",
+          "https://openalex.org/W2061575154",
+          "https://openalex.org/W2133564696",
+          "https://openalex.org/W2145373440",
+          "https://openalex.org/W2153418968",
+          "https://openalex.org/W2156723666",
+          "https://openalex.org/W2344973853",
+          "https://openalex.org/W2373227884",
+          "https://openalex.org/W2465133314",
+          "https://openalex.org/W2518136680",
+          "https://openalex.org/W2537787699",
+          "https://openalex.org/W2605202003",
+          "https://openalex.org/W2740646481",
+          "https://openalex.org/W2762550985",
+          "https://openalex.org/W2767431443",
+          "https://openalex.org/W2767766265",
+          "https://openalex.org/W2795030435",
+          "https://openalex.org/W2801076109",
+          "https://openalex.org/W2801865415",
+          "https://openalex.org/W2804618777",
+          "https://openalex.org/W2851896161",
+          "https://openalex.org/W2859751517",
+          "https://openalex.org/W2867448323",
+          "https://openalex.org/W2883977877",
+          "https://openalex.org/W2885185669",
+          "https://openalex.org/W2886319709",
+          "https://openalex.org/W2905463374",
+          "https://openalex.org/W2907705732",
+          "https://openalex.org/W2910040435",
+          "https://openalex.org/W2924629359",
+          "https://openalex.org/W2942293597",
+          "https://openalex.org/W2950571912",
+          "https://openalex.org/W2950840776",
+          "https://openalex.org/W2954823997",
+          "https://openalex.org/W2955555786",
+          "https://openalex.org/W2960756002",
+          "https://openalex.org/W2962914467",
+          "https://openalex.org/W2963909831",
+          "https://openalex.org/W2964268978",
+          "https://openalex.org/W2964345285"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: neural program translation constraint solver",
+          "semantic: neural program translation constraint solver"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.02738245361196181,
+        "aliases": [
+          "https://openalex.org/W3160155705"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.82511,
+        "score": 1.82511
+      },
+      {
+        "id": "https://openalex.org/W4400582609",
+        "title": "Exploring and Unleashing the Power of Large Language Models in Automated Code Translation",
+        "doi": "https://doi.org/10.1145/3660778",
+        "year": 2024,
+        "abstract": "Code translation tools, namely transpilers, are developed for automatic source-to-source translation. Latest learning-based transpilers have shown impressive enhancement against rule-based counterparts in both translation accuracy and readability, owing to their task-specific pre-training on extensive monolingual corpora. Nevertheless, their current performance still remains unsatisfactory for practical deployment, and the associated training resources are also prohibitively expensive. Large Language Models (LLMs), pre-trained on huge amounts of human-written code/text, have shown remarkable performance in many code intelligence tasks due to their powerful generality, even without task-specific re-training/fine-tuning. Thus, LLMs can potentially circumvent the above limitations, but they have not been exhaustively explored yet. This paper investigates diverse LLMs and learning-based transpilers for automated code translation tasks, finding that: although certain LLMs have outperformed current transpilers, they still have some accuracy issues, where most of the failures are induced by a lack of comprehension of source programs (38.51%), missing clear instructions on I/O types in translation (14.94%), and ignoring discrepancies between source and target programs (41.38%). Enlightened by the above findings, we further propose UniTrans, a Unified code Translation framework, applicable to various LLMs, for unleashing their power in this field. Specifically, UniTrans first crafts a series of test cases for target programs with the assistance of source programs. Next, it harnesses the above auto-generated test cases to augment the code translation and then evaluate their correctness via execution. Afterward, UniTrans further (iteratively) repairs incorrectly translated programs prompted by test case execution results. Extensive experiments are conducted on six settings of translation datasets between Python, Java, and C++. Three recent LLMs of diverse sizes, including GPT-3.5 and LLaMA-13B/7B, are tested with UniTrans, and all achieve substantial improvements in terms of computational accuracy and exact match accuracy among almost all translation settings, showing the universal effectiveness of UniTrans in practice.",
+        "authors": [
+          "Zhen Yang",
+          "Fang Liu",
+          "Zhongxing Yu",
+          "Jacky Keung",
+          "Jia Li",
+          "Shuo Liu",
+          "Yifan Hong",
+          "Xiaoxue Ma",
+          "Zhi Gang Jin",
+          "Ge Li"
+        ],
+        "venue": "Proceedings of the ACM on software engineering.",
+        "citations": 248,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3660778",
+        "pdf_url": "https://arxiv.org/pdf/2404.14646",
+        "references": [
+          "https://openalex.org/W1599808047",
+          "https://openalex.org/W1612015840",
+          "https://openalex.org/W1857789879",
+          "https://openalex.org/W1971650562",
+          "https://openalex.org/W1972141422",
+          "https://openalex.org/W2074032109",
+          "https://openalex.org/W2107709519",
+          "https://openalex.org/W2133437259",
+          "https://openalex.org/W2169974813",
+          "https://openalex.org/W2242083635",
+          "https://openalex.org/W2247864914",
+          "https://openalex.org/W2261662069",
+          "https://openalex.org/W2406310821",
+          "https://openalex.org/W2465133314",
+          "https://openalex.org/W2605202003",
+          "https://openalex.org/W2754629507",
+          "https://openalex.org/W2786865417",
+          "https://openalex.org/W2851896161",
+          "https://openalex.org/W2914161001",
+          "https://openalex.org/W2923271003",
+          "https://openalex.org/W2938704169",
+          "https://openalex.org/W3000617142",
+          "https://openalex.org/W3033638351",
+          "https://openalex.org/W3081159607",
+          "https://openalex.org/W3100925971",
+          "https://openalex.org/W3164133168",
+          "https://openalex.org/W3175000455",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3193682477",
+          "https://openalex.org/W3201849546",
+          "https://openalex.org/W3207298656",
+          "https://openalex.org/W4226485558",
+          "https://openalex.org/W4231241365",
+          "https://openalex.org/W4238124605",
+          "https://openalex.org/W4281384435",
+          "https://openalex.org/W4284690374",
+          "https://openalex.org/W4285024991",
+          "https://openalex.org/W4286750487",
+          "https://openalex.org/W4308643319",
+          "https://openalex.org/W4313547549"
+        ],
+        "arxiv_id": "2404.14646",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "This paper investigates diverse LLMs and learning-based transpilers for automated code translation tasks",
+            "quote_verified": true,
+            "reason": "The paper explicitly studies automated code translation tasks."
+          }
+        ],
+        "rrf": 0.01639344262295082,
+        "aliases": [
+          "https://openalex.org/W4400582609"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.78738,
+        "score": 1.78738
+      },
+      {
+        "id": "https://arxiv.org/abs/2602.10450",
+        "arxiv_id": "2602.10450",
+        "title": "Constructing Industrial-Scale Optimization Modeling Benchmark",
+        "abstract": "Optimization modeling underpins decision-making in logistics, manufacturing, energy, and finance, yet translating natural-language requirements into correct optimization formulations and solver-executable code remains labor-intensive. Although large language models (LLMs) have been explored for this task, evaluation is still dominated by toy-sized or synthetic benchmarks, masking the difficulty of industrial problems with $10^{3}$--$10^{6}$ (or more) variables and constraints. A key bottleneck is the lack of benchmarks that align natural-language specifications with reference formulations/solver code grounded in real optimization models. To fill in this gap, we introduce MIPLIB-NL, built via a structure-aware reverse construction methodology from real mixed-integer linear programs in MIPLIB~2017. Our pipeline (i) recovers compact, reusable model structure from flat solver formulations, (ii) reverse-generates natural-language specifications explicitly tied to this recovered structure under a unified model--data separation format, and (iii) performs iterative semantic validation through expert review and human--LLM interaction with independent reconstruction checks. This yields 223 one-to-one reconstructions that preserve the mathematical content of the original instances while enabling realistic natural-language-to-optimization evaluation. Experiments show substantial performance degradation on MIPLIB-NL for systems that perform strongly on existing benchmarks, exposing failure modes invisible at toy scale.",
+        "year": 2026,
+        "published": "2026-02-11T02:45:31Z",
+        "authors": [
+          "Zhong Li",
+          "Hongliang Lu",
+          "Tao Wei",
+          "Yuxuan Chen",
+          "Wenyu Liu",
+          "Yuan Lan",
+          "Fan Zhang",
+          "Zaiwen Wen"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2602.10450",
+        "pdf_url": "https://arxiv.org/pdf/2602.10450",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: mixed machine learning solver code translation"
+        ],
+        "criteria": [],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://arxiv.org/abs/2602.10450"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 1.78555,
+        "score": 1.78555
+      },
+      {
+        "id": "https://openalex.org/W3161994961",
+        "title": "Exploring Text-to-Text Transformers for English to Hinglish Machine Translation with Synthetic Code-Mixing",
+        "doi": "https://doi.org/10.18653/v1/2021.calcs-1.6",
+        "year": 2021,
+        "abstract": "We describe models focused at the understudied problem of translating between monolingual and code-mixed language pairs. More specifically, we offer a wide range of models that convert monolingual English text into Hinglish (code-mixed Hindi and English). Given the recent success of pretrained language models, we also test the utility of two recent Transformer-based encoder-decoder models (i.e., mT5 and mBART) on the task finding both to work well. Given the paucity of training data for code-mixing, we also propose a dependency-free method for generating code-mixed texts from bilingual distributed representations that we exploit for improving language model performance. In particular, armed with this additional data, we adopt a curriculum learning approach where we first finetune the language models on synthetic data then on gold code-mixed data. We find that, although simple, our synthetic code-mixing method is competitive with (and in some cases is even superior to) several standard methods (backtranslation, method based on equivalence constraint theory) under a diverse set of conditions. Our work shows that the mT5 model, finetuned following the curriculum learning procedure, achieves best translation performance (12.67 BLEU). Our models place first in the overall ranking of the English-Hinglish official shared task.",
+        "authors": [
+          "Ganesh Jawahar",
+          "El Moatez Billah Nagoudi",
+          "Muhammad Abdul-Mageed",
+          "Laks V. S. Lakshmanan"
+        ],
+        "venue": "Workshop on Computational Approaches to Code Switching",
+        "citations": 39,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.calcs-1.6",
+        "pdf_url": "https://aclanthology.org/2021.calcs-1.6.pdf",
+        "references": [
+          "https://openalex.org/W1527783480",
+          "https://openalex.org/W2101845847",
+          "https://openalex.org/W2159849140",
+          "https://openalex.org/W2605801332",
+          "https://openalex.org/W2763176669",
+          "https://openalex.org/W2798348125",
+          "https://openalex.org/W2807157666",
+          "https://openalex.org/W2891297409",
+          "https://openalex.org/W2928484296",
+          "https://openalex.org/W2938704169",
+          "https://openalex.org/W2949513503",
+          "https://openalex.org/W2951464228",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963508788",
+          "https://openalex.org/W2973730088",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2983040767",
+          "https://openalex.org/W3088665616",
+          "https://openalex.org/W3091856216",
+          "https://openalex.org/W3093517588",
+          "https://openalex.org/W3098670961",
+          "https://openalex.org/W3103037747",
+          "https://openalex.org/W3153869297",
+          "https://openalex.org/W3160233719",
+          "https://openalex.org/W3169483174"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://openalex.org/W3161994961"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.7852,
+        "score": 1.7852
+      },
+      {
+        "id": "https://openalex.org/W7147325404",
+        "title": "Q-Bridge: Code Translation for Quantum Machine Learning via LLMs",
+        "doi": "https://doi.org/10.48550/arxiv.2603.27836",
+        "year": 2026,
+        "abstract": "Large language models have recently shown potential in bridging the gap between classical machine learning and quantum machine learning. However, the lack of standardized, high-quality datasets and robust translation frameworks limits progress in this domain. We introduce Q-Bridge, an LLM-guided code translation framework that systematically converts CML implementations into executable QML variants. Our approach builds on a self-involving pipeline that iteratively expands a verified seed codebase into a large-scale dataset, CML-2-QML, integrating verifiable and unverifiable code pairs. The Q-Bridge model is fine-tuned using supervised LoRA adaptation for scalable and memory-efficient training, achieving faithful and interpretable quantum code generation across diverse architectures. Empirical analysis confirms the feasibility of direct CML-to-QML translation and reveals consistent structural alignment between classical and quantum paradigms. Case studies further demonstrate that Q-Bridge can maintain deterministic correctness and also enable creative architectural exploration. This work establishes the first reproducible framework and dataset for LLM-driven quantum code translation, offering a foundation for scalable quantum AI development.",
+        "authors": [
+          "Runjia Zeng",
+          "Priyabrata Senapati",
+          "Ruixiang Tang",
+          "Dongfang Liu",
+          "Qiang Guan"
+        ],
+        "venue": "arXiv",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2603.27836",
+        "pdf_url": "https://arxiv.org/pdf/2603.27836",
+        "references": [
+          "https://openalex.org/W2003656163",
+          "https://openalex.org/W2084652510",
+          "https://openalex.org/W2161685427",
+          "https://openalex.org/W2168676717",
+          "https://openalex.org/W2559394418",
+          "https://openalex.org/W2781738013",
+          "https://openalex.org/W2792946961",
+          "https://openalex.org/W2794444783",
+          "https://openalex.org/W2798434869",
+          "https://openalex.org/W2808979145",
+          "https://openalex.org/W2896712926",
+          "https://openalex.org/W2935959962",
+          "https://openalex.org/W2945680873",
+          "https://openalex.org/W2954939433",
+          "https://openalex.org/W2980889789",
+          "https://openalex.org/W2980961571",
+          "https://openalex.org/W2982169647",
+          "https://openalex.org/W3004965358",
+          "https://openalex.org/W3008088841",
+          "https://openalex.org/W3096052452",
+          "https://openalex.org/W3111162498",
+          "https://openalex.org/W3167458062",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W4226485558",
+          "https://openalex.org/W4289445724",
+          "https://openalex.org/W4293025139",
+          "https://openalex.org/W4297962947",
+          "https://openalex.org/W4312121157",
+          "https://openalex.org/W4313563813",
+          "https://openalex.org/W4376167329",
+          "https://openalex.org/W4383263854",
+          "https://openalex.org/W4389519352",
+          "https://openalex.org/W4390723549",
+          "https://openalex.org/W4391105010",
+          "https://openalex.org/W4391769826",
+          "https://openalex.org/W4391899877",
+          "https://openalex.org/W4399795041",
+          "https://openalex.org/W4401365370",
+          "https://openalex.org/W4403024105",
+          "https://openalex.org/W4403413354"
+        ],
+        "arxiv_id": "2603.27836",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: mixed machine learning solver code translation"
+        ],
+        "criteria": [],
+        "rrf": 0.014925373134328358,
+        "aliases": [
+          "https://openalex.org/W7147325404"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.76727,
+        "score": 1.76727
+      },
+      {
+        "id": "https://openalex.org/W4385573503",
+        "title": "Adapting Multilingual Models for Code-Mixed Translation",
+        "doi": "https://doi.org/10.18653/v1/2022.findings-emnlp.528",
+        "year": 2022,
+        "abstract": "The scarcity of gold standard code-mixed to pure language parallel data makes it difficult to train translation models reliably. Prior work has addressed the paucity of parallel data with data augmentation techniques. Such methods rely heavily on external resources making systems difficult to train and scale effectively for multiple languages. We present a simple yet highly effective two-stage back-translation based training scheme for adapting multilingual models to the task of code-mixed translation which eliminates dependence on external resources. We show a substantial improvement in translation quality (measured through BLEU), beating existing prior work by up to +3.8 BLEU on code-mixed Hi → En, Mr → En, and Bn → En tasks. On the LinCE Machine Translation leader board, we achieve the highest score for code-mixed Es → En, beating existing best baseline by +6.5 BLEU, and our own stronger baseline by +1.1 BLEU.",
+        "authors": [
+          "Aditya Vavre",
+          "Abhirut Gupta",
+          "Sunita Sarawagi"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+        "citations": 10,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2022.findings-emnlp.528",
+        "pdf_url": "https://aclanthology.org/2022.findings-emnlp.528.pdf",
+        "references": [
+          "https://openalex.org/W2257408573",
+          "https://openalex.org/W2284660317",
+          "https://openalex.org/W2525778437",
+          "https://openalex.org/W2550821151",
+          "https://openalex.org/W2571593272",
+          "https://openalex.org/W2763176669",
+          "https://openalex.org/W2798348125",
+          "https://openalex.org/W2886095922",
+          "https://openalex.org/W2889326796",
+          "https://openalex.org/W2890007195",
+          "https://openalex.org/W2898225284",
+          "https://openalex.org/W2919290281",
+          "https://openalex.org/W2933138175",
+          "https://openalex.org/W2944815030",
+          "https://openalex.org/W2945896227",
+          "https://openalex.org/W2949513503",
+          "https://openalex.org/W2958953787",
+          "https://openalex.org/W2963357083",
+          "https://openalex.org/W2963583256",
+          "https://openalex.org/W2972702443",
+          "https://openalex.org/W2973082572",
+          "https://openalex.org/W2973730088",
+          "https://openalex.org/W3017454464",
+          "https://openalex.org/W3018406493",
+          "https://openalex.org/W3019003205",
+          "https://openalex.org/W3023437581",
+          "https://openalex.org/W3103037747",
+          "https://openalex.org/W3156404059",
+          "https://openalex.org/W3167303983",
+          "https://openalex.org/W3171877493",
+          "https://openalex.org/W3176614736"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [],
+        "rrf": 0.013157894736842105,
+        "aliases": [
+          "https://openalex.org/W4385573503"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.75939,
+        "score": 1.75939
+      },
+      {
+        "id": "https://openalex.org/W3088665616",
+        "title": "Enabling Code-Mixed Translation: Parallel Corpus Creation and MT Augmentation Approach",
+        "doi": null,
+        "year": 2018,
+        "abstract": "Code-mixing, use of two or more languages in a single sentence, is ubiquitous; generated by multi-lingual speakers across the world. The phenomenon presents itself prominently in social media discourse. Consequently, there is a growing need for translating code-mixed hybrid language into standard languages. However, due to the lack of gold parallel data, existing machine translation systems fail to properly translate code-mixed text. In an effort to initiate the task of machine translation of code-mixed content, we present a newly created parallel corpus of code-mixed English-Hindi and English. We selected previously available English-Hindi code-mixed data as a starting point for the creation of our parallel corpus. We then chose 4 human translators, fluent in both English and Hindi, for translating the 6088 code-mixed English-Hindi sentences to English. With the help of the created parallel corpus, we analyzed the structure of English-Hindi code-mixed data and present a technique to augment run-of-the-mill machine translation (MT) approaches that can help achieve superior translations without the need for specially designed translation systems. We present an augmentation pipeline for existing MT approaches, like Phrase Based MT (Moses) and Neural MT, to improve the translation of code-mixed text. The augmentation pipeline is presented as a pre-processing step and can be plugged with any existing MT system, which we demonstrate by improving translations done by systems like Moses, Google Neural Machine Translation System (NMTS) and Bing Translator for English-Hindi code-mixed content.",
+        "authors": [
+          "Mrinal Kanti Dhar",
+          "Vaibhav Kumar",
+          "Manish Shrivastava"
+        ],
+        "venue": null,
+        "citations": 81,
+        "open_access": false,
+        "url": "https://www.aclweb.org/anthology/W18-3817.pdf",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W149482658",
+          "https://openalex.org/W1783519389",
+          "https://openalex.org/W2079067446",
+          "https://openalex.org/W2101200183",
+          "https://openalex.org/W2124807415",
+          "https://openalex.org/W2132609289",
+          "https://openalex.org/W2139645402",
+          "https://openalex.org/W2146277089",
+          "https://openalex.org/W2250548009",
+          "https://openalex.org/W2251678408",
+          "https://openalex.org/W2251843872",
+          "https://openalex.org/W2278252977",
+          "https://openalex.org/W2338893019",
+          "https://openalex.org/W2406745380",
+          "https://openalex.org/W2525778437",
+          "https://openalex.org/W2749078814",
+          "https://openalex.org/W2763176669",
+          "https://openalex.org/W2962920413",
+          "https://openalex.org/W3197026893",
+          "https://openalex.org/W7096538733"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W3088665616"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.74869,
+        "score": 1.74869
+      },
+      {
+        "id": "https://openalex.org/W1573867619",
+        "title": "Automatically proving the correctness of translations involving optimized code.",
+        "doi": null,
+        "year": 1975,
+        "abstract": "",
+        "authors": [
+          "Hanan Samet"
+        ],
+        "venue": null,
+        "citations": 28,
+        "open_access": false,
+        "url": "https://dl.acm.org/citation.cfm?id=907044",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1989864366"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [],
+        "rrf": 0.013333333333333334,
+        "aliases": [
+          "https://openalex.org/W1573867619"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.73401,
+        "score": 1.73401
+      },
+      {
+        "id": "https://openalex.org/W3165821503",
+        "title": "Investigating Code-Mixed Modern Standard Arabic-Egyptian to English Machine Translation",
+        "doi": "https://doi.org/10.18653/v1/2021.calcs-1.8",
+        "year": 2021,
+        "abstract": "Recent progress in neural machine translation (NMT) has made it possible to translate successfully between monolingual language pairs where large parallel data exist, with pre-trained models improving performance even further. Although there exists work on translating in code-mixed settings (where one of the pairs includes text from two or more languages), it is still unclear what recent success in NMT and language modeling exactly means for translating code-mixed text. We investigate one such context, namely MT from code-mixed Modern Standard Arabic and Egyptian Arabic (MSAEA) into English. We develop models under different conditions, employing both (i) standard end-to-end sequence-to-sequence (S2S) Transformers trained from scratch and (ii) pre-trained S2S language models (LMs). We are able to acquire reasonable performance using only MSA-EN parallel data with S2S models trained from scratch. We also find LMs fine-tuned on data from various Arabic dialects to help the MSAEA-EN task. Our work is in the context of the Shared Task on Machine Translation in Code-Switching. Our best model achieves 25.72 BLEU, placing us first on the official shared task evaluation for MSAEA-EN.",
+        "authors": [
+          "El Moatez Billah Nagoudi",
+          "AbdelRahim Elmadany",
+          "Muhammad Abdul-Mageed"
+        ],
+        "venue": "Workshop on Computational Approaches to Code Switching",
+        "citations": 24,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.calcs-1.8",
+        "pdf_url": "https://aclanthology.org/2021.calcs-1.8.pdf",
+        "references": [
+          "https://openalex.org/W137989762",
+          "https://openalex.org/W630532510",
+          "https://openalex.org/W1589844230",
+          "https://openalex.org/W1816313093",
+          "https://openalex.org/W2101105183",
+          "https://openalex.org/W2156554947",
+          "https://openalex.org/W2168677000",
+          "https://openalex.org/W2250783208",
+          "https://openalex.org/W2251224833",
+          "https://openalex.org/W2394969460",
+          "https://openalex.org/W2798348125",
+          "https://openalex.org/W2806311723",
+          "https://openalex.org/W2806962830",
+          "https://openalex.org/W2884262036",
+          "https://openalex.org/W2891297409",
+          "https://openalex.org/W2905123482",
+          "https://openalex.org/W2928484296",
+          "https://openalex.org/W2952509486",
+          "https://openalex.org/W2961915345",
+          "https://openalex.org/W2963206679",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2973730088",
+          "https://openalex.org/W2977486055",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W2997613748",
+          "https://openalex.org/W3001434439",
+          "https://openalex.org/W3093517588",
+          "https://openalex.org/W3118036215",
+          "https://openalex.org/W3156095045",
+          "https://openalex.org/W4287548279"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [],
+        "rrf": 0.014084507042253521,
+        "aliases": [
+          "https://openalex.org/W3165821503"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.71766,
+        "score": 1.71766
+      },
+      {
+        "id": "https://openalex.org/W3171877493",
+        "title": "Training Data Augmentation for Code-Mixed Translation",
+        "doi": "https://doi.org/10.18653/v1/2021.naacl-main.459",
+        "year": 2021,
+        "abstract": "Machine translation of user-generated code-mixed inputs to English is of crucial importance in applications like web search and targeted advertising. We address the scarcity of parallel training data for training such models by designing a strategy of converting existing non-code-mixed parallel data sources to code-mixed parallel data. We present an m-BERT based procedure whose core learnable component is a ternary sequence labeling model, that can be trained with a limited code-mixed corpus alone. We show a 5.8 point increase in BLEU on heavily code-mixed sentences by training a translation model using our data augmentation strategy on an Hindi-English code-mixed translation task.",
+        "authors": [
+          "Abhirut Gupta",
+          "Aditya Vavre",
+          "Sunita Sarawagi"
+        ],
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "citations": 35,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.naacl-main.459",
+        "pdf_url": "https://aclanthology.org/2021.naacl-main.459.pdf",
+        "references": [
+          "https://openalex.org/W2257408573",
+          "https://openalex.org/W2278252977",
+          "https://openalex.org/W2798348125",
+          "https://openalex.org/W2892312507",
+          "https://openalex.org/W2898225284",
+          "https://openalex.org/W2933138175",
+          "https://openalex.org/W2949513503",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2972702443",
+          "https://openalex.org/W2972888990",
+          "https://openalex.org/W2973082572",
+          "https://openalex.org/W2973730088",
+          "https://openalex.org/W3016973796",
+          "https://openalex.org/W3034430025",
+          "https://openalex.org/W3097894798",
+          "https://openalex.org/W3098670961",
+          "https://openalex.org/W3103037747",
+          "https://openalex.org/W7160280901"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [],
+        "rrf": 0.014925373134328358,
+        "aliases": [
+          "https://openalex.org/W3171877493"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.68534,
+        "score": 1.68534
+      },
+      {
+        "id": "https://openalex.org/W2890250000",
+        "title": "Neural Guided Constraint Logic Programming for Program Synthesis",
+        "doi": "https://doi.org/10.48550/arxiv.1809.02840",
+        "year": 2018,
+        "abstract": "Synthesizing programs using example input/outputs is a classic problem in artificial intelligence. We present a method for solving Programming By Example (PBE) problems by using a neural model to guide the search of a constraint logic programming system called miniKanren. Crucially, the neural model uses miniKanren's internal representation as input; miniKanren represents a PBE problem as recursive constraints imposed by the provided examples. We explore Recurrent Neural Network and Graph Neural Network models. We contribute a modified miniKanren, drivable by an external agent, available at https://github.com/xuexue/neuralkanren. We show that our neural-guided approach using constraints can synthesize programs faster in many cases, and importantly, can generalize to larger problems.",
+        "authors": [
+          "Lisa Zhang",
+          "Gregory Rosenblatt",
+          "Ethan Fetaya",
+          "Renjie Liao",
+          "William E. Byrd",
+          "Matthew Might",
+          "Raquel Urtasun",
+          "Richard S. Zemel"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 38,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.1809.02840",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2018/file/67d16d00201083a2b118dd5128dd6f59-Paper.pdf",
+        "references": [
+          "https://openalex.org/W648786980",
+          "https://openalex.org/W1905591175",
+          "https://openalex.org/W2035164592",
+          "https://openalex.org/W2051793989",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2076242896",
+          "https://openalex.org/W2093535699",
+          "https://openalex.org/W2116341502",
+          "https://openalex.org/W2132525863",
+          "https://openalex.org/W2167839676",
+          "https://openalex.org/W2214429195",
+          "https://openalex.org/W2244807774",
+          "https://openalex.org/W2511174833",
+          "https://openalex.org/W2550100435",
+          "https://openalex.org/W2550492213",
+          "https://openalex.org/W2601273560",
+          "https://openalex.org/W2605537533",
+          "https://openalex.org/W2617995259",
+          "https://openalex.org/W2753928047",
+          "https://openalex.org/W2765574772",
+          "https://openalex.org/W2786248241",
+          "https://openalex.org/W2786776430",
+          "https://openalex.org/W2786865417",
+          "https://openalex.org/W2962688617",
+          "https://openalex.org/W3009002422"
+        ],
+        "arxiv_id": "1809.02840",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: neural program translation constraint solver",
+          "semantic: neural program translation constraint solver"
+        ],
+        "criteria": [],
+        "rrf": 0.029850746268656716,
+        "aliases": [
+          "https://openalex.org/W2890250000"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.6782,
+        "score": 1.6782
+      },
+      {
+        "id": "https://openalex.org/W4388660896",
+        "title": "Machine learning for numerical weather and climate modelling: a review",
+        "doi": "https://doi.org/10.5194/gmd-16-6433-2023",
+        "year": 2023,
+        "abstract": "Machine learning (ML) is increasing in popularity in the field of weather and climate modelling. Applications range from improved solvers and preconditioners, to parameterization scheme emulation and replacement, and more recently even to full ML-based weather and climate prediction models. While ML has been used in this space for more than 25 years, it is only in the last 10 or so years that progress has accelerated to the point that ML applications are becoming competitive with numerical knowledge-based alternatives. In this review, we provide a roughly chronological summary of the application of ML to aspects of weather and climate modelling from early publications through to the latest progress at the time of writing. We also provide an overview of key ML terms, methodologies, and ethical considerations. Finally, we discuss some potentially beneficial future research directions. Our aim is to provide a primer for researchers and model developers to rapidly familiarize and update themselves with the world of ML in the context of weather and climate models.",
+        "authors": [
+          "Catherine de Burgh-Day",
+          "Tennessee Leeuwenburg"
+        ],
+        "venue": "Geoscientific model development",
+        "citations": 298,
+        "open_access": true,
+        "url": "https://doi.org/10.5194/gmd-16-6433-2023",
+        "pdf_url": "https://gmd.copernicus.org/articles/16/6433/2023/gmd-16-6433-2023.pdf",
+        "references": [
+          "https://openalex.org/W1480376833",
+          "https://openalex.org/W1485009520",
+          "https://openalex.org/W1569203726",
+          "https://openalex.org/W1587348082",
+          "https://openalex.org/W1678356000",
+          "https://openalex.org/W1901129140",
+          "https://openalex.org/W1995341919",
+          "https://openalex.org/W2001771035",
+          "https://openalex.org/W2015772410",
+          "https://openalex.org/W2040440249",
+          "https://openalex.org/W2047421660",
+          "https://openalex.org/W2089858332",
+          "https://openalex.org/W2093546394",
+          "https://openalex.org/W2104544186",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2112796928",
+          "https://openalex.org/W2116341502",
+          "https://openalex.org/W2121382649",
+          "https://openalex.org/W2136939460",
+          "https://openalex.org/W2137983211",
+          "https://openalex.org/W2150355110",
+          "https://openalex.org/W2170874467",
+          "https://openalex.org/W2176178328",
+          "https://openalex.org/W2193503481",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2356652130",
+          "https://openalex.org/W2510395247",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2537296354",
+          "https://openalex.org/W2618851150",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2734256217",
+          "https://openalex.org/W2755062372",
+          "https://openalex.org/W2775070522",
+          "https://openalex.org/W2788403524",
+          "https://openalex.org/W2805516822",
+          "https://openalex.org/W2808400960",
+          "https://openalex.org/W2808559252",
+          "https://openalex.org/W2808862972",
+          "https://openalex.org/W2809789958"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: mixed machine learning solver code translation"
+        ],
+        "criteria": [],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W4388660896"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.66606,
+        "score": 1.66606
+      },
+      {
+        "id": "https://openalex.org/W4362598921",
+        "title": "Neuro-Symbolic Execution of Generic Source Code",
+        "doi": "https://doi.org/10.48550/arxiv.2304.00989",
+        "year": 2023,
+        "abstract": "Can a Python program be executed statement-by-statement by neural networks composed according to the source code? We formulate the Neuro-Symbolic Execution Problem and introduce Neural Interpretation (NI), the first neural model for the execution of generic source code that allows missing definitions. NI preserves source code structure, where every variable has a vector encoding, and every function executes a neural network. NI is a novel neural model of computers with a compiler architecture that can assemble neural layers \"programmed\" by source code. NI is the first neural model capable of executing Py150 dataset programs, including library functions without concrete inputs, and it can be trained with flexible code understanding objectives. We demonstrate white-box execution without concrete inputs for variable misuse localization and repair.",
+        "authors": [
+          "Yaojie Hu",
+          "Jin Wen Tian"
+        ],
+        "venue": "arXiv",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2304.00989",
+        "pdf_url": "https://arxiv.org/pdf/2304.00989",
+        "references": [
+          "https://openalex.org/W34311366",
+          "https://openalex.org/W46679369",
+          "https://openalex.org/W1529785310",
+          "https://openalex.org/W1557311886",
+          "https://openalex.org/W1581407678",
+          "https://openalex.org/W1581581269",
+          "https://openalex.org/W1710734607",
+          "https://openalex.org/W1991866158",
+          "https://openalex.org/W1995341919",
+          "https://openalex.org/W2020910602",
+          "https://openalex.org/W2022120297",
+          "https://openalex.org/W2022731279",
+          "https://openalex.org/W2043100293",
+          "https://openalex.org/W2046699259",
+          "https://openalex.org/W2055084740",
+          "https://openalex.org/W2076090418",
+          "https://openalex.org/W2101512909",
+          "https://openalex.org/W2117039440",
+          "https://openalex.org/W2119717200",
+          "https://openalex.org/W2144344516",
+          "https://openalex.org/W2145691535",
+          "https://openalex.org/W2149127686",
+          "https://openalex.org/W2153579005",
+          "https://openalex.org/W2163605009",
+          "https://openalex.org/W2167839676",
+          "https://openalex.org/W2323777246",
+          "https://openalex.org/W2528040273",
+          "https://openalex.org/W2530887700",
+          "https://openalex.org/W2759710969",
+          "https://openalex.org/W2778880616",
+          "https://openalex.org/W2781474777",
+          "https://openalex.org/W2885185669",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2908510526",
+          "https://openalex.org/W2908791737",
+          "https://openalex.org/W2914933759",
+          "https://openalex.org/W2945260553",
+          "https://openalex.org/W2945976633",
+          "https://openalex.org/W2952215816",
+          "https://openalex.org/W2979609173"
+        ],
+        "arxiv_id": "2304.00989",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: neuro-symbolic source-to-source translation"
+        ],
+        "criteria": [],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://openalex.org/W4362598921"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.6415,
+        "score": 1.6415
+      },
+      {
+        "id": "https://openalex.org/W4206078757",
+        "title": "Neuro-Symbolic Artificial Intelligence: The State of the Art",
+        "doi": "https://doi.org/10.3233/faia342",
+        "year": 2021,
+        "abstract": "",
+        "authors": [
+          "Pascal Hitzler",
+          "Md Kamruzzaman Sarker"
+        ],
+        "venue": "Frontiers in artificial intelligence and applications",
+        "citations": 228,
+        "open_access": true,
+        "url": "https://doi.org/10.3233/faia342",
+        "pdf_url": "https://www.gbv.de/dms/tib-ub-hannover/1786636506.pdf",
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: neuro-symbolic source-to-source translation"
+        ],
+        "criteria": [],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W4206078757"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.63456,
+        "score": 1.63456
+      },
+      {
+        "id": "https://openalex.org/W2988936111",
+        "title": "Code-Mixed to Monolingual Translation Framework",
+        "doi": "https://doi.org/10.1145/3368567.3368579",
+        "year": 2019,
+        "abstract": "The use of multilingualism among the new generation is widespread in the form of code-mixed data on social media, and therefore a robust translation system is required for catering to the novice and monolingual users. In this work, we present a translation framework that uses a translation-transliteration strategy for translating code-mixed data into their equivalent monolingual instances. One of the goals of this work is to translate a code-mixed source (written in Roman script) to a Bengali target (written in Devanagari script), where the source may contain English, along with transliterated Bengali. Finally, to convert the output to a more readable form, it is reordered using a target language model. The decisive advantage of the proposed framework is that it does not require a code-mixed to monolingual parallel corpus for training and decoding. On testing the framework, it achieved BLEU and TER scores of 16.47 and 55.45, respectively. Since the proposed framework deals with various sub-modules, we dive deeper into the importance of each of them, analyze the errors and finally, discuss some improvement strategies.",
+        "authors": [
+          "Sainik Kumar Mahata",
+          "Soumil Mandal",
+          "Dipankar Das",
+          "Sivaji Bandyopadhyay"
+        ],
+        "venue": "Annual Meeting of the Forum for Information Retrieval Evaluation (FIRE)",
+        "citations": 20,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3368567.3368579",
+        "pdf_url": "https://arxiv.org/pdf/1911.03772",
+        "references": [
+          "https://openalex.org/W170711724",
+          "https://openalex.org/W2093790824",
+          "https://openalex.org/W2130942839",
+          "https://openalex.org/W2133012565",
+          "https://openalex.org/W2153653739",
+          "https://openalex.org/W2162854261",
+          "https://openalex.org/W2220350356",
+          "https://openalex.org/W2252156092",
+          "https://openalex.org/W2311921240",
+          "https://openalex.org/W2401186096",
+          "https://openalex.org/W2470324779",
+          "https://openalex.org/W2531207078",
+          "https://openalex.org/W2563425528",
+          "https://openalex.org/W2622502619",
+          "https://openalex.org/W2731450672",
+          "https://openalex.org/W2740885753",
+          "https://openalex.org/W2783228166",
+          "https://openalex.org/W2790142169",
+          "https://openalex.org/W2805583812",
+          "https://openalex.org/W2884262036",
+          "https://openalex.org/W2903743742",
+          "https://openalex.org/W2937818459",
+          "https://openalex.org/W2962733029",
+          "https://openalex.org/W3088665616",
+          "https://openalex.org/W3197026893",
+          "https://openalex.org/W4241645538",
+          "https://openalex.org/W4302420364"
+        ],
+        "arxiv_id": "1911.03772",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: mixed machine learning solver code translation",
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [],
+        "rrf": 0.02361111111111111,
+        "aliases": [
+          "https://openalex.org/W2988936111"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.62916,
+        "score": 1.62916
+      },
+      {
+        "id": "https://openalex.org/W2799708641",
+        "title": "Neural Machine Translation Decoding with Terminology Constraints",
+        "doi": "https://doi.org/10.18653/v1/n18-2081",
+        "year": 2018,
+        "abstract": "Despite the impressive quality improvements yielded by neural machine translation (NMT) systems, controlling their translation output to adhere to user-provided terminology constraints remains an open problem. We describe our approach to constrained neural decoding based on finite-state machines and multi-stack decoding which supports target-side constraints as well as constraints with corresponding aligned input text spans. We demonstrate the performance of our framework on multiple translation tasks and motivate the need for constrained decoding with attentions as a means of reducing misplacement and duplication when translating user constraints.",
+        "authors": [
+          "Eva Hasler",
+          "Adrià de Gispert",
+          "Gonzalo Iglesias",
+          "Bill Byrne"
+        ],
+        "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+        "citations": 142,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/n18-2081",
+        "pdf_url": "https://www.aclweb.org/anthology/N18-2081.pdf",
+        "references": [
+          "https://openalex.org/W1816313093",
+          "https://openalex.org/W2113021982",
+          "https://openalex.org/W2133564696",
+          "https://openalex.org/W2284660317",
+          "https://openalex.org/W2537667581",
+          "https://openalex.org/W2550821151",
+          "https://openalex.org/W2560207749",
+          "https://openalex.org/W2566623769",
+          "https://openalex.org/W2597891111",
+          "https://openalex.org/W2757154661",
+          "https://openalex.org/W2759932073",
+          "https://openalex.org/W2760656271",
+          "https://openalex.org/W2798706244",
+          "https://openalex.org/W2964029788",
+          "https://openalex.org/W3204406378",
+          "https://openalex.org/W7097023696"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: neural program translation constraint solver"
+        ],
+        "criteria": [],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W2799708641"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.62822,
+        "score": 1.62822
+      },
+      {
+        "id": "https://openalex.org/W2980180246",
+        "title": "AutoPandas: neural-backed generators for program synthesis",
+        "doi": "https://doi.org/10.1145/3360594",
+        "year": 2019,
+        "abstract": "Developers nowadays have to contend with a growing number of APIs. While in the long-term they are very useful to developers, many modern APIs have an incredibly steep learning curve, due to their hundreds of functions handling many arguments, obscure documentation, and frequently changing semantics. For APIs that perform data transformations, novices can often provide an I/O example demonstrating the desired transformation, but may be stuck on how to translate it to the API. A programming-by-example synthesis engine that takes such I/O examples and directly produces programs in the target API could help such novices. Such an engine presents unique challenges due to the breadth of real-world APIs, and the often-complex constraints over function arguments. We present a generator-based synthesis approach to contend with these problems. This approach uses a program candidate generator, which encodes basic constraints on the space of programs. We introduce neural-backed operators which can be seamlessly integrated into the program generator. To improve the efficiency of the search, we simply use these operators at non-deterministic decision points, instead of relying on domain-specific heuristics. We implement this technique for the Python pandas library in AutoPandas. AutoPandas supports 119 pandas dataframe transformation functions. We evaluate AutoPandas on 26 real-world benchmarks and find it solves 17 of them.",
+        "authors": [
+          "Rohan Bavishi",
+          "Caroline Lemieux",
+          "Roy Fox",
+          "Koushik Sen",
+          "Ion Gabriel Stoica"
+        ],
+        "venue": "Proceedings of the ACM on Programming Languages",
+        "citations": 115,
+        "open_access": true,
+        "url": "https://doi.org/10.1145/3360594",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3360594",
+        "references": [
+          "https://openalex.org/W2060610732",
+          "https://openalex.org/W2094878426",
+          "https://openalex.org/W2134734244",
+          "https://openalex.org/W2143861926",
+          "https://openalex.org/W2144951274",
+          "https://openalex.org/W2149236697",
+          "https://openalex.org/W2157331557",
+          "https://openalex.org/W2244807774",
+          "https://openalex.org/W2295266283",
+          "https://openalex.org/W2409856616",
+          "https://openalex.org/W2508303746",
+          "https://openalex.org/W2550100435",
+          "https://openalex.org/W2601273560",
+          "https://openalex.org/W2607264901",
+          "https://openalex.org/W2734788368",
+          "https://openalex.org/W2762513422",
+          "https://openalex.org/W2765742677",
+          "https://openalex.org/W2768517636",
+          "https://openalex.org/W2783428950",
+          "https://openalex.org/W2785423445",
+          "https://openalex.org/W2798628553",
+          "https://openalex.org/W2884499287",
+          "https://openalex.org/W2949895386",
+          "https://openalex.org/W2953054522",
+          "https://openalex.org/W2961870034",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2964240296",
+          "https://openalex.org/W4237412827",
+          "https://openalex.org/W4244488020"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: neural program translation constraint solver"
+        ],
+        "criteria": [],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://openalex.org/W2980180246"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.61124,
+        "score": 1.61124
+      },
+      {
+        "id": "https://openalex.org/W4392980084",
+        "title": "hmCodeTrans: Human–Machine Interactive Code Translation",
+        "doi": "https://doi.org/10.1109/tse.2024.3379583",
+        "year": 2024,
+        "abstract": "Code translation, i.e., translating one kind of code language to another, plays an important role in scenarios such as application modernization and multi-language versions of applications on different platforms. Even the most advanced machine-based code translation methods can not guarantee an error-free result. Therefore, the participance of software engineer is necessary. Considering both accuracy and efficiency, it is suggested to work in a human-machine collaborative way. However, in many realistic scenarios, human and machine collaborate ineffectively - model translates first and then human makes further editing, without any interaction. To solve this problem, we propose hmCodeTrans, a novel method that achieves code translation in aninteractive human-machine collaborative way. It can (1) save the human effort by introducing two novel human-machine collaboration patterns: prefix-based and segment-based ones, which feed the software engineer's sequential or scattered editing back to model and thus enabling the model to make a better retranslation; (2) reduce the response time based on two proposed modules: attention cache module that avoids duplicate prefix inference with cached attention information, and suffix splicing module that reduces invalid suffix inference by splicing a predefined suffix. The experiments are conducted on two real datasets. Results show that compared with the baselines, our approach can effectively save the human effort and reduce the response time. Last but not least, a user study involving five real software engineers is given, which validates that the proposed approach owns the lowest human effort and shows the users’ satisfaction towards the approach.",
+        "authors": [
+          "Jiaqi Liu",
+          "Fengming Zhang",
+          "Xin Zhang",
+          "Zhiwen Yu",
+          "Liang Wang",
+          "Yao Zhang",
+          "Bin Guo"
+        ],
+        "venue": "IEEE Transactions on Software Engineering",
+        "citations": 17,
+        "open_access": false,
+        "url": "https://doi.org/10.1109/tse.2024.3379583",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1514971736",
+          "https://openalex.org/W1716250762",
+          "https://openalex.org/W1939739483",
+          "https://openalex.org/W1972141422",
+          "https://openalex.org/W2074032109",
+          "https://openalex.org/W2100271871",
+          "https://openalex.org/W2161874394",
+          "https://openalex.org/W2247864914",
+          "https://openalex.org/W2561792472",
+          "https://openalex.org/W2731627831",
+          "https://openalex.org/W2786198934",
+          "https://openalex.org/W2786865417",
+          "https://openalex.org/W2883050308",
+          "https://openalex.org/W2883525461",
+          "https://openalex.org/W2905931456",
+          "https://openalex.org/W2911396267",
+          "https://openalex.org/W2963542740",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2997088366",
+          "https://openalex.org/W3010745783",
+          "https://openalex.org/W3043761819",
+          "https://openalex.org/W3089307846",
+          "https://openalex.org/W3090141673",
+          "https://openalex.org/W3092323704",
+          "https://openalex.org/W3094130708",
+          "https://openalex.org/W3098605233",
+          "https://openalex.org/W3119094839",
+          "https://openalex.org/W3123283561",
+          "https://openalex.org/W3134686229",
+          "https://openalex.org/W3148399464",
+          "https://openalex.org/W3160155705",
+          "https://openalex.org/W3176237140",
+          "https://openalex.org/W3195164622",
+          "https://openalex.org/W3198685994",
+          "https://openalex.org/W3207298656",
+          "https://openalex.org/W3211962263",
+          "https://openalex.org/W3212795489",
+          "https://openalex.org/W3217001695",
+          "https://openalex.org/W4210352253",
+          "https://openalex.org/W4221015471"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Is there a paper that takes a mixed machine learning and solver based approach to code translation?"
+        ],
+        "criteria": [],
+        "rrf": 0.013888888888888888,
+        "aliases": [
+          "https://openalex.org/W4392980084"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.59066,
+        "score": 1.59066
+      },
+      {
+        "id": "https://openalex.org/W2563574619",
+        "title": "Does String-Based Neural MT Learn Source Syntax?",
+        "doi": "https://doi.org/10.18653/v1/d16-1159",
+        "year": 2016,
+        "abstract": "We investigate whether a neural, encoderdecoder translation system learns syntactic information on the source side as a by-product of training. We propose two methods to detect whether the encoder has learned local and global source syntax.A fine-grained analysis of the syntactic structure learned by the encoder reveals which kinds of syntax are learned and which are missing.",
+        "authors": [
+          "Xing Shi",
+          "Inkit Padhi",
+          "Kevin K. Knight"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 449,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/d16-1159",
+        "pdf_url": "https://www.aclweb.org/anthology/D16-1159.pdf",
+        "references": [
+          "https://openalex.org/W168425931",
+          "https://openalex.org/W1681397005",
+          "https://openalex.org/W1832693441",
+          "https://openalex.org/W1869752048",
+          "https://openalex.org/W1976373002",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2105103433",
+          "https://openalex.org/W2120615054",
+          "https://openalex.org/W2125712079",
+          "https://openalex.org/W2130942839",
+          "https://openalex.org/W2165666205",
+          "https://openalex.org/W2166781037",
+          "https://openalex.org/W2187089797",
+          "https://openalex.org/W2251719990",
+          "https://openalex.org/W2964159778"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: neuro-symbolic source-to-source translation"
+        ],
+        "criteria": [],
+        "rrf": 0.01639344262295082,
+        "aliases": [
+          "https://openalex.org/W2563574619"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.59065,
+        "score": 1.59065
+      }
+    ],
+    "usage": {
+      "api_calls": 9,
+      "cache_hits": 0,
+      "llm_calls": 4,
+      "models_used": [
+        "gemini-2.5-flash"
+      ]
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [],
+    "repaired": false,
+    "warnings": [],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W4404355671",
+        "target": "https://openalex.org/W4399197902"
+      },
+      {
+        "source": "https://openalex.org/W4404355671",
+        "target": "https://openalex.org/W4400582609"
+      },
+      {
+        "source": "https://openalex.org/W4411552547",
+        "target": "https://openalex.org/W4285024991"
+      },
+      {
+        "source": "https://openalex.org/W4411552547",
+        "target": "https://openalex.org/W4400582609"
+      },
+      {
+        "source": "https://openalex.org/W4389518618",
+        "target": "https://openalex.org/W3088665616"
+      },
+      {
+        "source": "https://openalex.org/W4389518618",
+        "target": "https://openalex.org/W3161994961"
+      },
+      {
+        "source": "https://openalex.org/W4389518618",
+        "target": "https://openalex.org/W3171500670"
+      },
+      {
+        "source": "https://openalex.org/W3171500670",
+        "target": "https://openalex.org/W3088665616"
+      },
+      {
+        "source": "https://openalex.org/W4399197902",
+        "target": "https://openalex.org/W4400582609"
+      },
+      {
+        "source": "https://openalex.org/W4399197902",
+        "target": "https://openalex.org/W4404355671"
+      },
+      {
+        "source": "https://openalex.org/W4400582609",
+        "target": "https://openalex.org/W4285024991"
+      },
+      {
+        "source": "https://openalex.org/W3161994961",
+        "target": "https://openalex.org/W3088665616"
+      },
+      {
+        "source": "https://openalex.org/W4385573503",
+        "target": "https://openalex.org/W3171877493"
+      },
+      {
+        "source": "https://openalex.org/W2988936111",
+        "target": "https://openalex.org/W3088665616"
+      },
+      {
+        "source": "https://openalex.org/W4392980084",
+        "target": "https://openalex.org/W3160155705"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W4400582609",
+        "https://openalex.org/W4285024991",
+        "https://openalex.org/W3088665616",
+        "https://openalex.org/W4404355671",
+        "https://openalex.org/W3171500670",
+        "https://openalex.org/W4411552547",
+        "https://openalex.org/W3171877493",
+        "https://openalex.org/W3161994961",
+        "https://openalex.org/W4399197902",
+        "https://openalex.org/W2620800383",
+        "https://openalex.org/W3165821503",
+        "https://openalex.org/W4392980084",
+        "https://openalex.org/W7126459863",
+        "https://openalex.org/W2887966409",
+        "https://openalex.org/W1573867619",
+        "https://openalex.org/W4385573503",
+        "https://openalex.org/W4404449989",
+        "https://openalex.org/W4389518618",
+        "https://openalex.org/W4396753646",
+        "https://openalex.org/W2988936111",
+        "https://openalex.org/W7131896231",
+        "https://openalex.org/W2532625469",
+        "https://openalex.org/W2089045626",
+        "https://openalex.org/W3171986718",
+        "https://openalex.org/W4416910130",
+        "https://openalex.org/W2461167147",
+        "https://openalex.org/W2913032517",
+        "https://openalex.org/W7197032072",
+        "https://openalex.org/W7111267066",
+        "https://openalex.org/W4383067474",
+        "https://openalex.org/W7236515326",
+        "https://openalex.org/W4411614530",
+        "https://openalex.org/W2953059566",
+        "https://openalex.org/W4285327305",
+        "https://openalex.org/W4392959211",
+        "https://openalex.org/W7126393121",
+        "https://openalex.org/W4417301627",
+        "https://openalex.org/W3165403790",
+        "https://openalex.org/W7160302262",
+        "https://openalex.org/W7133669843"
+      ],
+      "rrf": [
+        "https://openalex.org/W4404355671",
+        "https://openalex.org/W2757291580",
+        "https://openalex.org/W2890250000",
+        "https://openalex.org/W4285024991",
+        "https://openalex.org/W1984530875",
+        "https://openalex.org/W2962889503",
+        "https://openalex.org/W3160155705",
+        "https://arxiv.org/abs/2012.13695",
+        "https://openalex.org/W7131896231",
+        "https://openalex.org/W2889411721",
+        "https://openalex.org/W2988936111",
+        "https://openalex.org/W4406692102",
+        "https://openalex.org/W7215116840",
+        "https://arxiv.org/abs/2504.04661",
+        "https://openalex.org/W2973119841",
+        "https://openalex.org/W4400582609",
+        "https://openalex.org/W2380796333",
+        "https://openalex.org/W2563574619",
+        "https://openalex.org/W2101105183",
+        "https://arxiv.org/abs/2602.10450",
+        "https://openalex.org/W4401813859",
+        "https://arxiv.org/abs/2405.05978",
+        "https://openalex.org/W2022203442",
+        "https://openalex.org/W2948569342",
+        "https://openalex.org/W4362598921",
+        "https://openalex.org/W2222949842",
+        "https://openalex.org/W1971650562",
+        "https://arxiv.org/abs/2611.17067",
+        "https://openalex.org/W4388660896",
+        "https://openalex.org/W3088665616",
+        "https://openalex.org/W2799708641",
+        "https://openalex.org/W4406273454",
+        "https://openalex.org/W2963913268",
+        "https://openalex.org/W2118434577",
+        "https://openalex.org/W2980180246",
+        "https://openalex.org/W2786865417",
+        "https://openalex.org/W4413147357",
+        "https://openalex.org/W2561274697",
+        "https://openalex.org/W2099850229",
+        "https://openalex.org/W2946322287",
+        "https://openalex.org/W3171500670",
+        "https://openalex.org/W2785423445",
+        "https://openalex.org/W7214723806",
+        "https://openalex.org/W4206078757",
+        "https://openalex.org/W2044375292",
+        "https://openalex.org/W3139112046",
+        "https://openalex.org/W4411552547",
+        "https://openalex.org/W4226512794",
+        "https://openalex.org/W2910040435",
+        "https://openalex.org/W3029276284",
+        "https://openalex.org/W2113104171",
+        "https://openalex.org/W1972141422",
+        "https://openalex.org/W7147325404",
+        "https://openalex.org/W3171877493",
+        "https://openalex.org/W4411374015",
+        "https://openalex.org/W2758137671",
+        "https://openalex.org/W2002019621",
+        "https://openalex.org/W4399793829",
+        "https://openalex.org/W3161994961",
+        "https://openalex.org/W2089335052",
+        "https://openalex.org/W4399197902",
+        "https://openalex.org/W2620800383",
+        "https://openalex.org/W3165821503",
+        "https://openalex.org/W4392980084",
+        "https://openalex.org/W7126459863",
+        "https://openalex.org/W2887966409",
+        "https://openalex.org/W1573867619",
+        "https://openalex.org/W4385573503",
+        "https://openalex.org/W4404449989",
+        "https://openalex.org/W4389518618",
+        "https://openalex.org/W4396753646"
+      ],
+      "rerank": [
+        "https://openalex.org/W7131896231",
+        "https://openalex.org/W4404355671",
+        "https://arxiv.org/abs/2504.04661",
+        "https://openalex.org/W4404449989",
+        "https://openalex.org/W4411552547",
+        "https://openalex.org/W4389518618",
+        "https://openalex.org/W3171500670",
+        "https://openalex.org/W4399197902",
+        "https://openalex.org/W7126459863",
+        "https://openalex.org/W4285024991",
+        "https://arxiv.org/abs/2611.17067",
+        "https://openalex.org/W4396753646",
+        "https://openalex.org/W2222949842",
+        "https://openalex.org/W3160155705",
+        "https://openalex.org/W4400582609",
+        "https://arxiv.org/abs/2602.10450",
+        "https://openalex.org/W3161994961",
+        "https://openalex.org/W7147325404",
+        "https://openalex.org/W4385573503",
+        "https://openalex.org/W3088665616",
+        "https://openalex.org/W1573867619",
+        "https://openalex.org/W3165821503",
+        "https://openalex.org/W3171877493",
+        "https://openalex.org/W2890250000",
+        "https://openalex.org/W4388660896",
+        "https://openalex.org/W4362598921",
+        "https://openalex.org/W4206078757",
+        "https://openalex.org/W2988936111",
+        "https://openalex.org/W2799708641",
+        "https://openalex.org/W2980180246",
+        "https://openalex.org/W4392980084",
+        "https://openalex.org/W2563574619",
+        "https://openalex.org/W2561274697",
+        "https://openalex.org/W4401813859",
+        "https://openalex.org/W2889411721",
+        "https://openalex.org/W2785423445",
+        "https://openalex.org/W1972141422",
+        "https://openalex.org/W2963913268",
+        "https://arxiv.org/abs/2012.13695",
+        "https://openalex.org/W3139112046",
+        "https://openalex.org/W2948569342",
+        "https://openalex.org/W2786865417",
+        "https://openalex.org/W2887966409",
+        "https://openalex.org/W7214723806",
+        "https://openalex.org/W2758137671",
+        "https://openalex.org/W2002019621",
+        "https://openalex.org/W2910040435",
+        "https://openalex.org/W4226512794",
+        "https://openalex.org/W2022203442",
+        "https://openalex.org/W2089335052",
+        "https://openalex.org/W2380796333",
+        "https://openalex.org/W7215116840",
+        "https://openalex.org/W1971650562",
+        "https://openalex.org/W4406692102",
+        "https://openalex.org/W2962889503",
+        "https://openalex.org/W2973119841",
+        "https://openalex.org/W4399793829",
+        "https://openalex.org/W2101105183",
+        "https://openalex.org/W2113104171",
+        "https://openalex.org/W2118434577",
+        "https://arxiv.org/abs/2405.05978",
+        "https://openalex.org/W1984530875",
+        "https://openalex.org/W2757291580",
+        "https://openalex.org/W2946322287",
+        "https://openalex.org/W3029276284",
+        "https://openalex.org/W4413147357",
+        "https://openalex.org/W4411374015",
+        "https://openalex.org/W4406273454",
+        "https://openalex.org/W2044375292",
+        "https://openalex.org/W2620800383",
+        "https://openalex.org/W2099850229"
+      ]
+    },
+    "candidate_index": {
+      "https://arxiv.org/abs/2504.04661": {
+        "title": "N-TORC: Native Tensor Optimizer for Real-time Constraints",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2602.10450": {
+        "title": "Constructing Industrial-Scale Optimization Modeling Benchmark",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2611.17067": {
+        "title": "An Invariant Neural-Network Eddy-Viscosity Closure with Iterative Solver Coupling for Molten Salt Fast Reactor Thermal-Hydraulics",
+        "year": 2026
+      },
+      "https://openalex.org/W2973119841": {
+        "title": "Machine Learning for Fluid Mechanics",
+        "year": 2019
+      },
+      "https://openalex.org/W4401813859": {
+        "title": "Machine learning augmented branch and bound for mixed integer linear programming",
+        "year": 2024
+      },
+      "https://openalex.org/W4388660896": {
+        "title": "Machine learning for numerical weather and climate modelling: a review",
+        "year": 2023
+      },
+      "https://openalex.org/W2757291580": {
+        "title": "Neural Machine Translation",
+        "year": 2020
+      },
+      "https://openalex.org/W2946322287": {
+        "title": "Machine Learning for Sociology",
+        "year": 2019
+      },
+      "https://openalex.org/W3139112046": {
+        "title": "Sentimental analysis from imbalanced code-mixed data using machine learning approaches",
+        "year": 2021
+      },
+      "https://openalex.org/W7147325404": {
+        "title": "Q-Bridge: Code Translation for Quantum Machine Learning via LLMs",
+        "year": 2026
+      },
+      "https://openalex.org/W4399793829": {
+        "title": "How Machine Learning Is Solving the Binary Function Similarity Problem",
+        "year": 2022
+      },
+      "https://openalex.org/W4294042945": {
+        "title": "Machine learning in aerodynamic shape optimization",
+        "year": 2022
+      },
+      "https://openalex.org/W7131896231": {
+        "title": "Synthetic Data Generation and Joint Learning for Robust Code-Mixed Translation",
+        "year": 2024
+      },
+      "https://openalex.org/W2525778437": {
+        "title": "Google's Neural Machine Translation System: Bridging the Gap between Human and Machine Translation",
+        "year": 2016
+      },
+      "https://openalex.org/W2892004290": {
+        "title": "Trivial Transfer Learning for Low-Resource Neural Machine Translation",
+        "year": 2018
+      },
+      "https://openalex.org/W2586544230": {
+        "title": "Procedural Content Generation via Machine Learning (PCGML)",
+        "year": 2018
+      },
+      "https://openalex.org/W3013685828": {
+        "title": "Machine learning for quantum matter",
+        "year": 2020
+      },
+      "https://openalex.org/W3163993681": {
+        "title": "Physics-informed machine learning",
+        "year": 2021
+      },
+      "https://openalex.org/W2581974582": {
+        "title": "Applications of machine learning in animal behaviour studies",
+        "year": 2017
+      },
+      "https://openalex.org/W4285024991": {
+        "title": "Code Translation with Compiler Representations",
+        "year": 2023
+      },
+      "https://openalex.org/W3105098767": {
+        "title": "Machine learning for metabolic engineering: A review",
+        "year": 2020
+      },
+      "https://openalex.org/W4226106048": {
+        "title": "Code Smells in Machine Learning Systems",
+        "year": 2022
+      },
+      "https://openalex.org/W3022530152": {
+        "title": "Opportunities and Challenges for Machine Learning in Materials Science",
+        "year": 2020
+      },
+      "https://openalex.org/W4391759599": {
+        "title": "A Machine Learning-Oriented Survey on Tiny Machine Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W2981272655": {
+        "title": "Machine learning and big scientific data",
+        "year": 2020
+      },
+      "https://openalex.org/W2994297759": {
+        "title": "Machine Learning-Guided Approach for Studying Solvation Environments",
+        "year": 2019
+      },
+      "https://openalex.org/W4213283694": {
+        "title": "Roadmap on Machine learning in electronic structure",
+        "year": 2022
+      },
+      "https://openalex.org/W4205756396": {
+        "title": "Thirty Years of Machine Translation in Language Teaching and Learning: A Review of the Literature",
+        "year": 2022
+      },
+      "https://openalex.org/W3111732785": {
+        "title": "Machine learning in plant science and plant breeding",
+        "year": 2020
+      },
+      "https://openalex.org/W4390637043": {
+        "title": "Blockchain meets machine learning: a survey",
+        "year": 2024
+      },
+      "https://openalex.org/W3162278734": {
+        "title": "Machine learning for biochemical engineering: A review",
+        "year": 2021
+      },
+      "https://openalex.org/W3160467094": {
+        "title": "The promise of machine learning in predicting treatment outcomes in psychiatry",
+        "year": 2021
+      },
+      "https://openalex.org/W2988936111": {
+        "title": "Code-Mixed to Monolingual Translation Framework",
+        "year": 2019
+      },
+      "https://openalex.org/W7217875222": {
+        "title": "Applying machine learning techniques to ASP solving",
+        "year": 2012
+      },
+      "https://openalex.org/W3049618663": {
+        "title": "Machine learning in additive manufacturing: State-of-the-art and perspectives",
+        "year": 2020
+      },
+      "https://openalex.org/W3097734923": {
+        "title": "Machine Learning for Financial Risk Management: A Survey",
+        "year": 2020
+      },
+      "https://openalex.org/W4313462484": {
+        "title": "Artificial intelligence and machine learning for quantum technologies",
+        "year": 2023
+      },
+      "https://openalex.org/W3129625903": {
+        "title": "Analytics and machine learning in vehicle routing research",
+        "year": 2021
+      },
+      "https://openalex.org/W4389518960": {
+        "title": "CodeTransOcean: A Comprehensive Multilingual Benchmark for Code Translation",
+        "year": 2023
+      },
+      "https://openalex.org/W3100445615": {
+        "title": "Emerging materials intelligence ecosystems propelled by machine learning",
+        "year": 2020
+      },
+      "https://openalex.org/W4416035270": {
+        "title": "Explicit Learning and the LLM in Machine Translation",
+        "year": 2025
+      },
+      "https://openalex.org/W3093149769": {
+        "title": "Machine Learning Force Fields",
+        "year": 2021
+      },
+      "https://openalex.org/W4413466695": {
+        "title": "AI and Machine Learning",
+        "year": 2025
+      },
+      "https://openalex.org/W4400582609": {
+        "title": "Exploring and Unleashing the Power of Large Language Models in Automated Code Translation",
+        "year": 2024
+      },
+      "https://openalex.org/W3088665616": {
+        "title": "Enabling Code-Mixed Translation: Parallel Corpus Creation and MT Augmentation Approach",
+        "year": 2018
+      },
+      "https://openalex.org/W4404355671": {
+        "title": "AlphaTrans: A Neuro-Symbolic Compositional Approach for Repository-Level Code Translation and Validation",
+        "year": 2025
+      },
+      "https://openalex.org/W3171500670": {
+        "title": "CoMeT: Towards Code-Mixed Translation Using Parallel Monolingual Sentences",
+        "year": 2021
+      },
+      "https://openalex.org/W4411552547": {
+        "title": "INTERTRANS: Leveraging Transitive Intermediate Translations to Enhance LLM-Based Code Translation",
+        "year": 2025
+      },
+      "https://openalex.org/W3171877493": {
+        "title": "Training Data Augmentation for Code-Mixed Translation",
+        "year": 2021
+      },
+      "https://openalex.org/W3161994961": {
+        "title": "Exploring Text-to-Text Transformers for English to Hinglish Machine Translation with Synthetic Code-Mixing",
+        "year": 2021
+      },
+      "https://openalex.org/W4399197902": {
+        "title": "SpecTra: Enhancing the Code Translation Ability of Language Models by Generating Multi-Modal Specifications",
+        "year": 2024
+      },
+      "https://openalex.org/W2620800383": {
+        "title": "A programming language for mechanical translation.",
+        "year": 1958
+      },
+      "https://openalex.org/W3165821503": {
+        "title": "Investigating Code-Mixed Modern Standard Arabic-Egyptian to English Machine Translation",
+        "year": 2021
+      },
+      "https://openalex.org/W4392980084": {
+        "title": "hmCodeTrans: Human–Machine Interactive Code Translation",
+        "year": 2024
+      },
+      "https://openalex.org/W7126459863": {
+        "title": "Gui at MixMT 2022 : English-Hinglish : An MT Approach for Translation of Code Mixed Data",
+        "year": 2022
+      },
+      "https://openalex.org/W2887966409": {
+        "title": "Transliteration Better than Translation? Answering Code-mixed Questions over a Knowledge Base",
+        "year": 2018
+      },
+      "https://openalex.org/W1573867619": {
+        "title": "Automatically proving the correctness of translations involving optimized code.",
+        "year": 1975
+      },
+      "https://openalex.org/W4385573503": {
+        "title": "Adapting Multilingual Models for Code-Mixed Translation",
+        "year": 2022
+      },
+      "https://openalex.org/W4404449989": {
+        "title": "CHAI for LLMs: Improving Code-Mixed Translation in Large Language Models through Reinforcement Learning with AI Feedback",
+        "year": 2024
+      },
+      "https://openalex.org/W4389518618": {
+        "title": "Enhancing Code-mixed Text Generation Using Synthetic Data Filtering in Neural Machine Translation",
+        "year": 2023
+      },
+      "https://openalex.org/W4396753646": {
+        "title": "FeaMix: Feature Mix With Memory Batch Based on Self-Consistency Learning for Code Generation and Code Translation",
+        "year": 2024
+      },
+      "https://openalex.org/W2532625469": {
+        "title": "A constraint solver and its application to machine code test generation",
+        "year": 2012
+      },
+      "https://openalex.org/W2089045626": {
+        "title": "On the translation of machine language programs",
+        "year": 1965
+      },
+      "https://openalex.org/W3171986718": {
+        "title": "Translate and Classify: Improving Sequence Level Classification for English-Hindi Code-Mixed Data",
+        "year": 2021
+      },
+      "https://openalex.org/W4416910130": {
+        "title": "Programming Language Translation Using Machine Learning: A Results-Driven Study",
+        "year": 2025
+      },
+      "https://openalex.org/W2461167147": {
+        "title": "A translator writing system for algebraic modeling languages",
+        "year": 1990
+      },
+      "https://openalex.org/W2913032517": {
+        "title": "On Learning Meaningful Code Changes via Neural Machine Translation",
+        "year": 2022
+      },
+      "https://openalex.org/W7197032072": {
+        "title": "QiMeng-MuPa: Mutual-Supervised Learning for Sequential-to-Parallel Code Translation",
+        "year": 2025
+      },
+      "https://openalex.org/W7111267066": {
+        "title": "BabelCoder: Agentic Code Translation with Specification Alignment",
+        "year": 2025
+      },
+      "https://openalex.org/W4383067474": {
+        "title": "Improving Indic code-mixed to monolingual translation using Mixed Script Augmentation, Generation & Transfer Learning",
+        "year": 2023
+      },
+      "https://openalex.org/W7236515326": {
+        "title": "An interpretable error correction method for enhancing code-to-code translation",
+        "year": 2024
+      },
+      "https://openalex.org/W4411614530": {
+        "title": "Enhancing Low-Resource Code-Mixed Translation with SMoL Architectural Inductive Biases",
+        "year": 2025
+      },
+      "https://openalex.org/W2953059566": {
+        "title": "Astra Version 1.0: Evaluating Translations from Alloy to SMT-LIB",
+        "year": 2019
+      },
+      "https://openalex.org/W4285327305": {
+        "title": "TRANSLATION OF NATURAL LANGUAGE TO CODE: A SURVEY",
+        "year": 2021
+      },
+      "https://openalex.org/W4392959211": {
+        "title": "Unsupervised Synthetic Code-Mixed Data Generation",
+        "year": 2024
+      },
+      "https://openalex.org/W7126393121": {
+        "title": "MUCS@MixMT: IndicTrans-based Machine Translation for Hinglish Text",
+        "year": 2022
+      },
+      "https://openalex.org/W4417301627": {
+        "title": "CMLFormer: A Dual Decoder Transformer with Switching Point Learning for Code-Mixed Language Modeling",
+        "year": 2025
+      },
+      "https://openalex.org/W3165403790": {
+        "title": "Abstract: MachSMT: A Machine Learning-based Algorithm Selector for SMT Solvers.",
+        "year": 2020
+      },
+      "https://openalex.org/W7160302262": {
+        "title": "Normalization using Semi-Automatic Approach for Code Mix Languages Using Machine Learning",
+        "year": 2025
+      },
+      "https://openalex.org/W7133669843": {
+        "title": "AdaptTrans: a complexity-aware iterative optimisation framework for efficient code translation",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2012.13695": {
+        "title": "Translating Natural Language Instructions to Computer Programs for Robot Manipulation",
+        "year": 2020
+      },
+      "https://arxiv.org/abs/2405.05978": {
+        "title": "Addressing Unboundedness in Quadratically-Constrained Mixed-Integer Problems",
+        "year": 2024
+      },
+      "https://openalex.org/W2380796333": {
+        "title": "Neural network for nonlinear programming with linear constraints",
+        "year": 2008
+      },
+      "https://openalex.org/W2022203442": {
+        "title": "Solving convex programming problems with equality constraints by neural networks",
+        "year": 1998
+      },
+      "https://openalex.org/W1984530875": {
+        "title": "Automatic translation of constraints for solving optimization problems by neural networks",
+        "year": 1990
+      },
+      "https://openalex.org/W2980180246": {
+        "title": "AutoPandas: neural-backed generators for program synthesis",
+        "year": 2019
+      },
+      "https://openalex.org/W4226512794": {
+        "title": "Improving Search-Based Automatic Program Repair With Neural Machine Translation",
+        "year": 2022
+      },
+      "https://openalex.org/W2890250000": {
+        "title": "Neural Guided Constraint Logic Programming for Program Synthesis",
+        "year": 2018
+      },
+      "https://openalex.org/W2089335052": {
+        "title": "Solving a real-time allocation problem with constraint programming",
+        "year": 2007
+      },
+      "https://openalex.org/W2963551569": {
+        "title": "Neural Machine Translation with Reconstruction",
+        "year": 2017
+      },
+      "https://openalex.org/W2785439365": {
+        "title": "Neural Program Search: Solving Programming Tasks from Description and Examples",
+        "year": 2018
+      },
+      "https://openalex.org/W2757276219": {
+        "title": "Deep Neural Solver for Math Word Problems",
+        "year": 2017
+      },
+      "https://openalex.org/W4365519820": {
+        "title": "Neural Machine Translation in Translation and Program Repair",
+        "year": 2023
+      },
+      "https://openalex.org/W2918963915": {
+        "title": "PDP: A General Neural Framework for Learning Constraint Satisfaction Solvers",
+        "year": 2019
+      },
+      "https://openalex.org/W4378464560": {
+        "title": "Neural Machine Translation for Code Generation",
+        "year": 2023
+      },
+      "https://openalex.org/W2885277882": {
+        "title": "Constraints on neural redundancy",
+        "year": 2018
+      },
+      "https://openalex.org/W2105993618": {
+        "title": "CORAL: Solving Complex Constraints for Symbolic PathFinder",
+        "year": 2011
+      },
+      "https://openalex.org/W2741040846": {
+        "title": "Visualizing and Understanding Neural Machine Translation",
+        "year": 2017
+      },
+      "https://openalex.org/W3131513815": {
+        "title": "SeaPearl: A Constraint Programming Solver Guided by Reinforcement Learning",
+        "year": 2021
+      },
+      "https://openalex.org/W3134315323": {
+        "title": "Graph Neural Networks for Maximum Constraint Satisfaction",
+        "year": 2021
+      },
+      "https://openalex.org/W2972972637": {
+        "title": "Getting Gender Right in Neural Machine Translation",
+        "year": 2018
+      },
+      "https://openalex.org/W4283799640": {
+        "title": "Multilingual Code Snippets Training for Program Translation",
+        "year": 2022
+      },
+      "https://openalex.org/W2592864539": {
+        "title": "Neural Machine Translation and Sequence-to-sequence Models: A Tutorial",
+        "year": 2017
+      },
+      "https://openalex.org/W3202456239": {
+        "title": "Neural Machine Translation using Recurrent Neural Network",
+        "year": 2020
+      },
+      "https://openalex.org/W7161490872": {
+        "title": "Exact Verification of Graph Neural Networks with Incremental Constraint Solving",
+        "year": 2026
+      },
+      "https://openalex.org/W7124709203": {
+        "title": "Hyperparameter Optimization of Constraint Programming Solvers",
+        "year": 2026
+      },
+      "https://openalex.org/W7165562969": {
+        "title": "Solving Hamiltonian constraint equation with physics-informed neural networks",
+        "year": 2026
+      },
+      "https://openalex.org/W2592914533": {
+        "title": "Differentiable Programs with Neural Libraries",
+        "year": 2016
+      },
+      "https://openalex.org/W4389681059": {
+        "title": "Democratizing neural machine translation with OPUS-MT",
+        "year": 2023
+      },
+      "https://openalex.org/W7214025498": {
+        "title": "Learning Capacity Constraints with Convex Neural Networks in Lot-Sizing Problems",
+        "year": 2026
+      },
+      "https://openalex.org/W2474318526": {
+        "title": "sk_p: a neural program corrector for MOOCs",
+        "year": 2016
+      },
+      "https://openalex.org/W3160155705": {
+        "title": "Neural program repair with execution-based backpropagation",
+        "year": 2022
+      },
+      "https://openalex.org/W3117529144": {
+        "title": "Translating Natural Language Instructions to Computer Programs for Robot Manipulation",
+        "year": 2021
+      },
+      "https://openalex.org/W4389520032": {
+        "title": "Explain-then-translate: an analysis on improving program translation with self-generated explanations",
+        "year": 2023
+      },
+      "https://openalex.org/W3035758390": {
+        "title": "NeurASP: Embracing Neural Networks into Answer Set Programming",
+        "year": 2020
+      },
+      "https://openalex.org/W7151993065": {
+        "title": "Generative constraint programming",
+        "year": 2024
+      },
+      "https://openalex.org/W3042670505": {
+        "title": "Innovative Applications of Constraint Programming",
+        "year": 2019
+      },
+      "https://openalex.org/W7131101568": {
+        "title": "Benchmarking Graph Neural Networks in Solving Hard Constraint Satisfaction Problems",
+        "year": 2026
+      },
+      "https://openalex.org/W3138896344": {
+        "title": "NNrepair: Constraint-Based Repair of Neural Network Classifiers",
+        "year": 2021
+      },
+      "https://openalex.org/W4406031711": {
+        "title": "MCP-Solver: Integrating Language Models with Constraint Programming Systems",
+        "year": 2025
+      },
+      "https://openalex.org/W4378470374": {
+        "title": "Unpaired Image-to-Image Translation via Neural Schrödinger Bridge",
+        "year": 2024
+      },
+      "https://openalex.org/W2948569342": {
+        "title": "Training Neural Machine Translation to Apply Terminology Constraints",
+        "year": 2019
+      },
+      "https://openalex.org/W2799708641": {
+        "title": "Neural Machine Translation Decoding with Terminology Constraints",
+        "year": 2018
+      },
+      "https://openalex.org/W2786865417": {
+        "title": "Tree-to-tree Neural Networks for Program Translation",
+        "year": 2018
+      },
+      "https://openalex.org/W2785423445": {
+        "title": "Leveraging Grammar and Reinforcement Learning for Neural Program Synthesis",
+        "year": 2018
+      },
+      "https://openalex.org/W2910040435": {
+        "title": "Execution-Guided Neural Program Synthesis.",
+        "year": 2018
+      },
+      "https://openalex.org/W3170199463": {
+        "title": "Encouraging Neural Machine Translation to Satisfy Terminology Constraints",
+        "year": 2021
+      },
+      "https://openalex.org/W2903153676": {
+        "title": "Leveraging Constraint Logic Programming for Neural Guided Program Synthesis.",
+        "year": 2018
+      },
+      "https://openalex.org/W2787026069": {
+        "title": "Controlling Target Features in Neural Machine Translation via Prefix Constraints",
+        "year": 2017
+      },
+      "https://openalex.org/W4385569726": {
+        "title": "Understanding and Improving the Robustness of Terminology Constraints in Neural Machine Translation",
+        "year": 2023
+      },
+      "https://openalex.org/W3151070548": {
+        "title": "Neuro-Symbolic Constraint Programming for Structured Prediction",
+        "year": 2021
+      },
+      "https://openalex.org/W2153908626": {
+        "title": "Interactive pedagogical programs based on constraint grammar",
+        "year": 2009
+      },
+      "https://openalex.org/W4385573155": {
+        "title": "A Template-based Method for Constrained Neural Machine Translation",
+        "year": 2022
+      },
+      "https://openalex.org/W3082303676": {
+        "title": "Terminology-Constrained Neural Machine Translation at SAP.",
+        "year": 2020
+      },
+      "https://openalex.org/W1573918631": {
+        "title": "Translation-based Constraint Answer Set Solving",
+        "year": 2011
+      },
+      "https://openalex.org/W2967806182": {
+        "title": "Neural Machine Translation With Noisy Lexical Constraints",
+        "year": 2020
+      },
+      "https://openalex.org/W2040013655": {
+        "title": "A FRAMEWORK FOR INTEGRATING ARTIFICIAL NEURAL NETWORKS AND LOGIC PROGRAMMING",
+        "year": 1995
+      },
+      "https://openalex.org/W2964091827": {
+        "title": "Neuro-Symbolic Execution: Augmenting Symbolic Execution with Neural Constraints",
+        "year": 2019
+      },
+      "https://openalex.org/W2494130677": {
+        "title": "Constraint satisfaction problems",
+        "year": 1998
+      },
+      "https://openalex.org/W1600816199": {
+        "title": "A neural based approach of constraints satisfaction problem",
+        "year": 2003
+      },
+      "https://openalex.org/W4392492286": {
+        "title": "Solver Collaboration for Constraint Logic Programming",
+        "year": null
+      },
+      "https://openalex.org/W7203691981": {
+        "title": "From Errors to Proofs: Minimal-Core-Guided Repair for Neuro-Symbolic Constraint Solving",
+        "year": 2026
+      },
+      "https://openalex.org/W2407104750": {
+        "title": "A Polynomial-Time Solution to Constraint Satisfaction Problems by Neural-like P Systems.",
+        "year": 2013
+      },
+      "https://openalex.org/W2413039533": {
+        "title": "A Constraint Satisfaction Neural Network for Case Analysis",
+        "year": 1990
+      },
+      "https://openalex.org/W2136056871": {
+        "title": "Towards the integration of artificial neural networks and constraint logic programming",
+        "year": 2002
+      },
+      "https://openalex.org/W1977149711": {
+        "title": "Using artificial neural networks for constraint satisfaction problem",
+        "year": 1997
+      },
+      "https://openalex.org/W38697830": {
+        "title": "Sentence processing as constraint transformation",
+        "year": 1990
+      },
+      "https://openalex.org/W1596330007": {
+        "title": "Program transformation for development, verification, and synthesis of programs",
+        "year": 2011
+      },
+      "https://openalex.org/W322334952": {
+        "title": "Lagrange Neural Network for Solving Constraint Satisfaction Problem",
+        "year": 2005
+      },
+      "https://openalex.org/W3088033291": {
+        "title": "Accuracy Improvement for Neural Program Synthesis via Attention Mechanism and Program Slicing",
+        "year": 2020
+      },
+      "https://openalex.org/W3121376156": {
+        "title": "Scalability and precision improvement of neural program synthesis",
+        "year": 2020
+      },
+      "https://openalex.org/W4391549717": {
+        "title": "Beyond Lexical Consistency: Preserving Semantic Consistency for Program Translation",
+        "year": 2023
+      },
+      "https://openalex.org/W2995111699": {
+        "title": "Constraint Satisfaction Problem Solver by Hysteresis Neural Networks",
+        "year": 2019
+      },
+      "https://openalex.org/W4319332401": {
+        "title": "A General Framework for Accelerating Constraint-Based Neural Network Repairs",
+        "year": 2023
+      },
+      "https://openalex.org/W2304778359": {
+        "title": "Solving Constraint Satisfaction Problems by using Populations of Neural Networks",
+        "year": 1998
+      },
+      "https://openalex.org/W2328827518": {
+        "title": "An Optimized Program Analysis Based on Constraint Logic Programming",
+        "year": 2012
+      },
+      "https://openalex.org/W7167019438": {
+        "title": "constraint_aware_neural_networks",
+        "year": 2026
+      },
+      "https://openalex.org/W7208768283": {
+        "title": "Neural Program Modeling Learning Program-Specific Models that Predict Execution Features from Input Features and vice versa",
+        "year": 2026
+      },
+      "https://openalex.org/W4362598921": {
+        "title": "Neuro-Symbolic Execution of Generic Source Code",
+        "year": 2023
+      },
+      "https://openalex.org/W4406273454": {
+        "title": "Neuro-Symbolic AI in 2024: A Systematic Review",
+        "year": 2025
+      },
+      "https://openalex.org/W4413147357": {
+        "title": "Neuro-Symbolic Evaluation of Text-to-Video Models using Formal Verification",
+        "year": 2025
+      },
+      "https://openalex.org/W7214723806": {
+        "title": "Ankyra: Sound Neuro-Symbolic Reasoning with Verifiable Proofs",
+        "year": 2026
+      },
+      "https://openalex.org/W3029276284": {
+        "title": "Neuro-Symbolic Architectures for Context Understanding",
+        "year": 2020
+      },
+      "https://openalex.org/W4411374015": {
+        "title": "Neuro-Symbolic Robotics",
+        "year": 2025
+      },
+      "https://openalex.org/W2908791737": {
+        "title": "The Neuro-Symbolic Concept Learner: Interpreting Scenes, Words, and Sentences From Natural Supervision",
+        "year": 2019
+      },
+      "https://openalex.org/W4413679445": {
+        "title": "Preliminary Insights Into Resource-Constrained Neuro-Symbolic Causal Complex Event Processing",
+        "year": 2025
+      },
+      "https://openalex.org/W7155477245": {
+        "title": "CAVA for Value Alignment: A Neuro-Symbolic Framework from Text to Decisions",
+        "year": 2026
+      },
+      "https://openalex.org/W4401691698": {
+        "title": "Neuro-Symbolic AI for Military Applications",
+        "year": 2024
+      },
+      "https://openalex.org/W4281662760": {
+        "title": "Neuro-Symbolic Procedural Planning with Commonsense Prompting",
+        "year": 2023
+      },
+      "https://openalex.org/W3035393139": {
+        "title": "Neuro-Symbolic Visual Reasoning: Disentangling \"Visual\" from \"Reasoning\"",
+        "year": 2020
+      },
+      "https://openalex.org/W4226108197": {
+        "title": "Neuro-Symbolic Hierarchical Rule Induction",
+        "year": 2022
+      },
+      "https://openalex.org/W4221155916": {
+        "title": "Neuro-Symbolic Language Modeling with Automaton-augmented Retrieval",
+        "year": 2022
+      },
+      "https://openalex.org/W4412888181": {
+        "title": "Neuro-Symbolic Query Compiler",
+        "year": 2025
+      },
+      "https://openalex.org/W4327667427": {
+        "title": "Neuro-symbolic Commonsense Social Reasoning",
+        "year": 2023
+      },
+      "https://openalex.org/W4415798372": {
+        "title": "Neuro-Symbolic Data Generation for Math Reasoning",
+        "year": 2024
+      },
+      "https://openalex.org/W4401013277": {
+        "title": "Surveying neuro-symbolic approaches for reliable artificial intelligence of things",
+        "year": 2024
+      },
+      "https://openalex.org/W4404404492": {
+        "title": "Neuro-Symbolic AI: Explainability, Challenges, and Future Trends",
+        "year": 2024
+      },
+      "https://openalex.org/W7203822483": {
+        "title": "GasZero: A Neuro-Symbolic Approach to Solidity Gas Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W4403511268": {
+        "title": "Towards Data-And Knowledge-Driven AI: A Survey on Neuro-Symbolic Computing",
+        "year": 2024
+      },
+      "https://openalex.org/W7150925747": {
+        "title": "Compositional Neuro-Symbolic Reasoning",
+        "year": 2026
+      },
+      "https://openalex.org/W4399199158": {
+        "title": "NeSyKHG: Neuro-Symbolic Knowledge Hypergraphs",
+        "year": 2024
+      },
+      "https://openalex.org/W4416118018": {
+        "title": "Lemmanaid: Neuro-Symbolic Lemma Conjecturing",
+        "year": 2025
+      },
+      "https://openalex.org/W4406692102": {
+        "title": "NeST: The neuro-symbolic transpiler",
+        "year": 2025
+      },
+      "https://openalex.org/W4200632187": {
+        "title": "Neuro-Symbolic Inductive Logic Programming with Logical Neural Networks",
+        "year": 2022
+      },
+      "https://openalex.org/W4285034333": {
+        "title": "A Neuro-Symbolic ASP Pipeline for Visual Question Answering",
+        "year": 2022
+      },
+      "https://openalex.org/W7224287562": {
+        "title": "Typed Neuro-Symbolic Autoformalization of Quantitative Clinical Language: Executable Constraints and Selective Verification",
+        "year": 2026
+      },
+      "https://openalex.org/W7113040017": {
+        "title": "A Neuro-Symbolic AI Approach to Scene Understanding in Autonomous Systems",
+        "year": 2025
+      },
+      "https://openalex.org/W7221802407": {
+        "title": "Learning Proposition-Level Links from Sentence-Level Supervision for Neuro-Symbolic NLI",
+        "year": 2026
+      },
+      "https://openalex.org/W7215116840": {
+        "title": "Neuro-Symbolic CSFM: Condition Dependent Source Flow Matching for Multi Objective Logic Synthesis",
+        "year": 2026
+      },
+      "https://openalex.org/W7215036872": {
+        "title": "Neuro-Symbolic CSFM: Condition Dependent Source Flow Matching for Multi Objective Logic Synthesis",
+        "year": 2026
+      },
+      "https://openalex.org/W3201621725": {
+        "title": "Neuro-Symbolic AI: An Emerging Class of AI Workloads and their Characterization",
+        "year": 2021
+      },
+      "https://openalex.org/W2766875678": {
+        "title": "Semantic Code Repair using Neuro-Symbolic Transformation Networks",
+        "year": 2017
+      },
+      "https://openalex.org/W4413850114": {
+        "title": "Neuro-Symbolic Predictive Process Monitoring",
+        "year": 2026
+      },
+      "https://openalex.org/W4289550814": {
+        "title": "Neuro-Symbolic Learning: Principles and Applications in Ophthalmology",
+        "year": 2022
+      },
+      "https://openalex.org/W4411831119": {
+        "title": "A neuro-symbolic AI approach for translating children’s stories from English to Tamil with emotional paraphrasing",
+        "year": 2025
+      },
+      "https://openalex.org/W7167622286": {
+        "title": "Neuro-Symbolic Reasoning for Vulnerability Detection",
+        "year": 2026
+      },
+      "https://openalex.org/W4405785183": {
+        "title": "Recover: A Neuro-Symbolic Framework for Failure Detection and Recovery",
+        "year": 2024
+      },
+      "https://openalex.org/W2563574619": {
+        "title": "Does String-Based Neural MT Learn Source Syntax?",
+        "year": 2016
+      },
+      "https://openalex.org/W2222949842": {
+        "title": "Multi-Source Neural Translation",
+        "year": 2016
+      },
+      "https://openalex.org/W2963913268": {
+        "title": "Modeling Source Syntax for Neural Machine Translation",
+        "year": 2017
+      },
+      "https://openalex.org/W2561274697": {
+        "title": "Exploiting Source-side Monolingual Data in Neural Machine Translation",
+        "year": 2016
+      },
+      "https://openalex.org/W4206078757": {
+        "title": "Neuro-Symbolic Artificial Intelligence: The State of the Art",
+        "year": 2021
+      },
+      "https://openalex.org/W2113104171": {
+        "title": "NiuTrans: An Open Source Toolkit for Phrase-based and Syntax-based Machine Translation",
+        "year": 2012
+      },
+      "https://openalex.org/W2758137671": {
+        "title": "Neural Machine Translation with Source Dependency Representation",
+        "year": 2017
+      },
+      "https://openalex.org/W2889411721": {
+        "title": "Multi-Source Syntactic Neural Machine Translation",
+        "year": 2018
+      },
+      "https://openalex.org/W2962889503": {
+        "title": "Multi-Source Neural Machine Translation with Missing Data",
+        "year": 2018
+      },
+      "https://openalex.org/W2962886257": {
+        "title": "Attention Focusing for Neural Machine Translation by Bridging Source and Target Embeddings",
+        "year": 2018
+      },
+      "https://openalex.org/W2294953265": {
+        "title": "Fast and Accurate Preordering for SMT using Neural Networks",
+        "year": 2015
+      },
+      "https://openalex.org/W7103901759": {
+        "title": "Neuro-Symbolic Diffusion: A CLS-Inspired Framework for Bidirectional Knowledge Translation",
+        "year": 2025
+      },
+      "https://openalex.org/W2995538013": {
+        "title": "Multi-Source Neural Machine Translation With Missing Data",
+        "year": 2019
+      },
+      "https://openalex.org/W4387145081": {
+        "title": "Guess & Sketch: Language Model Guided Transpilation",
+        "year": 2024
+      },
+      "https://openalex.org/W4405942492": {
+        "title": "A semantic framework for neurosymbolic computation",
+        "year": 2024
+      },
+      "https://openalex.org/W4319586525": {
+        "title": "Linguistic Knowledge Application to Neuro-Symbolic Transformers in Sentiment Analysis",
+        "year": 2022
+      },
+      "https://openalex.org/W7141720553": {
+        "title": "ProSA:Neural-Symbolic Translation from Natural Language into SMT via Procedural Semantic Alignment",
+        "year": 2026
+      },
+      "https://openalex.org/W3029827299": {
+        "title": "Hybrid Neural-Symbolic Machine Translation",
+        "year": 2018
+      },
+      "https://openalex.org/W2175618037": {
+        "title": "New Results - Synchronous symbolic translation systems for translation validation",
+        "year": 2011
+      },
+      "https://openalex.org/W71988025": {
+        "title": "Neural-Symbolic Integration: The Road Ahead",
+        "year": 2002
+      },
+      "https://openalex.org/W7212333909": {
+        "title": "An Overview of Neuro-Symbolic Frameworks for Software Development",
+        "year": 2026
+      },
+      "https://openalex.org/W4417332835": {
+        "title": "Neuro-symbolic program generation and execution for hybrid reasoning",
+        "year": 2025
+      },
+      "https://openalex.org/W7133328183": {
+        "title": "Towards an End-To-End Neuro-Symbolic DSL of Transformers",
+        "year": 2026
+      },
+      "https://openalex.org/W2952141183": {
+        "title": "Multi-Source Syntactic Neural Machine Translation",
+        "year": 2018
+      },
+      "https://openalex.org/W7161815290": {
+        "title": "Native Symbolic Emergence Should Replace the Translation Layer Paradigm in Neuro-Symbolic AI",
+        "year": 2026
+      },
+      "https://openalex.org/W1042981286": {
+        "title": "On the Use of Structured Inductive Semantics in Source-to-Source Translation of Programming Languagues",
+        "year": 1991
+      },
+      "https://openalex.org/W2886988328": {
+        "title": "Source Segment Encoding for Neural Machine Translation",
+        "year": 2018
+      },
+      "https://openalex.org/W7213528719": {
+        "title": "What is Neurosymbolic AI, and Why We Need It",
+        "year": 2026
+      },
+      "https://openalex.org/W7162799032": {
+        "title": "A Neuro-Symbolic Self-Supervised Cross-Modal Transformer with Neural Motion Fields and Cross-Linguistic Representation Disentanglement for Scalable and Generalizable Sign Language Translation and Generative Modelling",
+        "year": 2026
+      },
+      "https://openalex.org/W7203867151": {
+        "title": "Correction to: Applications of Neuro-Symbolic Artificial Intelligence",
+        "year": 2026
+      },
+      "https://openalex.org/W3022853892": {
+        "title": "融合语义角色的神经机器翻译 (Neural Machine Translation Combining Source Semantic Roles).",
+        "year": 2020
+      },
+      "https://openalex.org/W2972494873": {
+        "title": "Probabilistic Representations of Symbols in Neuro-Symbolic Systems",
+        "year": 2009
+      },
+      "https://openalex.org/W4414359880": {
+        "title": "A Semantic Framework for Neurosymbolic Computation (Abstract Reprint)",
+        "year": 2025
+      },
+      "https://openalex.org/W4411435440": {
+        "title": "Proof-Carrying Neuro-Symbolic Code",
+        "year": 2025
+      },
+      "https://openalex.org/W4410729403": {
+        "title": "Graphic Improvements: Adding Explicit Syntactic Graphs to Neural Machine Translation",
+        "year": 2025
+      },
+      "https://openalex.org/W3209357685": {
+        "title": "Adapting Neural Turing Machines for linguistic assessments aggregation in neural-symbolic decision support systems",
+        "year": 2021
+      },
+      "https://openalex.org/W7125613487": {
+        "title": "lucianma05-create/Neuro-Sym-Supporter: Neuro-Sym-Supporter v1.0.0",
+        "year": 2026
+      },
+      "https://openalex.org/W2587900122": {
+        "title": "Automated Construction of Source-to-Source Translators",
+        "year": 1996
+      },
+      "https://openalex.org/W7167592126": {
+        "title": "Neuro-Symbolic Image Processing Using Theorem Provers",
+        "year": 2026
+      },
+      "https://openalex.org/W2101105183": {
+        "title": "BLEU: a method for automatic evaluation of machine translation",
+        "year": 2001
+      },
+      "https://openalex.org/W1971650562": {
+        "title": "EvoSuite: automatic test suite generation for object-oriented software",
+        "year": 2011
+      },
+      "https://openalex.org/W2118434577": {
+        "title": "Addressing the Rare Word Problem in Neural Machine Translation",
+        "year": 2015
+      },
+      "https://openalex.org/W2099850229": {
+        "title": "Language selection in bilingual speech: Evidence for inhibitory processes",
+        "year": 2008
+      },
+      "https://openalex.org/W2044375292": {
+        "title": "Cloud Migration Research: A Systematic Review",
+        "year": 2013
+      },
+      "https://openalex.org/W1972141422": {
+        "title": "Lexical statistical machine translation for language migration",
+        "year": 2013
+      },
+      "https://openalex.org/W2002019621": {
+        "title": "Processing of sentences with intra-sentential code-switching",
+        "year": 1982
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": false,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T04:04:14.976674+00:00",
+      "step": "retrieve",
+      "message": "3 papers from arXiv",
+      "query": "mixed machine learning solver code translation",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:04:17.673512+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "mixed machine learning solver code translation",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:04:21.827140+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Is there a paper that takes a mixed machine learning and solver based approach to code translation?",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:04:22.832950+00:00",
+      "step": "retrieve",
+      "message": "2 papers from arXiv",
+      "query": "neural program translation constraint solver",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:04:25.227033+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "neural program translation constraint solver",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:04:27.986582+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "neural program translation constraint solver",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:04:30.355872+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "neuro-symbolic source-to-source translation",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:04:32.980948+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "neuro-symbolic source-to-source translation",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:05:05.765082+00:00",
+      "step": "rank",
+      "message": "Ranked 70 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:05:07.539457+00:00",
+      "step": "citations",
+      "message": "Explored 12 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T04:05:09.968492+00:00",
+      "step": "rank",
+      "message": "Ranked 71 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:05:09.982699+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T04:05:18.522028+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T04:05:24.734335+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T04:05:29.404290+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 0 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T04:05:29.428439+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T04:05:29.438960+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 75.5
+    }
+  ],
+  "feedback": {},
+  "task_id": "litsearch-519",
+  "elapsed_seconds": 82.28
+}

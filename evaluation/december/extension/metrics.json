@@ -1,0 +1,500 @@
+{
+  "retrieval": {
+    "asta": {
+      "n": 7,
+      "hits": 4,
+      "mrr": 0.4642857142857143,
+      "mrr_bootstrap_95": [
+        0.1429,
+        0.8571
+      ],
+      "timing_basis": "PaperTrail client wall time; Asta interface research timer; Scholar not comparable and omitted"
+    },
+    "scholar": {
+      "n": 7,
+      "hits": 3,
+      "mrr": 0.35714285714285715,
+      "mrr_bootstrap_95": [
+        0.0714,
+        0.7143
+      ],
+      "timing_basis": "PaperTrail client wall time; Asta interface research timer; Scholar not comparable and omitted"
+    },
+    "papertrail": {
+      "n": 7,
+      "hits": 4,
+      "mrr": 0.39285714285714285,
+      "mrr_bootstrap_95": [
+        0.1071,
+        0.7143
+      ],
+      "timing_basis": "PaperTrail client wall time; Asta interface research timer; Scholar not comparable and omitted"
+    }
+  },
+  "unscorable_missing_gold_titles": [
+    "litsearch-111"
+  ],
+  "paired_mrr_differences": {
+    "asta": {
+      "n": 7,
+      "mrr_difference": -0.07142857142857142,
+      "bootstrap_95": [
+        -0.2143,
+        0.0
+      ]
+    },
+    "scholar": {
+      "n": 7,
+      "mrr_difference": 0.03571428571428571,
+      "bootstrap_95": [
+        -0.1786,
+        0.25
+      ]
+    }
+  },
+  "retrieval_rows": [
+    {
+      "system": "asta",
+      "task_id": "litsearch-109",
+      "hit_at_10": 0,
+      "target_recall_at_10": 0.0,
+      "mrr_at_10": 0,
+      "top10": [
+        "Large Language Models as Optimizers",
+        "System Prompt Optimization with Meta-Learning",
+        "A framework for assessing the capabilities of code generation of constraint domain-specific languages with large language models",
+        "MOMPO: Multi-Operator Mutation Prompt Optimization for Code Generation",
+        "From Failing to Passing: Evolving Natural Language Prompt Optimization Rules for LLM Code Generation",
+        "SI-Agent: An Agentic Framework for Feedback-Driven Generation and Tuning of Human-Readable System Instructions for Large Language Models",
+        "Automatic Prompt Optimization with \"Gradient Descent\" and Beam Search",
+        "Large Language Models Are Human-Level Prompt Engineers",
+        "Connecting Large Language Models with Evolutionary Algorithms Yields Powerful Prompt Optimizers",
+        "Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "asta",
+      "task_id": "litsearch-112",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 0.25,
+      "top10": [
+        "CONTaiNER: Few-Shot Named Entity Recognition via Contrastive Learning",
+        "A Unified Label-Aware Contrastive Learning Framework for Few-Shot Named Entity Recognition",
+        "Few-shot Slot Tagging with Collapsed Dependency Transfer and Label-enhanced Task-adaptive Projection Network",
+        "Inverse is Better! Fast and Accurate Prompt for Few-shot Slot Tagging",
+        "Frustratingly Simple Few-Shot Named Entity Recognition with Structured Nearest Neighbor Learning",
+        "Few-Shot NLU with Vector Projection Distance and Abstract Triangular CRF",
+        "ConVEx: Data-Efficient and Few-Shot Slot Labeling",
+        "A Domain-Transfer Meta Task Design Paradigm for Few-Shot Slot Tagging",
+        "MCML: A Novel Memory-based Contrastive Meta-Learning Method for Few Shot Slot Tagging",
+        "Vector Projection Network for Few-shot Slot Tagging in Natural Language Understanding"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "asta",
+      "task_id": "litsearch-378",
+      "hit_at_10": 0,
+      "target_recall_at_10": 0.0,
+      "mrr_at_10": 0,
+      "top10": [
+        "Extracting Training Data from Diffusion Models",
+        "Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models",
+        "Understanding and Mitigating Copying in Diffusion Models",
+        "Black-box Membership Inference Attacks against Fine-tuned Diffusion Models",
+        "Testing Relational Understanding in Text-Guided Image Generation",
+        "The Journey, Not the Destination: How Data Guides Diffusion Models",
+        "The Emergence of Reproducibility and Generalizability in Diffusion Models",
+        "Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models",
+        "Unlearning or Concealment? A Critical Analysis and Evaluation Metrics for Unlearning in Diffusion Models",
+        "Replication in Visual Diffusion Models: A Survey and Outlook"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "asta",
+      "task_id": "litsearch-387",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Multi-Level Knowledge Distillation for Out-of-Distribution Detection in Text",
+        "Detecting Miscitation on the Scholarly Web through LLM-Augmented Text-Rich Graph Learning",
+        "An Anomaly Detection Model Training Method Based on LLM Knowledge Distillation",
+        "KDDT: Knowledge Distillation-Empowered Digital Twin for Anomaly Detection",
+        "Distilling the Unknown to Unveil Certainty",
+        "Asymmetric Privileged Distillation for Weakly Supervised Video Anomaly Detection",
+        "Anomaly Detection via Reverse Distillation from One-Class Embedding",
+        "Lightning fast video anomaly detection via multi-scale adversarial distillation",
+        "A swin transformer enhanced reverse knowledge distillation model for industrial anomaly detection via window-aware stochastic local perturbation",
+        "Unsupervised Industrial Anomaly Detection Based on Feature Mask Generation and Reverse Distillation"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "asta",
+      "task_id": "litsearch-512",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Learning to Relax: Setting Solver Parameters Across a Sequence of Linear System Instances",
+        "One-shot acceleration of transient PDE solvers via online-learned preconditioners",
+        "Learning Over-Relaxation Policies for ADMM with Convergence Guarantees",
+        "Online and Distribution-Free Robustness: Regression and Contextual Bandits with Huber Contamination",
+        "Sequential operator learning under dependent data",
+        "Follow the Approximate Sparse Leader for No-Regret Online Sparse Linear Approximation",
+        "The{dollar}p{dollar}-Norm Generalization of the LMS Algorithm for Adaptive Filtering",
+        "The p-norm generalization of the LMS algorithm for adaptive filtering",
+        "Adaptive scale-invariant online algorithms for learning linear models",
+        "Online Infinite-Dimensional Regression: Learning Linear Operators"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "asta",
+      "task_id": "litsearch-519",
+      "hit_at_10": 0,
+      "target_recall_at_10": 0.0,
+      "mrr_at_10": 0,
+      "top10": [
+        "AlphaTrans: A Neuro-Symbolic Compositional Approach for Repository-Level Code Translation and Validation",
+        "CoTran: An LLM-Based Code Translator Using Reinforcement Learning with Feedback from Compiler and Symbolic Execution",
+        "LLMigrate: Transforming \"Lazy\" Large Language Models into Efficient Source Code Migrators",
+        "Beyond Code Pairs: Dialogue-Based Data Generation for LLM Code Translation",
+        "A comparison of large language models and model-driven reverse engineering for reverse engineering",
+        "A Pilot Study on LLM-Based Agentic Translation from Android to iOS: Pitfalls and Insights",
+        "End-to-End Constrained Optimization Learning: A Survey",
+        "Concrete Type Inference for Code Optimization using Machine Learning with SMT Solving",
+        "Code Translation with Compiler Representations",
+        "Natural Language Generation and Understanding of Big Code for AI-Assisted Programming: A Review"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "asta",
+      "task_id": "litsearch-579",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "When can transformers reason with abstract symbols?",
+        "Reasoning by Superposition: A Theoretical Perspective on Chain of Continuous Thought",
+        "ALPINE: Unveiling the Planning Capability of Autoregressive Learning in Language Models",
+        "Relational Reasoning via Set Transformers: Provable Efficiency and Applications to MARL",
+        "Limit Analysis for Symbolic Multi-step Reasoning Tasks with Information Propagation Rules Based on Transformers",
+        "Transformers Can Learn Connectivity in Some Graphs but Not Others",
+        "One-Layer Transformers Provably Learn In-Context K-Nearest Neighbor Prediction with Chain-of-Thought",
+        "Towards Revealing the Mystery behind Chain of Thought: a Theoretical Perspective",
+        "Transformers learn in-context by gradient descent",
+        "Transformers Implement Functional Gradient Descent to Learn Non-Linear Functions In Context"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "scholar",
+      "task_id": "litsearch-109",
+      "hit_at_10": 0,
+      "target_recall_at_10": 0.0,
+      "mrr_at_10": 0,
+      "top10": [
+        "Large language models are human-level prompt engineers",
+        "Autoprompt: Eliciting knowledge from language models with automatically generated prompts",
+        "Stableprompt: Automatic prompt tuning using reinforcement learning for large language model",
+        "Autohint: Automatic prompt optimization with hint generation",
+        "Token-level optimization for enhanced text generation: A prompt engineering framework with large language models",
+        "Recursive in-context learning for autonomous prompt generation in large language models: A self-instructed approach",
+        "Prompt engineering in large language models",
+        "Automatic prompt selection for large language models",
+        "Automatic prompt selection for large language models",
+        "Promptomatix: An automatic prompt optimization framework for large language models"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "scholar",
+      "task_id": "litsearch-112",
+      "hit_at_10": 0,
+      "target_recall_at_10": 0.0,
+      "mrr_at_10": 0,
+      "top10": [
+        "Decomposed meta-learning for few-shot sequence labeling",
+        "Few-shot event detection with prototypical amortized conditional random field",
+        "Few-shot emotion recognition in conversation with sequential prototypical networks",
+        "Few-shot intent classification and slot filling with retrieved examples",
+        "HCL-TAT: A hybrid contrastive learning method for few-shot event detection with task-adaptive threshold",
+        "Meta-ed: Cross-lingual event detection using meta-learning for indian languages",
+        "Relation-guided few-shot relational triple extraction",
+        "Mcml: A novel memory-based contrastive meta-learning method for few shot slot tagging",
+        "Multi-channels Prototype Contrastive Learning with Condition Adversarial Attacks for Few-shot Event Detection: F. Zhang et al.",
+        "KG-APC: Knowledge Graph-Guided Adaptive Prototype Correction for Few-Shot Entity Recognition in Industrial Maintenance Information Systems"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "scholar",
+      "task_id": "litsearch-378",
+      "hit_at_10": 0,
+      "target_recall_at_10": 0.0,
+      "mrr_at_10": 0,
+      "top10": [
+        "Diffsim: Taming diffusion models for evaluating visual similarity",
+        "Measuring style similarity in diffusion models",
+        "Diff-instruct: A universal approach for transferring knowledge from pre-trained diffusion models",
+        "The emergence of reproducibility and consistency in diffusion models",
+        "Knowledge diffusion for neural dialogue generation",
+        "RsDiff: Rational score based knowledge graph diffusion for recommendation",
+        "Distilling the knowledge in diffusion models",
+        "Simdiff: Simple denoising probabilistic latent diffusion model for data augmentation on multi-modal knowledge graph",
+        "Score-based generative diffusion models for social recommendations",
+        "Recdiff: Diffusion model for social recommendation"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "scholar",
+      "task_id": "litsearch-387",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Multi-level knowledge distillation for out-of-distribution detection in text",
+        "KDDT: Knowledge distillation-empowered digital twin for anomaly detection",
+        "Large language models for anomaly and out-of-distribution detection: A survey",
+        "Large language model guided knowledge distillation for time series anomaly detection",
+        "An anomaly detection model training method based on LLM knowledge distillation",
+        "Behavioral Knowledge Distillation for Dynamic Graph Anomaly Detection in Trustworthy Power Grid Dispatching",
+        "Context-aware knowledge distillation for anomaly detection",
+        "Ensemble distillation for out-of-distribution detection",
+        "BReAD: Boosting Relational Knowledge Distillation with Large Language Model for Acoustic Industrial Anomaly Detection",
+        "Efficient log-based anomaly detection with knowledge distillation"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "scholar",
+      "task_id": "litsearch-512",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Learning to relax: Setting solver parameters across a sequence of linear system instances",
+        "Parallel distributed computing using Python",
+        "Distributed optimization and statistical learning via the alternating direction method of multipliers",
+        "Probabilistic linear solvers for machine learning",
+        "Stochastic dynamic linear programming: A sequential sampling algorithm for multistage stochastic linear programming",
+        "SuperLU_DIST: A scalable distributed-memory sparse direct solver for unsymmetric linear systems",
+        "Sequential model-based optimization for general algorithm configuration",
+        "Solving systems of linear equations via gradient systems with discontinuous righthand sides: application to LS-SVM",
+        "Dynamic linear solver selection for transient simulations using machine learning on distributed systems",
+        "Solving large scale linear prediction problems using stochastic gradient descent algorithms"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "scholar",
+      "task_id": "litsearch-519",
+      "hit_at_10": 0,
+      "target_recall_at_10": 0.0,
+      "mrr_at_10": 0,
+      "top10": [
+        "Cotran: An llm-based code translator using reinforcement learning with feedback from compiler and symbolic execution",
+        "Rlsf: Reinforcement learning via symbolic feedback",
+        "{QiMeng-Xpiler}: Transcompiling Tensor Programs for Deep Learning Systems with a {Neural-Symbolic} Approach",
+        "The neural compiler: Program-to-network translation for hybrid scientific machine learning",
+        "Deep learning for source code modeling and generation: Models, applications, and challenges",
+        "A survey of machine learning for big code and naturalness",
+        "Codexglue: A machine learning benchmark dataset for code understanding and generation",
+        "On learning meaningful code changes via neural machine translation",
+        "Deep learning for code intelligence: Survey, benchmark and toolkit",
+        "Leveraging statistical machine translation for code search"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "scholar",
+      "task_id": "litsearch-579",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 0.5,
+      "top10": [
+        "Multi-head transformers provably learn symbolic multi-step reasoning via gradient descent",
+        "When can transformers reason with abstract symbols?",
+        "AI reasoning in deep learning era: From symbolic AI to neural\u2013symbolic AI",
+        "Invariant learning dynamics of transformers in inductive reasoning tasks",
+        "Feature Resemblance: Towards a Theoretical Understanding of Analogical Reasoning in Transformers",
+        "Relational reasoning and inductive bias in transformers and large language models",
+        "How far can transformers reason? the globality barrier and inductive scratchpad",
+        "Inductive Biases for Relational Reasoning in Neural Networks",
+        "Transformers learn to implement multi-step gradient descent with chain of thought",
+        "Examining relational reasoning and inductive bias in transformers trained on a transitive inference task"
+      ],
+      "status": "observed",
+      "seconds": null
+    },
+    {
+      "system": "papertrail",
+      "task_id": "litsearch-109",
+      "hit_at_10": 0,
+      "target_recall_at_10": 0.0,
+      "mrr_at_10": 0,
+      "top10": [
+        "Automatic Prompt Optimization for Knowledge Graph Construction: Insights from an Empirical Study",
+        "Promptomatix: An Automatic Prompt Optimization Framework for Large Language Models",
+        "Enhancing LLM Instruction Following: An Evaluation-Driven Multi-Agentic Workflow for Prompt Instructions Optimization",
+        "How to get better results from LLMs",
+        "EvoPrompt: Connecting LLMs with Evolutionary Algorithms Yields Powerful Prompt Optimizers",
+        "From Manual to Automated Prompt Engineering: Evolving LLM Prompts with Genetic Algorithms",
+        "Large Language Models Are Human-Level Prompt Engineers",
+        "RePrompt: Planning by Automatic Prompt Engineering for Large Language Models Agents",
+        "LLM Prompt Duel Optimizer: Efficient Label-Free Prompt Optimization",
+        "Extracting Prompts by Inverting LLM Outputs"
+      ],
+      "status": "complete",
+      "seconds": 102.17
+    },
+    {
+      "system": "papertrail",
+      "task_id": "litsearch-112",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 0.25,
+      "top10": [
+        "Few-shot Slot Tagging with Collapsed Dependency Transfer and Label-enhanced Task-adaptive Projection Network",
+        "Vector Projection Network for Few-shot Slot Tagging in Natural Language Understanding",
+        "MCML: A Novel Memory-based Contrastive Meta-Learning Method for Few Shot Slot Tagging",
+        "Inverse is Better! Fast and Accurate Prompt for Few-shot Slot Tagging",
+        "Shrinkage based features for slot tagging with conditional random fields",
+        "Learning to Tag OOV Tokens by Integrating Contextual Representation and Background Knowledge",
+        "Frustratingly Simple Few-Shot Slot Tagging",
+        "CONTaiNER: Few-Shot Named Entity Recognition via Contrastive Learning",
+        "Few-Shot Sequence Labeling with Label Dependency Transfer and Pair-wise Embedding",
+        "Few-shot Learning for Slot Tagging with Attentive Relational Network"
+      ],
+      "status": "complete",
+      "seconds": 69.73
+    },
+    {
+      "system": "papertrail",
+      "task_id": "litsearch-378",
+      "hit_at_10": 0,
+      "target_recall_at_10": 0.0,
+      "mrr_at_10": 0,
+      "top10": [
+        "DiffSim: Taming Diffusion Models for Evaluating Visual Similarity",
+        "When Are Two Scores Better Than One? Investigating Ensembles of Diffusion Models",
+        "RsDiff: Rational score based knowledge graph diffusion for recommendation",
+        "ModelDiff: testing-based DNN similarity comparison for model reuse detection",
+        "Maximum Likelihood Training of Score-Based Diffusion Models",
+        "VarFlow: Proper Scoring-Rule Diffusion Distillation via Energy Matching",
+        "Similarity Analysis and Diffusion",
+        "Score-Control for Hallucination Reduction in Diffusion Models",
+        "A Contribution to Similarity Measures in the Context of Knowledge Management Systems",
+        "Diffusion-like recommendation with enhanced similarity of objects"
+      ],
+      "status": "complete",
+      "seconds": 78.22
+    },
+    {
+      "system": "papertrail",
+      "task_id": "litsearch-387",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 0.5,
+      "top10": [
+        "Out-of-distribution detection of machine generated text",
+        "Multi-Level Knowledge Distillation for Out-of-Distribution Detection in Text",
+        "An Anomaly Detection Model Training Method Based on LLM Knowledge Distillation",
+        "Large Language Models for Anomaly and Out-of-Distribution Detection: A Survey",
+        "Can LLMs Find a Needle in a Haystack? A Look at Anomaly Detection Language Modeling",
+        "Distributionally Robust Recurrent Decoders with Random Network Distillation",
+        "Distilling Large Vision-Language Model with Out-of-Distribution Generalizability",
+        "Protecting Language Models Against Unauthorized Distillation through Trace Rewriting",
+        "Distance-aware Calibration for Pre-trained Language Models",
+        "Large Language Model Guided Knowledge Distillation for Time Series Anomaly Detection"
+      ],
+      "status": "complete",
+      "seconds": 66.03
+    },
+    {
+      "system": "papertrail",
+      "task_id": "litsearch-512",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "Learning to Relax: Setting Solver Parameters Across a Sequence of Linear System Instances",
+        "Quantile Randomized Kaczmarz for Streaming Linear Systems with Massart Noise",
+        "Solving Systems of Linear Equations by Distributed Convex Optimization in the Presence of Stochastic Uncertainty",
+        "Sequential analysis in large-scale problems in linear programming",
+        "Rigorous Dynamics and Consistent Estimation in Arbitrarily Conditioned Linear Systems",
+        "Solutions of linear systems with random coefficients",
+        "Effective learning of belief rule based systems with sequential linear programming",
+        "Probabilistic Linear Solvers for Machine Learning",
+        "Stochastic Dual Ascent for Solving Linear Systems",
+        "Some technics for solving linear equation systems with guarantee"
+      ],
+      "status": "complete",
+      "seconds": 78.2
+    },
+    {
+      "system": "papertrail",
+      "task_id": "litsearch-519",
+      "hit_at_10": 0,
+      "target_recall_at_10": 0.0,
+      "mrr_at_10": 0,
+      "top10": [
+        "AlphaTrans: A Neuro-Symbolic Compositional Approach for Repository-Level Code Translation and Validation",
+        "N-TORC: Native Tensor Optimizer for Real-time Constraints",
+        "INTERTRANS: Leveraging Transitive Intermediate Translations to Enhance LLM-Based Code Translation",
+        "Enhancing Code-mixed Text Generation Using Synthetic Data Filtering in Neural Machine Translation",
+        "CoMeT: Towards Code-Mixed Translation Using Parallel Monolingual Sentences",
+        "SpecTra: Enhancing the Code Translation Ability of Language Models by Generating Multi-Modal Specifications",
+        "Gui at MixMT 2022 : English-Hinglish : An MT Approach for Translation of Code Mixed Data",
+        "Code Translation with Compiler Representations",
+        "An Invariant Neural-Network Eddy-Viscosity Closure with Iterative Solver Coupling for Molten Salt Fast Reactor Thermal-Hydraulics",
+        "FeaMix: Feature Mix With Memory Batch Based on Self-Consistency Learning for Code Generation and Code Translation"
+      ],
+      "status": "complete",
+      "seconds": 82.28
+    },
+    {
+      "system": "papertrail",
+      "task_id": "litsearch-579",
+      "hit_at_10": 1,
+      "target_recall_at_10": 1.0,
+      "mrr_at_10": 1.0,
+      "top10": [
+        "When can transformers reason with abstract symbols?",
+        "Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data",
+        "Generalization Bound for a Shallow Transformer Trained Using Gradient Descent",
+        "Grokking of Implicit Reasoning in Transformers: A Mechanistic Journey to the Edge of Generalization",
+        "Relational Attention: Generalizing Transformers for Graph-Structured Tasks",
+        "Relphormer: Relational Graph Transformer for Knowledge Graph Representations",
+        "Recurrent Relational Networks for complex relational reasoning",
+        "Transformers Provably Learn Chain-of-Thought Reasoning with Length Generalization",
+        "Compositional Reasoning with Transformers, RNNs, and Chain of Thought",
+        "Multi-head Transformers Provably Learn Symbolic Multi-step Reasoning via Gradient Descent"
+      ],
+      "status": "complete",
+      "seconds": 84.3
+    }
+  ],
+  "audit": {},
+  "audit_rows": []
+}

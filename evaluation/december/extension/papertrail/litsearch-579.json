@@ -1,0 +1,3549 @@
+{
+  "id": "36ba84f1-d40b-4fb8-8367-f7f188f9c7cd",
+  "created_at": "2026-12-05T04:05:35.202193+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+      "queries": [
+        "transformers learn relational reasoning gradient descent wide enough",
+        "transformers relational reasoning training data size wide architectures"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "studies transformer architectures"
+        },
+        {
+          "id": "c2",
+          "text": "focuses on relational reasoning tasks"
+        },
+        {
+          "id": "c3",
+          "text": "investigates training with gradient methods"
+        },
+        {
+          "id": "c4",
+          "text": "considers the effect of network width and data size"
+        },
+        {
+          "id": "c5",
+          "text": "identifies the first paper to prove this learning capability"
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "gemini-2.5-flash"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W4387724046",
+        "title": "When can transformers reason with abstract symbols?",
+        "doi": "https://doi.org/10.48550/arxiv.2310.09753",
+        "year": 2024,
+        "abstract": "We investigate the capabilities of transformer models on relational reasoning tasks. In these tasks, models are trained on a set of strings encoding abstract relations, and are then tested out-of-distribution on data that contains symbols that did not appear in the training dataset. We prove that for any relational reasoning task in a large family of tasks, transformers learn the abstract relations and generalize to the test set when trained by gradient descent on sufficiently large quantities of training data. This is in contrast to classical fully-connected networks, which we prove fail to learn to reason. Our results inspire modifications of the transformer architecture that add only two trainable parameters per head, and that we empirically demonstrate improve data efficiency for learning to reason.",
+        "authors": [
+          "Enric Boix-Adserà",
+          "Omid Saremi",
+          "Emmanuel A. Abbe",
+          "Samy Bengio",
+          "Etai Littwin",
+          "Joshua M. Susskind"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 32,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2310.09753",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/1a78459dbbcdc90783d183999e72176c-Paper-Conference.pdf",
+        "references": [
+          "https://openalex.org/W1557899381",
+          "https://openalex.org/W1966678693",
+          "https://openalex.org/W2004915807",
+          "https://openalex.org/W2062183687",
+          "https://openalex.org/W2103496339",
+          "https://openalex.org/W2107139863",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2215006509",
+          "https://openalex.org/W2469095748",
+          "https://openalex.org/W2566079294",
+          "https://openalex.org/W2624614404",
+          "https://openalex.org/W2625237928",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2804589149",
+          "https://openalex.org/W2807290615",
+          "https://openalex.org/W2808580750",
+          "https://openalex.org/W2809090039",
+          "https://openalex.org/W2903327037",
+          "https://openalex.org/W2921395510",
+          "https://openalex.org/W2945286741",
+          "https://openalex.org/W2952204734",
+          "https://openalex.org/W2963095610",
+          "https://openalex.org/W2964915616",
+          "https://openalex.org/W3001279689",
+          "https://openalex.org/W3017374003",
+          "https://openalex.org/W3034272812",
+          "https://openalex.org/W3034542518",
+          "https://openalex.org/W3093317808",
+          "https://openalex.org/W3113828129",
+          "https://openalex.org/W3185920659",
+          "https://openalex.org/W3205643961",
+          "https://openalex.org/W3206006178",
+          "https://openalex.org/W4221140299",
+          "https://openalex.org/W4281638513",
+          "https://openalex.org/W4282813238",
+          "https://openalex.org/W4297412003",
+          "https://openalex.org/W4316135772",
+          "https://openalex.org/W4318719501",
+          "https://openalex.org/W4362598068",
+          "https://openalex.org/W4377089791"
+        ],
+        "arxiv_id": "2310.09753",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: transformers learn relational reasoning gradient descent wide enough",
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "keyword: transformers relational reasoning training data size wide architectures",
+          "semantic: transformers relational reasoning training data size wide architectures",
+          "coverage repair: considers the effect of network width and data size"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.07243727342552647,
+        "aliases": [
+          "https://openalex.org/W4387724046"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.51541,
+        "score": 2.51541
+      },
+      {
+        "id": "https://openalex.org/W7125384463",
+        "title": "Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data",
+        "doi": "https://doi.org/10.48550/arxiv.2601.15158",
+        "year": 2026,
+        "abstract": "Transformers trained via Reinforcement Learning (RL) with outcome-based supervision can spontaneously develop the ability to generate intermediate reasoning steps (Chain-of-Thought). Yet the mechanism by which sparse rewards drive policy gradient to discover such systematic reasoning remains poorly understood. We address this by analyzing the policy gradient dynamics of single-layer linear Transformers on a synthetic graph traversal task that cannot be solved without Chain-of-Thought but admits a simple iterative solution. We prove that despite training solely on final-answer correctness, policy gradient drives the Transformer to converge to a structured, interpretable algorithm that iteratively traverses the graph vertex-by-vertex. We characterize the distributional properties required for this emergence, identifying the critical role of \"simple examples\": instances requiring fewer reasoning steps. When the training distribution places sufficient mass on these simpler examples, the Transformer learns a generalizable traversal strategy that extrapolates to longer chains; when this mass vanishes, policy gradient learning becomes infeasible. We corroborate our theoretical results through experiments on synthetic data and with real-world language models on mathematical reasoning tasks, validating that our theoretical findings carry over to practical settings.",
+        "authors": [
+          "Yuval Ran-Milo",
+          "Yotam Alexander",
+          "Shahar Mendel",
+          "Nadav Cohen"
+        ],
+        "venue": "arXiv",
+        "citations": 9,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2601.15158",
+        "pdf_url": "https://arxiv.org/pdf/2601.15158",
+        "references": [
+          "https://openalex.org/W41330591",
+          "https://openalex.org/W2017205387",
+          "https://openalex.org/W2036656440",
+          "https://openalex.org/W2060270693",
+          "https://openalex.org/W2119717200",
+          "https://openalex.org/W2201581102",
+          "https://openalex.org/W2296073425",
+          "https://openalex.org/W2605801332",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2804589149",
+          "https://openalex.org/W2917551568",
+          "https://openalex.org/W2950181023",
+          "https://openalex.org/W2950220847",
+          "https://openalex.org/W2963518130",
+          "https://openalex.org/W2964915616",
+          "https://openalex.org/W2994081359",
+          "https://openalex.org/W3005680577",
+          "https://openalex.org/W3011429776",
+          "https://openalex.org/W3022566517",
+          "https://openalex.org/W3033324992",
+          "https://openalex.org/W3034971196",
+          "https://openalex.org/W3085438811",
+          "https://openalex.org/W3123742938",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3183056954",
+          "https://openalex.org/W4226278401",
+          "https://openalex.org/W4240781210",
+          "https://openalex.org/W4311726128",
+          "https://openalex.org/W4318719501",
+          "https://openalex.org/W4318719568",
+          "https://openalex.org/W4319991279",
+          "https://openalex.org/W4380996571",
+          "https://openalex.org/W4387634967",
+          "https://openalex.org/W4387635993",
+          "https://openalex.org/W4387725597",
+          "https://openalex.org/W4390653615",
+          "https://openalex.org/W4391591578",
+          "https://openalex.org/W4392012692",
+          "https://openalex.org/W4392121107"
+        ],
+        "arxiv_id": "2601.15158",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "coverage repair: considers the effect of network width and data size"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.025528455284552845,
+        "aliases": [
+          "https://openalex.org/W7125384463"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.99343,
+        "score": 1.99343
+      },
+      {
+        "id": "https://openalex.org/W7235823562",
+        "title": "Generalization Bound for a Shallow Transformer Trained Using Gradient Descent",
+        "doi": null,
+        "year": 2026,
+        "abstract": "",
+        "authors": [
+          "Brian Mwigo",
+          "Anirban Dasgupta"
+        ],
+        "venue": "Transactions on machine learning research",
+        "citations": 5,
+        "open_access": true,
+        "url": "https://openreview.net/pdf?id=t3iUeMOT8Z",
+        "pdf_url": "https://openreview.net/pdf?id=t3iUeMOT8Z",
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "coverage repair: considers the effect of network width and data size"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.02424331472230385,
+        "aliases": [
+          "https://openalex.org/W7235823562"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.87729,
+        "score": 1.87729
+      },
+      {
+        "id": "https://openalex.org/W4415796158",
+        "title": "Grokking of Implicit Reasoning in Transformers: A Mechanistic Journey to the Edge of Generalization",
+        "doi": "https://doi.org/10.52202/079017-3017",
+        "year": 2024,
+        "abstract": "",
+        "authors": [
+          "Boshi Wang",
+          "Xiang Yue",
+          "Yu Su",
+          "Huan Sun"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 68,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/079017-3017",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "semantic: transformers relational reasoning training data size wide architectures",
+          "coverage repair: considers the effect of network width and data size"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.03342008868324658,
+        "aliases": [
+          "https://openalex.org/W4415796158"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.8748,
+        "score": 1.8748
+      },
+      {
+        "id": "https://openalex.org/W4305008697",
+        "title": "Relational Attention: Generalizing Transformers for Graph-Structured Tasks",
+        "doi": "https://doi.org/10.48550/arxiv.2210.05062",
+        "year": 2023,
+        "abstract": "Transformers flexibly operate over sets of real-valued vectors representing task-specific entities and their attributes, where each vector might encode one word-piece token and its position in a sequence, or some piece of information that carries no position at all. But as set processors, transformers are at a disadvantage in reasoning over more general graph-structured data where nodes represent entities and edges represent relations between entities. To address this shortcoming, we generalize transformer attention to consider and update edge vectors in each transformer layer. We evaluate this relational transformer on a diverse array of graph-structured tasks, including the large and challenging CLRS Algorithmic Reasoning Benchmark. There, it dramatically outperforms state-of-the-art graph neural networks expressly designed to reason over graph-structured data. Our analysis demonstrates that these gains are attributable to relational attention's inherent ability to leverage the greater expressivity of graphs over sets.",
+        "authors": [
+          "Cameron Diao",
+          "Ricky Loynd"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 66,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2210.05062",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2056562706",
+          "https://openalex.org/W2127795553",
+          "https://openalex.org/W2142517301",
+          "https://openalex.org/W2162630660",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2594183968",
+          "https://openalex.org/W2606780347",
+          "https://openalex.org/W2789541106",
+          "https://openalex.org/W2805516822",
+          "https://openalex.org/W2887020936",
+          "https://openalex.org/W2908702510",
+          "https://openalex.org/W2912555327",
+          "https://openalex.org/W2915716523",
+          "https://openalex.org/W2950697450",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2964110616",
+          "https://openalex.org/W2964915865",
+          "https://openalex.org/W2982048573",
+          "https://openalex.org/W2995889583",
+          "https://openalex.org/W2996086147",
+          "https://openalex.org/W2998702685",
+          "https://openalex.org/W3000577518",
+          "https://openalex.org/W3003393086",
+          "https://openalex.org/W3012871709",
+          "https://openalex.org/W3035110173",
+          "https://openalex.org/W3035435378",
+          "https://openalex.org/W3098878668",
+          "https://openalex.org/W3102795188",
+          "https://openalex.org/W3106184872",
+          "https://openalex.org/W3113177135",
+          "https://openalex.org/W3119786062",
+          "https://openalex.org/W3136399186",
+          "https://openalex.org/W3169575312",
+          "https://openalex.org/W3171970564",
+          "https://openalex.org/W3197022418",
+          "https://openalex.org/W3204259138",
+          "https://openalex.org/W3211394146",
+          "https://openalex.org/W4221163422",
+          "https://openalex.org/W4285378361",
+          "https://openalex.org/W4287027946"
+        ],
+        "arxiv_id": "2210.05062",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "keyword: transformers relational reasoning training data size wide architectures"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.031024531024531024,
+        "aliases": [
+          "https://openalex.org/W4305008697"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.80319,
+        "score": 1.80319
+      },
+      {
+        "id": "https://openalex.org/W4388776291",
+        "title": "Relphormer: Relational Graph Transformer for Knowledge Graph Representations",
+        "doi": "https://doi.org/10.1016/j.neucom.2023.127044",
+        "year": 2023,
+        "abstract": "",
+        "authors": [
+          "Zhen Bi",
+          "Siyuan Cheng",
+          "Jing Chen",
+          "Xiaozhuan Liang",
+          "Feiyu Xiong",
+          "Wei Guo",
+          "Huajun Chen",
+          "Ningyu Zhang"
+        ],
+        "venue": "Neurocomputing",
+        "citations": 92,
+        "open_access": true,
+        "url": "https://doi.org/10.1016/j.neucom.2023.127044",
+        "pdf_url": "https://arxiv.org/pdf/2205.10852",
+        "references": [
+          "https://openalex.org/W1533230146",
+          "https://openalex.org/W2127795553",
+          "https://openalex.org/W2159583324",
+          "https://openalex.org/W2184957013",
+          "https://openalex.org/W2219888463",
+          "https://openalex.org/W2250184916",
+          "https://openalex.org/W2250342289",
+          "https://openalex.org/W2283196293",
+          "https://openalex.org/W2432356473",
+          "https://openalex.org/W2511149293",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2604165577",
+          "https://openalex.org/W2604314403",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2728059831",
+          "https://openalex.org/W2766453196",
+          "https://openalex.org/W2883722483",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2909137510",
+          "https://openalex.org/W2942026896",
+          "https://openalex.org/W2945302307",
+          "https://openalex.org/W2945623882",
+          "https://openalex.org/W2946088473",
+          "https://openalex.org/W2953356739",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2970823335",
+          "https://openalex.org/W2972167903",
+          "https://openalex.org/W2981175810",
+          "https://openalex.org/W2984100107",
+          "https://openalex.org/W2984902757",
+          "https://openalex.org/W3003265726",
+          "https://openalex.org/W3082429057",
+          "https://openalex.org/W3091993229",
+          "https://openalex.org/W3094502228",
+          "https://openalex.org/W3101620381",
+          "https://openalex.org/W3119786062",
+          "https://openalex.org/W3130909864",
+          "https://openalex.org/W3164255383",
+          "https://openalex.org/W3167812602",
+          "https://openalex.org/W3176419593"
+        ],
+        "arxiv_id": "2205.10852",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: transformers relational reasoning training data size wide architectures"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://openalex.org/W4388776291"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.78506,
+        "score": 1.78506
+      },
+      {
+        "id": "https://openalex.org/W2769352243",
+        "title": "Recurrent Relational Networks for complex relational reasoning",
+        "doi": null,
+        "year": 2017,
+        "abstract": "Humans possess an ability to abstractly reason about objects and their interactions, an ability not shared with state-of-the-art deep learning models. Relational networks, introduced by Santoro et al. (2017), add the capacity for relational reasoning to deep neural networks, but are limited in the complexity of the reasoning tasks they can address. We introduce recurrent relational networks which increase the suite of solvable tasks to those that require an order of magnitude more steps of relational reasoning. We use recurrent relational networks to solve Sudoku puzzles and achieve state-of-the-art results by solving 96.6% of the hardest Sudoku puzzles, where relational networks fail to solve any. We also apply our model to the BaBi textual QA dataset solving 19/20 tasks which is competitive with state-of-the-art sparse differentiable neural computers. The recurrent relational network is a general purpose module that can augment any neural network model with the capacity to do many-step relational reasoning.",
+        "authors": [
+          "Rasmus Palm",
+          "Ulrich Paquet",
+          "Ole Winther"
+        ],
+        "venue": null,
+        "citations": 16,
+        "open_access": false,
+        "url": "https://openreview.net/pdf?id=SkJKHMW0Z",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W613121520",
+          "https://openalex.org/W1560512119",
+          "https://openalex.org/W1793121960",
+          "https://openalex.org/W1905882502",
+          "https://openalex.org/W1995875735",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2065961935",
+          "https://openalex.org/W2070797946",
+          "https://openalex.org/W2156938362",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2269938945",
+          "https://openalex.org/W2328078142",
+          "https://openalex.org/W2540419089",
+          "https://openalex.org/W2766447205"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.0125,
+        "aliases": [
+          "https://openalex.org/W2769352243"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.78498,
+        "score": 1.78498
+      },
+      {
+        "id": "https://openalex.org/W4416159251",
+        "title": "Transformers Provably Learn Chain-of-Thought Reasoning with Length Generalization",
+        "doi": "https://doi.org/10.52202/085713-4230",
+        "year": 2025,
+        "abstract": "The ability to reason lies at the core of artificial intelligence (AI), and challenging problems usually call for deeper and longer reasoning to tackle. A crucial question about AI reasoning is whether models can extrapolate learned reasoning patterns to solve harder tasks with longer chain-of-thought (CoT). In this work, we present a theoretical analysis of transformers learning on synthetic state-tracking tasks with gradient descent. We mathematically prove how the algebraic structure of state-tracking problems governs the degree of extrapolation of the learned CoT. Specifically, our theory characterizes the length generalization of transformers through the mechanism of attention concentration, linking the retrieval robustness of the attention layer to the state-tracking task structure of long-context reasoning. Moreover, for transformers with limited reasoning length, we prove that a recursive self-training scheme can progressively extend the range of solvable problem lengths. To our knowledge, we provide the first optimization guarantee that constant-depth transformers provably learn $\\mathsf{NC}^1$-complete problems with CoT, significantly going beyond prior art confined in $\\mathsf{TC}^0$, unless the widely held conjecture $\\mathsf{TC}^0 \\neq \\mathsf{NC}^1$ fails. Finally, we present a broad set of experiments supporting our theoretical results, confirming the length generalization behaviors and the mechanism of attention concentration.",
+        "authors": [
+          "Yu Huang",
+          "Zixin Wen",
+          "Aarti Singh",
+          "Yuejie Chi",
+          "Yuxin Chen"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 32,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/085713-4230",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W41330591",
+          "https://openalex.org/W262829378",
+          "https://openalex.org/W272439560",
+          "https://openalex.org/W1587463421",
+          "https://openalex.org/W1986804393",
+          "https://openalex.org/W2072160811",
+          "https://openalex.org/W2079926883",
+          "https://openalex.org/W2101587888",
+          "https://openalex.org/W2104952158",
+          "https://openalex.org/W2148888011",
+          "https://openalex.org/W2789541106",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W3028525609",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3113303810",
+          "https://openalex.org/W3130319171",
+          "https://openalex.org/W3157397118",
+          "https://openalex.org/W3172307065",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4221154994",
+          "https://openalex.org/W4221161695",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4226172942",
+          "https://openalex.org/W4230719014",
+          "https://openalex.org/W4290994975",
+          "https://openalex.org/W4296415404",
+          "https://openalex.org/W4312045629",
+          "https://openalex.org/W4319991279",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4380996571",
+          "https://openalex.org/W4381586770",
+          "https://openalex.org/W4382491649",
+          "https://openalex.org/W4385570579",
+          "https://openalex.org/W4385571219",
+          "https://openalex.org/W4386080611",
+          "https://openalex.org/W4386435778",
+          "https://openalex.org/W4387634967",
+          "https://openalex.org/W4388979610"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "coverage repair: considers the effect of network width and data size"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.027783137179239824,
+        "aliases": [
+          "https://openalex.org/W4416159251"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.77064,
+        "score": 1.77064
+      },
+      {
+        "id": "https://openalex.org/W4415084941",
+        "title": "Compositional Reasoning with Transformers, RNNs, and Chain of Thought",
+        "doi": "https://doi.org/10.52202/085713-1825",
+        "year": 2025,
+        "abstract": "It is well understood that different neural network architectures are suited to different tasks, but is there always a single best architecture for a given task? We compare the expressive power of transformers, RNNs, and transformers with chain of thought tokens on a simple and natural class of tasks we term Compositional Reasoning Questions (CRQ). This family captures multi-step problems with tree-like compositional structure, such as evaluating Boolean formulas. We prove that under standard hardness assumptions, \\emph{none} of these three architectures is capable of solving CRQs unless some hyperparameter (depth, embedding dimension, and number of chain of thought tokens, respectively) grows with the size of the input. We then provide constructions for solving CRQs with each architecture. For transformers, our construction uses depth that is logarithmic in the problem size. For RNNs, logarithmic embedding dimension is necessary and sufficient, so long as the inputs are provided in a certain order. For transformers with chain of thought, our construction uses $n$ CoT tokens for input size $n$. These results show that, while CRQs are inherently hard, there are several different ways for language models to overcome this hardness. Even for a single class of problems, each architecture has strengths and weaknesses, and none is strictly better than the others.",
+        "authors": [
+          "Gilad Yehudai",
+          "Noah Amsel",
+          "Joan Bruna"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 8,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/085713-1825",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2002501531",
+          "https://openalex.org/W2038247515",
+          "https://openalex.org/W2043005456",
+          "https://openalex.org/W2103496339",
+          "https://openalex.org/W2948981535",
+          "https://openalex.org/W2949292434",
+          "https://openalex.org/W2952744660",
+          "https://openalex.org/W2968398601",
+          "https://openalex.org/W2995273672",
+          "https://openalex.org/W3017116062",
+          "https://openalex.org/W3130319171",
+          "https://openalex.org/W3215529831",
+          "https://openalex.org/W4224874866",
+          "https://openalex.org/W4290994975",
+          "https://openalex.org/W4318719568",
+          "https://openalex.org/W4319991279",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4380996571",
+          "https://openalex.org/W4387634967",
+          "https://openalex.org/W4390041933",
+          "https://openalex.org/W4391555700",
+          "https://openalex.org/W4392012692",
+          "https://openalex.org/W4394867439",
+          "https://openalex.org/W4396767926",
+          "https://openalex.org/W4403321642",
+          "https://openalex.org/W4407186854",
+          "https://openalex.org/W4415797144",
+          "https://openalex.org/W4416112225",
+          "https://openalex.org/W7128604689",
+          "https://openalex.org/W7133198832",
+          "https://openalex.org/W7133224126",
+          "https://openalex.org/W7133231252",
+          "https://openalex.org/W7133236476",
+          "https://openalex.org/W7133241329"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "semantic: transformers relational reasoning training data size wide architectures"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.023529411764705882,
+        "aliases": [
+          "https://openalex.org/W4415084941"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.7262,
+        "score": 1.7262
+      },
+      {
+        "id": "https://openalex.org/W4416243480",
+        "title": "Multi-head Transformers Provably Learn Symbolic Multi-step Reasoning via Gradient Descent",
+        "doi": "https://doi.org/10.52202/085713-3875",
+        "year": 2025,
+        "abstract": "Transformers have demonstrated remarkable capabilities in multi-step reasoning tasks. However, understandings of the underlying mechanisms by which they acquire these abilities through training remain limited, particularly from a theoretical standpoint. This work investigates how transformers learn to solve symbolic multi-step reasoning problems through chain-of-thought processes, focusing on path-finding in trees. We analyze two intertwined tasks: a backward reasoning task, where the model outputs a path from a goal node to the root, and a more complex forward reasoning task, where the model implements two-stage reasoning by first identifying the goal-to-root path and then reversing it to produce the root-to-goal path. Our theoretical analysis, grounded in the dynamics of gradient descent, shows that trained one-layer transformers can provably solve both tasks with generalization guarantees to unseen trees. In particular, our multi-phase training dynamics for forward reasoning elucidate how different attention heads learn to specialize and coordinate autonomously to solve the two subtasks in a single autoregressive path. These results provide a mechanistic explanation of how trained transformers can implement sequential algorithmic procedures. Moreover, they offer insights into the emergence of reasoning abilities, suggesting that when tasks are structured to take intermediate chain-of-thought steps, even shallow multi-head transformers can effectively solve problems that would otherwise require deeper architectures.",
+        "authors": [
+          "Tong Yang",
+          "Yu Huang",
+          "Yingbin Liang",
+          "Yuejie Chi"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 15,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/085713-3875",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2752892152",
+          "https://openalex.org/W4319991279",
+          "https://openalex.org/W4327526464",
+          "https://openalex.org/W4387559847",
+          "https://openalex.org/W4387634967",
+          "https://openalex.org/W4391833292",
+          "https://openalex.org/W4392012692",
+          "https://openalex.org/W4392121107",
+          "https://openalex.org/W4392223365",
+          "https://openalex.org/W4392489729",
+          "https://openalex.org/W4392737513",
+          "https://openalex.org/W4399596531",
+          "https://openalex.org/W4402670436",
+          "https://openalex.org/W4402703878",
+          "https://openalex.org/W4403322019",
+          "https://openalex.org/W4403444422",
+          "https://openalex.org/W4406779558",
+          "https://openalex.org/W4407184659",
+          "https://openalex.org/W4407186854",
+          "https://openalex.org/W4414281281",
+          "https://openalex.org/W4415797294",
+          "https://openalex.org/W4415798283",
+          "https://openalex.org/W4416159251",
+          "https://openalex.org/W4416556571",
+          "https://openalex.org/W6910801705",
+          "https://openalex.org/W7128604689",
+          "https://openalex.org/W7133198832",
+          "https://openalex.org/W7133219841"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.01282051282051282,
+        "aliases": [
+          "https://openalex.org/W4416243480"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.68672,
+        "score": 1.68672
+      },
+      {
+        "id": "https://openalex.org/W4416075905",
+        "title": "Relational reasoning and inductive bias in transformers and large language models",
+        "doi": "https://doi.org/10.48550/arxiv.2506.04289",
+        "year": 2025,
+        "abstract": "Transformer-based models have demonstrated remarkable reasoning abilities, but the mechanisms underlying relational reasoning remain poorly understood. We investigate how transformers perform \\textit{transitive inference}, a classic relational reasoning behavior from psychology which elicits inference about indirectly related items (e.g., if $A > B$ and $B > C$, then $A > C$). We compare in-weights learning (IWL) and in-context learning (ICL) behaviors and mechanisms on these tasks, and fine profoundly different patterns of generalization. IWL models learn a linear embedding, which leads to transitive inference as well as other behavioral effects present in humans and animals. ICL models, in contrast, are capable of learning to generalize transitively, but only do so when it is necessitated by the training data, otherwise learning a match-and-copy strategy. Interestingly, pre-training ICL models on in-context linear regression tasks that provide them with a latent linear representation is sufficient to make the ICL behaviors and internal representations qualitatively and quantitatively more like IWL. In order to test whether the same inference patterns are present across in large language models, we leverage a congruency paradigm which allows us to differentially probe IWL and ICL generalization patterns without access to their training data. We indeed see IWL reasoning leads to more transitive generalization than ICL. Moreover, we find that prompting the ICL models to use a linear mental map led to increased transitive inference over different geometric prompts. Together, these results reveal that both the training regime and the geometric structure of induced representations critically determine transformers capacity for transitive inference.",
+        "authors": [
+          "Jesse P. Geerts",
+          "Andrew Liu",
+          "Stephanie C. Y. Chan",
+          "Claudia Clopath",
+          "Kimberly Stachenfeld"
+        ],
+        "venue": "arXiv",
+        "citations": 9,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2506.04289",
+        "pdf_url": "https://arxiv.org/pdf/2506.04289",
+        "references": [
+          "https://openalex.org/W1543878663",
+          "https://openalex.org/W1829908029",
+          "https://openalex.org/W1966590617",
+          "https://openalex.org/W2080376519",
+          "https://openalex.org/W2194321275",
+          "https://openalex.org/W2805516822",
+          "https://openalex.org/W2946794439",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3034445277",
+          "https://openalex.org/W3205130081",
+          "https://openalex.org/W4297412003",
+          "https://openalex.org/W4306294770",
+          "https://openalex.org/W4323660526",
+          "https://openalex.org/W4387636023",
+          "https://openalex.org/W4387949708",
+          "https://openalex.org/W4389470789",
+          "https://openalex.org/W4394737082",
+          "https://openalex.org/W4395447584",
+          "https://openalex.org/W4400351892",
+          "https://openalex.org/W4400681340",
+          "https://openalex.org/W4402392501",
+          "https://openalex.org/W4402671982",
+          "https://openalex.org/W4405033748",
+          "https://openalex.org/W4406400975",
+          "https://openalex.org/W4416009630",
+          "https://openalex.org/W7133195599",
+          "https://openalex.org/W7133196157",
+          "https://openalex.org/W7133220354",
+          "https://openalex.org/W7203955119",
+          "https://openalex.org/W7236546614"
+        ],
+        "arxiv_id": "2506.04289",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "semantic: transformers relational reasoning training data size wide architectures",
+          "coverage repair: considers the effect of network width and data size"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.038671741361614775,
+        "aliases": [
+          "https://openalex.org/W4416075905"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.67566,
+        "score": 1.67566
+      },
+      {
+        "id": "https://openalex.org/W4417171351",
+        "title": "Grokking in the Wild: Data Augmentation for Real-World Multi-Hop Reasoning with Transformers",
+        "doi": "https://doi.org/10.48550/arxiv.2504.20752",
+        "year": 2025,
+        "abstract": "Transformers have achieved great success in numerous NLP tasks but continue to exhibit notable gaps in multi-step factual reasoning, especially when real-world knowledge is sparse. Recent advances in grokking have demonstrated that neural networks can transition from memorizing to perfectly generalizing once they detect underlying logical patterns - yet these studies have primarily used small, synthetic tasks. In this paper, for the first time, we extend grokking to real-world factual data and address the challenge of dataset sparsity by augmenting existing knowledge graphs with carefully designed synthetic data to raise the ratio $ϕ_r$ of inferred facts to atomic facts above the threshold required for grokking. Surprisingly, we find that even factually incorrect synthetic data can strengthen emergent reasoning circuits rather than degrade accuracy, as it forces the model to rely on relational structure rather than memorization. When evaluated on multi-hop reasoning benchmarks, our approach achieves up to 95-100% accuracy on 2WikiMultiHopQA - substantially improving over strong baselines and matching or exceeding current state-of-the-art results. We further provide an in-depth analysis of how increasing $ϕ_r$ drives the formation of generalizing circuits inside Transformers. Our findings suggest that grokking-based data augmentation can unlock implicit multi-hop reasoning capabilities, opening the door to more robust and interpretable factual reasoning in large-scale language models.",
+        "authors": [
+          "Roman Abramov",
+          "Felix Steinbauer",
+          "Gjergji Kasneci"
+        ],
+        "venue": "International Conference on Machine Learning",
+        "citations": 20,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2504.20752",
+        "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/abramov25a/abramov25a.pdf",
+        "references": [
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2908510526",
+          "https://openalex.org/W2952862139",
+          "https://openalex.org/W2963518130",
+          "https://openalex.org/W3115947671",
+          "https://openalex.org/W4200631097",
+          "https://openalex.org/W4226434736",
+          "https://openalex.org/W4290927860",
+          "https://openalex.org/W4302013344",
+          "https://openalex.org/W4316135772",
+          "https://openalex.org/W4320170046",
+          "https://openalex.org/W4324301516",
+          "https://openalex.org/W4386559757",
+          "https://openalex.org/W4387839287",
+          "https://openalex.org/W4399114679",
+          "https://openalex.org/W4399270715",
+          "https://openalex.org/W4415915064"
+        ],
+        "arxiv_id": "2504.20752",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: transformers learn relational reasoning gradient descent wide enough",
+          "keyword: transformers relational reasoning training data size wide architectures"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.027346637102734665,
+        "aliases": [
+          "https://openalex.org/W4417171351"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.65025,
+        "score": 1.65025
+      },
+      {
+        "id": "https://openalex.org/W4399115958",
+        "title": "Disentangling and Integrating Relational and Sensory Information in Transformer Architectures",
+        "doi": "https://doi.org/10.48550/arxiv.2405.16727",
+        "year": 2025,
+        "abstract": "Relational reasoning is a central component of generally intelligent systems, enabling robust and data-efficient inductive generalization. Recent empirical evidence shows that many existing neural architectures, including Transformers, struggle with tasks requiring relational reasoning. In this work, we distinguish between two types of information: sensory information about the properties of individual objects, and relational information about the relationships between objects. While neural attention provides a powerful mechanism for controlling the flow of sensory information between objects, the Transformer lacks an explicit computational mechanism for routing and processing relational information. To address this limitation, we propose an architectural extension of the Transformer framework that we call the Dual Attention Transformer (DAT), featuring two distinct attention mechanisms: sensory attention for directing the flow of sensory information, and a novel relational attention mechanism for directing the flow of relational information. We empirically evaluate DAT on a diverse set of tasks ranging from synthetic relational benchmarks to complex real-world tasks such as language modeling and visual processing. Our results demonstrate that integrating explicit relational computational mechanisms into the Transformer architecture leads to significant performance gains in terms of data efficiency and parameter efficiency.",
+        "authors": [
+          "Awni Altabaa",
+          "John Lafferty"
+        ],
+        "venue": "International Conference on Machine Learning",
+        "citations": 10,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2405.16727",
+        "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/altabaa25a/altabaa25a.pdf",
+        "references": [
+          "https://openalex.org/W1503705371",
+          "https://openalex.org/W2026161499",
+          "https://openalex.org/W2107019937",
+          "https://openalex.org/W2136445846",
+          "https://openalex.org/W2162888803",
+          "https://openalex.org/W2561715562",
+          "https://openalex.org/W2624614404",
+          "https://openalex.org/W2625237928",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2765407302",
+          "https://openalex.org/W2789352267",
+          "https://openalex.org/W2789541106",
+          "https://openalex.org/W2804180102",
+          "https://openalex.org/W2899663614",
+          "https://openalex.org/W2911637930",
+          "https://openalex.org/W2912007050",
+          "https://openalex.org/W2945286741",
+          "https://openalex.org/W2953337107",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963970792",
+          "https://openalex.org/W2970903692",
+          "https://openalex.org/W2991265431",
+          "https://openalex.org/W2992308087",
+          "https://openalex.org/W2997347790",
+          "https://openalex.org/W3001279689",
+          "https://openalex.org/W3006439205",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3037932933",
+          "https://openalex.org/W3102696055",
+          "https://openalex.org/W3108981297",
+          "https://openalex.org/W3113828129",
+          "https://openalex.org/W3119786062",
+          "https://openalex.org/W3133029875",
+          "https://openalex.org/W3172942063",
+          "https://openalex.org/W4235344441",
+          "https://openalex.org/W4244751360",
+          "https://openalex.org/W4253001367",
+          "https://openalex.org/W4282813238",
+          "https://openalex.org/W4297412003",
+          "https://openalex.org/W4308023630"
+        ],
+        "arxiv_id": "2405.16727",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "keyword: transformers relational reasoning training data size wide architectures",
+          "semantic: transformers relational reasoning training data size wide architectures"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.04324996749677923,
+        "aliases": [
+          "https://openalex.org/W4399115958"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.6478,
+        "score": 1.6478
+      },
+      {
+        "id": "https://openalex.org/W7112746432",
+        "title": "Bypassing the Exponential Dependency: Looped Transformers Efficiently Learn In-context by Multi-step Gradient Descent",
+        "doi": null,
+        "year": 2025,
+        "abstract": "",
+        "authors": [
+          "Bo, Chen",
+          "Li, Xiaoyu",
+          "Liang, Yingyu",
+          "Zhenmei Shi",
+          "Zhao, Song"
+        ],
+        "venue": "The HKU Scholars Hub (University of Hong Kong)",
+        "citations": 20,
+        "open_access": false,
+        "url": "https://hub.hku.hk/handle/10722/359529",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.012987012987012988,
+        "aliases": [
+          "https://openalex.org/W7112746432"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.58719,
+        "score": 1.58719
+      },
+      {
+        "id": "https://openalex.org/W7154505312",
+        "title": "Do Transformers Use their Depth Adaptively? Evidence from a Relational Reasoning Task",
+        "doi": "https://doi.org/10.48550/arxiv.2604.12426",
+        "year": 2026,
+        "abstract": "We investigate whether transformers use their depth adaptively across tasks of increasing difficulty. Using a controlled multi-hop relational reasoning task based on family stories, where difficulty is determined by the number of relationship hops that must be composed, we monitor (i) how predictions evolve across layers via early readouts (the logit lens) and (ii) how task-relevant information is integrated across tokens via causal patching. For pretrained models, we find some limited evidence for adaptive depth use: some larger models need fewer layers to arrive at plausible answers for easier tasks, and models generally use more layers to integrate information across tokens as chain length increases. For models finetuned on the task, we find clearer and more consistent evidence of adaptive depth use, with the effect being stronger for less constrained finetuning regimes that do not preserve general language modeling abilities.",
+        "authors": [
+          "Alicia Curth",
+          "Rachel Lawrence",
+          "Sushrut Karmalkar",
+          "Niranjani Prasad"
+        ],
+        "venue": "arXiv",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2604.12426",
+        "pdf_url": "https://arxiv.org/pdf/2604.12426",
+        "references": [
+          "https://openalex.org/W2866343820",
+          "https://openalex.org/W2968398601",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W4283026156",
+          "https://openalex.org/W4283157303",
+          "https://openalex.org/W4290994975",
+          "https://openalex.org/W4327526719",
+          "https://openalex.org/W4384811843",
+          "https://openalex.org/W4385572928",
+          "https://openalex.org/W4387210443",
+          "https://openalex.org/W4387634967",
+          "https://openalex.org/W4393248014",
+          "https://openalex.org/W4393336146",
+          "https://openalex.org/W4397028161",
+          "https://openalex.org/W4400142056",
+          "https://openalex.org/W4401042420",
+          "https://openalex.org/W4403788968",
+          "https://openalex.org/W4405896755",
+          "https://openalex.org/W4409362497",
+          "https://openalex.org/W4411119464",
+          "https://openalex.org/W4414588852",
+          "https://openalex.org/W4414850566",
+          "https://openalex.org/W4415020698",
+          "https://openalex.org/W4415097137",
+          "https://openalex.org/W4415797144",
+          "https://openalex.org/W4415967439",
+          "https://openalex.org/W4416112225",
+          "https://openalex.org/W4417466316",
+          "https://openalex.org/W7133236469"
+        ],
+        "arxiv_id": "2604.12426",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "semantic: transformers relational reasoning training data size wide architectures",
+          "coverage repair: considers the effect of network width and data size"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c4",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c5",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.0328036730524692,
+        "aliases": [
+          "https://openalex.org/W7154505312"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.55907,
+        "score": 1.55907
+      },
+      {
+        "id": "https://openalex.org/W4308791833",
+        "title": "Improving embedded knowledge graph multi-hop question answering by introducing relational chain reasoning",
+        "doi": "https://doi.org/10.1007/s10618-022-00891-8",
+        "year": 2022,
+        "abstract": "",
+        "authors": [
+          "Weiqiang Jin",
+          "Biao Zhao",
+          "Hang Yu",
+          "Xi Tao",
+          "Ruiping Yin",
+          "Guizhong Liu"
+        ],
+        "venue": "Data Mining and Knowledge Discovery",
+        "citations": 105,
+        "open_access": true,
+        "url": "https://doi.org/10.1007/s10618-022-00891-8",
+        "pdf_url": "https://arxiv.org/pdf/2110.12679",
+        "references": [
+          "https://openalex.org/W205829674",
+          "https://openalex.org/W1120956970",
+          "https://openalex.org/W1533861849",
+          "https://openalex.org/W1677182931",
+          "https://openalex.org/W1981419611",
+          "https://openalex.org/W2086254934",
+          "https://openalex.org/W2127795553",
+          "https://openalex.org/W2145544171",
+          "https://openalex.org/W2148721079",
+          "https://openalex.org/W2156387975",
+          "https://openalex.org/W2157364932",
+          "https://openalex.org/W2250539671",
+          "https://openalex.org/W2251287417",
+          "https://openalex.org/W2283196293",
+          "https://openalex.org/W2410497028",
+          "https://openalex.org/W2432356473",
+          "https://openalex.org/W2471900581",
+          "https://openalex.org/W2508865106",
+          "https://openalex.org/W2511149293",
+          "https://openalex.org/W2512715634",
+          "https://openalex.org/W2591368218",
+          "https://openalex.org/W2739716023",
+          "https://openalex.org/W2759136286",
+          "https://openalex.org/W2792457660",
+          "https://openalex.org/W2793065281",
+          "https://openalex.org/W2899008850",
+          "https://openalex.org/W2908230750",
+          "https://openalex.org/W2933138175",
+          "https://openalex.org/W2937962367",
+          "https://openalex.org/W2945844671",
+          "https://openalex.org/W2948433653",
+          "https://openalex.org/W2953049305",
+          "https://openalex.org/W2955202831",
+          "https://openalex.org/W2963655104",
+          "https://openalex.org/W2966747703",
+          "https://openalex.org/W2970476646",
+          "https://openalex.org/W2983995706",
+          "https://openalex.org/W2996919866",
+          "https://openalex.org/W2997062749",
+          "https://openalex.org/W3006513641"
+        ],
+        "arxiv_id": "2110.12679",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: transformers learn relational reasoning gradient descent wide enough"
+        ],
+        "criteria": [],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W4308791833"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.54712,
+        "score": 1.54712
+      },
+      {
+        "id": "https://openalex.org/W4415085892",
+        "title": "Depth-Width tradeoffs in Algorithmic Reasoning of Graph Tasks with Transformers",
+        "doi": "https://doi.org/10.48550/arxiv.2503.01805",
+        "year": 2025,
+        "abstract": "Transformers have revolutionized the field of machine learning. In particular, they can be used to solve complex algorithmic problems, including graph-based tasks. In such algorithmic tasks a key question is what is the minimal size of a transformer that can implement the task. Recent work has begun to explore this problem for graph-based tasks, showing that for sub-linear embedding dimension (i.e., model width) logarithmic depth suffices. However, an open question, which we address here, is what happens if width is allowed to grow linearly, while depth is kept fixed. Here we analyze this setting, and provide the surprising result that with linear width, constant depth suffices for solving a host of graph-based problems. This suggests that a moderate increase in width can allow much shallower models, which are advantageous in terms of inference and train time. For other problems, we show that quadratic width is required. Our results demonstrate the complex and intriguing landscape of transformer implementations of graph-based algorithms. We empirically investigate these trade-offs between the relative powers of depth and width and find tasks where wider models have the same accuracy as deep models, while having much faster train and inference time due to parallelizable hardware.",
+        "authors": [
+          "Gilad Yehudai",
+          "Clayton Sanford",
+          "Maya Bechler-Speicher",
+          "Orr Fischer",
+          "Ran Gilad-Bachrach",
+          "Amir Globerson"
+        ],
+        "venue": "arXiv",
+        "citations": 10,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2503.01805",
+        "pdf_url": "https://arxiv.org/pdf/2503.01805",
+        "references": [
+          "https://openalex.org/W1553308638",
+          "https://openalex.org/W1845051857",
+          "https://openalex.org/W2043005456",
+          "https://openalex.org/W2103496339",
+          "https://openalex.org/W2129131372",
+          "https://openalex.org/W2159156271",
+          "https://openalex.org/W2606780347",
+          "https://openalex.org/W2902645734",
+          "https://openalex.org/W2955244231",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2972236337",
+          "https://openalex.org/W2972926935",
+          "https://openalex.org/W2995273672",
+          "https://openalex.org/W3000577518",
+          "https://openalex.org/W3005043394",
+          "https://openalex.org/W3021975806",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3042313988",
+          "https://openalex.org/W3094502228",
+          "https://openalex.org/W3113177135",
+          "https://openalex.org/W3169575312",
+          "https://openalex.org/W3171970564",
+          "https://openalex.org/W3177828909",
+          "https://openalex.org/W4213146104",
+          "https://openalex.org/W4224874866",
+          "https://openalex.org/W4230889046",
+          "https://openalex.org/W4319991279",
+          "https://openalex.org/W4380996571",
+          "https://openalex.org/W4386755420",
+          "https://openalex.org/W4403321642",
+          "https://openalex.org/W4415797144",
+          "https://openalex.org/W7133224126",
+          "https://openalex.org/W7133231252",
+          "https://openalex.org/W7133241329"
+        ],
+        "arxiv_id": "2503.01805",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: transformers relational reasoning training data size wide architectures",
+          "coverage repair: considers the effect of network width and data size"
+        ],
+        "criteria": [],
+        "rrf": 0.025657894736842105,
+        "aliases": [
+          "https://openalex.org/W4415085892"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.51254,
+        "score": 1.51254
+      },
+      {
+        "id": "https://openalex.org/W7225809904",
+        "title": "Transformers Provably Learn Graph Search: Training Dynamics and the Exponential Power of Depth",
+        "doi": "https://doi.org/10.48550/arxiv.2611.13594",
+        "year": 2026,
+        "abstract": "Large Language Models (LLMs) have achieved remarkable progress on complex reasoning tasks, yet the mechanisms by which they acquire reasoning capabilities and the efficiency of their reasoning remain poorly understood. In this paper, we investigate the path-finding problem over directed graphs, a symbolic abstraction of multi-step reasoning. We first characterize the architectural requirements for this task, proving that one-layer transformers require $Ω(N^2)$ size on dense graphs to implement the key DFS child-selection primitive. While a two-layer transformer implements full DFS with $O(N\\log(N))$ size. Thus, a second layer is necessary and sufficient for near-linear DFS reasoning. We then extend this expressivity analysis to deeper models: for every $k\\geq3$, a $k$-layer transformer implements a bounded-reachability DFS policy with look-ahead horizon $1+2^{k-3}$, establishing an exponential increase in reachability horizon with depth. Finally, going beyond expressivity, given appropriately curated training data, we show that two-layer transformers can provably learn to execute DFS via gradient flow and generalize to unseen graphs. Together, our results provide a mechanistic account of how transformers implement graph search, how depth expands bounded look-ahead, and how such reasoning algorithms can emerge through training.",
+        "authors": [
+          "Xutao Ma",
+          "Somayeh Sojoudi"
+        ],
+        "venue": "arXiv",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2611.13594",
+        "pdf_url": "https://arxiv.org/pdf/2611.13594",
+        "references": [
+          "https://openalex.org/W2952744660",
+          "https://openalex.org/W2995273672",
+          "https://openalex.org/W3206006178",
+          "https://openalex.org/W4210551624",
+          "https://openalex.org/W4226172942",
+          "https://openalex.org/W4297412003",
+          "https://openalex.org/W4302305823",
+          "https://openalex.org/W4316135772",
+          "https://openalex.org/W4319991279",
+          "https://openalex.org/W4380996571",
+          "https://openalex.org/W4385681608",
+          "https://openalex.org/W4387559176",
+          "https://openalex.org/W4387634967",
+          "https://openalex.org/W4387838288",
+          "https://openalex.org/W4391631244",
+          "https://openalex.org/W4391871302",
+          "https://openalex.org/W4392012692",
+          "https://openalex.org/W4392120428",
+          "https://openalex.org/W4392121107",
+          "https://openalex.org/W4392737513",
+          "https://openalex.org/W4399655971",
+          "https://openalex.org/W4402670436",
+          "https://openalex.org/W4402702494",
+          "https://openalex.org/W4404792915",
+          "https://openalex.org/W4405173369",
+          "https://openalex.org/W4414281281",
+          "https://openalex.org/W4414581865",
+          "https://openalex.org/W4415085892",
+          "https://openalex.org/W4415797144",
+          "https://openalex.org/W4415797294",
+          "https://openalex.org/W4415797352",
+          "https://openalex.org/W4416243480",
+          "https://openalex.org/W4417301048",
+          "https://openalex.org/W4417356762",
+          "https://openalex.org/W7083832471",
+          "https://openalex.org/W7127437293",
+          "https://openalex.org/W7133184517",
+          "https://openalex.org/W7133187679",
+          "https://openalex.org/W7133195090",
+          "https://openalex.org/W7133198832"
+        ],
+        "arxiv_id": "2611.13594",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "semantic: transformers relational reasoning training data size wide architectures",
+          "coverage repair: considers the effect of network width and data size"
+        ],
+        "criteria": [],
+        "rrf": 0.03242560288619484,
+        "aliases": [
+          "https://openalex.org/W7225809904"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.50721,
+        "score": 1.50721
+      },
+      {
+        "id": "https://openalex.org/W4362598068",
+        "title": "Abstractors and relational cross-attention: An inductive bias for explicit relational reasoning in Transformers",
+        "doi": "https://doi.org/10.48550/arxiv.2304.00195",
+        "year": 2024,
+        "abstract": "An extension of Transformers is proposed that enables explicit relational reasoning through a novel module called the Abstractor. At the core of the Abstractor is a variant of attention called relational cross-attention. The approach is motivated by an architectural inductive bias for relational learning that disentangles relational information from object-level features. This enables explicit relational reasoning, supporting abstraction and generalization from limited data. The Abstractor is first evaluated on simple discriminative relational tasks and compared to existing relational architectures. Next, the Abstractor is evaluated on purely relational sequence-to-sequence tasks, where dramatic improvements are seen in sample efficiency compared to standard Transformers. Finally, Abstractors are evaluated on a collection of tasks based on mathematical problem solving, where consistent improvements in performance and sample efficiency are observed.",
+        "authors": [
+          "Awni Altabaa",
+          "Taylor W. Webb",
+          "Jonathan D. Cohen",
+          "John Lafferty"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 20,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2304.00195",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/6b070264f20d25fbd1488de8ea51575f-Paper-Conference.pdf",
+        "references": [
+          "https://openalex.org/W2103496339",
+          "https://openalex.org/W2168973828",
+          "https://openalex.org/W2606780347",
+          "https://openalex.org/W2624614404",
+          "https://openalex.org/W2625237928",
+          "https://openalex.org/W2789541106",
+          "https://openalex.org/W2804180102",
+          "https://openalex.org/W2805516822",
+          "https://openalex.org/W2912007050",
+          "https://openalex.org/W2945286741",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W2997347790",
+          "https://openalex.org/W3103493959",
+          "https://openalex.org/W3113828129",
+          "https://openalex.org/W4282813238",
+          "https://openalex.org/W4323555850",
+          "https://openalex.org/W4385430086",
+          "https://openalex.org/W4387432262",
+          "https://openalex.org/W4391835457",
+          "https://openalex.org/W4392935324",
+          "https://openalex.org/W4396760788",
+          "https://openalex.org/W7133185274"
+        ],
+        "arxiv_id": "2304.00195",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "semantic: transformers relational reasoning training data size wide architectures"
+        ],
+        "criteria": [],
+        "rrf": 0.02758751902587519,
+        "aliases": [
+          "https://openalex.org/W4362598068"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.47725,
+        "score": 1.47725
+      },
+      {
+        "id": "https://openalex.org/W7127379404",
+        "title": "Emergent Analogical Reasoning in Transformers",
+        "doi": "https://doi.org/10.48550/arxiv.2602.01992",
+        "year": 2026,
+        "abstract": "Analogy is a central faculty of human intelligence, enabling abstract patterns discovered in one domain to be applied to another. Despite its central role in cognition, the mechanisms by which Transformers acquire and implement analogical reasoning remain poorly understood. In this work, inspired by the notion of functors in category theory, we formalize analogical reasoning as the inference of correspondences between entities across categories. Based on this formulation, we introduce synthetic tasks that evaluate the emergence of analogical reasoning under controlled settings. We find that the emergence of analogical reasoning is highly sensitive to data characteristics, optimization choices, and model scale. Through mechanistic analysis, we show that analogical reasoning in Transformers decomposes into two key components: (1) geometric alignment of relational structure in the embedding space, and (2) the application of a functor within the Transformer. These mechanisms enable models to transfer relational structure from one category to another, realizing analogy. Finally, we quantify these effects and find that the same trends are observed in pretrained LLMs. In doing so, we move analogy from an abstract cognitive notion to a concrete, mechanistically grounded phenomenon in modern neural networks.",
+        "authors": [
+          "Gouki Minegishi",
+          "Jingyuan Feng",
+          "Hiroki Furuta",
+          "Takeshi Kojima",
+          "Yusuke Iwasawa",
+          "Yutaka Matsuo"
+        ],
+        "venue": "International Conference on Machine Learning",
+        "citations": 7,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2602.01992",
+        "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/minegishi26a/minegishi26a.pdf",
+        "references": [
+          "https://openalex.org/W1660519191",
+          "https://openalex.org/W1703910647",
+          "https://openalex.org/W1946899112",
+          "https://openalex.org/W1983831601",
+          "https://openalex.org/W1994801733",
+          "https://openalex.org/W1994925058",
+          "https://openalex.org/W2026161499",
+          "https://openalex.org/W2039336675",
+          "https://openalex.org/W2141599568",
+          "https://openalex.org/W2153579005",
+          "https://openalex.org/W2155150524",
+          "https://openalex.org/W2250539671",
+          "https://openalex.org/W2567278108",
+          "https://openalex.org/W2626079374",
+          "https://openalex.org/W2889787757",
+          "https://openalex.org/W2896232552",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W3174082608",
+          "https://openalex.org/W4221147216",
+          "https://openalex.org/W4226434736",
+          "https://openalex.org/W4302013344",
+          "https://openalex.org/W4308023630",
+          "https://openalex.org/W4311726128",
+          "https://openalex.org/W4316135772",
+          "https://openalex.org/W4385430086",
+          "https://openalex.org/W4387355871",
+          "https://openalex.org/W4388514540",
+          "https://openalex.org/W4388979610",
+          "https://openalex.org/W4389470789",
+          "https://openalex.org/W4389518997",
+          "https://openalex.org/W4389519222",
+          "https://openalex.org/W4392341695",
+          "https://openalex.org/W4395065622",
+          "https://openalex.org/W4399643011",
+          "https://openalex.org/W4401042532",
+          "https://openalex.org/W4401043088",
+          "https://openalex.org/W4401306886",
+          "https://openalex.org/W4401306979",
+          "https://openalex.org/W4404652870",
+          "https://openalex.org/W4404783147"
+        ],
+        "arxiv_id": "2602.01992",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: transformers relational reasoning training data size wide architectures"
+        ],
+        "criteria": [],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://openalex.org/W7127379404"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.42424,
+        "score": 1.42424
+      },
+      {
+        "id": "https://openalex.org/W4415797144",
+        "title": "Understanding Transformer Reasoning Capabilities via Graph Algorithms",
+        "doi": "https://doi.org/10.52202/079017-2490",
+        "year": 2024,
+        "abstract": "Which transformer scaling regimes are able to perfectly solve different classes of algorithmic problems? While tremendous empirical advances have been attained by transformer-based neural networks, a theoretical understanding of their algorithmic reasoning capabilities in realistic parameter regimes is lacking. We investigate this question in terms of the network's depth, width, and number of extra tokens for algorithm execution. Our novel representational hierarchy separates 9 algorithmic reasoning problems into classes solvable by transformers in different realistic parameter scaling regimes. We prove that logarithmic depth is necessary and sufficient for tasks like graph connectivity, while single-layer transformers with small embedding dimensions can solve contextual retrieval tasks. We also support our theoretical analysis with ample empirical evidence using the GraphQA benchmark. These results show that transformers excel at many graph reasoning tasks, even outperforming specialized graph neural networks.",
+        "authors": [
+          "Clayton Sanford",
+          "Bahare Fatemi",
+          "Ethan Hall",
+          "Anton Tsitsulin",
+          "Mehran Kazemi",
+          "Jonathan Halcrow",
+          "Bryan Perozzi",
+          "Vahab Mirrokni"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 117,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/079017-2490",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1732222442",
+          "https://openalex.org/W2002501531",
+          "https://openalex.org/W2116341502",
+          "https://openalex.org/W2167839676",
+          "https://openalex.org/W2173051530",
+          "https://openalex.org/W2519887557",
+          "https://openalex.org/W2606722458",
+          "https://openalex.org/W2606780347",
+          "https://openalex.org/W2765269579",
+          "https://openalex.org/W2805516822",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2899971035",
+          "https://openalex.org/W2902899861",
+          "https://openalex.org/W2908510526",
+          "https://openalex.org/W2955244231",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2964294252",
+          "https://openalex.org/W2972236337",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2990058971",
+          "https://openalex.org/W2995273672",
+          "https://openalex.org/W2998993395",
+          "https://openalex.org/W3000033813",
+          "https://openalex.org/W3001279689",
+          "https://openalex.org/W3006439205",
+          "https://openalex.org/W3101620381",
+          "https://openalex.org/W3113177135",
+          "https://openalex.org/W3113487683",
+          "https://openalex.org/W3119786062",
+          "https://openalex.org/W3138516171",
+          "https://openalex.org/W3149261839",
+          "https://openalex.org/W3158330599",
+          "https://openalex.org/W3177828909",
+          "https://openalex.org/W3196118890",
+          "https://openalex.org/W3204259138",
+          "https://openalex.org/W3215529831",
+          "https://openalex.org/W4213146104",
+          "https://openalex.org/W4221166193",
+          "https://openalex.org/W4224874866",
+          "https://openalex.org/W4281250694"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "keyword: transformers relational reasoning training data size wide architectures",
+          "semantic: transformers relational reasoning training data size wide architectures",
+          "coverage repair: considers the effect of network width and data size"
+        ],
+        "criteria": [],
+        "rrf": 0.06197596553822021,
+        "aliases": [
+          "https://openalex.org/W4415797144"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.39815,
+        "score": 1.39815
+      },
+      {
+        "id": "https://openalex.org/W7235819228",
+        "title": "Representations and Computations in Transformers that Support Generalization on Structured Tasks",
+        "doi": null,
+        "year": 2023,
+        "abstract": "",
+        "authors": [
+          "Yuxuan Li",
+          "James Mcclelland"
+        ],
+        "venue": "Transactions on machine learning research",
+        "citations": 10,
+        "open_access": true,
+        "url": "https://openreview.net/pdf?id=oFC2LAqS6Z",
+        "pdf_url": "https://openreview.net/pdf?id=oFC2LAqS6Z",
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "semantic: transformers relational reasoning training data size wide architectures"
+        ],
+        "criteria": [],
+        "rrf": 0.024393871783430016,
+        "aliases": [
+          "https://openalex.org/W7235819228"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.39313,
+        "score": 1.39313
+      },
+      {
+        "id": "https://openalex.org/W3215520958",
+        "title": "Recurrent Vision Transformer for Solving Visual Reasoning Problems",
+        "doi": "https://doi.org/10.1007/978-3-031-06433-3_5",
+        "year": 2022,
+        "abstract": "Although convolutional neural networks (CNNs) showed remarkable results in many vision tasks, they are still strained by simple yet challenging visual reasoning problems. Inspired by the recent success of the Transformer network in computer vision, in this paper, we introduce the Recurrent Vision Transformer (RViT) model. Thanks to the impact of recurrent connections and spatial attention in reasoning tasks, this network achieves competitive results on the same-different visual reasoning problems from the SVRT dataset. The weight-sharing both in spatial and depth dimensions regularizes the model, allowing it to learn using far fewer free parameters, using only 28k training samples. A comprehensive ablation study confirms the importance of a hybrid CNN + Transformer architecture and the role of the feedback connections, which iteratively refine the internal representation until a stable prediction is obtained. In the end, this study can lay the basis for a deeper understanding of the role of attention and recurrent connections for solving visual abstract reasoning tasks.",
+        "authors": [
+          "Nicola Messina",
+          "Giuseppe M. Amato",
+          "Fabio Carrara",
+          "Claudio Gennaro",
+          "Fabrizio Falchi"
+        ],
+        "venue": "Lecture notes in computer science",
+        "citations": 13,
+        "open_access": true,
+        "url": "https://doi.org/10.1007/978-3-031-06433-3_5",
+        "pdf_url": "https://zenodo.org/records/8334922/files/ICIAP_2021___Recurrent_Vision_Transformer_for_Solving_Visual_Reasoning_Problems.pdf",
+        "references": [
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2097117768",
+          "https://openalex.org/W2107647130",
+          "https://openalex.org/W2157331557",
+          "https://openalex.org/W2167839676",
+          "https://openalex.org/W2488028880",
+          "https://openalex.org/W2549139847",
+          "https://openalex.org/W2561715562",
+          "https://openalex.org/W2624614404",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2796347433",
+          "https://openalex.org/W2804180102",
+          "https://openalex.org/W2808580750",
+          "https://openalex.org/W2866343820",
+          "https://openalex.org/W2949512190",
+          "https://openalex.org/W2950635152",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963677766",
+          "https://openalex.org/W2970101294",
+          "https://openalex.org/W2970754912",
+          "https://openalex.org/W2982128187",
+          "https://openalex.org/W3016333779",
+          "https://openalex.org/W3030520226",
+          "https://openalex.org/W3044220283",
+          "https://openalex.org/W3048782180",
+          "https://openalex.org/W3086763124",
+          "https://openalex.org/W3091401866",
+          "https://openalex.org/W3094177740",
+          "https://openalex.org/W3094502228",
+          "https://openalex.org/W3118743894",
+          "https://openalex.org/W3126721948",
+          "https://openalex.org/W3140002776",
+          "https://openalex.org/W3179508259",
+          "https://openalex.org/W3182814358",
+          "https://openalex.org/W3192770954"
+        ],
+        "arxiv_id": "2111.14576",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: transformers relational reasoning training data size wide architectures"
+        ],
+        "criteria": [],
+        "rrf": 0.022001934235976787,
+        "aliases": [
+          "https://openalex.org/W3215520958",
+          "https://openalex.org/W4226276812"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.36926,
+        "score": 1.36926
+      },
+      {
+        "id": "https://openalex.org/W3174726724",
+        "title": "Optimizing Deeper Transformers on Small Datasets",
+        "doi": "https://doi.org/10.18653/v1/2021.acl-long.163",
+        "year": 2021,
+        "abstract": "It is a common belief that training deep transformers from scratch requires large datasets. Consequently, for small datasets, people usually use shallow and simple additional layers on top of pre-trained models during fine-tuning. This work shows that this does not always need to be the case: with proper initialization and optimization, the benefits of very deep transformers can carry over to challenging tasks with small datasets, including Text-to-SQL semantic parsing and logical reading comprehension. In particular, we successfully train 48 layers of transformers, comprising 24 fine-tuned layers from pre-trained RoBERTa and 24 relation-aware layers trained from scratch. With fewer training steps and no task-specific pre-training, we obtain the state of the art performance on the challenging cross-domain Text-to-SQL parsing benchmark Spider. We achieve this by deriving a novel Data dependent Transformer Fixed-update initialization scheme (DT-Fixup), inspired by the prior T-Fixup work. Further error analysis shows that increasing depth can help improve generalization on small datasets for hard cases that require reasoning and structural understanding.",
+        "authors": [
+          "Peng Xu",
+          "Dhruv Kumar",
+          "Wei Yang",
+          "Wenjie Zi",
+          "Keyi Tang",
+          "Chenyang Huang",
+          "Jackie Chi Kit Cheung",
+          "Simon J. D. Prince",
+          "Yanshuai Cao"
+        ],
+        "venue": null,
+        "citations": 89,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2021.acl-long.163",
+        "pdf_url": "https://aclanthology.org/2021.acl-long.163.pdf",
+        "references": [
+          "https://openalex.org/W1533861849",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2183341477",
+          "https://openalex.org/W2523060838",
+          "https://openalex.org/W2606964149",
+          "https://openalex.org/W2789541106",
+          "https://openalex.org/W2796108585",
+          "https://openalex.org/W2890431379",
+          "https://openalex.org/W2890867094",
+          "https://openalex.org/W2896060389",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2907121943",
+          "https://openalex.org/W2945102109",
+          "https://openalex.org/W2963542740",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2968917279",
+          "https://openalex.org/W2970290486",
+          "https://openalex.org/W2975059944",
+          "https://openalex.org/W2979636403",
+          "https://openalex.org/W2985377636",
+          "https://openalex.org/W2996164352",
+          "https://openalex.org/W3035618017",
+          "https://openalex.org/W3035747971",
+          "https://openalex.org/W3037932933",
+          "https://openalex.org/W3091229675",
+          "https://openalex.org/W3103334733",
+          "https://openalex.org/W3122604893",
+          "https://openalex.org/W3176561775"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: transformers relational reasoning training data size wide architectures",
+          "coverage repair: considers the effect of network width and data size"
+        ],
+        "criteria": [],
+        "rrf": 0.03007688828584351,
+        "aliases": [
+          "https://openalex.org/W3174726724"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.3558,
+        "score": 1.3558
+      },
+      {
+        "id": "https://openalex.org/W4399061473",
+        "title": "MLPs Learn In-Context on Regression and Classification Tasks",
+        "doi": "https://doi.org/10.48550/arxiv.2405.15618",
+        "year": 2025,
+        "abstract": "In-context learning (ICL), the remarkable ability to solve a task from only input exemplars, is often assumed to be a unique hallmark of Transformer models. By examining commonly employed synthetic ICL tasks, we demonstrate that multi-layer perceptrons (MLPs) can also learn in-context. Moreover, MLPs, and the closely related MLP-Mixer models, learn in-context comparably with Transformers under the same compute budget in this setting. We further show that MLPs outperform Transformers on a series of classical tasks from psychology designed to test relational reasoning, which are closely related to in-context classification. These results underscore a need for studying in-context learning beyond attention-based architectures, while also challenging prior arguments against MLPs' ability to solve relational tasks. Altogether, our results highlight the unexpected competence of MLPs in a synthetic setting, and support the growing interest in all-MLP alternatives to Transformer architectures. It remains unclear how MLPs perform against Transformers at scale on real-world tasks, and where a performance gap may originate. We encourage further exploration of these architectures in more complex settings to better understand the potential comparative advantage of attention-based schemes.",
+        "authors": [
+          "William L. Tong",
+          "Cengiz Pehlevan"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 28,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2405.15618",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/62302a24b04589f9f9cdd5b02c344b6c-Paper-Conference.pdf",
+        "references": [
+          "https://openalex.org/W1614298861",
+          "https://openalex.org/W1966678693",
+          "https://openalex.org/W1979539191",
+          "https://openalex.org/W2004915807",
+          "https://openalex.org/W2061230487",
+          "https://openalex.org/W2118373646",
+          "https://openalex.org/W2566079294",
+          "https://openalex.org/W2789352267",
+          "https://openalex.org/W2805516822",
+          "https://openalex.org/W2808580750",
+          "https://openalex.org/W2908510526",
+          "https://openalex.org/W2947583014",
+          "https://openalex.org/W2966900272",
+          "https://openalex.org/W3001279689",
+          "https://openalex.org/W3034272812",
+          "https://openalex.org/W3103682594",
+          "https://openalex.org/W3128261063",
+          "https://openalex.org/W3156755576",
+          "https://openalex.org/W3157506437",
+          "https://openalex.org/W3208828709",
+          "https://openalex.org/W4311726128",
+          "https://openalex.org/W4313483544",
+          "https://openalex.org/W4317466024",
+          "https://openalex.org/W4321593822",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4360836968",
+          "https://openalex.org/W4381252822",
+          "https://openalex.org/W4385565006",
+          "https://openalex.org/W4387294480",
+          "https://openalex.org/W4387635722",
+          "https://openalex.org/W4387724046",
+          "https://openalex.org/W4389470789",
+          "https://openalex.org/W4391632210",
+          "https://openalex.org/W4396760788",
+          "https://openalex.org/W4402671818",
+          "https://openalex.org/W4412122873",
+          "https://openalex.org/W6969259846",
+          "https://openalex.org/W7133195599",
+          "https://openalex.org/W7133209511",
+          "https://openalex.org/W7133227280"
+        ],
+        "arxiv_id": "2405.15618",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: transformers learn relational reasoning gradient descent wide enough"
+        ],
+        "criteria": [],
+        "rrf": 0.014925373134328358,
+        "aliases": [
+          "https://openalex.org/W4399061473"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.34772,
+        "score": 1.34772
+      },
+      {
+        "id": "https://openalex.org/W7197040720",
+        "title": "Depth-Width Tradeoffs for Transformers on Graph Tasks",
+        "doi": "https://doi.org/10.52202/085713-0775",
+        "year": 2025,
+        "abstract": "",
+        "authors": [
+          "Gilad Yehudai",
+          "Clayton Sanford",
+          "Maya Bechler-Speicher",
+          "Orr Fischer",
+          "Ran Gilad-Bachrach",
+          "Amir Globerson"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 6,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/085713-0775",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "semantic: transformers relational reasoning training data size wide architectures",
+          "coverage repair: considers the effect of network width and data size"
+        ],
+        "criteria": [],
+        "rrf": 0.03461641272387062,
+        "aliases": [
+          "https://openalex.org/W7197040720"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.34603,
+        "score": 1.34603
+      },
+      {
+        "id": "https://openalex.org/W7161575958",
+        "title": "Transformers & Deep Learning Architectures: A Comprehensive Survey",
+        "doi": "https://doi.org/10.13140/rg.2.2.14842.45765",
+        "year": 2026,
+        "abstract": "",
+        "authors": [
+          "Meet Ashokkumar Joshi"
+        ],
+        "venue": null,
+        "citations": 0,
+        "open_access": false,
+        "url": "https://doi.org/10.13140/rg.2.2.14842.45765",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+          "semantic: transformers relational reasoning training data size wide architectures"
+        ],
+        "criteria": [],
+        "rrf": 0.022759237949111367,
+        "aliases": [
+          "https://openalex.org/W7161575958"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.34209,
+        "score": 1.34209
+      },
+      {
+        "id": "https://openalex.org/W4403444422",
+        "title": "Transformers Provably Solve Parity Efficiently with Chain of Thought",
+        "doi": "https://doi.org/10.48550/arxiv.2410.08633",
+        "year": 2025,
+        "abstract": "This work provides the first theoretical analysis of training transformers to solve complex problems by recursively generating intermediate states, analogous to fine-tuning for chain-of-thought (CoT) reasoning. We consider training a one-layer transformer to solve the fundamental $k$-parity problem, extending the work on RNNs by Wies et al. (2023). We establish three key results: (1) any finite-precision gradient-based algorithm, without intermediate supervision, requires substantial iterations to solve parity with finite samples. (2) In contrast, when intermediate parities are incorporated into the loss function, our model can learn parity in one gradient update when aided by \\emph{teacher forcing}, where ground-truth labels of the reasoning chain are provided at each generation step. (3) Even without teacher forcing, where the model must generate CoT chains end-to-end, parity can be learned efficiently if augmented data is employed to internally verify the soundness of intermediate steps. Our findings, supported by numerical experiments, show that task decomposition and stepwise reasoning naturally arise from optimizing transformers with CoT; moreover, self-consistency checking can improve multi-step reasoning ability, aligning with empirical studies of CoT.",
+        "authors": [
+          "Juno Kim",
+          "Taiji Suzuki"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 73,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2410.08633",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/6e2986deda273d8fb903342841fcc4dc-Paper-Conference.pdf",
+        "references": [
+          "https://openalex.org/W648786980",
+          "https://openalex.org/W2607593044",
+          "https://openalex.org/W2623127191",
+          "https://openalex.org/W2777406049",
+          "https://openalex.org/W2903586563",
+          "https://openalex.org/W2950558456",
+          "https://openalex.org/W3017746288",
+          "https://openalex.org/W3101640453",
+          "https://openalex.org/W3159959439",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W3215529831",
+          "https://openalex.org/W4221161695",
+          "https://openalex.org/W4226172942",
+          "https://openalex.org/W4318242594",
+          "https://openalex.org/W4381252822",
+          "https://openalex.org/W4383860678",
+          "https://openalex.org/W4385569771",
+          "https://openalex.org/W4385714397",
+          "https://openalex.org/W4386655755",
+          "https://openalex.org/W4387390373",
+          "https://openalex.org/W4387559558",
+          "https://openalex.org/W4387559847",
+          "https://openalex.org/W4387634967",
+          "https://openalex.org/W4388327684",
+          "https://openalex.org/W4389500833",
+          "https://openalex.org/W4389523706",
+          "https://openalex.org/W4391555935",
+          "https://openalex.org/W4391766565",
+          "https://openalex.org/W4391871302",
+          "https://openalex.org/W4392012692",
+          "https://openalex.org/W4399062210",
+          "https://openalex.org/W4402671875",
+          "https://openalex.org/W4402703878",
+          "https://openalex.org/W4407922851",
+          "https://openalex.org/W4407953206",
+          "https://openalex.org/W4415796470",
+          "https://openalex.org/W7133192525",
+          "https://openalex.org/W7133198810",
+          "https://openalex.org/W7133198832",
+          "https://openalex.org/W7133219841"
+        ],
+        "arxiv_id": "2410.08633",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?"
+        ],
+        "criteria": [],
+        "rrf": 0.014285714285714285,
+        "aliases": [
+          "https://openalex.org/W4403444422"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.3376,
+        "score": 1.3376
+      },
+      {
+        "id": "https://openalex.org/W3203211567",
+        "title": "Reasoning with Transformer-based Models: Deep Learning, but Shallow Reasoning",
+        "doi": null,
+        "year": 2021,
+        "abstract": "Recent years have seen impressive performance of transformer-based models on different natural language processing tasks. However, it is not clear to what degree the transformers can reason on natural language. To shed light on this question, this survey paper discusses the performance of transformers on different reasoning tasks, including mathematical reasoning, commonsense reasoning, and logical reasoning. We point out successes and limitations, of both empirical and theoretical nature.",
+        "authors": [
+          "Chadi Helwe",
+          "Chloé Clavel",
+          "Fabian M. Suchanek"
+        ],
+        "venue": "HAL",
+        "citations": 68,
+        "open_access": true,
+        "url": "https://imt.hal.science/hal-03344668",
+        "pdf_url": "https://hal-imt.archives-ouvertes.fr/hal-03344668/file/akbc-2021-reasoning.pdf",
+        "references": [
+          "https://openalex.org/W1840435438",
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2475046758",
+          "https://openalex.org/W2607892599",
+          "https://openalex.org/W2804796373",
+          "https://openalex.org/W2806120502",
+          "https://openalex.org/W2886424491",
+          "https://openalex.org/W2898662126",
+          "https://openalex.org/W2912007050",
+          "https://openalex.org/W2936255004",
+          "https://openalex.org/W2946011656",
+          "https://openalex.org/W2946609015",
+          "https://openalex.org/W2947337775",
+          "https://openalex.org/W2948710720",
+          "https://openalex.org/W2951286828",
+          "https://openalex.org/W2952744660",
+          "https://openalex.org/W2952984539",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2964895772",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2965647350",
+          "https://openalex.org/W2968398601",
+          "https://openalex.org/W2970161131",
+          "https://openalex.org/W2970476646",
+          "https://openalex.org/W2970780738",
+          "https://openalex.org/W2971236147",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2996164352",
+          "https://openalex.org/W2998099211",
+          "https://openalex.org/W3006188107",
+          "https://openalex.org/W3006881356",
+          "https://openalex.org/W3011013442",
+          "https://openalex.org/W3011574394",
+          "https://openalex.org/W3020908159",
+          "https://openalex.org/W3023509711",
+          "https://openalex.org/W3025064182",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3034457116",
+          "https://openalex.org/W3034643750",
+          "https://openalex.org/W3034723486"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?"
+        ],
+        "criteria": [],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://openalex.org/W3203211567"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.30355,
+        "score": 1.30355
+      },
+      {
+        "id": "https://openalex.org/W4402670436",
+        "title": "A Mechanistic Analysis of a Transformer Trained on a Symbolic Multi-Step Reasoning Task",
+        "doi": "https://doi.org/10.18653/v1/2024.findings-acl.242",
+        "year": 2024,
+        "abstract": "Transformers demonstrate impressive performance on a range of reasoning benchmarks. To evaluate the degree to which these abilities are a result of actual reasoning, existing work has focused on developing sophisticated benchmarks for behavioral studies. However, these studies do not provide insights into the internal mechanisms driving the observed capabilities. To improve our understanding of the internal mechanisms of transformers, we present a comprehensive mechanistic analysis of a transformer trained on a synthetic reasoning task. We identify a set of interpretable mechanisms the model uses to solve the task, and validate our findings using correlational and causal evidence. Our results suggest that it implements a depth-bounded recurrent mechanisms that operates in parallel and stores intermediate results in selected token positions. We anticipate that the motifs we identified in our synthetic setting can provide valuable insights into the broader operating principles of transformers and thus provide a basis for understanding more complex models.",
+        "authors": [
+          "Jannik Brinkmann",
+          "Abhay Sheshadri",
+          "Victor Levoso",
+          "Paul Swoboda",
+          "Christian Bartelt"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "citations": 77,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.findings-acl.242",
+        "pdf_url": "https://aclanthology.org/2024.findings-acl.242.pdf",
+        "references": [
+          "https://openalex.org/W2132022337",
+          "https://openalex.org/W2141599568",
+          "https://openalex.org/W2562207821",
+          "https://openalex.org/W2626778328",
+          "https://openalex.org/W2949603537",
+          "https://openalex.org/W2995273672",
+          "https://openalex.org/W3034723486",
+          "https://openalex.org/W3091917188",
+          "https://openalex.org/W3095319910",
+          "https://openalex.org/W3104142662",
+          "https://openalex.org/W3115201256",
+          "https://openalex.org/W3133702157",
+          "https://openalex.org/W3149261839",
+          "https://openalex.org/W3156509887",
+          "https://openalex.org/W4221152848",
+          "https://openalex.org/W4284701759",
+          "https://openalex.org/W4290994975",
+          "https://openalex.org/W4294753225",
+          "https://openalex.org/W4297412003",
+          "https://openalex.org/W4302305823",
+          "https://openalex.org/W4308023630",
+          "https://openalex.org/W4311728219",
+          "https://openalex.org/W4316135772",
+          "https://openalex.org/W4319991279",
+          "https://openalex.org/W4327526719",
+          "https://openalex.org/W4378976798",
+          "https://openalex.org/W4385571045",
+          "https://openalex.org/W4385571689",
+          "https://openalex.org/W4387225729",
+          "https://openalex.org/W4387356407",
+          "https://openalex.org/W4387561538",
+          "https://openalex.org/W4387635182",
+          "https://openalex.org/W4387687067",
+          "https://openalex.org/W4387929831",
+          "https://openalex.org/W4389421412",
+          "https://openalex.org/W4389518382",
+          "https://openalex.org/W4389519056",
+          "https://openalex.org/W4389520380",
+          "https://openalex.org/W4389523945",
+          "https://openalex.org/W4391212814"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?"
+        ],
+        "criteria": [],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://openalex.org/W4402670436"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.30013,
+        "score": 1.30013
+      }
+    ],
+    "usage": {
+      "api_calls": 8,
+      "cache_hits": 0,
+      "llm_calls": 4,
+      "models_used": [
+        "gemini-2.5-flash"
+      ]
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [
+      {
+        "id": "c1",
+        "text": "studies transformer architectures"
+      },
+      {
+        "id": "c2",
+        "text": "focuses on relational reasoning tasks"
+      },
+      {
+        "id": "c3",
+        "text": "investigates training with gradient methods"
+      },
+      {
+        "id": "c4",
+        "text": "considers the effect of network width and data size"
+      },
+      {
+        "id": "c5",
+        "text": "identifies the first paper to prove this learning capability"
+      }
+    ],
+    "repaired": true,
+    "warnings": [
+      "Hosted analysis unavailable (gemini-3.6-flash: temporarily cooling down; gemini-2.5-flash: invalid or unavailable response)",
+      "Hosted analysis unavailable (gemini-3.6-flash: temporarily cooling down; gemini-2.5-flash: temporarily cooling down)"
+    ],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W4387724046",
+        "target": "https://openalex.org/W4362598068"
+      },
+      {
+        "source": "https://openalex.org/W4415084941",
+        "target": "https://openalex.org/W4415797144"
+      },
+      {
+        "source": "https://openalex.org/W4416243480",
+        "target": "https://openalex.org/W4402670436"
+      },
+      {
+        "source": "https://openalex.org/W4416243480",
+        "target": "https://openalex.org/W4403444422"
+      },
+      {
+        "source": "https://openalex.org/W4416243480",
+        "target": "https://openalex.org/W4416159251"
+      },
+      {
+        "source": "https://openalex.org/W7154505312",
+        "target": "https://openalex.org/W4415797144"
+      },
+      {
+        "source": "https://openalex.org/W4415085892",
+        "target": "https://openalex.org/W4415797144"
+      },
+      {
+        "source": "https://openalex.org/W7225809904",
+        "target": "https://openalex.org/W4402670436"
+      },
+      {
+        "source": "https://openalex.org/W7225809904",
+        "target": "https://openalex.org/W4415085892"
+      },
+      {
+        "source": "https://openalex.org/W7225809904",
+        "target": "https://openalex.org/W4415797144"
+      },
+      {
+        "source": "https://openalex.org/W7225809904",
+        "target": "https://openalex.org/W4416243480"
+      },
+      {
+        "source": "https://openalex.org/W4399061473",
+        "target": "https://openalex.org/W4387724046"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W4415797144",
+        "https://openalex.org/W4399114679",
+        "https://openalex.org/W4387724046",
+        "https://openalex.org/W4402670436",
+        "https://openalex.org/W3203211567",
+        "https://openalex.org/W4305008697",
+        "https://openalex.org/W3125166688",
+        "https://openalex.org/W4399655971",
+        "https://openalex.org/W4415097104",
+        "https://openalex.org/W4403444422",
+        "https://openalex.org/W4416159251",
+        "https://openalex.org/W4417474428",
+        "https://openalex.org/W4362598068",
+        "https://openalex.org/W4403364061",
+        "https://openalex.org/W7125384463",
+        "https://openalex.org/W4399115958",
+        "https://openalex.org/W7112746432",
+        "https://openalex.org/W4416243480",
+        "https://openalex.org/W4416075905",
+        "https://openalex.org/W2769352243",
+        "https://openalex.org/W7104387287",
+        "https://openalex.org/W7235823562",
+        "https://openalex.org/W7235819228",
+        "https://openalex.org/W4415796158",
+        "https://openalex.org/W4415084941",
+        "https://openalex.org/W7197040720",
+        "https://openalex.org/W7240551219",
+        "https://openalex.org/W7225809904",
+        "https://openalex.org/W7154505312",
+        "https://openalex.org/W7221815507",
+        "https://openalex.org/W7140325881",
+        "https://openalex.org/W7168570964",
+        "https://openalex.org/W2898676037",
+        "https://openalex.org/W4406634227",
+        "https://openalex.org/W4415749108",
+        "https://openalex.org/W2961217533",
+        "https://openalex.org/W7214743270",
+        "https://openalex.org/W7223260751",
+        "https://openalex.org/W7161575958",
+        "https://openalex.org/W7214757676"
+      ],
+      "rrf": [
+        "https://openalex.org/W4387724046",
+        "https://openalex.org/W4415797144",
+        "https://openalex.org/W4399115958",
+        "https://openalex.org/W7172027924",
+        "https://openalex.org/W4399114679",
+        "https://openalex.org/W4305008697",
+        "https://openalex.org/W4402627295",
+        "https://openalex.org/W4415097104",
+        "https://openalex.org/W4417474428",
+        "https://openalex.org/W4362598068",
+        "https://openalex.org/W4417171351",
+        "https://openalex.org/W4416075905",
+        "https://openalex.org/W7235819228",
+        "https://openalex.org/W4415084941",
+        "https://openalex.org/W7197040720",
+        "https://openalex.org/W7161575958",
+        "https://openalex.org/W7240551219",
+        "https://openalex.org/W4415796158",
+        "https://openalex.org/W3215520958",
+        "https://openalex.org/W7225809904",
+        "https://openalex.org/W7154505312",
+        "https://openalex.org/W3034340181",
+        "https://openalex.org/W2103496339",
+        "https://openalex.org/W4378771677",
+        "https://openalex.org/W7133241329",
+        "https://openalex.org/W2119717200",
+        "https://openalex.org/W2201581102",
+        "https://openalex.org/W4402670436",
+        "https://openalex.org/W4388776291",
+        "https://openalex.org/W4323112125",
+        "https://openalex.org/W2004915807",
+        "https://openalex.org/W4308791833",
+        "https://openalex.org/W3203211567",
+        "https://openalex.org/W3197022418",
+        "https://openalex.org/W2062183687",
+        "https://openalex.org/W4405172804",
+        "https://openalex.org/W3174726724",
+        "https://openalex.org/W2060270693",
+        "https://openalex.org/W4399061473",
+        "https://openalex.org/W3125166688",
+        "https://openalex.org/W4402955063",
+        "https://openalex.org/W1557899381",
+        "https://openalex.org/W7151514493",
+        "https://openalex.org/W4399655971",
+        "https://openalex.org/W7127379404",
+        "https://openalex.org/W2036656440",
+        "https://openalex.org/W3003412008",
+        "https://openalex.org/W3034272812",
+        "https://openalex.org/W4362679054",
+        "https://openalex.org/W2017205387",
+        "https://openalex.org/W7160989147",
+        "https://openalex.org/W4403444422",
+        "https://openalex.org/W4390873645",
+        "https://openalex.org/W41330591",
+        "https://openalex.org/W3040538742",
+        "https://openalex.org/W4416159251",
+        "https://openalex.org/W3163120468",
+        "https://openalex.org/W1966678693",
+        "https://openalex.org/W4403443667",
+        "https://openalex.org/W2107139863",
+        "https://openalex.org/W4403364061",
+        "https://openalex.org/W7125384463",
+        "https://openalex.org/W7112746432",
+        "https://openalex.org/W4416243480",
+        "https://openalex.org/W2769352243"
+      ],
+      "rerank": [
+        "https://openalex.org/W4387724046",
+        "https://openalex.org/W7125384463",
+        "https://openalex.org/W4415796158",
+        "https://openalex.org/W4305008697",
+        "https://openalex.org/W4388776291",
+        "https://openalex.org/W2769352243",
+        "https://openalex.org/W4416159251",
+        "https://openalex.org/W4415084941",
+        "https://openalex.org/W4416243480",
+        "https://openalex.org/W4416075905",
+        "https://openalex.org/W4417171351",
+        "https://openalex.org/W4399115958",
+        "https://openalex.org/W7112746432",
+        "https://openalex.org/W7154505312",
+        "https://openalex.org/W4308791833",
+        "https://openalex.org/W7160989147",
+        "https://openalex.org/W7225809904",
+        "https://openalex.org/W4362598068",
+        "https://openalex.org/W7127379404",
+        "https://openalex.org/W4415797144",
+        "https://openalex.org/W7235819228",
+        "https://openalex.org/W3215520958",
+        "https://openalex.org/W3174726724",
+        "https://openalex.org/W4399061473",
+        "https://openalex.org/W7197040720",
+        "https://openalex.org/W7161575958",
+        "https://openalex.org/W4403444422",
+        "https://openalex.org/W3163120468",
+        "https://openalex.org/W3203211567",
+        "https://openalex.org/W4402670436",
+        "https://openalex.org/W4402627295",
+        "https://openalex.org/W7151514493",
+        "https://openalex.org/W4403364061",
+        "https://openalex.org/W4415097104",
+        "https://openalex.org/W7172027924",
+        "https://openalex.org/W7240551219",
+        "https://openalex.org/W3034272812",
+        "https://openalex.org/W4405172804",
+        "https://openalex.org/W4399655971",
+        "https://openalex.org/W3034340181",
+        "https://openalex.org/W4417474428",
+        "https://openalex.org/W4378771677",
+        "https://openalex.org/W3125166688",
+        "https://openalex.org/W2119717200",
+        "https://openalex.org/W3003412008",
+        "https://openalex.org/W4390873645",
+        "https://openalex.org/W3197022418",
+        "https://openalex.org/W4323112125",
+        "https://openalex.org/W2103496339",
+        "https://openalex.org/W4362679054",
+        "https://openalex.org/W4399114679",
+        "https://openalex.org/W7133241329",
+        "https://openalex.org/W3040538742",
+        "https://openalex.org/W1966678693",
+        "https://openalex.org/W4403443667",
+        "https://openalex.org/W4402955063",
+        "https://openalex.org/W2036656440",
+        "https://openalex.org/W41330591",
+        "https://openalex.org/W2107139863",
+        "https://openalex.org/W2062183687",
+        "https://openalex.org/W2004915807",
+        "https://openalex.org/W1557899381",
+        "https://openalex.org/W2060270693",
+        "https://openalex.org/W2201581102",
+        "https://openalex.org/W2017205387"
+      ]
+    },
+    "candidate_index": {
+      "https://openalex.org/W4387724046": {
+        "title": "When can transformers reason with abstract symbols?",
+        "year": 2024
+      },
+      "https://openalex.org/W4378771677": {
+        "title": "Representation Learning on Hyper-Relational and Numeric Knowledge Graphs with Transformers",
+        "year": 2023
+      },
+      "https://openalex.org/W4402627295": {
+        "title": "Generalization of CNNs on Relational Reasoning With Bar Charts",
+        "year": 2024
+      },
+      "https://openalex.org/W7172027924": {
+        "title": "Stepwise Sudoku Reasoning Training using Transformers",
+        "year": 2026
+      },
+      "https://openalex.org/W4308791833": {
+        "title": "Improving embedded knowledge graph multi-hop question answering by introducing relational chain reasoning",
+        "year": 2022
+      },
+      "https://openalex.org/W4417171351": {
+        "title": "Grokking in the Wild: Data Augmentation for Real-World Multi-Hop Reasoning with Transformers",
+        "year": 2025
+      },
+      "https://openalex.org/W4399061473": {
+        "title": "MLPs Learn In-Context on Regression and Classification Tasks",
+        "year": 2025
+      },
+      "https://openalex.org/W7151514493": {
+        "title": "Spatial Relational Reasoning in Machine Learning : Deep Learning and Graph Clustering",
+        "year": 2022
+      },
+      "https://openalex.org/W3003412008": {
+        "title": "Evaluating the progress of deep learning for visual relational concepts",
+        "year": 2021
+      },
+      "https://openalex.org/W7160989147": {
+        "title": "Geometric Factual Recall in Transformers",
+        "year": 2026
+      },
+      "https://openalex.org/W3040538742": {
+        "title": "Conditional Set Generation with Transformers",
+        "year": 2020
+      },
+      "https://openalex.org/W4403443667": {
+        "title": "SOLD: Slot Object-Centric Latent Dynamics Models for Relational Manipulation Learning from Pixels",
+        "year": 2025
+      },
+      "https://openalex.org/W3168547639": {
+        "title": "Graph Transformer Networks: Learning meta-path graphs to improve GNNs",
+        "year": 2022
+      },
+      "https://openalex.org/W4415332254": {
+        "title": "Limit Analysis for Symbolic Multi-step Reasoning Tasks with Information Propagation Rules Based on Transformers",
+        "year": 2025
+      },
+      "https://openalex.org/W4311787041": {
+        "title": "Spatial relational reasoning using graph neural networks: Learning representation, planning and search strategies",
+        "year": 2022
+      },
+      "https://openalex.org/W4319048465": {
+        "title": "Transformers Meet Directed Graphs",
+        "year": 2023
+      },
+      "https://openalex.org/W4396762144": {
+        "title": "Natural Language Reasoning, A Survey",
+        "year": 2024
+      },
+      "https://openalex.org/W4417308072": {
+        "title": "Robust Noise Attenuation via Adaptive Pooling of Transformer Outputs",
+        "year": 2025
+      },
+      "https://openalex.org/W2999089077": {
+        "title": "Progress in Neural NLP: Modeling, Learning, and Reasoning",
+        "year": 2020
+      },
+      "https://openalex.org/W3097981835": {
+        "title": "Structured Models for Vision-and-Language Reasoning",
+        "year": 2020
+      },
+      "https://openalex.org/W3217103056": {
+        "title": "Reinforced Neighborhood Selection Guided Multi-Relational Graph Neural Networks",
+        "year": 2021
+      },
+      "https://openalex.org/W4399794913": {
+        "title": "Learning Iterative Reasoning through Energy Diffusion",
+        "year": 2024
+      },
+      "https://openalex.org/W4415798283": {
+        "title": "How Far Can Transformers Reason? The Globality Barrier and Inductive Scratchpad",
+        "year": 2024
+      },
+      "https://openalex.org/W4313527261": {
+        "title": "More than Encoder: Introducing Transformer Decoder to Upsample",
+        "year": 2022
+      },
+      "https://openalex.org/W7220907191": {
+        "title": "The neuroscience of transformers",
+        "year": 2026
+      },
+      "https://openalex.org/W3166796161": {
+        "title": "Going Beyond Linear Transformers with Recurrent Fast Weight Programmers",
+        "year": 2021
+      },
+      "https://openalex.org/W4402671982": {
+        "title": "Do Large Language Models Latently Perform Multi-Hop Reasoning?",
+        "year": 2024
+      },
+      "https://openalex.org/W7166444597": {
+        "title": "S-AI-PTR: The Predicate Transformer",
+        "year": 2026
+      },
+      "https://openalex.org/W4403788025": {
+        "title": "Learning differentiable logic programs for abstract visual reasoning",
+        "year": 2024
+      },
+      "https://openalex.org/W7197023096": {
+        "title": "SPARTAN: A Sparse Transformer World Model Attending to What Matters",
+        "year": 2025
+      },
+      "https://openalex.org/W4382465817": {
+        "title": "A Data Source for Reasoning Embodied Agents",
+        "year": 2023
+      },
+      "https://openalex.org/W3197200122": {
+        "title": "The Sensory Neuron as a Transformer: Permutation-Invariant Neural Networks for Reinforcement Learning",
+        "year": 2021
+      },
+      "https://openalex.org/W4407800251": {
+        "title": "Optimizing Transformers Strategies for Efficiency and Scalability",
+        "year": 2025
+      },
+      "https://openalex.org/W3041689858": {
+        "title": "Beyond graph neural networks with lifted relational neural networks",
+        "year": 2021
+      },
+      "https://openalex.org/W2981470521": {
+        "title": "Geometry-aware Relational Exemplar Attention for Dense Captioning",
+        "year": 2019
+      },
+      "https://openalex.org/W4390873132": {
+        "title": "LogicSeg: Parsing Visual Semantics with Neural Logic Learning and Reasoning",
+        "year": 2023
+      },
+      "https://openalex.org/W4379087156": {
+        "title": "What and How does In-Context Learning Learn? Bayesian Model Averaging, Parameterization, and Generalization",
+        "year": 2025
+      },
+      "https://openalex.org/W4415154470": {
+        "title": "A Survey of Frontiers in LLM Reasoning: Inference Scaling, Learning to Reason, and Agentic Systems",
+        "year": 2025
+      },
+      "https://openalex.org/W4414483146": {
+        "title": "Transformers and other Attention-Based Algorithms for Biomedicine",
+        "year": 2025
+      },
+      "https://openalex.org/W7172115254": {
+        "title": "Beyond the Artifact Fallacy: AI as a Relational Milieu",
+        "year": 2026
+      },
+      "https://openalex.org/W4415797144": {
+        "title": "Understanding Transformer Reasoning Capabilities via Graph Algorithms",
+        "year": 2024
+      },
+      "https://openalex.org/W4399114679": {
+        "title": "Grokked Transformers are Implicit Reasoners: A Mechanistic Journey to the Edge of Generalization",
+        "year": 2024
+      },
+      "https://openalex.org/W4402670436": {
+        "title": "A Mechanistic Analysis of a Transformer Trained on a Symbolic Multi-Step Reasoning Task",
+        "year": 2024
+      },
+      "https://openalex.org/W3203211567": {
+        "title": "Reasoning with Transformer-based Models: Deep Learning, but Shallow Reasoning",
+        "year": 2021
+      },
+      "https://openalex.org/W4305008697": {
+        "title": "Relational Attention: Generalizing Transformers for Graph-Structured Tasks",
+        "year": 2023
+      },
+      "https://openalex.org/W3125166688": {
+        "title": "LIME: Learning Inductive Bias for Primitives of Mathematical Reasoning",
+        "year": 2021
+      },
+      "https://openalex.org/W4399655971": {
+        "title": "Transformers Provably Learn Sparse Token Selection While Fully-Connected Nets Cannot",
+        "year": 2024
+      },
+      "https://openalex.org/W4415097104": {
+        "title": "Relational Transformer: Toward Zero-Shot Foundation Models for Relational Data",
+        "year": 2026
+      },
+      "https://openalex.org/W4403444422": {
+        "title": "Transformers Provably Solve Parity Efficiently with Chain of Thought",
+        "year": 2025
+      },
+      "https://openalex.org/W4416159251": {
+        "title": "Transformers Provably Learn Chain-of-Thought Reasoning with Length Generalization",
+        "year": 2025
+      },
+      "https://openalex.org/W4417474428": {
+        "title": "Universal Reasoning Model",
+        "year": 2025
+      },
+      "https://openalex.org/W4362598068": {
+        "title": "Abstractors and relational cross-attention: An inductive bias for explicit relational reasoning in Transformers",
+        "year": 2024
+      },
+      "https://openalex.org/W4403364061": {
+        "title": "Can Transformers Reason Logically? A Study in SAT Solving",
+        "year": 2025
+      },
+      "https://openalex.org/W7125384463": {
+        "title": "Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data",
+        "year": 2026
+      },
+      "https://openalex.org/W4399115958": {
+        "title": "Disentangling and Integrating Relational and Sensory Information in Transformer Architectures",
+        "year": 2025
+      },
+      "https://openalex.org/W7112746432": {
+        "title": "Bypassing the Exponential Dependency: Looped Transformers Efficiently Learn In-context by Multi-step Gradient Descent",
+        "year": 2025
+      },
+      "https://openalex.org/W4416243480": {
+        "title": "Multi-head Transformers Provably Learn Symbolic Multi-step Reasoning via Gradient Descent",
+        "year": 2025
+      },
+      "https://openalex.org/W4416075905": {
+        "title": "Relational reasoning and inductive bias in transformers and large language models",
+        "year": 2025
+      },
+      "https://openalex.org/W2769352243": {
+        "title": "Recurrent Relational Networks for complex relational reasoning",
+        "year": 2017
+      },
+      "https://openalex.org/W7104387287": {
+        "title": "Teaching Transformers Causal Reasoning through Axiomatic Training",
+        "year": 2025
+      },
+      "https://openalex.org/W7235823562": {
+        "title": "Generalization Bound for a Shallow Transformer Trained Using Gradient Descent",
+        "year": 2026
+      },
+      "https://openalex.org/W7235819228": {
+        "title": "Representations and Computations in Transformers that Support Generalization on Structured Tasks",
+        "year": 2023
+      },
+      "https://openalex.org/W4415796158": {
+        "title": "Grokking of Implicit Reasoning in Transformers: A Mechanistic Journey to the Edge of Generalization",
+        "year": 2024
+      },
+      "https://openalex.org/W4415084941": {
+        "title": "Compositional Reasoning with Transformers, RNNs, and Chain of Thought",
+        "year": 2025
+      },
+      "https://openalex.org/W7197040720": {
+        "title": "Depth-Width Tradeoffs for Transformers on Graph Tasks",
+        "year": 2025
+      },
+      "https://openalex.org/W7240551219": {
+        "title": "Logic-first approach to efficient, verifiable reasoning in transformers and related architectures.",
+        "year": 2026
+      },
+      "https://openalex.org/W7225809904": {
+        "title": "Transformers Provably Learn Graph Search: Training Dynamics and the Exponential Power of Depth",
+        "year": 2026
+      },
+      "https://openalex.org/W7154505312": {
+        "title": "Do Transformers Use their Depth Adaptively? Evidence from a Relational Reasoning Task",
+        "year": 2026
+      },
+      "https://openalex.org/W7221815507": {
+        "title": "One-Layer Transformers Provably Learn In-Context K-Nearest Neighbor Prediction with Chain-of-Thought",
+        "year": 2026
+      },
+      "https://openalex.org/W7140325881": {
+        "title": "Transformers Trained via Gradient Descent Can Provably Learn a Class of Teacher Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7168570964": {
+        "title": "Do Transformers Learn What Theory Predicts? Knowledge Representation-Guided Mechanistic Verification via Causal Abstraction",
+        "year": 2026
+      },
+      "https://openalex.org/W2898676037": {
+        "title": "Multi-layer Relation Networks",
+        "year": 2018
+      },
+      "https://openalex.org/W4406634227": {
+        "title": "Learning to Reason with Transformers via Search Inductive Biases: A Proposal",
+        "year": 2025
+      },
+      "https://openalex.org/W4415749108": {
+        "title": "Aligning transformer circuit mechanisms to neural representations in relational reasoning",
+        "year": 2025
+      },
+      "https://openalex.org/W2961217533": {
+        "title": "Multi-layer relation networks for relational reasoning",
+        "year": 2019
+      },
+      "https://openalex.org/W7214743270": {
+        "title": "Beyond the Training Horizon: Mechanisms and Limits of Length Generalization in Looped Transformers",
+        "year": 2026
+      },
+      "https://openalex.org/W7223260751": {
+        "title": "Transformers with CoT Discover Heavy-Ball Acceleration Through Training",
+        "year": 2026
+      },
+      "https://openalex.org/W7161575958": {
+        "title": "Transformers & Deep Learning Architectures: A Comprehensive Survey",
+        "year": 2026
+      },
+      "https://openalex.org/W7214757676": {
+        "title": "Ceiling of a Task: When Can a Transformer Succeed Without Its Chain of Thought?",
+        "year": 2026
+      },
+      "https://openalex.org/W4388776291": {
+        "title": "Relphormer: Relational Graph Transformer for Knowledge Graph Representations",
+        "year": 2023
+      },
+      "https://openalex.org/W3197022418": {
+        "title": "Heterogeneity-Aware Twitter Bot Detection with Relational Graph Transformers",
+        "year": 2022
+      },
+      "https://openalex.org/W4405172804": {
+        "title": "Tabular Transformers Meet Relational Databases",
+        "year": 2025
+      },
+      "https://openalex.org/W4402955063": {
+        "title": "ReKep: Spatio-Temporal Reasoning of Relational Keypoint Constraints for Robotic Manipulation",
+        "year": 2025
+      },
+      "https://openalex.org/W7127379404": {
+        "title": "Emergent Analogical Reasoning in Transformers",
+        "year": 2026
+      },
+      "https://openalex.org/W3034272812": {
+        "title": "Relational reasoning and generalization using nonsymbolic neural networks.",
+        "year": 2023
+      },
+      "https://openalex.org/W4390873645": {
+        "title": "RLIPv2: Fast Scaling of Relational Language-Image Pre-training",
+        "year": 2023
+      },
+      "https://openalex.org/W4312370960": {
+        "title": "Semantic Novelty Detection via Relational Reasoning",
+        "year": 2022
+      },
+      "https://openalex.org/W3034642726": {
+        "title": "Extrapolatable Relational Reasoning With Comparators in Low-Dimensional Manifolds",
+        "year": 2020
+      },
+      "https://openalex.org/W4416020962": {
+        "title": "How do Transformers Learn Implicit Reasoning?",
+        "year": 2025
+      },
+      "https://openalex.org/W3147788876": {
+        "title": "VisQA: X-raying Vision and Language Reasoning in Transformers",
+        "year": 2021
+      },
+      "https://openalex.org/W4403748100": {
+        "title": "KnowFormer: Revisiting Transformers for Knowledge Graph Reasoning",
+        "year": 2024
+      },
+      "https://openalex.org/W3214326397": {
+        "title": "PTR: A Benchmark for Part-based Conceptual, Relational, and Physical Reasoning",
+        "year": 2021
+      },
+      "https://openalex.org/W3171649327": {
+        "title": "A survey of transformers",
+        "year": 2022
+      },
+      "https://openalex.org/W4408301094": {
+        "title": "Unraveling the geometry of visual relational reasoning",
+        "year": 2026
+      },
+      "https://openalex.org/W4393148220": {
+        "title": "EarthVQA: Towards Queryable Earth via Relational Reasoning-Based Remote Sensing Visual Question Answering",
+        "year": 2024
+      },
+      "https://openalex.org/W4407877639": {
+        "title": "Advanced Hybrid Reasoning and Transfer Learning on Multimodal Data with Transformers",
+        "year": 2025
+      },
+      "https://openalex.org/W4415785164": {
+        "title": "Spatiotemporal Graph Networks for Relational Reasoning in Campus Infrastructure Management",
+        "year": 2025
+      },
+      "https://openalex.org/W7167358582": {
+        "title": "Complementary frontoparietal and corticothalamic contributions to relational reasoning",
+        "year": 2026
+      },
+      "https://openalex.org/W3202698164": {
+        "title": "Multiscale Vision Transformers",
+        "year": 2021
+      },
+      "https://openalex.org/W4226512186": {
+        "title": "A Survey of Visual Transformers",
+        "year": 2023
+      },
+      "https://openalex.org/W3215520958": {
+        "title": "Recurrent Vision Transformer for Solving Visual Reasoning Problems",
+        "year": 2022
+      },
+      "https://openalex.org/W4283793025": {
+        "title": "Pushing the Limits of Rule Reasoning in Transformers through Natural Language Satisfiability",
+        "year": 2022
+      },
+      "https://openalex.org/W4310390625": {
+        "title": "Transformers for Tabular Data Representation: A Survey of Models and Applications",
+        "year": 2023
+      },
+      "https://openalex.org/W4411245202": {
+        "title": "HR-RCNN: Hierarchical Relational Reasoning for Object Detection",
+        "year": 2021
+      },
+      "https://openalex.org/W7196935571": {
+        "title": "When No Paths Lead to Rome: Benchmarking Systematic Neural Relational Reasoning",
+        "year": 2025
+      },
+      "https://openalex.org/W4226276812": {
+        "title": "Recurrent Vision Transformer for Solving Visual Reasoning Problems",
+        "year": 2021
+      },
+      "https://openalex.org/W7236546614": {
+        "title": "ReCogLab: a framework testing relational reasoning & cognitive hypotheses on LLMs",
+        "year": 2025
+      },
+      "https://openalex.org/W4290944058": {
+        "title": "Mask and Reason: Pre-Training Knowledge Graph Transformers for Complex Logical Queries",
+        "year": 2022
+      },
+      "https://openalex.org/W7241587799": {
+        "title": "IntelliDocFormer: An Extended LayoutLMv3 Architecture with Graph-Based Relational Reasoning and Document-Type-Aware Multimodal Fusion",
+        "year": 2026
+      },
+      "https://openalex.org/W7152665339": {
+        "title": "Transformer See, Transformer Do: Copying as an Intermediate Step in Learning Analogical Reasoning",
+        "year": 2026
+      },
+      "https://openalex.org/W2805516822": {
+        "title": "Relational inductive biases, deep learning, and graph networks",
+        "year": 2018
+      },
+      "https://openalex.org/W7116087444": {
+        "title": "Attention as Binding: A Vector-Symbolic Perspective on Transformer Reasoning",
+        "year": 2025
+      },
+      "https://openalex.org/W3034340181": {
+        "title": "Train Big, Then Compress: Rethinking Model Size for Efficient Training and Inference of Transformers",
+        "year": 2020
+      },
+      "https://openalex.org/W7133241329": {
+        "title": "Representational Strengths and Limitations of Transformers",
+        "year": 2023
+      },
+      "https://openalex.org/W4323112125": {
+        "title": "Learning to Grow Pretrained Models for Efficient Transformer Training",
+        "year": 2023
+      },
+      "https://openalex.org/W3174726724": {
+        "title": "Optimizing Deeper Transformers on Small Datasets",
+        "year": 2021
+      },
+      "https://openalex.org/W4362679054": {
+        "title": "Effective Theory of Transformers at Initialization",
+        "year": 2023
+      },
+      "https://openalex.org/W3163120468": {
+        "title": "Which transformer architecture fits my data? A vocabulary bottleneck in self-attention",
+        "year": 2021
+      },
+      "https://openalex.org/W4385935518": {
+        "title": "Composable Function-preserving Expansions for Transformer Architectures",
+        "year": 2023
+      },
+      "https://openalex.org/W4302011654": {
+        "title": "Wide Attention Is The Way Forward For Transformers?",
+        "year": 2022
+      },
+      "https://openalex.org/W4415798219": {
+        "title": "Separations in the Representational Capabilities of Transformers and Recurrent Architectures",
+        "year": 2024
+      },
+      "https://openalex.org/W7207058747": {
+        "title": "Large language models understanding transformer architectures",
+        "year": null
+      },
+      "https://openalex.org/W4415085892": {
+        "title": "Depth-Width tradeoffs in Algorithmic Reasoning of Graph Tasks with Transformers",
+        "year": 2025
+      },
+      "https://openalex.org/W4389519173": {
+        "title": "Exploring Transformers as Compact, Data-efficient Language Models",
+        "year": 2023
+      },
+      "https://openalex.org/W7211959126": {
+        "title": "Revisiting Transformers Architecture for Time Series",
+        "year": 2024
+      },
+      "https://openalex.org/W4417284721": {
+        "title": "When Do Transformers Outperform Feedforward and Recurrent Networks? A Statistical Perspective",
+        "year": 2025
+      },
+      "https://openalex.org/W7167789682": {
+        "title": "Architecture Is the Verb: Three Timescales of Spectral Organization in Transformer Networks",
+        "year": 2026
+      },
+      "https://openalex.org/W7156848162": {
+        "title": "Precise Verification of Transformers through ReLU-Catalyzed Abstraction Refinement",
+        "year": 2026
+      },
+      "https://openalex.org/W7165054551": {
+        "title": "Variable-Width Transformers",
+        "year": 2026
+      },
+      "https://openalex.org/W7171438465": {
+        "title": "Transformer-CNN Datasets",
+        "year": 2026
+      },
+      "https://openalex.org/W7204533024": {
+        "title": "Transformers Speak Base-2: Attention Training and the Existential Theory of (R, 2 x )",
+        "year": 2026
+      },
+      "https://openalex.org/W7223876902": {
+        "title": "How Much Information Can We Fit inside a Transformer?",
+        "year": 2026
+      },
+      "https://openalex.org/W7168098423": {
+        "title": "Source data for Architecture, training and execution organize Transformer computation",
+        "year": 2026
+      },
+      "https://openalex.org/W7126255399": {
+        "title": "The Depth Delusion: Why Transformers Should Be Wider, Not Deeper",
+        "year": 2026
+      },
+      "https://openalex.org/W3212392210": {
+        "title": "Model weights for interpreting transformers on mathematics dataset",
+        "year": 2020
+      },
+      "https://openalex.org/W4417452286": {
+        "title": "From Small to Large: Generalization Bounds for Transformers on Variable-Size Inputs",
+        "year": 2025
+      },
+      "https://openalex.org/W2103496339": {
+        "title": "Approximation by superpositions of a sigmoidal function",
+        "year": 1989
+      },
+      "https://openalex.org/W2119717200": {
+        "title": "Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning",
+        "year": 1992
+      },
+      "https://openalex.org/W2201581102": {
+        "title": "Prioritized Experience Replay",
+        "year": 2015
+      },
+      "https://openalex.org/W2004915807": {
+        "title": "Feature selection, L 1 vs. L 2 regularization, and rotational invariance",
+        "year": 2004
+      },
+      "https://openalex.org/W2062183687": {
+        "title": "Physical Symbol Systems*",
+        "year": 1980
+      },
+      "https://openalex.org/W2060270693": {
+        "title": "Parity, circuits, and the polynomial-time hierarchy",
+        "year": 1984
+      },
+      "https://openalex.org/W1557899381": {
+        "title": "A Primer of Real Analytic Functions",
+        "year": 2002
+      },
+      "https://openalex.org/W2036656440": {
+        "title": "∑11-Formulae on finite structures",
+        "year": 1983
+      },
+      "https://openalex.org/W2017205387": {
+        "title": "A taxonomy of problems with fast parallel algorithms",
+        "year": 1985
+      },
+      "https://openalex.org/W41330591": {
+        "title": "Introduction to Circuit Complexity: A Uniform Approach",
+        "year": 1999
+      },
+      "https://openalex.org/W1966678693": {
+        "title": "Rethinking Eliminative Connectionism",
+        "year": 1998
+      },
+      "https://openalex.org/W2107139863": {
+        "title": "Indirection and symbol-like processing in the prefrontal cortex and basal ganglia",
+        "year": 2013
+      },
+      "https://openalex.org/W7133217671": {
+        "title": "Transformers learn to implement preconditioned gradient descent for in-context learning",
+        "year": 2023
+      },
+      "https://openalex.org/W3006064982": {
+        "title": "Implicit Bias of Gradient Descent for Wide Two-layer Neural Networks Trained with the Logistic Loss",
+        "year": 2020
+      },
+      "https://openalex.org/W2975935587": {
+        "title": "Polylogarithmic width suffices for gradient descent to achieve arbitrarily small test error with shallow ReLU networks",
+        "year": 2020
+      },
+      "https://openalex.org/W4416112225": {
+        "title": "A Little Depth Goes a Long Way: The Expressive Power of Log-Depth Transformers",
+        "year": 2025
+      },
+      "https://openalex.org/W2944082518": {
+        "title": "The Effect of Network Width on Stochastic Gradient Descent and Generalization: an Empirical Study",
+        "year": 2019
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": true,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T04:05:36.182032+00:00",
+      "step": "retrieve",
+      "message": "0 papers from arXiv",
+      "query": "transformers learn relational reasoning gradient descent wide enough",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:05:38.041745+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "transformers learn relational reasoning gradient descent wide enough",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:05:41.758624+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Which paper first proved that wide-enough transformer architectures trained with gradient methods on enough data would learn to solve relational reasoning tasks?",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:05:42.744772+00:00",
+      "step": "retrieve",
+      "message": "0 papers from arXiv",
+      "query": "transformers relational reasoning training data size wide architectures",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:05:45.498571+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "transformers relational reasoning training data size wide architectures",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:05:48.121988+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "transformers relational reasoning training data size wide architectures",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T04:06:16.261895+00:00",
+      "step": "rank",
+      "message": "Ranked 63 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:06:17.829196+00:00",
+      "step": "citations",
+      "message": "Explored 12 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T04:06:20.970575+00:00",
+      "step": "rank",
+      "message": "Ranked 65 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:06:20.987263+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T04:06:31.442293+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T04:06:41.168609+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T04:06:46.843473+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 1 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T04:06:50.160318+00:00",
+      "step": "repair",
+      "message": "Targeted a criterion with no supported match: considers the effect of network width and data size",
+      "query": "transformers learn relational reasoning gradient descent wide enough considers the effect of network width and data size",
+      "candidates": 40
+    },
+    {
+      "at": "2026-12-05T04:06:53.986998+00:00",
+      "step": "rank",
+      "message": "Ranked 65 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T04:06:53.997100+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T04:06:54.009614+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T04:06:54.019133+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T04:06:54.031155+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 5 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T04:06:54.058811+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T04:06:54.071835+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 78.84
+    }
+  ],
+  "feedback": {},
+  "task_id": "litsearch-579",
+  "elapsed_seconds": 84.3
+}

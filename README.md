@@ -4,7 +4,7 @@ Search arXiv and OpenAlex, then read and compare papers with page-cited AI analy
 
 **Live app:** https://papertrail-production-da48fd85.up.railway.app
 
-[Watch the silent feature tour](docs/PaperTrail-Feature-Tour.mp4) · [Historical pilot report (25 November)](docs/PaperTrail-Research-Report.pdf)
+[Watch the silent feature tour](docs/PaperTrail-Feature-Tour.mp4) · [Current research report](docs/PaperTrail-Research-Report.pdf) · [Speaking script](docs/PaperTrail-Presentation-Script.txt) · [Historical pilot report](docs/archive/PaperTrail-Pilot-2026-11-25.pdf)
 
 ## What works
 
@@ -14,9 +14,11 @@ Search arXiv and OpenAlex, then read and compare papers with page-cited AI analy
 - Per-paper criterion ledger: supported, contradicted, or uncertain. Non-uncertain judgments require an exact source quote found independently in the supplied metadata.
 - Criteria-first results, source quotation inspector, actual reference links, discovery trace, and JSON/CSV/BibTeX exports.
 - Select up to four papers for saved analyses: plain-English explanations, method comparisons, datasets, results and limitations. Each finding needs a checked source quote and an actual PDF page or an abstract reference.
-- Separate workspaces, saved analyses, durable PostgreSQL in production and SQLite locally. Settings provide day/night mode and an optional private access-file transfer.
+- A page-grounded eligibility audit compares original abstract checks with PDF evidence, preserves counter-evidence and uncertainty, and exports saved decision notes.
+- An explicit **Search goal** control separates specific-paper anchoring from topical discovery. Automatic intent switching was tested and rejected after a frozen extension regression.
+- Separate workspaces, private PDF storage, saved analyses, durable PostgreSQL in production and SQLite locally. Settings provide day/night mode and an optional private access-file transfer.
 
-Analysis reads bounded excerpts from available **arXiv PDFs**, with page citations. Other papers use explicitly labelled abstracts. Source matching checks attribution, not logical entailment. Uploaded private PDFs are not supported in this version. No overall superiority over Google Scholar or Asta is claimed. The pilot findings and comparison limitations are documented under `docs/` and `evaluation/`.
+Analysis reads bounded excerpts from available **arXiv PDFs**, with page citations. Other papers use explicitly labelled abstracts. Source matching checks attribution, not logical entailment. Private text-based PDFs can be uploaded to the workspace (20 MB each, up to 20 stored PDFs); select up to four for analysis. Image-only scans require external OCR. No overall superiority over Google Scholar or Asta is claimed. The pilot findings and comparison limitations are documented under `docs/` and `evaluation/`.
 
 ## Models
 
@@ -116,9 +118,28 @@ Inspired by the user's original Automated-Literature-Review-with-Multi-Agent-AI 
 
 - arXiv uses the official HTTPS equivalent of `http://export.arxiv.org/api/query`. Atom metadata is parsed into the same deduplicated candidate pool as OpenAlex.
 - All arXiv network access is serialized with at least 3.1 seconds between requests. Search metadata is cached for 24 hours, readable PDF text for 14 days; temporary provider failures respect Retry-After and can use a labelled older search cache. No claim of unlimited or 429-free API access is made.
-- Hosted requests are serialized, paced and cached; failed models cool down before fallback. Neural query/document scores are also cached, so citation expansion can reuse previous inference.
+- Hosted requests are serialized, paced at a configurable 15-second minimum by default, and cached; failed models cool down before fallback. Neural query/document scores are also cached, so citation expansion can reuse previous inference.
 - Reading is bounded to 20 MB and 60 extracted pages per PDF. Up to 48,000 characters per selected paper enter analysis, prioritizing experiments and retaining page boundaries. Image-only documents fall back to metadata.
 - Analyses are workspace-isolated background jobs. Source quotations are independently matched to the selected paper text; incorrect passage labels are repaired only when an exact source passage is found. Cross-paper claims require evidence from at least two papers.
 - Existing PostgreSQL tables are preserved; startup adds the `analyses` table. Use one app worker/replica for process-local queues and provider pacing.
 
-Primary API documentation: https://info.arxiv.org/help/api/user-manual.html ; https://info.arxiv.org/help/api/tou.html . The November report and eight-query benchmark describe the earlier implementation and do not evaluate the December PDF-analysis upgrade. A wider independent comparison is still needed before claiming superiority over Google Scholar.
+Primary API documentation: https://info.arxiv.org/help/api/user-manual.html ; https://info.arxiv.org/help/api/tou.html . The archived November pilot describes the earlier implementation. The current six-page report and `evaluation/december/` preserve new cross-system observations, a frozen official LitSearch extension, a paired abstract/PDF audit study, and a rejected automatic-ranking experiment. These small studies do not establish overall superiority over Scholar or Asta.
+
+## December 5 review and reproduction
+
+The supplied brief was rechecked criterion by criterion; see `docs/acceptance-review.md`. The updated report has six main pages plus references. The silent MP4 is five minutes; the separate speaking script follows its timestamps.
+
+```powershell
+python -m pytest -q
+python -m evaluation.december_metrics
+python -m evaluation.december_metrics --extension
+python -m evaluation.ranking_policy_replay
+# Fresh API/inference runs require your own keys and a running local API:
+python -m evaluation.run_december
+python -m evaluation.run_december --extension
+python -m evaluation.run_audit_study
+```
+
+Frozen search outputs are preserved and runners skip existing files. To obtain genuinely new runs, copy the protocol and runner to a separate evaluation directory; do not overwrite first observations. All Scholar/Asta observations were collected through their visible UIs. Scholar receives expert keyword queries and explicit year controls. The official extension includes one empty gold title: that task remains in the observations but is excluded from every system's exact-title metric denominator. No independent human relevance study or human time-saving study is claimed.
+
+PDF contents are stored in the account-controlled database and require workspace authorization for download. Selected excerpts are sent to the configured hosted AI provider when analysis is requested. Source matching checks normalized quotation attribution, not entailment or research validity. The app does not execute instructions embedded in papers.

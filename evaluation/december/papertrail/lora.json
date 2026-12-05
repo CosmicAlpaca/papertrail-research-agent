@@ -1,0 +1,3442 @@
+{
+  "id": "9796b0e1-bae2-424d-9705-f9115c850a8d",
+  "created_at": "2026-12-05T03:41:56.967770+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?",
+      "queries": [
+        "low rank adaptation large language models freezing weights",
+        "LoRA Low Rank Adaptation of Large Language Models"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "Introduces low-rank adaptation for large language models"
+        },
+        {
+          "id": "c2",
+          "text": "Freezes pretrained model weights during adaptation"
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "gemini-3.6-flash"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://arxiv.org/abs/2106.09685",
+        "arxiv_id": "2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "abstract": "An important paradigm of natural language processing consists of large-scale pre-training on general domain data and adaptation to particular tasks or domains. As we pre-train larger models, full fine-tuning, which retrains all model parameters, becomes less feasible. Using GPT-3 175B as an example -- deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive. We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks. Compared to GPT-3 175B fine-tuned with Adam, LoRA can reduce the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times. LoRA performs on-par or better than fine-tuning in model quality on RoBERTa, DeBERTa, GPT-2, and GPT-3, despite having fewer trainable parameters, a higher training throughput, and, unlike adapters, no additional inference latency. We also provide an empirical investigation into rank-deficiency in language model adaptation, which sheds light on the efficacy of LoRA. We release a package that facilitates the integration of LoRA with PyTorch models and provide our implementations and model checkpoints for RoBERTa, DeBERTa, and GPT-2 at https://github.com/microsoft/LoRA.",
+        "year": 2021,
+        "published": "2021-06-17T17:37:18Z",
+        "authors": [
+          "Edward J. Hu",
+          "Yelong Shen",
+          "Phillip Wallis",
+          "Zeyuan Allen-Zhu",
+          "Yuanzhi Li",
+          "Shean Wang",
+          "Lu Wang",
+          "Weizhu Chen"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2106.09685",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2106.09685",
+        "pdf_url": "https://arxiv.org/pdf/2106.09685",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W131533222",
+          "https://openalex.org/W1967077133",
+          "https://openalex.org/W2058641082",
+          "https://openalex.org/W2090958120",
+          "https://openalex.org/W2103972604",
+          "https://openalex.org/W2117130368",
+          "https://openalex.org/W2126017757",
+          "https://openalex.org/W2251939518",
+          "https://openalex.org/W2268788034",
+          "https://openalex.org/W2394882406",
+          "https://openalex.org/W2607892599",
+          "https://openalex.org/W2616957565",
+          "https://openalex.org/W2732004306",
+          "https://openalex.org/W2739351760",
+          "https://openalex.org/W2751448157",
+          "https://openalex.org/W2785533664",
+          "https://openalex.org/W2786660442",
+          "https://openalex.org/W2789048837",
+          "https://openalex.org/W2799054028",
+          "https://openalex.org/W2806120502",
+          "https://openalex.org/W2886067286",
+          "https://openalex.org/W2888867175",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2899748887",
+          "https://openalex.org/W2908510526",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2945404573",
+          "https://openalex.org/W2949960976",
+          "https://openalex.org/W2950967261",
+          "https://openalex.org/W2952899695",
+          "https://openalex.org/W2963323070",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2973727699",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W2989743967",
+          "https://openalex.org/W2990704537",
+          "https://openalex.org/W3023528699",
+          "https://openalex.org/W3028525609",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3037180580"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: low rank adaptation large language models freezing weights",
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?",
+          "arXiv: LoRA Low Rank Adaptation of Large Language Models",
+          "keyword: LoRA Low Rank Adaptation of Large Language Models",
+          "semantic: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "We propose Low-Rank Adaptation, or LoRA",
+            "quote_verified": true,
+            "reason": "The abstract explicitly proposes Low-Rank Adaptation (LoRA) for large language models."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "freezes the pre-trained model weights",
+            "quote_verified": true,
+            "reason": "The abstract explicitly states that LoRA freezes the pre-trained model weights during adaptation."
+          }
+        ],
+        "rrf": 0.0819672131147541,
+        "aliases": [
+          "https://arxiv.org/abs/2106.09685",
+          "https://openalex.org/W3168867926"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.87308,
+        "score": 2.87308
+      },
+      {
+        "id": "https://openalex.org/W7204496765",
+        "title": "Low-Rank Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models",
+        "doi": "https://doi.org/10.54254/2753-8818/2026.36279",
+        "year": 2026,
+        "abstract": "Modern natural language systems rely on large language models, whose sheer size makes full fine-tuning costly in computation, graphics processing unit (GPU) memory, and storage. Low-rank adaptation (LoRA) sidesteps most of that cost. It keeps the pre-trained weights frozen and captures each task-specific change as the product of two smaller matrices, so adapting a model reduces to a low-rank decomposition. This review covers LoRA and its main variants and pays particular attention to the linear algebra behind them. It first explains why the low intrinsic dimension of fine-tuning makes low-rank updates effective, then compares the major variants: quantized LoRA (QLoRA), quantization-aware LoRA (QA-LoRA), adaptive low-rank adaptation (AdaLoRA), sparse low-rank adaptation (SoRA), and weight-decomposed low-rank adaptation (DoRA). Across published studies, these methods come close to full fine-tuning accuracy while updating well under one percent of a model's parameters in some settings. For reference, LoRA cuts the trainable parameter count of Generative Pre-trained Transformer 3 (GPT-3) by four orders of magnitude, and QLoRA brings a 65-billion-parameter model within the memory of one 48 GB card. Open problems remain in choosing the rank, comparing results across studies, limiting quantization loss, and combining multiple adapters without interference. Ultimately, an established piece of linear algebra, approximating high-dimensional objects in low-dimensional subspaces, is what keeps the adaptation of very large models affordable.",
+        "authors": [
+          "Shicheng Wei"
+        ],
+        "venue": "Theoretical and Natural Science",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.54254/2753-8818/2026.36279",
+        "pdf_url": "https://tns.ewapub.com/article/view/36279.pdf",
+        "references": [
+          "https://openalex.org/W4392240262",
+          "https://openalex.org/W4396611057",
+          "https://openalex.org/W4399422592",
+          "https://openalex.org/W4402348202",
+          "https://openalex.org/W4403753254",
+          "https://openalex.org/W4405842131",
+          "https://openalex.org/W4408578788",
+          "https://openalex.org/W7133233472"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: low rank adaptation large language models freezing weights",
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?",
+          "semantic: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "It keeps the pre-trained weights frozen",
+            "quote_verified": true,
+            "reason": "The abstract explicitly states that the method keeps pre-trained weights frozen during adaptation."
+          }
+        ],
+        "rrf": 0.03694841979725701,
+        "aliases": [
+          "https://openalex.org/W7204496765"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.96607,
+        "score": 2.96607
+      },
+      {
+        "id": "https://openalex.org/W7166843255",
+        "title": "TLoRA: Task-aware Low Rank Adaptation of Large Language Models",
+        "doi": "https://doi.org/10.18653/v1/2026.acl-long.1348",
+        "year": 2026,
+        "abstract": "Low-Rank Adaptation (LoRA) has become a widely adopted parameter-efficient fine-tuning method for large language models, with its effectiveness largely influenced by the allocation of ranks and scaling factors, as well as initialization. Existing LoRA variants typically address only one of these factors, often at the cost of increased training complexity or reduced practical efficiency. In this work, we present Task-aware Low-Rank Adaptation (TLoRA), a unified framework that jointly optimizes initialization and resource allocation at the outset of training. TLoRA introduces a data-driven initialization strategy that aligns the LoRA $A$ matrix with task-relevant subspaces by performing singular value decomposition on the product of pre-trained weights and input activation covariance. After this, the $A$ matrix is frozen, and only the $B$ matrix is trained. Furthermore, TLoRA employs a sensitivity-based importance metric to adaptively allocate ranks and scaling factors across layers under a fixed parameter budget. We conduct extensive experiments that demonstrate TLoRA consistently performs excellently across various tasks, including natural language understanding, commonsense reasoning, math reasoning, code generation, and chat generation, while significantly reducing the number of trainable parameters. Our code are available at https://github.com/Rambo-Yi/TLora/tree/main",
+        "authors": [
+          "Weicheng Lin",
+          "Yi Zhang",
+          "Jiawei Dang",
+          "Liang-Jie Zhang"
+        ],
+        "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+        "citations": 5,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2026.acl-long.1348",
+        "pdf_url": "https://aclanthology.org/2026.acl-long.1348.pdf",
+        "references": [
+          "https://openalex.org/W131533222",
+          "https://openalex.org/W2251939518",
+          "https://openalex.org/W2785533664",
+          "https://openalex.org/W2799054028",
+          "https://openalex.org/W2806120502",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W3023528699",
+          "https://openalex.org/W3094491777",
+          "https://openalex.org/W3118216348",
+          "https://openalex.org/W3134642945",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3176647794",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3195140297",
+          "https://openalex.org/W3205270560",
+          "https://openalex.org/W4283700140",
+          "https://openalex.org/W4322766882",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4330338093",
+          "https://openalex.org/W4367000491",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385681736",
+          "https://openalex.org/W4386566659",
+          "https://openalex.org/W4387561528",
+          "https://openalex.org/W4389524317",
+          "https://openalex.org/W4391871574",
+          "https://openalex.org/W4391988255",
+          "https://openalex.org/W4392270483",
+          "https://openalex.org/W4397028161",
+          "https://openalex.org/W4399405802",
+          "https://openalex.org/W4401306886",
+          "https://openalex.org/W4402683806",
+          "https://openalex.org/W4404318809",
+          "https://openalex.org/W4411120613",
+          "https://openalex.org/W4414281281",
+          "https://openalex.org/W4415795259"
+        ],
+        "arxiv_id": "2604.18124",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: low rank adaptation large language models freezing weights",
+          "arXiv: LoRA Low Rank Adaptation of Large Language Models",
+          "semantic: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.0504273878802368,
+        "aliases": [
+          "https://openalex.org/W7166843255",
+          "https://arxiv.org/abs/2604.18124",
+          "https://openalex.org/W7169099465"
+        ],
+        "sources": [
+          "OpenAlex",
+          "arXiv"
+        ],
+        "neural_score": 2.80175,
+        "score": 2.80175
+      },
+      {
+        "id": "https://openalex.org/W7138097978",
+        "title": "SALR: Sparsity-Aware Low-Rank Representation for Efficient Fine-Tuning of Large Language Models",
+        "doi": "https://doi.org/10.1609/aaai.v40i33.40062",
+        "year": 2026,
+        "abstract": "Adapting large pre-trained language models to downstream tasks often entails fine-tuning millions of parameters or deploying costly dense weight updates, which hinders their use in resource-constrained environments. Low-rank Adaptation (LoRA) reduces trainable parameters by factorizing weight updates, yet the underlying dense weights still impose high storage and computation costs. Magnitude-based pruning can yield sparse models but typically degrades LoRA’s performance when applied naively. In this paper, we introduce SALR (Sparsity-Aware Low-Rank Representation), a novel fine-tuning paradigm that unifies low-rank adaptation with sparse pruning under a rigorous mean-squared-error framework. We prove that statically pruning only the frozen base weights minimizes the pruning error bound, and we recover the discarded residual information via a truncated-SVD low-rank adapter, which provably reduces per-entry MSE by a factor of $(1 - r/\\min(d,k))$. To maximize hardware efficiency, we fuse multiple low-rank adapters into a single concatenated GEMM, and we adopt a bitmap-based encoding with a two-stage pipelined decoding+GEMM design to achieve true model compression and speedup. Empirically, SALR attains 50\\% sparsity on various LLMs while matching the performance of LoRA on GSM8K and MMLU, reduces model size by $2\\times$, and delivers up to a $1.7\\times$ inference speedup.",
+        "authors": [
+          "Longteng Zhang",
+          "Sen Wu",
+          "Shuai Hou",
+          "Zhengyu Qing",
+          "Zhuo Zheng",
+          "Danning Ke",
+          "Qihong Lin",
+          "Qiang Wang",
+          "Shaohuai Shi",
+          "Xiaowen Chu"
+        ],
+        "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "citations": 4,
+        "open_access": true,
+        "url": "https://doi.org/10.1609/aaai.v40i33.40062",
+        "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/40062/44023",
+        "references": [
+          "https://openalex.org/W2004026774",
+          "https://openalex.org/W2119144962",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4313484599",
+          "https://openalex.org/W4330338093",
+          "https://openalex.org/W4381586827",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385681736",
+          "https://openalex.org/W4387595586",
+          "https://openalex.org/W4389524317",
+          "https://openalex.org/W4389576338",
+          "https://openalex.org/W4390723197",
+          "https://openalex.org/W4391871574",
+          "https://openalex.org/W4394029298",
+          "https://openalex.org/W4396786590",
+          "https://openalex.org/W4399405802",
+          "https://openalex.org/W4401306886",
+          "https://openalex.org/W4402619439",
+          "https://openalex.org/W4406093146",
+          "https://openalex.org/W4407820731",
+          "https://openalex.org/W4408891420",
+          "https://openalex.org/W4412042418",
+          "https://openalex.org/W4414281281",
+          "https://openalex.org/W4414939355",
+          "https://openalex.org/W4415797461",
+          "https://openalex.org/W4417538708",
+          "https://openalex.org/W7103374186",
+          "https://openalex.org/W7133233472"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.022574508560558024,
+        "aliases": [
+          "https://openalex.org/W7138097978",
+          "https://openalex.org/W7128682521"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.72094,
+        "score": 2.72094
+      },
+      {
+        "id": "https://openalex.org/W7162301740",
+        "title": "Energy-Efficient Training of Large Language Models Through Sparse Attention and Low-Rank Adaptation (LoRA-S)",
+        "doi": "https://doi.org/10.66542/irjsrr.v2.i1.000022",
+        "year": 2026,
+        "abstract": "Large language models (LLMs) such as GPT and BERT have revolutionized natural language processing but impose enormous computational and energy costs due to their massive parameter sizes and quadratic attention complexity. This study introduces LoRA-S, a unified framework that combines Low-Rank Adaptation (LoRA) with sparse attention mechanisms to achieve energy-efficient and scaljournalable training of transformer-based LLMs. By freezing pretrained weights and injecting low-rank trainable matrices into attention and feed-forward layers, LoRA reduces the number of trainable parameters by over 90%, significantly lowering gradient computation and memory overhead. Simultaneously, sparse attention restricts token interactions to structured subsets, cutting attention-related FLOPs from 100 G to 7 G in WikiText-2 experiments. Comparative analysis across Full Fine-Tuning, LoRA, and LoRA-S demonstrates that LoRA-S achieves the lowest energy consumption of 22,380 J (6.22 Wh) while maintaining competitive task performance, with perplexity of 115.26 on WikiText-2 and sentiment classification accuracy of 73.90% on IMDB. Pareto frontier analysis confirms LoRA-S as an optimal trade-off between computational efficiency and predictive capability, enabling resource-constrained and eco-friendly model deployment. These results establish LoRA-S as a practical step toward Green AI, providing a novel, integrated approach to minimize FLOPs and parameter updates without substantially compromising LLM performance.",
+        "authors": [
+          "Anjani Kumar Tiwari",
+          "Pawar Harish"
+        ],
+        "venue": "International Research Journal of Scientific Reports and Reviews",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.66542/irjsrr.v2.i1.000022",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W4283275666",
+          "https://openalex.org/W4294691713",
+          "https://openalex.org/W4366091323",
+          "https://openalex.org/W4385067052",
+          "https://openalex.org/W4385768058",
+          "https://openalex.org/W4391407061",
+          "https://openalex.org/W4391855109",
+          "https://openalex.org/W4401175135",
+          "https://openalex.org/W4401671778",
+          "https://openalex.org/W4403679878",
+          "https://openalex.org/W4405827891",
+          "https://openalex.org/W4406343535",
+          "https://openalex.org/W4410061981",
+          "https://openalex.org/W4411996977",
+          "https://openalex.org/W4413010829",
+          "https://openalex.org/W4413074739",
+          "https://openalex.org/W4413554951",
+          "https://openalex.org/W4413925715",
+          "https://openalex.org/W4415020574",
+          "https://openalex.org/W4416894531",
+          "https://openalex.org/W6960188299"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: low rank adaptation large language models freezing weights",
+          "keyword: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "freezing pretrained weights",
+            "quote_verified": true,
+            "reason": "The abstract explicitly confirms freezing pretrained weights during adaptation."
+          }
+        ],
+        "rrf": 0.02649122807017544,
+        "aliases": [
+          "https://openalex.org/W7162301740"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.60862,
+        "score": 2.60862
+      },
+      {
+        "id": "https://arxiv.org/abs/2408.10280",
+        "arxiv_id": "2408.10280",
+        "title": "NoRA: Nested Low-Rank Adaptation for Efficient Fine-Tuning Large Models",
+        "abstract": "In this paper, we introduce Nested Low-Rank Adaptation (NoRA), a novel approach to parameter-efficient fine-tuning that extends the capabilities of Low-Rank Adaptation (LoRA) techniques. Vanilla LoRA overlooks pre-trained weight inheritance and still requires fine-tuning numerous parameters. To addresses these issues, our NoRA adopts a dual-layer nested structure with Singular Value Decomposition (SVD), effectively leveraging original matrix knowledge while reducing tunable parameters. Specifically, NoRA freezes the outer LoRA weights and utilizes an inner LoRA design, providing enhanced control over model optimization. This approach allows the model to more precisely adapt to specific tasks while maintaining a compact parameter space. By freezing outer LoRA weights and using an inner LoRA design, NoRA enables precise task adaptation with a compact parameter space. Evaluations on tasks including commonsense reasoning with large language models, fine-tuning vision-language models, and subject-driven generation demonstrate NoRA's superiority over LoRA and its variants. Code will be released upon acceptance.",
+        "year": 2024,
+        "published": "2024-08-18T12:18:56Z",
+        "authors": [
+          "Cheng Lin",
+          "Lujun Li",
+          "Dezhi Li",
+          "Jie Zou",
+          "Wei Xue",
+          "Yike Guo"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2408.10280",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2408.10280",
+        "pdf_url": "https://arxiv.org/pdf/2408.10280",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W2509019445",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2991223644",
+          "https://openalex.org/W3017961061",
+          "https://openalex.org/W3023528699",
+          "https://openalex.org/W3037763555",
+          "https://openalex.org/W3094502228",
+          "https://openalex.org/W3135367836",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3185341429",
+          "https://openalex.org/W3198377975",
+          "https://openalex.org/W3205949070",
+          "https://openalex.org/W4287117014",
+          "https://openalex.org/W4302305810",
+          "https://openalex.org/W4312310776",
+          "https://openalex.org/W4312590184",
+          "https://openalex.org/W4313175608",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4322766882",
+          "https://openalex.org/W4362515116",
+          "https://openalex.org/W4378506785",
+          "https://openalex.org/W4383472654",
+          "https://openalex.org/W4385681736",
+          "https://openalex.org/W4386065763",
+          "https://openalex.org/W4386071547",
+          "https://openalex.org/W4386071640",
+          "https://openalex.org/W4386075788",
+          "https://openalex.org/W4386566659",
+          "https://openalex.org/W4386790226",
+          "https://openalex.org/W4387151368",
+          "https://openalex.org/W4388651133",
+          "https://openalex.org/W4389523929",
+          "https://openalex.org/W4389524317",
+          "https://openalex.org/W4390871868",
+          "https://openalex.org/W4390873714",
+          "https://openalex.org/W4391591528",
+          "https://openalex.org/W4391871574",
+          "https://openalex.org/W4391988255",
+          "https://openalex.org/W4392090197"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: low rank adaptation large language models freezing weights",
+          "keyword: low rank adaptation large language models freezing weights",
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.04628776241679467,
+        "aliases": [
+          "https://arxiv.org/abs/2408.10280",
+          "https://openalex.org/W4402703560"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.5823,
+        "score": 2.5823
+      },
+      {
+        "id": "https://arxiv.org/abs/2406.12832",
+        "arxiv_id": "2406.12832",
+        "title": "LaMDA: Large Model Fine-Tuning via Spectrally Decomposed Low-Dimensional Adaptation",
+        "abstract": "Low-rank adaptation (LoRA) has become the default approach to fine-tune large language models (LLMs) due to its significant reduction in trainable parameters. However, trainable parameter demand for LoRA increases with increasing model embedding dimensions, leading to high compute costs. Additionally, its backward updates require storing high-dimensional intermediate activations and optimizer states, demanding high peak GPU memory. In this paper, we introduce large model fine-tuning via spectrally decomposed low-dimensional adaptation (LaMDA), a novel approach to fine-tuning large language models, which leverages low-dimensional adaptation to achieve significant reductions in trainable parameters and peak GPU memory footprint. LaMDA freezes a first projection matrix (PMA) in the adaptation path while introducing a low-dimensional trainable square matrix, resulting in substantial reductions in trainable parameters and peak GPU memory usage. LaMDA gradually freezes a second projection matrix (PMB) during the early fine-tuning stages, reducing the compute cost associated with weight updates to enhance parameter efficiency further. We also present an enhancement, LaMDA++, incorporating a ``lite-weight\" adaptive rank allocation for the LoRA path via normalized spectrum analysis of pre-trained model weights. We evaluate LaMDA/LaMDA++ across various tasks, including natural language understanding with the GLUE benchmark, text summarization, natural language generation, and complex reasoning on different LLMs. Results show that LaMDA matches or surpasses the performance of existing alternatives while requiring up to 17.7x fewer parameter updates and up to 1.32x lower peak GPU memory usage during fine-tuning. Code will be publicly available.",
+        "year": 2024,
+        "published": "2024-06-18T17:52:59Z",
+        "authors": [
+          "Seyedarmin Azizi",
+          "Souvik Kundu",
+          "Massoud Pedram"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2406.12832",
+        "pdf_url": "https://arxiv.org/pdf/2406.12832",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: low rank adaptation large language models freezing weights"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://arxiv.org/abs/2406.12832"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 2.51143,
+        "score": 2.51143
+      },
+      {
+        "id": "https://openalex.org/W4386566659",
+        "title": "DyLoRA: Parameter-Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low-Rank Adaptation",
+        "doi": "https://doi.org/10.18653/v1/2023.eacl-main.239",
+        "year": 2023,
+        "abstract": "With the ever-growing size of pretrained models (PMs), fine-tuning them has become more expensive and resource-hungry. As a remedy, low-rank adapters (LoRA) keep the main pretrained weights of the model frozen and just introduce some learnable truncated SVD modules (so-called LoRA blocks) to the model. While LoRA blocks are parameter-efficient, they suffer from two major problems: first, the size of these blocks is fixed and cannot be modified after training (for example, if we need to change the rank of LoRA blocks, then we need to re-train them from scratch); second, optimizing their rank requires an exhaustive search and effort. In this work, we introduce a dynamic low-rank adaptation (DyLoRA) technique to address these two problems together. Our DyLoRA method trains LoRA blocks for a range of ranks instead of a single rank by sorting the representation learned by the adapter module at different ranks during training. We evaluate our solution on different natural language understanding (GLUE benchmark) and language generation tasks (E2E, DART and WebNLG) using different pretrained models such as RoBERTa and GPT with different sizes. Our results show that we can train dynamic search-free models with DyLoRA at least 4 to 7 times (depending to the task) faster than LoRA without significantly compromising performance. Moreover, our models can perform consistently well on a much larger range of ranks compared to LoRA.",
+        "authors": [
+          "Mojtaba Valipour",
+          "Mehdi Rezagholizadeh",
+          "Ivan Kobyzev",
+          "Ali Ghodsi"
+        ],
+        "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+        "citations": 528,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2023.eacl-main.239",
+        "pdf_url": "https://aclanthology.org/2023.eacl-main.239.pdf",
+        "references": [
+          "https://openalex.org/W1686810756",
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W1904365287",
+          "https://openalex.org/W2160660594",
+          "https://openalex.org/W2194775991",
+          "https://openalex.org/W2732004306",
+          "https://openalex.org/W2786660442",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2944779197",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2968124245",
+          "https://openalex.org/W2969876226",
+          "https://openalex.org/W2970608575",
+          "https://openalex.org/W2979691890",
+          "https://openalex.org/W3012638462",
+          "https://openalex.org/W3018757597",
+          "https://openalex.org/W3034445277",
+          "https://openalex.org/W3094502228",
+          "https://openalex.org/W3101731278",
+          "https://openalex.org/W3105966348",
+          "https://openalex.org/W3116594510",
+          "https://openalex.org/W3118216348",
+          "https://openalex.org/W3152607317",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3161757350",
+          "https://openalex.org/W3166140588",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3175604467",
+          "https://openalex.org/W3177378457",
+          "https://openalex.org/W3199960018",
+          "https://openalex.org/W3205949070",
+          "https://openalex.org/W3209274285",
+          "https://openalex.org/W3211426410",
+          "https://openalex.org/W3212072588",
+          "https://openalex.org/W4221150198",
+          "https://openalex.org/W4225619898",
+          "https://openalex.org/W4286324953",
+          "https://openalex.org/W4287727281",
+          "https://openalex.org/W4294925020"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "keep the main pretrained weights of the model frozen",
+            "quote_verified": true,
+            "reason": "The abstract explicitly states that low-rank adaptation approaches keep the main pretrained weights of the model frozen."
+          }
+        ],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W4386566659"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.48425,
+        "score": 2.48425
+      },
+      {
+        "id": "https://openalex.org/W4387800062",
+        "title": "VeRA: Vector-based Random Matrix Adaptation",
+        "doi": "https://doi.org/10.48550/arxiv.2310.11454",
+        "year": 2024,
+        "abstract": "Low-rank adapation (LoRA) is a popular method that reduces the number of trainable parameters when finetuning large language models, but still faces acute storage challenges when scaling to even larger models or deploying numerous per-user or per-task adapted models. In this work, we present Vector-based Random Matrix Adaptation (VeRA), which significantly reduces the number of trainable parameters compared to LoRA, yet maintains the same performance. It achieves this by using a single pair of low-rank matrices shared across all layers and learning small scaling vectors instead. We demonstrate its effectiveness on the GLUE and E2E benchmarks, image classification tasks, and show its application in instruction-tuning of 7B and 13B language models.",
+        "authors": [
+          "Dawid Jan Kopiczko",
+          "Tijmen Blankevoort",
+          "Yuki M. Asano"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 599,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2310.11454",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/1b53ad08de383a049e9668a9d0b6a053-Paper-Conference.pdf",
+        "references": [
+          "https://openalex.org/W12634471",
+          "https://openalex.org/W1677182931",
+          "https://openalex.org/W2108598243",
+          "https://openalex.org/W2357843841",
+          "https://openalex.org/W2533598788",
+          "https://openalex.org/W2592962403",
+          "https://openalex.org/W2732004306",
+          "https://openalex.org/W2785533664",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2963310665",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2990461664",
+          "https://openalex.org/W3007700590",
+          "https://openalex.org/W3023528699",
+          "https://openalex.org/W3094491777",
+          "https://openalex.org/W3103616906",
+          "https://openalex.org/W3118216348",
+          "https://openalex.org/W3119786062",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3176828726",
+          "https://openalex.org/W3210923133",
+          "https://openalex.org/W4283794074",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4385681736",
+          "https://openalex.org/W4386560155",
+          "https://openalex.org/W4386566659",
+          "https://openalex.org/W7133233472"
+        ],
+        "arxiv_id": "2310.11454",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://openalex.org/W4387800062"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.30196,
+        "score": 2.30196
+      },
+      {
+        "id": "https://arxiv.org/abs/2311.11696",
+        "arxiv_id": "2311.11696",
+        "title": "Sparse Low-rank Adaptation of Pre-trained Language Models",
+        "abstract": "Fine-tuning pre-trained large language models in a parameter-efficient manner is widely studied for its effectiveness and efficiency. The popular method of low-rank adaptation (LoRA) offers a notable approach, hypothesizing that the adaptation process is intrinsically low-dimensional. Although LoRA has demonstrated commendable performance, it is implemented with a fixed and unalterable intrinsic rank that might not always be the ideal choice. Recognizing the need for more flexible adaptation, we extend the methodology of LoRA to an innovative approach we call sparse low-rank adaptation (SoRA) that enables dynamic adjustments to the intrinsic rank during the adaptation process. We achieve this through the incorporation of a gate unit optimized with proximal gradient method in the training stage, controlling the cardinality of rank under the sparsity of the gate. In the subsequent inference stage, we eliminate the parameter blocks corresponding to the zeroed-out ranks, to reduce each SoRA module back to a concise yet rank-optimal LoRA. Our approach strengthens the representation power of LoRA by initializing it with a higher rank, while efficiently taming a temporarily increased number of parameters via updating in a sparse way. We further introduce a sparsifying scheduler for SoRA, aiming to examine the impact of the number of non-zero parameters on the model's memorization and generalization. Our experimental results demonstrate that SoRA can outperform other baselines even with 70% retained parameters and 70% training time.",
+        "year": 2023,
+        "published": "2023-11-20T11:56:25Z",
+        "authors": [
+          "Ning Ding",
+          "Xingtai Lv",
+          "Qiaosen Wang",
+          "Yulin Chen",
+          "Bowen Zhou",
+          "Zhiyuan Liu",
+          "Maosong Sun"
+        ],
+        "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.252",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2311.11696",
+        "pdf_url": "https://arxiv.org/pdf/2311.11696",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W131533222",
+          "https://openalex.org/W2100556411",
+          "https://openalex.org/W2130158090",
+          "https://openalex.org/W2135046866",
+          "https://openalex.org/W2158252006",
+          "https://openalex.org/W2160660594",
+          "https://openalex.org/W2164452299",
+          "https://openalex.org/W2251939518",
+          "https://openalex.org/W2460144244",
+          "https://openalex.org/W2513419314",
+          "https://openalex.org/W2607892599",
+          "https://openalex.org/W2799054028",
+          "https://openalex.org/W2806120502",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2963748441",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W3020268419",
+          "https://openalex.org/W3033187248",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3166140588",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174702398",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3176468671",
+          "https://openalex.org/W3195577433",
+          "https://openalex.org/W3197876970",
+          "https://openalex.org/W3198659451",
+          "https://openalex.org/W3204669968",
+          "https://openalex.org/W3205949070",
+          "https://openalex.org/W3211686893",
+          "https://openalex.org/W4253067820",
+          "https://openalex.org/W4283019279",
+          "https://openalex.org/W4287117014",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4322766882",
+          "https://openalex.org/W4330338093",
+          "https://openalex.org/W4367628410"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: LoRA Low Rank Adaptation of Large Language Models",
+          "keyword: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.025015634771732333,
+        "aliases": [
+          "https://arxiv.org/abs/2311.11696",
+          "https://openalex.org/W4389524340"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.30166,
+        "score": 2.30166
+      },
+      {
+        "id": "https://arxiv.org/abs/2505.21382",
+        "arxiv_id": "2505.21382",
+        "title": "DeCAF: Decentralized Consensus-And-Factorization for Low-Rank Adaptation of Foundation Models",
+        "abstract": "Low-Rank Adaptation (LoRA) has emerged as one of the most effective, computationally tractable fine-tuning approaches for training Vision-Language Models (VLMs) and Large Language Models (LLMs). LoRA accomplishes this by freezing the pre-trained model weights and injecting trainable low-rank matrices, allowing for efficient learning of these foundation models even on edge devices. However, LoRA in decentralized settings still remains under explored, particularly for the theoretical underpinnings due to the lack of smoothness guarantee and model consensus interference (defined formally below). This work improves the convergence rate of decentralized LoRA (DLoRA) to match the rate of decentralized SGD by ensuring gradient smoothness. We also introduce DeCAF, a novel algorithm integrating DLoRA with truncated singular value decomposition (TSVD)-based matrix factorization to resolve consensus interference. Theoretical analysis shows TSVD's approximation error is bounded and consensus differences between DLoRA and DeCAF vanish as rank increases, yielding DeCAF's matching convergence rate. Extensive experiments across vision/language tasks demonstrate our algorithms outperform local training and rivals federated learning under both IID and non-IID data distributions.",
+        "year": 2025,
+        "published": "2025-05-27T16:10:53Z",
+        "authors": [
+          "Nastaran Saadati",
+          "Zhanhong Jiang",
+          "Joshua R. Waite",
+          "Shreyan Ganguly",
+          "Aditya Balu",
+          "Chinmay Hegde",
+          "Soumik Sarkar"
+        ],
+        "doi": "https://doi.org/10.1016/j.neunet.2026.108992",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2505.21382",
+        "pdf_url": "https://arxiv.org/pdf/2505.21382",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W12634471",
+          "https://openalex.org/W24089286",
+          "https://openalex.org/W1577111082",
+          "https://openalex.org/W2533598788",
+          "https://openalex.org/W2541884796",
+          "https://openalex.org/W2571425027",
+          "https://openalex.org/W2616957565",
+          "https://openalex.org/W2803867449",
+          "https://openalex.org/W2890924858",
+          "https://openalex.org/W2900182564",
+          "https://openalex.org/W2902410171",
+          "https://openalex.org/W2913570153",
+          "https://openalex.org/W2944542720",
+          "https://openalex.org/W2946659172",
+          "https://openalex.org/W2953271402",
+          "https://openalex.org/W2955213239",
+          "https://openalex.org/W2956105246",
+          "https://openalex.org/W2962970367",
+          "https://openalex.org/W2963712608",
+          "https://openalex.org/W2964026281",
+          "https://openalex.org/W2982654255",
+          "https://openalex.org/W3012576858",
+          "https://openalex.org/W3021654819",
+          "https://openalex.org/W3041206960",
+          "https://openalex.org/W3095319910",
+          "https://openalex.org/W3118216348",
+          "https://openalex.org/W3133636149",
+          "https://openalex.org/W3135367836",
+          "https://openalex.org/W3167578067",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3171646143",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W4226146865",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4362707064",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385374425",
+          "https://openalex.org/W4385681736",
+          "https://openalex.org/W4386766438",
+          "https://openalex.org/W4387156572"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: low rank adaptation large language models freezing weights",
+          "keyword: low rank adaptation large language models freezing weights"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "freezing the pre-trained model weights",
+            "quote_verified": true,
+            "reason": "The abstract explicitly states that LoRA fine-tuning operates by freezing the pre-trained model weights."
+          }
+        ],
+        "rrf": 0.0293236301369863,
+        "aliases": [
+          "https://arxiv.org/abs/2505.21382",
+          "https://openalex.org/W4415037507"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.28132,
+        "score": 2.28132
+      },
+      {
+        "id": "https://arxiv.org/abs/2601.21003",
+        "arxiv_id": "2601.21003",
+        "title": "Bayesian-LoRA: Probabilistic Low-Rank Adaptation of Large Language Models",
+        "abstract": "Large Language Models usually put more emphasis on accuracy and therefore, will guess even when not certain about the prediction, which is especially severe when fine-tuned on small datasets due to the inherent tendency toward miscalibration. In this work, we introduce Bayesian-LoRA, which reformulates the deterministic LoRA update as a probabilistic low-rank representation inspired by Sparse Gaussian Processes. We identify a structural isomorphism between LoRA's factorization and Kronecker-factored SGP posteriors, and show that LoRA emerges as a limiting case when posterior uncertainty collapses. We conduct extensive experiments on various LLM architectures across commonsense reasoning benchmarks. With only approximately 0.42M additional parameters and ${\\approx}1.2{\\times}$ training cost relative to standard LoRA, Bayesian-LoRA significantly improves calibration across models up to 30B, achieving up to 84% ECE reduction and 76% NLL reduction while maintaining competitive accuracy for both in-distribution and out-of-distribution (OoD) evaluations.",
+        "year": 2026,
+        "published": "2026-01-28T19:54:31Z",
+        "authors": [
+          "Moule Lin",
+          "Shuhao Guan",
+          "Andrea Patane",
+          "David Gregg",
+          "Goetz Botterweck"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2601.21003",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2601.21003",
+        "pdf_url": "https://arxiv.org/pdf/2601.21003",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W137285897",
+          "https://openalex.org/W582134693",
+          "https://openalex.org/W1571870753",
+          "https://openalex.org/W1994005439",
+          "https://openalex.org/W2099768828",
+          "https://openalex.org/W2108677974",
+          "https://openalex.org/W2164411961",
+          "https://openalex.org/W2183341477",
+          "https://openalex.org/W2560321925",
+          "https://openalex.org/W2612983688",
+          "https://openalex.org/W2619016545",
+          "https://openalex.org/W2626967530",
+          "https://openalex.org/W2786857698",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2963090522",
+          "https://openalex.org/W2981528437",
+          "https://openalex.org/W3012209028",
+          "https://openalex.org/W3023528699",
+          "https://openalex.org/W3121904249",
+          "https://openalex.org/W3130823131",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3159054876",
+          "https://openalex.org/W3162587184",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3175351491",
+          "https://openalex.org/W3199761064",
+          "https://openalex.org/W3209359105",
+          "https://openalex.org/W4281778180",
+          "https://openalex.org/W4287697272",
+          "https://openalex.org/W4322766882",
+          "https://openalex.org/W4385965153",
+          "https://openalex.org/W4386269079",
+          "https://openalex.org/W4390873649",
+          "https://openalex.org/W4394745206",
+          "https://openalex.org/W4400531852",
+          "https://openalex.org/W4400649831",
+          "https://openalex.org/W4403362497",
+          "https://openalex.org/W4403570722",
+          "https://openalex.org/W4405253395"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: LoRA Low Rank Adaptation of Large Language Models",
+          "keyword: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.04274872558565783,
+        "aliases": [
+          "https://arxiv.org/abs/2601.21003",
+          "https://openalex.org/W7126239332",
+          "https://openalex.org/W7162674695"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.24854,
+        "score": 2.24854
+      },
+      {
+        "id": "https://openalex.org/W7167267508",
+        "title": "Bayesian Sparse Low-Rank Adaptation for Large Language Model Uncertainty Estimation",
+        "doi": "https://doi.org/10.18653/2026.emnlp-main.328",
+        "year": 2026,
+        "abstract": "Large language models (LLMs) exhibit remarkable reasoning capabilities, but their task-specific fine-tuning is notoriously plagued by overconfidence, severely hindering trustworthy deployment. We propose Data-Adaptive Lower-Rank Adaptation (DALorRA), a simple and effective variational Bayesian sparse framework that shifts the paradigm of uncertainty quantification from the dense parameter space to the lightweight rank level of low-rank adaptation (LoRA). With the insight that LoRA essentially aggregates multiple rank-one components that may provide superfluous model capacity, DALorRA imposes stochastic masking on rank dimensions, enabling Bayesian regularization of model capacity during training and ensemble-like calibration during inference. Extensive experiments demonstrate DALorRA’s excellent calibration of LLMs without compromising reasoning accuracy.",
+        "authors": [
+          "Jijie Zhang",
+          "Zhe Ren",
+          "Quan Zhang",
+          "Dandan Guo"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 1,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/2026.emnlp-main.328",
+        "pdf_url": "https://aclanthology.org/2026.emnlp-main.328.pdf",
+        "references": [
+          "https://openalex.org/W582134693",
+          "https://openalex.org/W1826234144",
+          "https://openalex.org/W1959608418",
+          "https://openalex.org/W2022943305",
+          "https://openalex.org/W2095705004",
+          "https://openalex.org/W2164411961",
+          "https://openalex.org/W2204774351",
+          "https://openalex.org/W2254249950",
+          "https://openalex.org/W2547875792",
+          "https://openalex.org/W2560321925",
+          "https://openalex.org/W2582745083",
+          "https://openalex.org/W2794325560",
+          "https://openalex.org/W2890894339",
+          "https://openalex.org/W2946659172",
+          "https://openalex.org/W3083410900",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3194676777",
+          "https://openalex.org/W4281748205",
+          "https://openalex.org/W4321594373",
+          "https://openalex.org/W4330338093",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4386269079",
+          "https://openalex.org/W4386566659",
+          "https://openalex.org/W4387323142",
+          "https://openalex.org/W4389524340",
+          "https://openalex.org/W4391988216",
+          "https://openalex.org/W4401042811",
+          "https://openalex.org/W4401306886",
+          "https://openalex.org/W4403345137",
+          "https://openalex.org/W4405253395",
+          "https://openalex.org/W4407358758",
+          "https://openalex.org/W4407820731",
+          "https://openalex.org/W4412889413",
+          "https://openalex.org/W4413147133",
+          "https://openalex.org/W4414095994",
+          "https://openalex.org/W4415234098",
+          "https://openalex.org/W4415795553",
+          "https://openalex.org/W4415797255",
+          "https://openalex.org/W4416035958",
+          "https://openalex.org/W4416369288"
+        ],
+        "arxiv_id": "2607.02182",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: low rank adaptation large language models freezing weights",
+          "arXiv: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.0251821349382325,
+        "aliases": [
+          "https://openalex.org/W7167267508",
+          "https://arxiv.org/abs/2607.02182"
+        ],
+        "sources": [
+          "OpenAlex",
+          "arXiv"
+        ],
+        "neural_score": 2.24585,
+        "score": 2.24585
+      },
+      {
+        "id": "https://openalex.org/W4416036592",
+        "title": "An Orthogonal High-Rank Adaptation for Large Language Models",
+        "doi": "https://doi.org/10.18653/v1/2025.emnlp-main.951",
+        "year": 2025,
+        "abstract": "Low-rank adaptation (LoRA) efficiently adapts LLMs to downstream tasks by decomposing LLMs’ weight update into trainable low-rank matrices for fine-tuning. However, the random low-rank matrices may introduce massive task-irrelevant information, while their recomposed form suffer from limited representation spaces under low-rank operations. Such dense and choked adaptation in LoRA impairs the adaptation performance of LLMs on downstream tasks. To address these challenges, this paper proposes OHoRA, an orthogonal high-rank adaptation for parameter-efficient fine-tuning on LLMs. According to the information bottleneck theory, OHoRA decomposes LLMs’ pre-trained weight matrices into orthogonal basis vectors via QR decomposition and splits them into two low-redundancy high-rank components to suppress task-irrelevant information. It then performs dynamic rank-elevated recomposition through Kronecker product to generate expansive task-tailored representation spaces, enabling precise LLM adaptation and enhanced generalization. OHoRA effectively operationalizes the information bottleneck theory to decompose LLMs’ weight matrices into low-redundancy high-rank components and recompose them in rank-elevated manner for more task-tailored representation spaces and precise LLM adaptation. Empirical evaluation shows OHoRA’s effectiveness by outperforming LoRA and its variants and achieving comparable performance to full fine-tuning with only 0.0371% trainable parameters.",
+        "authors": [
+          "Xin Zhang",
+          "Guang-Ze Chen",
+          "Shuzhen Li",
+          "Zhulin Liu",
+          "C. L. Philip Chen",
+          "Tong Zhang"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 3,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2025.emnlp-main.951",
+        "pdf_url": "https://aclanthology.org/2025.emnlp-main.951.pdf",
+        "references": [
+          "https://openalex.org/W1686946872",
+          "https://openalex.org/W2102991522",
+          "https://openalex.org/W2890894339",
+          "https://openalex.org/W2936262349",
+          "https://openalex.org/W2946609015",
+          "https://openalex.org/W2996908057",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3166140588",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3205270560",
+          "https://openalex.org/W4367000491",
+          "https://openalex.org/W4387800062",
+          "https://openalex.org/W4389524317",
+          "https://openalex.org/W4392822465",
+          "https://openalex.org/W4398192691",
+          "https://openalex.org/W4400525231",
+          "https://openalex.org/W4402683806",
+          "https://openalex.org/W4404318809",
+          "https://openalex.org/W4415795670",
+          "https://openalex.org/W4415797461",
+          "https://openalex.org/W4415799070",
+          "https://openalex.org/W7103374186",
+          "https://openalex.org/W7133239970",
+          "https://openalex.org/W7236546540"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?",
+          "semantic: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.033797601754535875,
+        "aliases": [
+          "https://openalex.org/W4416036592",
+          "https://openalex.org/W7106826328"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.23899,
+        "score": 2.23899
+      },
+      {
+        "id": "https://openalex.org/W4410049458",
+        "title": "Large Language Model Fine-tuning with Low-Rank Adaptation: A Performance Exploration",
+        "doi": "https://doi.org/10.1145/3676151.3719377",
+        "year": 2025,
+        "abstract": "Fine-tuning pre-trained models is the preferred method for adapting large language models (LLMs) for specific downstream tasks since it is significantly more efficient in terms of computational costs and energy than training the models from scratch. However, with LLMs experiencing exponential growth, fine-tuning the models becomes more challenging and expensive as they demand more computational resources. Many approaches are proposed to fine-tune state-of-the-art models efficiently, reducing the infrastructure needed, and thus, making them accessible to the public. In this paper, we investigate a technique called Low-Rank Adaptation (LoRA), one approach to efficiently fine-tuning LLMs by leveraging low intrinsic dimensions possessed by the models during fine-tuning. Specifically, we explore different data formats that can be used during LoRA fine-tuning and compare them regarding workload performance and model accuracy. The experiment compared LoRA and its quantized counterpart (QLoRA) with regular methods to fine-tune state-of-the-art LLMs. The analysis includes estimating memory usage, measuring resource utilization, and evaluating the model quality after fine-tuning. Three state-of-the-art Graphics Processing Units (GPUs) are used for experiments, including NVIDIA H100, NVIDIA A100, and NVIDIA L40. We also use the newest AMD MI300X GPU as a preliminary exploration. The experiment shows that although LoRA with a 16-bit floating-point format can significantly reduce the computational resource demand, it still requires data-center-class GPUs with ample memory to fine-tune LLMs with 70 billion parameters. Using QLoRA with 4-bit floating-point format significantly lowers the memory requirements by as much as 75% compared to LoRA, allowing a single GPU with 48 GB and 80 GB of memory to fine-tune 70 billion parameter models. In addition, QLoRA delivers model quality that is on par with or exceeds the quality of the model obtained from conventional fine-tuning.",
+        "authors": [
+          "Bagus Hanindhito",
+          "Bhavesh Patel",
+          "Lizy K. John"
+        ],
+        "venue": "ACM/SPEC International Conference on Performance Engineering (ICPE)",
+        "citations": 18,
+        "open_access": false,
+        "url": "https://doi.org/10.1145/3676151.3719377",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2064675550",
+          "https://openalex.org/W2157963512",
+          "https://openalex.org/W2583383421",
+          "https://openalex.org/W2775461895",
+          "https://openalex.org/W2800017313",
+          "https://openalex.org/W2911489562",
+          "https://openalex.org/W2914554687",
+          "https://openalex.org/W2948223045",
+          "https://openalex.org/W2948559998",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2969414999",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2973154071",
+          "https://openalex.org/W2980282514",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W3001279689",
+          "https://openalex.org/W3016339201",
+          "https://openalex.org/W3037252472",
+          "https://openalex.org/W3038443040",
+          "https://openalex.org/W3041406277",
+          "https://openalex.org/W3048584318",
+          "https://openalex.org/W3081168214",
+          "https://openalex.org/W3083410900",
+          "https://openalex.org/W3095645723",
+          "https://openalex.org/W3118216348",
+          "https://openalex.org/W3118443063",
+          "https://openalex.org/W3129831491",
+          "https://openalex.org/W3130554079",
+          "https://openalex.org/W3133255051",
+          "https://openalex.org/W3147588814",
+          "https://openalex.org/W3156891177",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W4221167110",
+          "https://openalex.org/W4225108562",
+          "https://openalex.org/W4283157303",
+          "https://openalex.org/W4297325261",
+          "https://openalex.org/W4303629475",
+          "https://openalex.org/W4312968147",
+          "https://openalex.org/W4320005767",
+          "https://openalex.org/W4322718191"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013513513513513514,
+        "aliases": [
+          "https://openalex.org/W4410049458"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.22607,
+        "score": 2.22607
+      },
+      {
+        "id": "https://openalex.org/W4402670590",
+        "title": "Fast Randomized Low-Rank Adaptation of Pre-trained Language Models with PAC Regularization",
+        "doi": "https://doi.org/10.18653/v1/2024.findings-acl.310",
+        "year": 2024,
+        "abstract": "Low-rank adaptation (LoRA) achieves parameter efficient fine-tuning for large language models (LLMs) by decomposing the model weight update into a pair of low-rank projection matrices. Yet, the memory overhead restricts it to scale up when the model size increases. We propose Randomized LoRA (RLoRA) which adopts Randomized Walsh-Hadamard Transform to achieve significant reduction in the size of trainable parameters compared to LoRA. At the same time, it allows a PAC-Bayes regularizer to be efficiently incorporated to improve generalization. We evaluate the effectiveness of RLoRA on LLMs RoBERTa, GPT-2 and LLaMA-7B using GLUE, E2E and math reasoning benchmarks. With a much lower memory requirement, RLoRA can give similar performance as the SOTA low-rank adaptation methods for these three tasks and significantly better performance under few-shot settings.",
+        "authors": [
+          "Zijian Lei",
+          "Dong Qian",
+          "William K. Cheung"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+        "citations": 5,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.findings-acl.310",
+        "pdf_url": "https://aclanthology.org/2024.findings-acl.310.pdf",
+        "references": [
+          "https://openalex.org/W2109221784",
+          "https://openalex.org/W2144902422",
+          "https://openalex.org/W2752892152",
+          "https://openalex.org/W2785533664",
+          "https://openalex.org/W2789179972",
+          "https://openalex.org/W2799054028",
+          "https://openalex.org/W2800379364",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2944919463",
+          "https://openalex.org/W2947518183",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W3023528699",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174702398",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3183420805",
+          "https://openalex.org/W3203399909",
+          "https://openalex.org/W3205949070",
+          "https://openalex.org/W4225410153",
+          "https://openalex.org/W4287117014",
+          "https://openalex.org/W4294808066",
+          "https://openalex.org/W4330338093",
+          "https://openalex.org/W4385681736",
+          "https://openalex.org/W4386148429",
+          "https://openalex.org/W4387389928",
+          "https://openalex.org/W4389524317",
+          "https://openalex.org/W4390438189",
+          "https://openalex.org/W7133207734"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?",
+          "semantic: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [],
+        "rrf": 0.025645240835114255,
+        "aliases": [
+          "https://openalex.org/W4402670590"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.22357,
+        "score": 2.22357
+      },
+      {
+        "id": "https://arxiv.org/abs/2403.13269",
+        "arxiv_id": "2403.13269",
+        "title": "AFLoRA: Adaptive Freezing of Low Rank Adaptation in Parameter Efficient Fine-Tuning of Large Models",
+        "abstract": "We present a novel Parameter-Efficient Fine-Tuning (PEFT) method, dubbed as Adaptive Freezing of Low Rank Adaptation (AFLoRA). Specifically, for each pre-trained frozen weight tensor, we add a parallel path of trainable low-rank matrices, namely a down-projection and an up-projection matrix, each of which is followed by a feature transformation vector. Based on a novel freezing score, we the incrementally freeze these projection matrices during fine-tuning to reduce the computation and alleviate over-fitting. Our experimental results demonstrate that we can achieve state-of-the-art performance with an average improvement of up to $0.85\\%$ as evaluated on GLUE benchmark while yeilding up to $9.5\\times$ fewer average trainable parameters. While compared in terms of runtime, AFLoRA can yield up to $1.86\\times$ improvement as opposed to similar PEFT alternatives. Besides the practical utility of our approach, we provide insights on the trainability requirements of LoRA paths at different modules and the freezing schedule for the different projection matrices. Code will be released.",
+        "year": 2024,
+        "published": "2024-03-20T03:07:50Z",
+        "authors": [
+          "Zeyu Liu",
+          "Souvik Kundu",
+          "Anni Li",
+          "Junrui Wan",
+          "Lianghao Jiang",
+          "Peter Anthony Beerel"
+        ],
+        "doi": "https://doi.org/10.18653/v1/2024.acl-short.16",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2403.13269",
+        "pdf_url": "https://arxiv.org/pdf/2403.13269",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W1845051632",
+          "https://openalex.org/W2799054028",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2955419283",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W3033187248",
+          "https://openalex.org/W3118216348",
+          "https://openalex.org/W3128829362",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3176693010",
+          "https://openalex.org/W4280575426",
+          "https://openalex.org/W4283700140",
+          "https://openalex.org/W4381573231",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4389524340",
+          "https://openalex.org/W4390189969",
+          "https://openalex.org/W4392678657"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: low rank adaptation large language models freezing weights",
+          "keyword: low rank adaptation large language models freezing weights",
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?"
+        ],
+        "criteria": [],
+        "rrf": 0.04643206256109482,
+        "aliases": [
+          "https://arxiv.org/abs/2403.13269",
+          "https://openalex.org/W4402671248"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.19687,
+        "score": 2.19687
+      },
+      {
+        "id": "https://openalex.org/W4391591576",
+        "title": "LoTR: Low Tensor Rank Weight Adaptation",
+        "doi": "https://doi.org/10.48550/arxiv.2402.01376",
+        "year": 2024,
+        "abstract": "In this paper we generalize and extend an idea of low-rank adaptation (LoRA) of large language models (LLMs) based on Transformer architecture. Widely used LoRA-like methods of fine-tuning LLMs are based on matrix factorization of gradient update. We introduce LoTR, a novel approach for parameter-efficient fine-tuning of LLMs which represents a gradient update to parameters in a form of tensor decomposition. Low-rank adapter for each layer is constructed as a product of three matrices, and tensor structure arises from sharing left and right multipliers of this product among layers. Simultaneous compression of a sequence of layers with low-rank tensor representation allows LoTR to archive even better parameter efficiency then LoRA especially for deep models. Moreover, the core tensor does not depend on original weight dimension and can be made arbitrary small, which allows for extremely cheap and fast downstream fine-tuning.",
+        "authors": [
+          "Daniel Bershatsky",
+          "Daria Cherniuk",
+          "Talgat Daulbaev",
+          "Aleksandr Mikhalev",
+          "Ivan Valer'evich Oseledets"
+        ],
+        "venue": "arXiv",
+        "citations": 48,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2402.01376",
+        "pdf_url": "https://arxiv.org/pdf/2402.01376",
+        "references": [
+          "https://openalex.org/W1533861849",
+          "https://openalex.org/W1677182931",
+          "https://openalex.org/W1963826206",
+          "https://openalex.org/W1993482030",
+          "https://openalex.org/W2024165284",
+          "https://openalex.org/W2613498939",
+          "https://openalex.org/W2616957565",
+          "https://openalex.org/W2795026356",
+          "https://openalex.org/W2908510526",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2963310665",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W3094491777",
+          "https://openalex.org/W3139080614",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3205949070",
+          "https://openalex.org/W4384263459",
+          "https://openalex.org/W4390723197",
+          "https://openalex.org/W4412886864",
+          "https://openalex.org/W7133183334",
+          "https://openalex.org/W7133202489",
+          "https://openalex.org/W7133233472"
+        ],
+        "arxiv_id": "2402.01376",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?"
+        ],
+        "criteria": [],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://openalex.org/W4391591576"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.1854,
+        "score": 2.1854
+      },
+      {
+        "id": "https://arxiv.org/abs/2309.14717",
+        "arxiv_id": "2309.14717",
+        "title": "QA-LoRA: Quantization-Aware Low-Rank Adaptation of Large Language Models",
+        "abstract": "Recently years have witnessed a rapid development of large language models (LLMs). Despite the strong ability in many language-understanding tasks, the heavy computational burden largely restricts the application of LLMs especially when one needs to deploy them onto edge devices. In this paper, we propose a quantization-aware low-rank adaptation (QA-LoRA) algorithm. The motivation lies in the imbalanced degrees of freedom of quantization and adaptation, and the solution is to use group-wise operators which increase the degree of freedom of quantization meanwhile decreasing that of adaptation. QA-LoRA is easily implemented with a few lines of code, and it equips the original LoRA with two-fold abilities: (i) during fine-tuning, the LLM's weights are quantized (e.g., into INT4) to reduce time and memory usage; (ii) after fine-tuning, the LLM and auxiliary weights are naturally integrated into a quantized model without loss of accuracy. We apply QA-LoRA to the LLaMA and LLaMA2 model families and validate its effectiveness in different fine-tuning datasets and downstream scenarios. Code will be made available at https://github.com/yuhuixu1993/qa-lora.",
+        "year": 2023,
+        "published": "2023-09-26T07:22:23Z",
+        "authors": [
+          "Yuhui Xu",
+          "Lingxi Xie",
+          "Xiaotao Gu",
+          "Xin Chen",
+          "Heng Chang",
+          "Hengheng Zhang",
+          "Zhengsu Chen",
+          "Xiaopeng Zhang",
+          "Qi Tian"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2309.14717",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2309.14717",
+        "pdf_url": "https://arxiv.org/pdf/2309.14717",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W2794325560",
+          "https://openalex.org/W2890894339",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2916954108",
+          "https://openalex.org/W2950700477",
+          "https://openalex.org/W2953271402",
+          "https://openalex.org/W2963341956",
+          "https://openalex.org/W2989588035",
+          "https://openalex.org/W2996908057",
+          "https://openalex.org/W2998183051",
+          "https://openalex.org/W3121904249",
+          "https://openalex.org/W3139080614",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3205949070",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4229005866",
+          "https://openalex.org/W4283026156",
+          "https://openalex.org/W4283313765",
+          "https://openalex.org/W4303443398",
+          "https://openalex.org/W4308760226",
+          "https://openalex.org/W4309591680",
+          "https://openalex.org/W4313484599",
+          "https://openalex.org/W4318908031",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4360836968",
+          "https://openalex.org/W4362515116",
+          "https://openalex.org/W4378770729",
+          "https://openalex.org/W4379260375",
+          "https://openalex.org/W4379548477",
+          "https://openalex.org/W4381586827",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4384919461",
+          "https://openalex.org/W4385572634",
+          "https://openalex.org/W4385890378",
+          "https://openalex.org/W4386566659",
+          "https://openalex.org/W4387559030",
+          "https://openalex.org/W4387800737",
+          "https://openalex.org/W4388725733"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: LoRA Low Rank Adaptation of Large Language Models",
+          "keyword: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [],
+        "rrf": 0.031754032258064516,
+        "aliases": [
+          "https://arxiv.org/abs/2309.14717",
+          "https://openalex.org/W4387156572"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.18285,
+        "score": 2.18285
+      },
+      {
+        "id": "https://arxiv.org/abs/2412.09827",
+        "arxiv_id": "2412.09827",
+        "title": "Low-Rank Adaptation with Task-Relevant Feature Enhancement for Fine-tuning Language Models",
+        "abstract": "Fine-tuning pre-trained large language models in a parameter-efficient manner is widely studied for its effectiveness and efficiency. LoRA is one of the most widely used methods, which assumes that the optimization process is essentially low dimensional. Although LoRA has demonstrated commendable performance, there remains a significant performance gap between LoRA and full fine-tuning when learning new tasks. In this work, we propose Low-Rank Adaptation with Task-Relevant Feature Enhancement(LoRATRF) for enhancing task-relevant features from the perspective of editing neural network representations. To prioritize task-relevant features, a task-aware filter that selectively extracts valuable knowledge from hidden representations for the target or current task is designed. As the experiments on a vareity of datasets including NLU, commonsense reasoning and mathematical reasoning tasks demonstrates, our method reduces 33.71% parameters and achieves better performance on a variety of datasets in comparison with SOTA low-rank methods.",
+        "year": 2024,
+        "published": "2024-12-13T03:38:49Z",
+        "authors": [
+          "Changqun Li",
+          "Chaofan Ding",
+          "Kexin Luan",
+          "Xinhan Di"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2412.09827",
+        "pdf_url": "https://arxiv.org/pdf/2412.09827",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://arxiv.org/abs/2412.09827"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 2.18157,
+        "score": 2.18157
+      },
+      {
+        "id": "https://arxiv.org/abs/2601.06305",
+        "arxiv_id": "2601.06305",
+        "title": "Why LoRA Fails to Forget: Regularized Low-Rank Adaptation Against Backdoors in Language Models",
+        "abstract": "Low-Rank Adaptation (LoRA) is widely used for parameter-efficient fine-tuning of large language models, but it is notably ineffective at removing backdoor behaviors from poisoned pretrained models when fine-tuning on clean dataset. Contrary to the common belief that this weakness is caused primarily by low rank, we show that LoRA's vulnerability is fundamentally spectral. Our analysis identifies two key factors: LoRA updates (i) possess insufficient spectral strength, with singular values far below those of pretrained weights, and (ii) exhibit unfavorable spectral alignment, weakly matching clean-task directions while retaining overlap with trigger-sensitive subspaces. We further establish a critical scaling threshold beyond which LoRA can theoretically suppress trigger-induced activations, and we show empirically that standard LoRA rarely reaches this regime. We introduce Regularized Low-Rank Adaptation (RoRA), which improves forgetting by increasing spectral strength and correcting alignment through clean-strengthened regularization, trigger-insensitive constraints, and post-training spectral rescaling. Experiments across multiple NLP benchmarks and attack settings show that RoRA substantially reduces attack success rates while maintaining clean accuracy.",
+        "year": 2026,
+        "published": "2026-01-09T20:54:47Z",
+        "authors": [
+          "Hoang-Chau Luong",
+          "Lingwei Chen"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2601.06305",
+        "pdf_url": "https://arxiv.org/pdf/2601.06305",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [],
+        "rrf": 0.015384615384615385,
+        "aliases": [
+          "https://arxiv.org/abs/2601.06305"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 2.15264,
+        "score": 2.15264
+      },
+      {
+        "id": "https://openalex.org/W4415994395",
+        "title": "QR-LoRA: QR-Based Low-Rank Adaptation for Efficient Fine-Tuning of Large Language Models",
+        "doi": "https://doi.org/10.48550/arxiv.2508.21810",
+        "year": 2025,
+        "abstract": "The growing scale of Large Language Models (LLMs) has necessitated the development of parameter-efficient fine-tuning techniques. Low-Rank Adaptation (LoRA) has emerged as a promising approach, reducing the number of trainable parameters by applying low-rank updates to pretrained weights. While standard LoRA learns both update factors directly, several recent variants first initialize those matrices via an SVD of the pretrained weights -- an operation that can be expensive on large models and yields singular vectors that are not always easy to interpret. In this work, we extract an orthonormal basis from the pretrained weight matrix using QR decomposition with column pivoting, and then express the LoRA update as a linear combination of these basis vectors -- training only the scalar coefficients, which imposes clear structure on adaptation and drastically reduces parameter count. Experiments across GLUE tasks show that QR-LoRA matches or exceeds the performance of full fine-tuning, standard LoRA, and SVD-LoRA (LoRA with update matrices initialized via singular value decomposition) with as few as 601 parameters -- a reduction of over 1000x compared to full fine-tuning and 77x fewer than typical LoRA setups.",
+        "authors": [
+          "Jessica Liang",
+          "Anirudh Bharadwaj"
+        ],
+        "venue": "arXiv",
+        "citations": 3,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2508.21810",
+        "pdf_url": "https://arxiv.org/pdf/2508.21810",
+        "references": [
+          "https://openalex.org/W2131524184",
+          "https://openalex.org/W2145962650",
+          "https://openalex.org/W2785533664",
+          "https://openalex.org/W2906950630",
+          "https://openalex.org/W2963310665",
+          "https://openalex.org/W3048878373",
+          "https://openalex.org/W3118216348",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W4385573520",
+          "https://openalex.org/W4391871574",
+          "https://openalex.org/W4399405802",
+          "https://openalex.org/W4401042811",
+          "https://openalex.org/W4402951596",
+          "https://openalex.org/W4415428213",
+          "https://openalex.org/W4416035977",
+          "https://openalex.org/W7133233472"
+        ],
+        "arxiv_id": "2508.21810",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: low rank adaptation large language models freezing weights",
+          "arXiv: LoRA Low Rank Adaptation of Large Language Models",
+          "keyword: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [],
+        "rrf": 0.03941676578124312,
+        "aliases": [
+          "https://openalex.org/W4415994395",
+          "https://arxiv.org/abs/2508.21810"
+        ],
+        "sources": [
+          "OpenAlex",
+          "arXiv"
+        ],
+        "neural_score": 2.12298,
+        "score": 2.12298
+      },
+      {
+        "id": "https://openalex.org/W7214330414",
+        "title": "Automatic Rank Allocation for Low-Rank Adaptation in Large Language Models via lp Regularization",
+        "doi": "https://doi.org/10.48550/arxiv.2609.28998",
+        "year": 2026,
+        "abstract": "Low-rank adaptation (LoRA) has become a popular parameter-efficient fine-tuning method for large language models. A key challenge in LoRA is how to determine the rank of each adaptation matrix, as rank directly controls its capacity and efficiency. Existing adaptive-rank methods typically allocate ranks according to manually designed importance scores, which are not directly derived from an optimization objective. In this work, we propose $\\ell_p$-LoRA, a principled rank-allocation method based on $\\ell_p$ regularization with $0<p<1$, which is a classical sparsity-inducing technique in signal processing and statistics. Specifically, we regularize the energy of each rank-one LoRA component, encouraging redundant components to vanish while preserving important ones. We derive the corresponding proximal subproblem and reduce the matrix optimization to a two-dimensional problem, leading to an implicit thresholding criterion for identifying redundant components. Experiments on natural language understanding and question-answering tasks demonstrate that the proposed method achieves competitive performance with existing LoRA baselines.",
+        "authors": [
+          "Zebang Xie",
+          "Chuanyang Zheng",
+          "Yik-Chung Wu",
+          "Yihang Gao"
+        ],
+        "venue": "arXiv",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2609.28998",
+        "pdf_url": "https://arxiv.org/pdf/2609.28998",
+        "references": [
+          "https://openalex.org/W2004544971",
+          "https://openalex.org/W2145096794",
+          "https://openalex.org/W2794325560",
+          "https://openalex.org/W2890894339",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2923014074",
+          "https://openalex.org/W2946659172",
+          "https://openalex.org/W2963995027",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W4386269079",
+          "https://openalex.org/W4386566659",
+          "https://openalex.org/W4405655184",
+          "https://openalex.org/W7138332977",
+          "https://openalex.org/W7166672348"
+        ],
+        "arxiv_id": "2609.28998",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?",
+          "arXiv: LoRA Low Rank Adaptation of Large Language Models",
+          "semantic: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [],
+        "rrf": 0.03736131378407801,
+        "aliases": [
+          "https://openalex.org/W7214330414",
+          "https://arxiv.org/abs/2609.28998"
+        ],
+        "sources": [
+          "OpenAlex",
+          "arXiv"
+        ],
+        "neural_score": 2.12182,
+        "score": 2.12182
+      },
+      {
+        "id": "https://openalex.org/W4417027641",
+        "title": "RaLo: Rank-aware low-rank adaptation for pre-trained foundation models",
+        "doi": "https://doi.org/10.1016/j.neunet.2025.108423",
+        "year": 2025,
+        "abstract": "",
+        "authors": [
+          "Yunsong Deng",
+          "Guoxu Zhou",
+          "Qibin Zhao"
+        ],
+        "venue": "Neural Networks",
+        "citations": 7,
+        "open_access": false,
+        "url": "https://doi.org/10.1016/j.neunet.2025.108423",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1544827683",
+          "https://openalex.org/W1690739335",
+          "https://openalex.org/W1845051632",
+          "https://openalex.org/W1966096622",
+          "https://openalex.org/W2146130798",
+          "https://openalex.org/W2515385951",
+          "https://openalex.org/W2799054028",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W2982399380",
+          "https://openalex.org/W2999599167",
+          "https://openalex.org/W3023528699",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3166140588",
+          "https://openalex.org/W3167473228",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174702398",
+          "https://openalex.org/W3176828726",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3195338688",
+          "https://openalex.org/W3211686893",
+          "https://openalex.org/W4285737630",
+          "https://openalex.org/W4322766882",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4330338093",
+          "https://openalex.org/W4384263459",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4387156572",
+          "https://openalex.org/W4387686975",
+          "https://openalex.org/W4391988255",
+          "https://openalex.org/W4392270483",
+          "https://openalex.org/W4393146966",
+          "https://openalex.org/W4393248290",
+          "https://openalex.org/W4395065207",
+          "https://openalex.org/W4399422592",
+          "https://openalex.org/W4406650295",
+          "https://openalex.org/W6891813865",
+          "https://openalex.org/W7133183334"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?",
+          "semantic: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [],
+        "rrf": 0.023399014778325122,
+        "aliases": [
+          "https://openalex.org/W4417027641"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.11671,
+        "score": 2.11671
+      },
+      {
+        "id": "https://openalex.org/W4386269079",
+        "title": "Bayesian Low-rank Adaptation for Large Language Models",
+        "doi": "https://doi.org/10.48550/arxiv.2308.13111",
+        "year": 2024,
+        "abstract": "Low-rank adaptation (LoRA) has emerged as a new paradigm for cost-efficient fine-tuning of large language models (LLMs). However, fine-tuned LLMs often become overconfident especially when fine-tuned on small datasets. Bayesian methods, with their inherent ability to estimate uncertainty, serve as potent tools to mitigate overconfidence and enhance calibration. In this work, we introduce Laplace-LoRA, which applies a Bayesian approach to the LoRA parameters. Specifically, Laplace-LoRA applies a Laplace approximation to the posterior over the LoRA parameters, considerably improving the calibration of fine-tuned LLMs.",
+        "authors": [
+          "Adam X. Yang",
+          "Maxime Robeyns",
+          "Xi Wang",
+          "Laurence Aitchison"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 192,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2308.13111",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/07c256a163a7559186ec1c71e95b9ec9-Paper-Conference.pdf",
+        "references": [
+          "https://openalex.org/W582134693",
+          "https://openalex.org/W1861517257",
+          "https://openalex.org/W2111051539",
+          "https://openalex.org/W2164411961",
+          "https://openalex.org/W2560321925",
+          "https://openalex.org/W2626967530",
+          "https://openalex.org/W2764163036",
+          "https://openalex.org/W2765407302",
+          "https://openalex.org/W2786857698",
+          "https://openalex.org/W2794325560",
+          "https://openalex.org/W2890894339",
+          "https://openalex.org/W2904530326",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2919841361",
+          "https://openalex.org/W2923014074",
+          "https://openalex.org/W2946659172",
+          "https://openalex.org/W2955023002",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2970154823",
+          "https://openalex.org/W2975185270",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W2990704537",
+          "https://openalex.org/W2995464762",
+          "https://openalex.org/W2998348840",
+          "https://openalex.org/W3007458866",
+          "https://openalex.org/W3026026123",
+          "https://openalex.org/W3071011332",
+          "https://openalex.org/W3083410900",
+          "https://openalex.org/W3089559016",
+          "https://openalex.org/W3130833330",
+          "https://openalex.org/W3132398892",
+          "https://openalex.org/W3159054876",
+          "https://openalex.org/W3162013178",
+          "https://openalex.org/W3162587184",
+          "https://openalex.org/W3166402665",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3171719115",
+          "https://openalex.org/W3175351491",
+          "https://openalex.org/W3194676777",
+          "https://openalex.org/W3198002980"
+        ],
+        "arxiv_id": "2308.13111",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: low rank adaptation large language models freezing weights",
+          "keyword: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [],
+        "rrf": 0.02889344262295082,
+        "aliases": [
+          "https://openalex.org/W4386269079"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.1137,
+        "score": 2.1137
+      },
+      {
+        "id": "https://openalex.org/W4417300696",
+        "title": "SRLoRA: Subspace Recomposition in Low-Rank Adaptation via Importance-Based Fusion and Reinitialization",
+        "doi": "https://doi.org/10.48550/arxiv.2505.12433",
+        "year": 2025,
+        "abstract": "Low-Rank Adaptation (LoRA) is a widely adopted parameter-efficient fine-tuning (PEFT) method that injects two trainable low-rank matrices (A and B) into frozen pretrained models. While efficient, LoRA constrains updates to a fixed low-rank subspace (Delta W = BA), which can limit representational capacity and hinder downstream performance. We introduce Subspace Recomposition in Low-Rank Adaptation (SRLoRA) via importance-based fusion and reinitialization, a novel approach that enhances LoRA's expressiveness without compromising its lightweight structure. SRLoRA assigns importance scores to each LoRA pair (a column of B and the corresponding row of A), and dynamically recomposes the subspace during training. Less important pairs are fused into the frozen backbone, freeing capacity to reinitialize new pairs along unused principal directions derived from the pretrained weight's singular value decomposition. This mechanism enables continual subspace refreshment and richer adaptation over time, without increasing the number of trainable parameters. We evaluate SRLoRA on both language and vision tasks, including the GLUE benchmark and various image classification datasets. SRLoRA consistently achieves faster convergence and improved accuracy over standard LoRA, demonstrating its generality, efficiency, and potential for broader PEFT applications.",
+        "authors": [
+          "Haodong Yang",
+          "Lei Wang",
+          "Md Zakir Hossain"
+        ],
+        "venue": "arXiv",
+        "citations": 6,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2505.12433",
+        "pdf_url": "https://arxiv.org/pdf/2505.12433",
+        "references": [
+          "https://openalex.org/W1686810756",
+          "https://openalex.org/W2896457183",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2945767825",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3211686893",
+          "https://openalex.org/W4283700140",
+          "https://openalex.org/W4287117014",
+          "https://openalex.org/W4386566659",
+          "https://openalex.org/W4389524317",
+          "https://openalex.org/W4393138529",
+          "https://openalex.org/W4415795259",
+          "https://openalex.org/W4415797461",
+          "https://openalex.org/W7125799258"
+        ],
+        "arxiv_id": "2505.12433",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?",
+          "semantic: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [],
+        "rrf": 0.024099883855981417,
+        "aliases": [
+          "https://openalex.org/W4417300696"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.10636,
+        "score": 2.10636
+      },
+      {
+        "id": "https://openalex.org/W4404783357",
+        "title": "QDyLoRA: Quantized Dynamic Low-Rank Adaptation for Efficient Large Language Model Tuning",
+        "doi": "https://doi.org/10.18653/v1/2024.emnlp-industry.53",
+        "year": 2024,
+        "abstract": "Finetuning large language models requires huge GPU memory, restricting the choice to acquire Larger models. While the quantized version of the Low-Rank Adaptation technique, named QLoRA, significantly alleviates this issue, finding the efficient LoRA rank is still challenging. Moreover, QLoRA is trained on a pre-defined rank and, therefore, cannot be reconfigured for its lower ranks without requiring further fine-tuning steps. This paper proposes QDyLoRA -Quantized Dynamic Low-Rank Adaptation-, as an efficient quantization approach for dynamic low-rank adaptation. Motivated by Dynamic LoRA, QDyLoRA is able to efficiently finetune LLMs on a set of pre-defined LoRA ranks. QDyLoRA enables fine-tuning Falcon-40b for ranks 1 to 64 on a single 32 GB V100-GPU through one round of fine-tuning. Experimental results show that QDyLoRA is competitive to QLoRA and outperforms when employing its optimal rank.",
+        "authors": [
+          "Hossein Rajabzadeh",
+          "Mojtaba Valipour",
+          "Tianshu Zhu",
+          "Marzieh S. Tahaei",
+          "Hyock‐Ju Kwon",
+          "Ali Ghodsi",
+          "Boxing Chen",
+          "Mehdi Rezagholizadeh"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 51,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.emnlp-industry.53",
+        "pdf_url": "https://aclanthology.org/2024.emnlp-industry.53.pdf",
+        "references": [
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W3083410900",
+          "https://openalex.org/W3118216348",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3205949070",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4294925020",
+          "https://openalex.org/W4304699850",
+          "https://openalex.org/W4307079201",
+          "https://openalex.org/W4322766882",
+          "https://openalex.org/W4366341216",
+          "https://openalex.org/W4385568240",
+          "https://openalex.org/W4386566659",
+          "https://openalex.org/W4411990406",
+          "https://openalex.org/W7133183334",
+          "https://openalex.org/W7133196644",
+          "https://openalex.org/W7133233472"
+        ],
+        "arxiv_id": "2402.10462",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: low rank adaptation large language models freezing weights",
+          "arXiv: LoRA Low Rank Adaptation of Large Language Models",
+          "keyword: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [],
+        "rrf": 0.03483719521429653,
+        "aliases": [
+          "https://openalex.org/W4404783357",
+          "https://arxiv.org/abs/2402.10462"
+        ],
+        "sources": [
+          "OpenAlex",
+          "arXiv"
+        ],
+        "neural_score": 2.09983,
+        "score": 2.09983
+      },
+      {
+        "id": "https://openalex.org/W4404782139",
+        "title": "LoRAN: Improved Low-Rank Adaptation by a Non-Linear Transformation",
+        "doi": "https://doi.org/10.18653/v1/2024.findings-emnlp.177",
+        "year": 2024,
+        "abstract": "In this paper, we study parameter-efficient fine-tuning methods for large pre-trained models. Specifically, we improve LoRA approaches to alleviate the performance loss from the constrained adapter by introducing a non-linear transformation (call it LoRAN). For a better adaptation, we also design a new non-linear function to appropriately fit the accumulated weight updates. We test our method in multiple advanced large language models. Experimental results show that our LoRAN significantly outperforms a strong baseline on SAMSum and 20 Newsgroups tasks. Moreover, when a lower rank is applied, our approach even yields a 1.95-point improvement in the classification task.",
+        "authors": [
+          "Yinqiao Li",
+          "Linqi Song",
+          "Hanxu Hou"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+        "citations": 12,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2024.findings-emnlp.177",
+        "pdf_url": "https://aclanthology.org/2024.findings-emnlp.177.pdf",
+        "references": [
+          "https://openalex.org/W1493526108",
+          "https://openalex.org/W2767286248",
+          "https://openalex.org/W2966284335",
+          "https://openalex.org/W2989743967",
+          "https://openalex.org/W3118216348",
+          "https://openalex.org/W3139080614",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3205270560",
+          "https://openalex.org/W4307079201",
+          "https://openalex.org/W4362515116",
+          "https://openalex.org/W4385661291",
+          "https://openalex.org/W4385681736",
+          "https://openalex.org/W4386566659",
+          "https://openalex.org/W4387151368",
+          "https://openalex.org/W4387800062",
+          "https://openalex.org/W4391799377",
+          "https://openalex.org/W4394927283",
+          "https://openalex.org/W7133205862",
+          "https://openalex.org/W7133233472"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?"
+        ],
+        "criteria": [],
+        "rrf": 0.013157894736842105,
+        "aliases": [
+          "https://openalex.org/W4404782139"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.0801,
+        "score": 2.0801
+      },
+      {
+        "id": "https://arxiv.org/abs/2408.04556",
+        "arxiv_id": "2408.04556",
+        "title": "BA-LoRA: Bias-Alleviating Low-Rank Adaptation to Mitigate Catastrophic Inheritance in Large Language Models",
+        "abstract": "Parameter-efficient fine-tuning (PEFT) has become a de facto standard for adapting large language models (LLMs). However, we identify a critical vulnerability within popular low-rank adaptation methods such as LoRA: they can exacerbate \"Catastrophic Inheritance\" - the unchecked propagation of biases, noise, and data imbalances from pre-training. This phenomenon can degrade model robustness and fairness, undermining the benefits of efficient adaptation. To address this, we introduce Bias-Alleviating Low-Rank Adaptation (BA-LoRA). Our approach is founded on a principled decomposition of Catastrophic Inheritance into three core challenges: Knowledge Drift, Representation Collapse, and Overfitting to Noise. BA-LoRA systematically mitigates these issues by incorporating a trio of targeted regularizers: consistency, diversity, and an SVD-based term, designed to preserve core knowledge, promote representational richness, and encourage robust, low-rank output representations, respectively. We conduct comprehensive evaluations on a suite of Natural Language Generation (NLG) and Natural Language Understanding (NLU) tasks using diverse, prominent open-source language models (e.g., LLaMA-2-7B and DeBERTa-v3-base). Our results show that BA-LoRA not only outperforms state-of-the-art LoRA variants in terms of performance and stability, but also demonstrates superior robustness and bias mitigation on targeted evaluations. These results provide evidence that BA-LoRA can counteract the adverse effects of Catastrophic Inheritance.",
+        "year": 2024,
+        "published": "2024-08-08T16:13:26Z",
+        "authors": [
+          "Yupeng Chang",
+          "Yi Chang",
+          "Yuan Wu"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2408.04556",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2408.04556",
+        "pdf_url": "https://arxiv.org/pdf/2408.04556",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W1821462560",
+          "https://openalex.org/W2117756735",
+          "https://openalex.org/W2167460663",
+          "https://openalex.org/W2187089797",
+          "https://openalex.org/W2525332836",
+          "https://openalex.org/W2560647685",
+          "https://openalex.org/W2908510526",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2923014074",
+          "https://openalex.org/W2946812986",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2972020530",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2988175183",
+          "https://openalex.org/W3016682301",
+          "https://openalex.org/W3023528699",
+          "https://openalex.org/W3042609801",
+          "https://openalex.org/W3081168214",
+          "https://openalex.org/W3094342158",
+          "https://openalex.org/W3118781290",
+          "https://openalex.org/W3119746452",
+          "https://openalex.org/W3123374861",
+          "https://openalex.org/W3133702157",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3195140297",
+          "https://openalex.org/W3195577433",
+          "https://openalex.org/W3204096139",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4221159672",
+          "https://openalex.org/W4281481109",
+          "https://openalex.org/W4286695273",
+          "https://openalex.org/W4287117014",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4330338093",
+          "https://openalex.org/W4362515116",
+          "https://openalex.org/W4365475020",
+          "https://openalex.org/W4367000491",
+          "https://openalex.org/W4379468930",
+          "https://openalex.org/W4384918448"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: LoRA Low Rank Adaptation of Large Language Models",
+          "keyword: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [],
+        "rrf": 0.031746031746031744,
+        "aliases": [
+          "https://arxiv.org/abs/2408.04556",
+          "https://openalex.org/W4403563595"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.07454,
+        "score": 2.07454
+      },
+      {
+        "id": "https://arxiv.org/abs/2505.23808",
+        "arxiv_id": "2505.23808",
+        "title": "DenseLoRA: Dense Low-Rank Adaptation of Large Language Models",
+        "abstract": "Low-rank adaptation (LoRA) has been developed as an efficient approach for adapting large language models (LLMs) by fine-tuning two low-rank matrices, thereby reducing the number of trainable parameters. However, prior research indicates that many of the weights in these matrices are redundant, leading to inefficiencies in parameter utilization. To address this limitation, we introduce Dense Low-Rank Adaptation (DenseLoRA), a novel approach that enhances parameter efficiency while achieving superior performance compared to LoRA. DenseLoRA builds upon the concept of representation fine-tuning, incorporating a single Encoder-Decoder to refine and compress hidden representations across all adaptation layers before applying adaptation. Instead of relying on two redundant low-rank matrices as in LoRA, DenseLoRA adapts LLMs through a dense low-rank matrix, improving parameter utilization and adaptation efficiency. We evaluate DenseLoRA on various benchmarks, showing that it achieves 83.8% accuracy with only 0.01% of trainable parameters, compared to LoRA's 80.8% accuracy with 0.70% of trainable parameters on LLaMA3-8B. Additionally, we conduct extensive experiments to systematically assess the impact of DenseLoRA's components on overall model performance. Code is available at https://github.com/mulin-ahu/DenseLoRA.",
+        "year": 2025,
+        "published": "2025-05-27T08:19:07Z",
+        "authors": [
+          "Lin Mu",
+          "Xiaoyu Wang",
+          "Li Ni",
+          "Yang Li",
+          "Zhize Wu",
+          "Peiquan Jin",
+          "Yiwen Zhang"
+        ],
+        "doi": "https://doi.org/10.18653/v1/2025.acl-long.503",
+        "venue": "ACL 2025",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2505.23808",
+        "pdf_url": "https://arxiv.org/pdf/2505.23808",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W1677182931",
+          "https://openalex.org/W2105717194",
+          "https://openalex.org/W2794325560",
+          "https://openalex.org/W2890894339",
+          "https://openalex.org/W2913946806",
+          "https://openalex.org/W2936262349",
+          "https://openalex.org/W2946609015",
+          "https://openalex.org/W2946659172",
+          "https://openalex.org/W2962800603",
+          "https://openalex.org/W2989588035",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3138392969",
+          "https://openalex.org/W3152956381",
+          "https://openalex.org/W3166140588",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3174770825",
+          "https://openalex.org/W3194676777",
+          "https://openalex.org/W3205949070",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4361230739",
+          "https://openalex.org/W4384561707",
+          "https://openalex.org/W4385570529",
+          "https://openalex.org/W4386072096",
+          "https://openalex.org/W4387151368",
+          "https://openalex.org/W4387800062",
+          "https://openalex.org/W4389524317",
+          "https://openalex.org/W4391871574",
+          "https://openalex.org/W4393138529",
+          "https://openalex.org/W4402671016",
+          "https://openalex.org/W4402671821",
+          "https://openalex.org/W4402703560",
+          "https://openalex.org/W4404782602",
+          "https://openalex.org/W4404783740",
+          "https://openalex.org/W4415797389",
+          "https://openalex.org/W4415799061",
+          "https://openalex.org/W7133224126",
+          "https://openalex.org/W7133231369"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: LoRA Low Rank Adaptation of Large Language Models",
+          "keyword: LoRA Low Rank Adaptation of Large Language Models",
+          "semantic: LoRA Low Rank Adaptation of Large Language Models"
+        ],
+        "criteria": [],
+        "rrf": 0.038458177278402,
+        "aliases": [
+          "https://arxiv.org/abs/2505.23808",
+          "https://openalex.org/W4412945442"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.07322,
+        "score": 2.07322
+      }
+    ],
+    "usage": {
+      "api_calls": 7,
+      "cache_hits": 0,
+      "llm_calls": 3,
+      "models_used": [
+        "gemini-3.6-flash"
+      ]
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [],
+    "repaired": false,
+    "warnings": [],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W7166843255",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://openalex.org/W7166843255",
+        "target": "https://openalex.org/W4386566659"
+      },
+      {
+        "source": "https://openalex.org/W7138097978",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://arxiv.org/abs/2408.10280",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://arxiv.org/abs/2408.10280",
+        "target": "https://openalex.org/W4386566659"
+      },
+      {
+        "source": "https://openalex.org/W4386566659",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://openalex.org/W4387800062",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://openalex.org/W4387800062",
+        "target": "https://openalex.org/W4386566659"
+      },
+      {
+        "source": "https://arxiv.org/abs/2311.11696",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://arxiv.org/abs/2505.21382",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://arxiv.org/abs/2505.21382",
+        "target": "https://arxiv.org/abs/2309.14717"
+      },
+      {
+        "source": "https://arxiv.org/abs/2601.21003",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://arxiv.org/abs/2601.21003",
+        "target": "https://openalex.org/W4386269079"
+      },
+      {
+        "source": "https://openalex.org/W7167267508",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://openalex.org/W7167267508",
+        "target": "https://openalex.org/W4386269079"
+      },
+      {
+        "source": "https://openalex.org/W7167267508",
+        "target": "https://openalex.org/W4386566659"
+      },
+      {
+        "source": "https://openalex.org/W7167267508",
+        "target": "https://arxiv.org/abs/2311.11696"
+      },
+      {
+        "source": "https://openalex.org/W4416036592",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://openalex.org/W4416036592",
+        "target": "https://openalex.org/W4387800062"
+      },
+      {
+        "source": "https://openalex.org/W4410049458",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://openalex.org/W4402670590",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://arxiv.org/abs/2403.13269",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://arxiv.org/abs/2403.13269",
+        "target": "https://arxiv.org/abs/2311.11696"
+      },
+      {
+        "source": "https://openalex.org/W4391591576",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://arxiv.org/abs/2309.14717",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://arxiv.org/abs/2309.14717",
+        "target": "https://openalex.org/W4386566659"
+      },
+      {
+        "source": "https://openalex.org/W4415994395",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://openalex.org/W7214330414",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://openalex.org/W7214330414",
+        "target": "https://openalex.org/W4386269079"
+      },
+      {
+        "source": "https://openalex.org/W7214330414",
+        "target": "https://openalex.org/W4386566659"
+      },
+      {
+        "source": "https://openalex.org/W4417027641",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://openalex.org/W4417027641",
+        "target": "https://arxiv.org/abs/2309.14717"
+      },
+      {
+        "source": "https://openalex.org/W4386269079",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://openalex.org/W4417300696",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://openalex.org/W4417300696",
+        "target": "https://openalex.org/W4386566659"
+      },
+      {
+        "source": "https://openalex.org/W4404783357",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://openalex.org/W4404783357",
+        "target": "https://openalex.org/W4386566659"
+      },
+      {
+        "source": "https://openalex.org/W4404782139",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://openalex.org/W4404782139",
+        "target": "https://openalex.org/W4386566659"
+      },
+      {
+        "source": "https://openalex.org/W4404782139",
+        "target": "https://openalex.org/W4387800062"
+      },
+      {
+        "source": "https://arxiv.org/abs/2408.04556",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://arxiv.org/abs/2505.23808",
+        "target": "https://arxiv.org/abs/2106.09685"
+      },
+      {
+        "source": "https://arxiv.org/abs/2505.23808",
+        "target": "https://openalex.org/W4387800062"
+      },
+      {
+        "source": "https://arxiv.org/abs/2505.23808",
+        "target": "https://arxiv.org/abs/2408.10280"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W3168867926",
+        "https://openalex.org/W4391988255",
+        "https://openalex.org/W4386566659",
+        "https://openalex.org/W4387800062",
+        "https://openalex.org/W4387994502",
+        "https://openalex.org/W4402671248",
+        "https://openalex.org/W4387702340",
+        "https://openalex.org/W4391591576",
+        "https://openalex.org/W7166894752",
+        "https://openalex.org/W4402703560",
+        "https://openalex.org/W4407759136",
+        "https://openalex.org/W4393064057",
+        "https://openalex.org/W4411119142",
+        "https://openalex.org/W4410049458",
+        "https://openalex.org/W7127162275",
+        "https://openalex.org/W4404782139",
+        "https://openalex.org/W4415108184",
+        "https://openalex.org/W7204496765",
+        "https://openalex.org/W4402670590",
+        "https://openalex.org/W7163049561",
+        "https://openalex.org/W7196946084",
+        "https://openalex.org/W7214330414",
+        "https://openalex.org/W7138097978",
+        "https://openalex.org/W4417300696",
+        "https://openalex.org/W4416060654",
+        "https://openalex.org/W4403784400",
+        "https://openalex.org/W4417027641",
+        "https://openalex.org/W7125628310",
+        "https://openalex.org/W7135396591",
+        "https://openalex.org/W4416036592",
+        "https://openalex.org/W4402502984",
+        "https://openalex.org/W7154610595",
+        "https://openalex.org/W7127600201",
+        "https://openalex.org/W7134037729",
+        "https://openalex.org/W7128682521",
+        "https://openalex.org/W4407764435",
+        "https://openalex.org/W7238617783",
+        "https://openalex.org/W7166821189",
+        "https://openalex.org/W7163222734",
+        "https://openalex.org/W7152625302"
+      ],
+      "rrf": [
+        "https://arxiv.org/abs/2106.09685",
+        "https://openalex.org/W4391988255",
+        "https://openalex.org/W7166843255",
+        "https://arxiv.org/abs/2403.13269",
+        "https://arxiv.org/abs/2408.10280",
+        "https://arxiv.org/abs/2601.21003",
+        "https://openalex.org/W4387994502",
+        "https://openalex.org/W4415994395",
+        "https://openalex.org/W4412945313",
+        "https://arxiv.org/abs/2505.23808",
+        "https://openalex.org/W4403753254",
+        "https://openalex.org/W7214330414",
+        "https://openalex.org/W7196977170",
+        "https://openalex.org/W7204496765",
+        "https://openalex.org/W4404783357",
+        "https://openalex.org/W4416036592",
+        "https://arxiv.org/abs/2309.14717",
+        "https://arxiv.org/abs/2408.04556",
+        "https://openalex.org/W7166894752",
+        "https://arxiv.org/abs/2505.21382",
+        "https://openalex.org/W4386269079",
+        "https://openalex.org/W4407759136",
+        "https://arxiv.org/abs/2505.17773",
+        "https://arxiv.org/abs/2506.13187",
+        "https://openalex.org/W4403934525",
+        "https://openalex.org/W7111864015",
+        "https://arxiv.org/abs/2403.16187",
+        "https://openalex.org/W7162301740",
+        "https://openalex.org/W7161427964",
+        "https://openalex.org/W4416035977",
+        "https://openalex.org/W7163049561",
+        "https://openalex.org/W4402670590",
+        "https://arxiv.org/abs/2406.01775",
+        "https://openalex.org/W7167267508",
+        "https://arxiv.org/abs/2311.11696",
+        "https://openalex.org/W4406031252",
+        "https://openalex.org/W4417300696",
+        "https://openalex.org/W7166818645",
+        "https://openalex.org/W4417027641",
+        "https://openalex.org/W4415894301",
+        "https://openalex.org/W7125628310",
+        "https://openalex.org/W7138097978",
+        "https://openalex.org/W7163222734",
+        "https://openalex.org/W7154610595",
+        "https://openalex.org/W7166866014",
+        "https://openalex.org/W7152625302",
+        "https://openalex.org/W7166821189",
+        "https://openalex.org/W2251939518",
+        "https://arxiv.org/abs/2412.09827",
+        "https://openalex.org/W2913946806",
+        "https://openalex.org/W4386566659",
+        "https://openalex.org/W2117130368",
+        "https://openalex.org/W4391871574",
+        "https://openalex.org/W4387800062",
+        "https://openalex.org/W4402619439",
+        "https://openalex.org/W2103972604",
+        "https://arxiv.org/abs/2406.12832",
+        "https://openalex.org/W4396787951",
+        "https://arxiv.org/abs/2601.06305",
+        "https://openalex.org/W4403851291",
+        "https://openalex.org/W4387702340",
+        "https://openalex.org/W4391591576",
+        "https://openalex.org/W4393064057",
+        "https://openalex.org/W4411119142",
+        "https://openalex.org/W4410049458",
+        "https://openalex.org/W7127162275",
+        "https://openalex.org/W4404782139"
+      ],
+      "rerank": [
+        "https://openalex.org/W7204496765",
+        "https://arxiv.org/abs/2106.09685",
+        "https://openalex.org/W7166843255",
+        "https://openalex.org/W7138097978",
+        "https://openalex.org/W7162301740",
+        "https://arxiv.org/abs/2408.10280",
+        "https://arxiv.org/abs/2406.12832",
+        "https://openalex.org/W4386566659",
+        "https://openalex.org/W4387800062",
+        "https://arxiv.org/abs/2311.11696",
+        "https://arxiv.org/abs/2505.21382",
+        "https://arxiv.org/abs/2601.21003",
+        "https://openalex.org/W7167267508",
+        "https://openalex.org/W4416036592",
+        "https://openalex.org/W4410049458",
+        "https://openalex.org/W4402670590",
+        "https://arxiv.org/abs/2403.13269",
+        "https://openalex.org/W4391591576",
+        "https://arxiv.org/abs/2309.14717",
+        "https://arxiv.org/abs/2412.09827",
+        "https://arxiv.org/abs/2601.06305",
+        "https://openalex.org/W4415994395",
+        "https://openalex.org/W7214330414",
+        "https://openalex.org/W4417027641",
+        "https://openalex.org/W4386269079",
+        "https://openalex.org/W4417300696",
+        "https://openalex.org/W4404783357",
+        "https://openalex.org/W4404782139",
+        "https://arxiv.org/abs/2408.04556",
+        "https://arxiv.org/abs/2505.23808",
+        "https://openalex.org/W7196977170",
+        "https://openalex.org/W4412945313",
+        "https://openalex.org/W4396787951",
+        "https://openalex.org/W4393064057",
+        "https://openalex.org/W4391988255",
+        "https://arxiv.org/abs/2406.01775",
+        "https://openalex.org/W7111864015",
+        "https://openalex.org/W4407759136",
+        "https://arxiv.org/abs/2403.16187",
+        "https://openalex.org/W7166866014",
+        "https://openalex.org/W4387994502",
+        "https://openalex.org/W7166821189",
+        "https://openalex.org/W4387702340",
+        "https://openalex.org/W4403753254",
+        "https://openalex.org/W7161427964",
+        "https://openalex.org/W7163222734",
+        "https://openalex.org/W4416035977",
+        "https://openalex.org/W7166818645",
+        "https://openalex.org/W4403934525",
+        "https://openalex.org/W4415894301",
+        "https://openalex.org/W7125628310",
+        "https://openalex.org/W7127162275",
+        "https://openalex.org/W7154610595",
+        "https://openalex.org/W4402619439",
+        "https://openalex.org/W7163049561",
+        "https://arxiv.org/abs/2505.17773",
+        "https://openalex.org/W4406031252",
+        "https://openalex.org/W4411119142",
+        "https://arxiv.org/abs/2506.13187",
+        "https://openalex.org/W7152625302",
+        "https://openalex.org/W4403851291",
+        "https://openalex.org/W4391871574",
+        "https://openalex.org/W7166894752",
+        "https://openalex.org/W2913946806",
+        "https://openalex.org/W2251939518",
+        "https://openalex.org/W2103972604",
+        "https://openalex.org/W2117130368"
+      ]
+    },
+    "candidate_index": {
+      "https://arxiv.org/abs/2106.09685": {
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "year": 2021
+      },
+      "https://arxiv.org/abs/2403.13269": {
+        "title": "AFLoRA: Adaptive Freezing of Low Rank Adaptation in Parameter Efficient Fine-Tuning of Large Models",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2408.10280": {
+        "title": "NoRA: Nested Low-Rank Adaptation for Efficient Fine-Tuning Large Models",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2505.21382": {
+        "title": "DeCAF: Decentralized Consensus-And-Factorization for Low-Rank Adaptation of Foundation Models",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2406.12832": {
+        "title": "LaMDA: Large Model Fine-Tuning via Spectrally Decomposed Low-Dimensional Adaptation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2402.17263": {
+        "title": "MELoRA: Mini-Ensemble Low-Rank Adapters for Parameter-Efficient Fine-Tuning",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2506.13187": {
+        "title": "Dynamic Context-oriented Decomposition for Task-aware Low-rank Adaptation with Less Forgetting and Faster Convergence",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2310.08041": {
+        "title": "QLLM: Accurate and Efficient Low-Bitwidth Quantization for Large Language Models",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2608.12332": {
+        "title": "Can Spectral-Clipping Enable Better Learning While Forgetting Less for Low-Rank Adaptation?",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2610.04887": {
+        "title": "TS-SP: Learning Speaker-Preserving Representations in Audio Large Language Models",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2610.40091": {
+        "title": "Upcycling Language Models for Multiple Specialized Domains",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2403.17919": {
+        "title": "LISA: Layerwise Importance Sampling for Memory-Efficient Large Language Model Fine-Tuning",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2601.07507": {
+        "title": "High-Rank Structured Modulation for Parameter-Efficient Fine-Tuning",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2610.37206": {
+        "title": "SimplexLoRA: Dynamic Rank Updating via Alternating Minimization with Simplex Projection",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2310.05193": {
+        "title": "Improving Discriminative Multi-Modal Learning with Large-Scale Pre-Trained Models",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2602.19926": {
+        "title": "Rethinking LoRA for Privacy-Preserving Federated Learning in Large Models",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2605.07111": {
+        "title": "Beyond LoRA vs. Full Fine-Tuning: Gradient-Guided Optimizer Routing for LLM Adaptation",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2411.02564": {
+        "title": "Continual LLaVA: Continual Instruction Tuning in Large Vision-Language Models",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2612.03585": {
+        "title": "Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2610.10552": {
+        "title": "Freeze the Decoder, Heal the Encoder: Parameter-Efficient Adaptation for SVD-Based KV-Cache Compression",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2402.02347": {
+        "title": "Riemannian Preconditioned LoRA for Fine-Tuning Foundation Models",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2512.07375": {
+        "title": "LUNE: Efficient LLM Unlearning via LoRA Fine-Tuning with Negative Examples",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2510.14301": {
+        "title": "A Guardrail for Safety Preservation: When Safety-Sensitive Subspace Meets Harmful-Resistant Null-Space",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2602.16835": {
+        "title": "NeST: Neuron Selective Tuning for LLM Safety",
+        "year": 2026
+      },
+      "https://openalex.org/W4386269079": {
+        "title": "Bayesian Low-rank Adaptation for Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4402703560": {
+        "title": "NoRA: Nested Low-Rank Adaptation for Efficient Fine-Tuning Large Models",
+        "year": 2024
+      },
+      "https://openalex.org/W7111864015": {
+        "title": "Federated Residual Low-Rank Adaptation of Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4391871574": {
+        "title": "DoRA: Weight-Decomposed Low-Rank Adaptation",
+        "year": 2024
+      },
+      "https://openalex.org/W4396787951": {
+        "title": "Gaussian Stochastic Weight Averaging for Bayesian Low-Rank Adaptation of Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4402671248": {
+        "title": "AFLoRA: Adaptive Freezing of Low Rank Adaptation in Parameter Efficient Fine-Tuning of Large Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4412945313": {
+        "title": "Flexora: Flexible Low-Rank Adaptation for Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4391021820": {
+        "title": "Low-Rank Adaptation of Large Language Model Rescoring for Parameter-Efficient Speech Recognition",
+        "year": 2023
+      },
+      "https://openalex.org/W7196977170": {
+        "title": "Gated Integration of Low-Rank Adaptation for Continual Learning of Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4406031252": {
+        "title": "Low-Rank Adaptation for Foundation Models: A Comprehensive Review",
+        "year": 2025
+      },
+      "https://openalex.org/W7166695444": {
+        "title": "LoRAM: Low-Rank Adaptation of Large Language Models on Manifold",
+        "year": 2025
+      },
+      "https://openalex.org/W4416035977": {
+        "title": "NLoRA: Nyström-Initiated Low-Rank Adaptation for Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4415037507": {
+        "title": "DeCAF: Decentralized consensus-and-factorization for low-rank adaptation of foundation models",
+        "year": 2026
+      },
+      "https://openalex.org/W7166843255": {
+        "title": "TLoRA: Task-aware Low Rank Adaptation of Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7162301740": {
+        "title": "Energy-Efficient Training of Large Language Models Through Sparse Attention and Low-Rank Adaptation (LoRA-S)",
+        "year": 2026
+      },
+      "https://openalex.org/W4403934525": {
+        "title": "LoRTA: Low Rank Tensor Adaptation of Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4403159808": {
+        "title": "CoRA: Optimizing Low-Rank Adaptation with Common Subspace of Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4412944455": {
+        "title": "Decentralized Low-Rank Fine-Tuning of Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4403753254": {
+        "title": "A survey on LoRA of large language models",
+        "year": 2024
+      },
+      "https://openalex.org/W7204496765": {
+        "title": "Low-Rank Adaptation for Parameter-Efficient Fine-Tuning of Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4394029298": {
+        "title": "PiSSA: Principal Singular Values and Singular Vectors Adaptation of Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W7167267508": {
+        "title": "Bayesian Sparse Low-Rank Adaptation for Large Language Model Uncertainty Estimation",
+        "year": 2026
+      },
+      "https://openalex.org/W4414231254": {
+        "title": "Large Language Models Adaptation for Web Applications Attacks Detection",
+        "year": 2025
+      },
+      "https://openalex.org/W7166818645": {
+        "title": "Astra: Activation-Space Tail-Eigenvector Low-Rank Adaptation of Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4406093146": {
+        "title": "SaLoRA: Safety-Alignment Preserved Low-Rank Adaptation",
+        "year": 2025
+      },
+      "https://openalex.org/W7131320019": {
+        "title": "Astra: Activation-Space Tail-Eigenvector Low-Rank Adaptation of Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7134813260": {
+        "title": "Hardware-aware Low-Rank Adaptation for Large Language Models Based on Hybrid Compute-in-Memory Architecture",
+        "year": 2026
+      },
+      "https://openalex.org/W4416400956": {
+        "title": "AILoRA: Function-Aware Asymmetric Initialization for Low-Rank Adaptation of Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4399794498": {
+        "title": "ShareLoRA: Parameter Efficient and Robust Large Language Model Fine-tuning via Shared Low-Rank Adaptation",
+        "year": 2024
+      },
+      "https://openalex.org/W4414787290": {
+        "title": "Data Efficient Adaptation in Large Language Models via Continuous Low-Rank Fine-Tuning",
+        "year": 2025
+      },
+      "https://openalex.org/W4402716345": {
+        "title": "InfLoRA: Interference-Free Low-Rank Adaptation for Continual Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W7242026462": {
+        "title": "Dynamic Sparse Training Elicits Enhanced Utilization of Low Rank Spaces in Large Language Model Fine-tuning",
+        "year": 2026
+      },
+      "https://openalex.org/W4404783357": {
+        "title": "QDyLoRA: Quantized Dynamic Low-Rank Adaptation for Efficient Large Language Model Tuning",
+        "year": 2024
+      },
+      "https://openalex.org/W4415994395": {
+        "title": "QR-LoRA: QR-Based Low-Rank Adaptation for Efficient Fine-Tuning of Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W7166866014": {
+        "title": "GraphLoRA: Structure-Aware Low-Rank Adaptation for Large Language Model Recommendation",
+        "year": 2026
+      },
+      "https://openalex.org/W7166870757": {
+        "title": "Soft Orthogonal Low-Rank Adaptation for Knowledge Sharing in Large Language Model Continual Learning",
+        "year": 2026
+      },
+      "https://openalex.org/W4415894301": {
+        "title": "CTR-LoRA: Curvature-Aware and Trust-Region Guided Low-Rank Adaptation for Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7163995958": {
+        "title": "GraphLoRA: Structure-Aware Low-Rank Adaptation for Large Language Model Recommendation",
+        "year": 2026
+      },
+      "https://openalex.org/W4402794779": {
+        "title": "Low-Parameter Federated Learning with Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W7155076743": {
+        "title": "DIRA: Deep High-Rank Adaptation of Pre-Trained Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W3168867926": {
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "year": 2022
+      },
+      "https://openalex.org/W4391988255": {
+        "title": "LoRA+: Efficient Low Rank Adaptation of Large Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4386566659": {
+        "title": "DyLoRA: Parameter-Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low-Rank Adaptation",
+        "year": 2023
+      },
+      "https://openalex.org/W4387800062": {
+        "title": "VeRA: Vector-based Random Matrix Adaptation",
+        "year": 2024
+      },
+      "https://openalex.org/W4387994502": {
+        "title": "The Expressive Power of Low-Rank Adaptation",
+        "year": 2024
+      },
+      "https://openalex.org/W4387702340": {
+        "title": "Structure-Aware Low-Rank Adaptation for Parameter-Efficient Fine-Tuning",
+        "year": 2023
+      },
+      "https://openalex.org/W4391591576": {
+        "title": "LoTR: Low Tensor Rank Weight Adaptation",
+        "year": 2024
+      },
+      "https://openalex.org/W7166894752": {
+        "title": "Not All Directions Matter: Towards Structured and Task-Aware Low-Rank Model Adaptation",
+        "year": 2026
+      },
+      "https://openalex.org/W4407759136": {
+        "title": "GoRA: Gradient-driven Adaptive Low Rank Adaptation",
+        "year": 2025
+      },
+      "https://openalex.org/W4393064057": {
+        "title": "BiLoRA: A Bi-level Optimization Framework for Overfitting-Resilient Low-Rank Adaptation of Large Pre-trained Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4411119142": {
+        "title": "Towards Federated Low-Rank Adaptation of Language Models with Rank Heterogeneity",
+        "year": 2025
+      },
+      "https://openalex.org/W4410049458": {
+        "title": "Large Language Model Fine-tuning with Low-Rank Adaptation: A Performance Exploration",
+        "year": 2025
+      },
+      "https://openalex.org/W7127162275": {
+        "title": "FlexLoRA: Entropy-Guided Flexible Low-Rank Adaptation",
+        "year": 2026
+      },
+      "https://openalex.org/W4404782139": {
+        "title": "LoRAN: Improved Low-Rank Adaptation by a Non-Linear Transformation",
+        "year": 2024
+      },
+      "https://openalex.org/W4415108184": {
+        "title": "Dynamic Context-oriented Decomposition for Task-aware Low-rank Adaptation with Less Forgetting and Faster Convergence",
+        "year": 2025
+      },
+      "https://openalex.org/W4402670590": {
+        "title": "Fast Randomized Low-Rank Adaptation of Pre-trained Language Models with PAC Regularization",
+        "year": 2024
+      },
+      "https://openalex.org/W7163049561": {
+        "title": "Balanced LoRA: Removing Parameter Invariance to Accelerate Convergence",
+        "year": 2026
+      },
+      "https://openalex.org/W7196946084": {
+        "title": "RefLoRA: Refactored Low-Rank Adaptation for Efficient Fine-Tuning of Large Models",
+        "year": 2025
+      },
+      "https://openalex.org/W7214330414": {
+        "title": "Automatic Rank Allocation for Low-Rank Adaptation in Large Language Models via lp Regularization",
+        "year": 2026
+      },
+      "https://openalex.org/W7138097978": {
+        "title": "SALR: Sparsity-Aware Low-Rank Representation for Efficient Fine-Tuning of Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4417300696": {
+        "title": "SRLoRA: Subspace Recomposition in Low-Rank Adaptation via Importance-Based Fusion and Reinitialization",
+        "year": 2025
+      },
+      "https://openalex.org/W4416060654": {
+        "title": "Low-Rank Adaptation with a Single Matrix",
+        "year": 2026
+      },
+      "https://openalex.org/W4403784400": {
+        "title": "PMSS: Pretrained Matrices Skeleton Selection for LLM Fine-tuning",
+        "year": 2024
+      },
+      "https://openalex.org/W4417027641": {
+        "title": "RaLo: Rank-aware low-rank adaptation for pre-trained foundation models",
+        "year": 2025
+      },
+      "https://openalex.org/W7125628310": {
+        "title": "Matrix-Transformation based Low-Rank Adaptation (MTLoRA): A brain-inspired method for parameter-efficient fine-tuning",
+        "year": 2026
+      },
+      "https://openalex.org/W7135396591": {
+        "title": "EfficientLoRA: Rethinking the efficiency of low-rank adaptation in pre-trained language models",
+        "year": 2026
+      },
+      "https://openalex.org/W4416036592": {
+        "title": "An Orthogonal High-Rank Adaptation for Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4402502984": {
+        "title": "AdaRank: Disagreement Based Module Rank Prediction for Low-rank Adaptation",
+        "year": 2024
+      },
+      "https://openalex.org/W7154610595": {
+        "title": "KnitLoRA: bridging low-rank adaptation as interwoven layers for deeper semantic reasoning",
+        "year": 2026
+      },
+      "https://openalex.org/W7127600201": {
+        "title": "Least but not Last: Fine-tuning Intermediate Principal Components for Better Performance-Forgetting Trade-Offs",
+        "year": 2026
+      },
+      "https://openalex.org/W7134037729": {
+        "title": "Stable-LoRA: Stabilizing Feature Learning of Low-Rank Adaptation",
+        "year": 2026
+      },
+      "https://openalex.org/W7128682521": {
+        "title": "SALR: Sparsity-Aware Low-Rank Representation for Efficient Fine-Tuning of Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4407764435": {
+        "title": "LSR-Adapt: Ultra-Efficient Parameter Tuning with Matrix Low Separation Rank Kernel Adaptation",
+        "year": 2025
+      },
+      "https://openalex.org/W7238617783": {
+        "title": "Low Kruskal-Rank Adaptation",
+        "year": 2026
+      },
+      "https://openalex.org/W7166821189": {
+        "title": "LeLoRA: Learnable Low-Rank Adaptation of Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7163222734": {
+        "title": "RRLoRA: Refactorized Low-Rank Adaptation With Learning-Rate Restarts for Efficient Fine-Tuning",
+        "year": 2026
+      },
+      "https://openalex.org/W7152625302": {
+        "title": "LoRA-E 2: Effective and Efficient Low-rank Adaptation",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2412.09827": {
+        "title": "Low-Rank Adaptation with Task-Relevant Feature Enhancement for Fine-tuning Language Models",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2408.04556": {
+        "title": "BA-LoRA: Bias-Alleviating Low-Rank Adaptation to Mitigate Catastrophic Inheritance in Large Language Models",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2309.14717": {
+        "title": "QA-LoRA: Quantization-Aware Low-Rank Adaptation of Large Language Models",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2601.06305": {
+        "title": "Why LoRA Fails to Forget: Regularized Low-Rank Adaptation Against Backdoors in Language Models",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2402.12354": {
+        "title": "LoRA+: Efficient Low Rank Adaptation of Large Models",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2403.16187": {
+        "title": "ALoRA: Allocating Low-Rank Adaptation for Fine-tuning Large Language Models",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2505.17773": {
+        "title": "C-LoRA: Contextual Low-Rank Adaptation for Uncertainty Estimation in Large Language Models",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2508.21810": {
+        "title": "QR-LoRA: QR-Based Low-Rank Adaptation for Efficient Fine-Tuning of Large Language Models",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2410.04060": {
+        "title": "LoRTA: Low Rank Tensor Adaptation of Large Language Models",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2402.10462": {
+        "title": "QDyLoRA: Quantized Dynamic Low-Rank Adaptation for Efficient Large Language Model Tuning",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2506.20629": {
+        "title": "PLoP: Precise LoRA Placement for Efficient Finetuning of Large Models",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2604.18124": {
+        "title": "TLoRA: Task-aware Low Rank Adaptation of Large Language Models",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2408.10774": {
+        "title": "Flexora: Flexible Low Rank Adaptation for Large Language Models",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2505.23808": {
+        "title": "DenseLoRA: Dense Low-Rank Adaptation of Large Language Models",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2406.01775": {
+        "title": "OLoRA: Orthonormal Low-Rank Adaptation of Large Language Models",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2607.02182": {
+        "title": "Bayesian Sparse Low-Rank Adaptation for Large Language Model Uncertainty Estimation",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2311.11696": {
+        "title": "Sparse Low-rank Adaptation of Pre-trained Language Models",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2601.21003": {
+        "title": "Bayesian-LoRA: Probabilistic Low-Rank Adaptation of Large Language Models",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2502.18168": {
+        "title": "SECURA: Sigmoid-Enhanced CUR Decomposition with Uninterrupted Retention and Low-Rank Adaptation in Large Language Models",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2609.28998": {
+        "title": "Automatic Rank Allocation for Low-Rank Adaptation in Large Language Models via lp Regularization",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2502.14482": {
+        "title": "NLoRA: Nyström-Initiated Low-Rank Adaptation for Large Language Models",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2505.15424": {
+        "title": "Gated Integration of Low-Rank Adaptation for Continual Learning of Large Language Models",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2606.16454": {
+        "title": "SDS-LoRA: Overcoming Anisotropic Gradient Scaling in Low-Rank Adaptation",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2506.21408": {
+        "title": "Scalable Bayesian Low-Rank Adaptation of Large Language Models via Stochastic Variational Subspace Inference",
+        "year": 2025
+      },
+      "https://openalex.org/W4387156572": {
+        "title": "QA-LoRA: Quantization-Aware Low-Rank Adaptation of Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4403563595": {
+        "title": "BA-LoRA: Bias-Alleviating Low-Rank Adaptation to Mitigate Catastrophic Inheritance in Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7161427964": {
+        "title": "MiLO-LoRA: Adaptive Low-rank Adaptation Allocation on Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7126239332": {
+        "title": "Bayesian-LoRA: Probabilistic Low-Rank Adaptation of Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7131886414": {
+        "title": "Leech-LoRA: Low-Rank Lattice Adaptation for Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7155069118": {
+        "title": "PE-LoRA: Parameter-Efficient Bayesian Low-Rank Adaptation for Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7162674695": {
+        "title": "Bayesian-LoRA: Probabilistic Low-Rank Adaptation of Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4411270486": {
+        "title": "LoRA-Adv: Boosting Text Classification in Large Language Models Through Adversarial Low-Rank Adaptations",
+        "year": 2025
+      },
+      "https://openalex.org/W7131666949": {
+        "title": "E8-LoRA: Low-Rank Root System Adaptation for Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7162657927": {
+        "title": "Code: Bayesian-LoRA: Probabilistic Low-Rank Adaptation of Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7196938847": {
+        "title": "C-LoRA: Contextual Low-Rank Adaptation for Uncertainty Estimation in Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W7238608358": {
+        "title": "GPan-LoRA: Gaussian Process Amortized Networks for Bayesian Low-Rank Adaptation in Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7165849988": {
+        "title": "ST‐LoRA: SVD‐Guided Sparse Low‐Rank Adaptation With Trainable Masks for Large Language and Vision Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7224511023": {
+        "title": "PR-LoRA: Direction-Regularized Low-Rank Adaptation for Behavioral Alignment in Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4403468014": {
+        "title": "Low-rank adaptation with gating mechanisms in large language models, an improved method for fine-tuning: G-LoRA",
+        "year": 2024
+      },
+      "https://openalex.org/W4389524340": {
+        "title": "Sparse Low-rank Adaptation of Pre-trained Language Models",
+        "year": 2023
+      },
+      "https://openalex.org/W4399405802": {
+        "title": "OLoRA: Orthonormal Low-Rank Adaptation of Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4415798642": {
+        "title": "FLoRA: Federated Fine-Tuning Large Language Models with Heterogeneous Low-Rank Adaptations",
+        "year": 2024
+      },
+      "https://openalex.org/W4401042811": {
+        "title": "ALoRA: Allocating Low-Rank Adaptation for Fine-tuning Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4401545746": {
+        "title": "Differentially Private Low-Rank Adaptation of Large Language Model Using Federated Learning",
+        "year": 2025
+      },
+      "https://openalex.org/W4398176048": {
+        "title": "Modify Mistral Large Performance with Low-Rank Adaptation (LoRA) on the BIG-Bench Dataset",
+        "year": 2024
+      },
+      "https://openalex.org/W4412945442": {
+        "title": "DenseLoRA: Dense Low-Rank Adaptation of Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4407820731": {
+        "title": "Dynamic Low-Rank Sparse Adaptation for Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4415797461": {
+        "title": "LoRA-GA: Low-Rank Adaptation with Gradient Approximation",
+        "year": 2024
+      },
+      "https://openalex.org/W4385681736": {
+        "title": "LoRA-FA: Efficient and Effective Low Rank Representation Fine-tuning",
+        "year": 2023
+      },
+      "https://openalex.org/W7236546540": {
+        "title": "HiRA: Parameter-Efficient Hadamard High-Rank Adaptation for Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4386560155": {
+        "title": "Delta-LoRA: Fine-Tuning High-Rank Parameters with the Delta of Low-Rank Matrices",
+        "year": 2023
+      },
+      "https://openalex.org/W4402619439": {
+        "title": "LoRA-Pro: Are Low-Rank Adapters Properly Optimized?",
+        "year": 2025
+      },
+      "https://openalex.org/W4403851291": {
+        "title": "Merging LoRAs like Playing LEGO: Pushing the Modularity of LoRA to Extremes Through Rank-Wise Clustering",
+        "year": 2025
+      },
+      "https://openalex.org/W4394672424": {
+        "title": "A Note on LoRA",
+        "year": 2024
+      },
+      "https://openalex.org/W4402669923": {
+        "title": "ResLoRA: Identity Residual Mapping in Low-Rank Adaption",
+        "year": 2024
+      },
+      "https://openalex.org/W4407589042": {
+        "title": "LoRA Training Provably Converges to a Low-Rank Global Minimum or It Fails Loudly (But it Probably Won't Fail)",
+        "year": 2025
+      },
+      "https://openalex.org/W4416034389": {
+        "title": "GeLoRA: Geometric Adaptive Ranks For Efficient LoRA Fine-tuning",
+        "year": 2025
+      },
+      "https://openalex.org/W7197039748": {
+        "title": "Beyond Higher Rank: Token-wise Input-Output Projections for Efficient Low-Rank Adaptation",
+        "year": 2025
+      },
+      "https://openalex.org/W4416179378": {
+        "title": "BoRA: Towards More Expressive Low-Rank Adaptation with Block Diversity",
+        "year": 2026
+      },
+      "https://openalex.org/W4415037178": {
+        "title": "LoFT: Low-Rank Adaptation That Behaves Like Full Fine-Tuning",
+        "year": 2026
+      },
+      "https://openalex.org/W7163390514": {
+        "title": "Compress then Merge: From Multiple LoRAs into One Low-Rank Adapter",
+        "year": 2026
+      },
+      "https://openalex.org/W4403578028": {
+        "title": "ALLoRA: Adaptive Learning Rate Mitigates LoRA Fatal Flaws",
+        "year": 2024
+      },
+      "https://openalex.org/W4404636818": {
+        "title": "Optimizing low-rank adaptation with decomposed matrices and adaptive rank allocation",
+        "year": 2024
+      },
+      "https://openalex.org/W7155530850": {
+        "title": "Low-Rank Adaptation Redux for Large Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4417029077": {
+        "title": "Dual LoRA: Enhancing LoRA with Magnitude and Direction Updates",
+        "year": 2025
+      },
+      "https://openalex.org/W4411584662": {
+        "title": "A Survey of Low-Rank Adaptation Techniques",
+        "year": 2025
+      },
+      "https://openalex.org/W7169099465": {
+        "title": "TLoRA: Task-aware Low Rank Adaptation of Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4416888208": {
+        "title": "TLoRA: Tri-Matrix Low-Rank Adaptation of Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7106826328": {
+        "title": "An Orthogonal High-Rank Adaptation for Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W7225226808": {
+        "title": "LIRA: A More Interpretable Dynamic Loss-Informed Rank Allocation for Low-Rank Adaptation",
+        "year": 2026
+      },
+      "https://openalex.org/W4415086766": {
+        "title": "Learning Adapter Rank via Symmetry Breaking",
+        "year": 2025
+      },
+      "https://openalex.org/W2251939518": {
+        "title": "Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank",
+        "year": 2013
+      },
+      "https://openalex.org/W2913946806": {
+        "title": "Parameter-Efficient Transfer Learning for NLP",
+        "year": 2019
+      },
+      "https://openalex.org/W2117130368": {
+        "title": "A unified architecture for natural language processing: deep neural networks with multitask learning",
+        "year": 2008
+      },
+      "https://openalex.org/W2103972604": {
+        "title": "A Singular Value Thresholding Algorithm for Matrix Completion",
+        "year": 2010
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": false,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T03:41:59.017736+00:00",
+      "step": "retrieve",
+      "message": "24 papers from arXiv",
+      "query": "low rank adaptation large language models freezing weights",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:42:02.298616+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "low rank adaptation large language models freezing weights",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:42:06.111148+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Which paper introduced low-rank adaptation of large language models while freezing the pretrained weights?",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:42:07.839457+00:00",
+      "step": "retrieve",
+      "message": "25 papers from arXiv",
+      "query": "LoRA Low Rank Adaptation of Large Language Models",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:42:09.914383+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "LoRA Low Rank Adaptation of Large Language Models",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:42:12.562770+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "LoRA Low Rank Adaptation of Large Language Models",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:42:43.454548+00:00",
+      "step": "rank",
+      "message": "Ranked 66 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:42:45.615148+00:00",
+      "step": "citations",
+      "message": "Explored 17 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T03:42:48.093892+00:00",
+      "step": "rank",
+      "message": "Ranked 67 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:42:48.113293+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:43:02.631717+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:43:20.225116+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:43:33.682637+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 0 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:43:33.734656+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T03:43:33.746698+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 96.75
+    }
+  ],
+  "feedback": {},
+  "task_id": "lora",
+  "elapsed_seconds": 102.56
+}

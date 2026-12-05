@@ -1,0 +1,3870 @@
+{
+  "id": "7feb5484-6d17-4cdc-9a4f-718f7aca140d",
+  "created_at": "2026-12-05T03:43:38.903108+00:00",
+  "status": "complete",
+  "request": {
+    "plan": {
+      "question": "Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?",
+      "queries": [
+        "direct preference optimization language model",
+        "preference learning without reward model reinforcement learning",
+        "direct preference optimization preference pairs"
+      ],
+      "criteria": [
+        {
+          "id": "c1",
+          "text": "Learns language-model preferences directly from preference pairs"
+        },
+        {
+          "id": "c2",
+          "text": "Does not fit a separate reward model"
+        },
+        {
+          "id": "c3",
+          "text": "Does not use reinforcement learning"
+        }
+      ],
+      "year_from": null,
+      "year_to": null,
+      "open_access": false,
+      "mode": "diligent",
+      "planner": "gemini-3.6-flash"
+    },
+    "rerank": true,
+    "repair": true
+  },
+  "result": {
+    "papers": [
+      {
+        "id": "https://openalex.org/W4391941798",
+        "title": "Direct Preference Optimization with an Offset",
+        "doi": "https://doi.org/10.48550/arxiv.2402.10571",
+        "year": 2024,
+        "abstract": "Direct preference optimization (DPO) is a successful fine-tuning strategy for aligning large language models with human preferences without the need to train a reward model or employ reinforcement learning. DPO, as originally formulated, relies on binary preference data and fine-tunes a language model to increase the likelihood of a preferred response over a dispreferred response. However, not all preference pairs are equal. Sometimes, the preferred response is only slightly better than the dispreferred one. In other cases, the preference is much stronger. For instance, if a response contains harmful or toxic content, the annotator will have a strong preference for that response. In this paper, we propose a generalization of DPO, termed DPO with an offset (ODPO), that does not treat every preference pair equally during fine-tuning. Intuitively, ODPO requires the difference between the likelihood of the preferred and dispreferred response to be greater than an offset value. The offset is determined based on the extent to which one response is preferred over another. Our experiments on various tasks suggest that ODPO significantly outperforms DPO in aligning language models, especially when the number of preference pairs is limited.",
+        "authors": [
+          "Afra Amini",
+          "Tim Vieira",
+          "Ryan Cotterell"
+        ],
+        "venue": "arXiv",
+        "citations": 107,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2402.10571",
+        "pdf_url": "https://arxiv.org/pdf/2402.10571",
+        "references": [
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2113459411",
+          "https://openalex.org/W2260756217",
+          "https://openalex.org/W2462906003",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2973379954",
+          "https://openalex.org/W2995404354",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3088599783",
+          "https://openalex.org/W3200980294",
+          "https://openalex.org/W3212496002",
+          "https://openalex.org/W4298181573",
+          "https://openalex.org/W4365211596",
+          "https://openalex.org/W4377121527",
+          "https://openalex.org/W4384111857",
+          "https://openalex.org/W4402670165",
+          "https://openalex.org/W7133208539",
+          "https://openalex.org/W7133211372",
+          "https://openalex.org/W7133216684"
+        ],
+        "arxiv_id": "2402.10571",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: direct preference optimization preference pairs",
+          "semantic: direct preference optimization preference pairs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "supported",
+            "quote": "DPO, as originally formulated, relies on binary preference data and fine-tunes a language model to increase the likelihood of a preferred response over a dispreferred response.",
+            "quote_verified": true,
+            "reason": "The text confirms that DPO and its proposed generalization fine-tune language models directly using preference data pairs."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "supported",
+            "quote": "Direct preference optimization (DPO) is a successful fine-tuning strategy for aligning large language models with human preferences without the need to train a reward model or employ reinforcement learning.",
+            "quote_verified": true,
+            "reason": "The text explicitly states that the framework aligns large language models without the need to train a reward model."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "supported",
+            "quote": "Direct preference optimization (DPO) is a successful fine-tuning strategy for aligning large language models with human preferences without the need to train a reward model or employ reinforcement learning.",
+            "quote_verified": true,
+            "reason": "The text explicitly states that the method operates without employing reinforcement learning."
+          }
+        ],
+        "rrf": 0.046470330908794336,
+        "aliases": [
+          "https://openalex.org/W4391941798",
+          "https://openalex.org/W4402670121"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.55565,
+        "score": 2.55565
+      },
+      {
+        "id": "https://openalex.org/W4404261782",
+        "title": "ICPL: Few-shot In-context Preference Learning via LLMs",
+        "doi": "https://doi.org/10.48550/arxiv.2410.17233",
+        "year": 2024,
+        "abstract": "Preference-based reinforcement learning is an effective way to handle tasks where rewards are hard to specify but can be exceedingly inefficient as preference learning is often tabula rasa. We demonstrate that Large Language Models (LLMs) have native preference-learning capabilities that allow them to achieve sample-efficient preference learning, addressing this challenge. We propose In-Context Preference Learning (ICPL), which uses in-context learning capabilities of LLMs to reduce human query inefficiency. ICPL uses the task description and basic environment code to create sets of reward functions which are iteratively refined by placing human feedback over videos of the resultant policies into the context of an LLM and then requesting better rewards. We first demonstrate ICPL's effectiveness through a synthetic preference study, providing quantitative evidence that it significantly outperforms baseline preference-based methods with much higher performance and orders of magnitude greater efficiency. We observe that these improvements are not solely coming from LLM grounding in the task but that the quality of the rewards improves over time, indicating preference learning capabilities. Additionally, we perform a series of real human preference-learning trials and observe that ICPL extends beyond synthetic settings and can work effectively with humans-in-the-loop.",
+        "authors": [
+          "Chao Yu",
+          "Qixin Tan",
+          "Hong Sheng Lu",
+          "Jiaxuan Gao",
+          "Xinting Yang",
+          "Yu Wang",
+          "Wu, Yi",
+          "Eugene Vinitsky"
+        ],
+        "venue": "arXiv",
+        "citations": 16,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2410.17233",
+        "pdf_url": "https://arxiv.org/pdf/2410.17233",
+        "references": [
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2781726626",
+          "https://openalex.org/W2785324569",
+          "https://openalex.org/W2889659926",
+          "https://openalex.org/W3104160712",
+          "https://openalex.org/W3167658443",
+          "https://openalex.org/W3189373776",
+          "https://openalex.org/W3200980294",
+          "https://openalex.org/W4221163700",
+          "https://openalex.org/W4292289324",
+          "https://openalex.org/W4302010007",
+          "https://openalex.org/W4322825501",
+          "https://openalex.org/W4324299512",
+          "https://openalex.org/W4379598302",
+          "https://openalex.org/W4385431288",
+          "https://openalex.org/W4387839203",
+          "https://openalex.org/W4389727268",
+          "https://openalex.org/W4391399751",
+          "https://openalex.org/W4391631669",
+          "https://openalex.org/W4391801209",
+          "https://openalex.org/W4392182482",
+          "https://openalex.org/W4393213681",
+          "https://openalex.org/W4401416311",
+          "https://openalex.org/W4402354036",
+          "https://openalex.org/W4405032053",
+          "https://openalex.org/W4410202262",
+          "https://openalex.org/W7133190721",
+          "https://openalex.org/W7133211372",
+          "https://openalex.org/W7155906632"
+        ],
+        "arxiv_id": "2410.17233",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?",
+          "semantic: preference learning without reward model reinforcement learning"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.025,
+        "aliases": [
+          "https://openalex.org/W4404261782"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.56044,
+        "score": 2.56044
+      },
+      {
+        "id": "https://openalex.org/W4394591101",
+        "title": "Direct Nash Optimization: Teaching Language Models to Self-Improve with General Preferences",
+        "doi": "https://doi.org/10.48550/arxiv.2404.03715",
+        "year": 2024,
+        "abstract": "This paper studies post-training large language models (LLMs) using preference feedback from a powerful oracle to help a model iteratively improve over itself. The typical approach for post-training LLMs involves Reinforcement Learning from Human Feedback (RLHF), which traditionally separates reward learning and subsequent policy optimization. However, such a reward maximization approach is limited by the nature of \"point-wise\" rewards (such as Bradley-Terry model), which fails to express complex intransitive or cyclic preference relations. While advances on RLHF show reward learning and policy optimization can be merged into a single contrastive objective for stability, they yet still remain tethered to the reward maximization framework. Recently, a new wave of research sidesteps the reward maximization presumptions in favor of directly optimizing over \"pair-wise\" or general preferences. In this paper, we introduce Direct Nash Optimization (DNO), a provable and scalable algorithm that marries the simplicity and stability of contrastive learning with theoretical generality from optimizing general preferences. Because DNO is a batched on-policy algorithm using a regression-based objective, its implementation is straightforward and efficient. Moreover, DNO enjoys monotonic improvement across iterations that help it improve even over a strong teacher (such as GPT-4). In our experiments, a resulting 7B parameter Orca-2.5 model aligned by DNO achieves the state-of-the-art win-rate against GPT-4-Turbo of 33% on AlpacaEval 2.0 (even after controlling for response length), an absolute gain of 26% (7% to 33%) over the initializing model. It outperforms models with far more parameters, including Mistral Large, Self-Rewarding LM (70B parameters), and older versions of GPT-4.",
+        "authors": [
+          "Corby Rosset",
+          "Ching-An Cheng",
+          "Arindam Mitra",
+          "Michael Santacroce",
+          "Ahmed Hassan Awadallah",
+          "Tengyang Xie"
+        ],
+        "venue": "arXiv",
+        "citations": 207,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2404.03715",
+        "pdf_url": "https://arxiv.org/pdf/2404.03715",
+        "references": [
+          "https://openalex.org/W1570963478",
+          "https://openalex.org/W1575592356",
+          "https://openalex.org/W1583953806",
+          "https://openalex.org/W1597864774",
+          "https://openalex.org/W1771410628",
+          "https://openalex.org/W1931877416",
+          "https://openalex.org/W1966938374",
+          "https://openalex.org/W1982231297",
+          "https://openalex.org/W1988790447",
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2098441518",
+          "https://openalex.org/W2110064869",
+          "https://openalex.org/W2130801532",
+          "https://openalex.org/W2140862263",
+          "https://openalex.org/W2169401877",
+          "https://openalex.org/W2192240806",
+          "https://openalex.org/W2260756217",
+          "https://openalex.org/W2290104316",
+          "https://openalex.org/W2462906003",
+          "https://openalex.org/W2566467060",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2785324569",
+          "https://openalex.org/W2794325560",
+          "https://openalex.org/W2942709080",
+          "https://openalex.org/W2950700477",
+          "https://openalex.org/W2973115103",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3166900126",
+          "https://openalex.org/W3212747081",
+          "https://openalex.org/W4206530644",
+          "https://openalex.org/W4221161695",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4292022450",
+          "https://openalex.org/W4302010020",
+          "https://openalex.org/W4304701371",
+          "https://openalex.org/W4311991106",
+          "https://openalex.org/W4365211596",
+          "https://openalex.org/W4366196653",
+          "https://openalex.org/W4367000491"
+        ],
+        "arxiv_id": "2404.03715",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: direct preference optimization language model",
+          "keyword: direct preference optimization preference pairs"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.025974025974025976,
+        "aliases": [
+          "https://openalex.org/W4394591101"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.35779,
+        "score": 2.35779
+      },
+      {
+        "id": "https://arxiv.org/abs/2404.01258",
+        "arxiv_id": "2404.01258",
+        "title": "Direct Preference Optimization of Video Large Multimodal Models from Language Model Reward",
+        "abstract": "Preference modeling techniques, such as direct preference optimization (DPO), has shown effective in enhancing the generalization abilities of large language model (LLM). However, in tasks involving video instruction-following, providing informative feedback, especially for detecting hallucinations in generated responses, remains a significant challenge. Previous studies have explored using large large multimodal models (LMMs) as reward models to guide preference modeling, but their ability to accurately assess the factuality of generated responses compared to corresponding videos has not been conclusively established. This paper introduces a novel framework that utilizes detailed video captions as a proxy of video content, enabling language models to incorporate this information as supporting evidence for scoring video Question Answering (QA) predictions. Our approach demonstrates robust alignment with OpenAI GPT-4V model's reward mechanism, which directly takes video frames as input. Furthermore, we show that applying this tailored reward through DPO significantly improves the performance of video LMMs on video QA tasks.",
+        "year": 2024,
+        "published": "2024-04-01T17:28:16Z",
+        "authors": [
+          "Ruohong Zhang",
+          "Liangke Gui",
+          "Zhiqing Sun",
+          "Yihao Feng",
+          "Keyang Xu",
+          "Yuanhan Zhang",
+          "Di Fu",
+          "Chunyuan Li",
+          "Alexander Hauptmann",
+          "Yonatan Bisk",
+          "Yiming Yang"
+        ],
+        "doi": "https://doi.org/10.18653/v1/2025.naacl-long.30",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2404.01258",
+        "pdf_url": "https://arxiv.org/pdf/2404.01258",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W2164290393",
+          "https://openalex.org/W2425121537",
+          "https://openalex.org/W2606982687",
+          "https://openalex.org/W2765716052",
+          "https://openalex.org/W2964220823",
+          "https://openalex.org/W3150558292",
+          "https://openalex.org/W3175961224",
+          "https://openalex.org/W3206166878",
+          "https://openalex.org/W4311991106",
+          "https://openalex.org/W4318718936",
+          "https://openalex.org/W4361229539",
+          "https://openalex.org/W4366330503",
+          "https://openalex.org/W4379918953",
+          "https://openalex.org/W4382491206",
+          "https://openalex.org/W4384392955",
+          "https://openalex.org/W4386185600",
+          "https://openalex.org/W4386437475",
+          "https://openalex.org/W4387113775",
+          "https://openalex.org/W4387389147",
+          "https://openalex.org/W4387560550",
+          "https://openalex.org/W4387800437",
+          "https://openalex.org/W4388890574",
+          "https://openalex.org/W4389157024",
+          "https://openalex.org/W4389983382",
+          "https://openalex.org/W4390573302",
+          "https://openalex.org/W4391670505",
+          "https://openalex.org/W4391767144",
+          "https://openalex.org/W4391987298",
+          "https://openalex.org/W4393160204",
+          "https://openalex.org/W4402660133",
+          "https://openalex.org/W4402667045",
+          "https://openalex.org/W4402671548",
+          "https://openalex.org/W4402727142",
+          "https://openalex.org/W4402727764",
+          "https://openalex.org/W4402754220",
+          "https://openalex.org/W4403002096",
+          "https://openalex.org/W4403853618",
+          "https://openalex.org/W4403878260",
+          "https://openalex.org/W4404784276",
+          "https://openalex.org/W4413147297"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: direct preference optimization language model",
+          "keyword: direct preference optimization language model"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.028177225029148854,
+        "aliases": [
+          "https://arxiv.org/abs/2404.01258",
+          "https://openalex.org/W4411120590"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.35426,
+        "score": 2.35426
+      },
+      {
+        "id": "https://openalex.org/W4396650433",
+        "title": "Self-Play Preference Optimization for Language Model Alignment",
+        "doi": "https://doi.org/10.48550/arxiv.2405.00675",
+        "year": 2025,
+        "abstract": "Standard reinforcement learning from human feedback (RLHF) approaches relying on parametric models like the Bradley-Terry model fall short in capturing the intransitivity and irrationality in human preferences. Recent advancements suggest that directly working with preference probabilities can yield a more accurate reflection of human preferences, enabling more flexible and accurate language model alignment. In this paper, we propose a self-play-based method for language model alignment, which treats the problem as a constant-sum two-player game aimed at identifying the Nash equilibrium policy. Our approach, dubbed Self-Play Preference Optimization (SPPO), utilizes iterative policy updates to provably approximate the Nash equilibrium. Additionally, we propose a new SPPO objective which is both strongly motivated by theory and is simple and effective in practice. In our experiments, using only 60k prompts (without responses) from the UltraFeedback dataset and without any prompt augmentation, by leveraging a pre-trained preference model PairRM with only 0.4B parameters, SPPO can obtain a model from fine-tuning Mistral-7B-Instruct-v0.2 that achieves the state-of-the-art length-controlled win-rate of 28.53% against GPT-4-Turbo on AlpacaEval 2.0. It also outperforms the (iterative) DPO and IPO on MT-Bench, Arena-Hard, and the Open LLM Leaderboard. Starting from a stronger base model Llama-3-8B-Instruct, we are able to achieve a length-controlled win rate of 38.77%. Notably, the strong performance of SPPO is achieved without additional external supervision (e.g., responses, preferences, etc.) from GPT-4 or other stronger language models. Codes are available at https://github.com/uclaml/SPPO.",
+        "authors": [
+          "Yue Wu",
+          "Zhiqing Sun",
+          "Huizhuo Yuan",
+          "Kaixuan Ji",
+          "Yiming Yang",
+          "Quanquan Gu"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 304,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2405.00675",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e48fa1c4f08fd1ae35d5df8352c3106d-Paper-Conference.pdf",
+        "references": [
+          "https://openalex.org/W1777239053",
+          "https://openalex.org/W1988790447",
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2034637506",
+          "https://openalex.org/W2106887613",
+          "https://openalex.org/W2155027007",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2781726626",
+          "https://openalex.org/W2794325560",
+          "https://openalex.org/W2950700477",
+          "https://openalex.org/W3083410900",
+          "https://openalex.org/W3194676777",
+          "https://openalex.org/W3201174429",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W3211686893",
+          "https://openalex.org/W3215698779",
+          "https://openalex.org/W4307001524",
+          "https://openalex.org/W4318350868",
+          "https://openalex.org/W4327673755",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4377121527",
+          "https://openalex.org/W4385571189",
+          "https://openalex.org/W4386793209",
+          "https://openalex.org/W4387322976",
+          "https://openalex.org/W4387560040",
+          "https://openalex.org/W4387561528",
+          "https://openalex.org/W4387801352",
+          "https://openalex.org/W4389470731",
+          "https://openalex.org/W4389649385",
+          "https://openalex.org/W4390437503",
+          "https://openalex.org/W4390573302",
+          "https://openalex.org/W4390723302",
+          "https://openalex.org/W4391047180",
+          "https://openalex.org/W4391555989",
+          "https://openalex.org/W4391871179",
+          "https://openalex.org/W4392019816",
+          "https://openalex.org/W4392828102",
+          "https://openalex.org/W4394591101",
+          "https://openalex.org/W4394708144"
+        ],
+        "arxiv_id": "2405.00675",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W4396650433"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.33849,
+        "score": 2.33849
+      },
+      {
+        "id": "https://openalex.org/W4389072749",
+        "title": "A density estimation perspective on learning from pairwise human preferences",
+        "doi": "https://doi.org/10.48550/arxiv.2311.14115",
+        "year": 2024,
+        "abstract": "Learning from human feedback (LHF) -- and in particular learning from pairwise preferences -- has recently become a crucial ingredient in training large language models (LLMs), and has been the subject of much research. Most recent works frame it as a reinforcement learning problem, where a reward function is learned from pairwise preference data and the LLM is treated as a policy which is adapted to maximize the rewards, often under additional regularization constraints. We propose an alternative interpretation which centers on the generative process for pairwise preferences and treats LHF as a density estimation problem. We provide theoretical and empirical results showing that for a family of generative processes defined via preference behavior distribution equations, training a reward function on pairwise preferences effectively models an annotator's implicit preference distribution. Finally, we discuss and present findings on \"annotator misspecification\" -- failure cases where wrong modeling assumptions are made about annotator behavior, resulting in poorly-adapted models -- suggesting that approaches that learn from pairwise human preferences could have trouble learning from a population of annotators with diverse viewpoints.",
+        "authors": [
+          "Vincent Dumoulin",
+          "Johnson, Daniel D.",
+          "Pablo Samuel Castro",
+          "Hugo Larochelle",
+          "Yann Dauphin"
+        ],
+        "venue": "Transactions on machine learning research",
+        "citations": 26,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2311.14115",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1515851193",
+          "https://openalex.org/W1539309091",
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2050985708",
+          "https://openalex.org/W2105889829",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2735318784",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2785324569",
+          "https://openalex.org/W2889659926",
+          "https://openalex.org/W2939047085",
+          "https://openalex.org/W2940771795",
+          "https://openalex.org/W2964121744",
+          "https://openalex.org/W2980192220",
+          "https://openalex.org/W3167658443",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4313598235",
+          "https://openalex.org/W4319453300",
+          "https://openalex.org/W4365211596",
+          "https://openalex.org/W4377121527",
+          "https://openalex.org/W4377927976",
+          "https://openalex.org/W4386793209",
+          "https://openalex.org/W4387430847",
+          "https://openalex.org/W4387801352",
+          "https://openalex.org/W7045329624",
+          "https://openalex.org/W7133185140",
+          "https://openalex.org/W7133208539",
+          "https://openalex.org/W7133211372"
+        ],
+        "arxiv_id": "2311.14115",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.012987012987012988,
+        "aliases": [
+          "https://openalex.org/W4389072749"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.24407,
+        "score": 2.24407
+      },
+      {
+        "id": "https://openalex.org/W4391833260",
+        "title": "Active Preference Learning for Large Language Models",
+        "doi": "https://doi.org/10.48550/arxiv.2402.08114",
+        "year": 2024,
+        "abstract": "As large language models (LLMs) become more capable, fine-tuning techniques for aligning with human intent are increasingly important. A key consideration for aligning these models is how to most effectively use human resources, or model resources in the case where LLMs themselves are used as oracles. Reinforcement learning from Human or AI preferences (RLHF/RLAIF) is the most prominent example of such a technique, but is complex and often unstable. Direct Preference Optimization (DPO) has recently been proposed as a simpler and more stable alternative. In this work, we develop an active learning strategy for DPO to make better use of preference labels. We propose a practical acquisition function for prompt/completion pairs based on the predictive entropy of the language model and a measure of certainty of the implicit preference model optimized by DPO. We demonstrate how our approach improves both the rate of learning and final performance of fine-tuning on pairwise preference data.",
+        "authors": [
+          "William Muldrew",
+          "Peter Hayes",
+          "Ming‐Tian Zhang",
+          "David Barber"
+        ],
+        "venue": "International Conference on Machine Learning",
+        "citations": 102,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2402.08114",
+        "pdf_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/muldrew24a/muldrew24a.pdf",
+        "references": [
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2803552920",
+          "https://openalex.org/W2951061410",
+          "https://openalex.org/W2973379954",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3205626500",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4285429195",
+          "https://openalex.org/W4311991106",
+          "https://openalex.org/W4366196653",
+          "https://openalex.org/W4386644265",
+          "https://openalex.org/W4389518829",
+          "https://openalex.org/W4390573302",
+          "https://openalex.org/W4391047180",
+          "https://openalex.org/W4391673254",
+          "https://openalex.org/W4392669905",
+          "https://openalex.org/W4402670679",
+          "https://openalex.org/W7133208539",
+          "https://openalex.org/W7133211372",
+          "https://openalex.org/W7135953801",
+          "https://openalex.org/W7225206528"
+        ],
+        "arxiv_id": "2402.08114",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.014705882352941176,
+        "aliases": [
+          "https://openalex.org/W4391833260"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.24404,
+        "score": 2.24404
+      },
+      {
+        "id": "https://arxiv.org/abs/2407.13928",
+        "arxiv_id": "2407.13928",
+        "title": "BiasDPO: Mitigating Bias in Language Models through Direct Preference Optimization",
+        "abstract": "Large Language Models (LLMs) have become pivotal in advancing natural language processing, yet their potential to perpetuate biases poses significant concerns. This paper introduces a new framework employing Direct Preference Optimization (DPO) to mitigate gender, racial, and religious biases in LLM-generated English text. By developing a loss function that favors less biased over biased completions, our approach cultivates a preference for respectful and non-discriminatory language in LLMs. We also contribute a manually designed dataset for training LLMs to recognize and correct biases. This dataset encompasses a diverse range of prompts paired with both biased and unbiased completions. Implementing this approach on the Microsoft Phi-2 model, we demonstrate substantial reductions in biased outputs as our model outperforms the baseline model on almost all bias benchmarks. Our model also achieves better performance compared to other open-source models on most benchmarks. By reducing biases in the language generated by the model, our study marks a significant step towards developing more ethical and socially responsible LLMs. We publicly release BiasDPO dataset on HuggingFace.",
+        "year": 2024,
+        "published": "2024-07-18T22:32:20Z",
+        "authors": [
+          "Ahmed Allam"
+        ],
+        "doi": "https://doi.org/10.18653/v1/2024.acl-srw.7",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2407.13928",
+        "pdf_url": "https://arxiv.org/pdf/2407.13928",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W3088599783",
+          "https://openalex.org/W3123340107",
+          "https://openalex.org/W3201174429",
+          "https://openalex.org/W3207316473",
+          "https://openalex.org/W4320003957",
+          "https://openalex.org/W4376643691",
+          "https://openalex.org/W4377121527",
+          "https://openalex.org/W4385436553",
+          "https://openalex.org/W4386655575",
+          "https://openalex.org/W4387801352",
+          "https://openalex.org/W4390227104",
+          "https://openalex.org/W4391555989",
+          "https://openalex.org/W4391591849",
+          "https://openalex.org/W4392822465",
+          "https://openalex.org/W4408562727",
+          "https://openalex.org/W7133208539",
+          "https://openalex.org/W7133211372"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: direct preference optimization language model",
+          "keyword: direct preference optimization language model"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.030776515151515152,
+        "aliases": [
+          "https://arxiv.org/abs/2407.13928",
+          "https://openalex.org/W4402671359"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.11277,
+        "score": 2.11277
+      },
+      {
+        "id": "https://arxiv.org/abs/2603.19741",
+        "arxiv_id": "2603.19741",
+        "title": "FedPDPO: Federated Personalized Direct Preference Optimization for Large Language Model Alignment",
+        "abstract": "Aligning large language models (LLMs) with human preferences in federated learning (FL) is challenging due to decentralized, privacy-sensitive, and highly non-IID preference data. Direct Preference Optimization (DPO) offers an efficient alternative to reinforcement learning with human feedback (RLHF), but its direct application in FL suffers from severe performance degradation under non-IID data and limited generalization of implicit rewards. To bridge this gap, we propose FedPDPO (Federated Personalized Direct Preference Optimization), a personalized federated framework for preference alignment of LLMs. It adopts a parameter-efficient fine-tuning architecture where each client maintains a frozen pretrained LLM backbone augmented with a Low-Rank Adaptation (LoRA) adapter, enabling communication-efficient aggregation. To address non-IID heterogeneity, we devise (1) the globally shared LoRA adapter with the personalized client-specific LLM head. Moreover, we introduce (2) a personalized DPO training strategy with a client-specific explicit reward head to complement implicit rewards and further alleviate non-IID heterogeneity, and (3) a bottleneck adapter to balance global and local features. We provide theoretical analysis establishing the probabilistic foundation and soundness. Extensive experiments on multiple preference datasets demonstrate state-of-the-art performance, achieving up to 4.80% average accuracy improvements in federated intra-domain and cross-domain settings.",
+        "year": 2026,
+        "published": "2026-03-20T08:24:49Z",
+        "authors": [
+          "Kewen Zhu",
+          "Liping Yi",
+          "Zhiming Zhao",
+          "Zhuang Qi",
+          "Han Yu",
+          "Qinghua Hu"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2603.19741",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2603.19741",
+        "pdf_url": "https://arxiv.org/pdf/2603.19741",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W2113459411",
+          "https://openalex.org/W2541884796",
+          "https://openalex.org/W2548228487",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2807006176",
+          "https://openalex.org/W2908510526",
+          "https://openalex.org/W2965438240",
+          "https://openalex.org/W2978017171",
+          "https://openalex.org/W2990789643",
+          "https://openalex.org/W2994684563",
+          "https://openalex.org/W2995022099",
+          "https://openalex.org/W3010968654",
+          "https://openalex.org/W3012501605",
+          "https://openalex.org/W3021654819",
+          "https://openalex.org/W3035668299",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3099314130",
+          "https://openalex.org/W3111777903",
+          "https://openalex.org/W3112044954",
+          "https://openalex.org/W3133814152",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3169039555",
+          "https://openalex.org/W4226227340",
+          "https://openalex.org/W4311991106",
+          "https://openalex.org/W4323655724",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4382463479",
+          "https://openalex.org/W4384071683",
+          "https://openalex.org/W4387322976",
+          "https://openalex.org/W4387801352",
+          "https://openalex.org/W4387994989",
+          "https://openalex.org/W4389983419",
+          "https://openalex.org/W4390632065",
+          "https://openalex.org/W4394906585",
+          "https://openalex.org/W4401857637",
+          "https://openalex.org/W4402013587",
+          "https://openalex.org/W4403853601",
+          "https://openalex.org/W4415797097",
+          "https://openalex.org/W7133208539",
+          "https://openalex.org/W7133211372"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: direct preference optimization language model",
+          "keyword: direct preference optimization language model"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.02749719416386083,
+        "aliases": [
+          "https://arxiv.org/abs/2603.19741",
+          "https://openalex.org/W7140103778"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.10097,
+        "score": 2.10097
+      },
+      {
+        "id": "https://openalex.org/W4389325783",
+        "title": "Sample Efficient Preference Alignment in LLMs via Active Exploration",
+        "doi": "https://doi.org/10.48550/arxiv.2312.00267",
+        "year": 2023,
+        "abstract": "Preference-based feedback is important for many applications in machine learning where evaluation of a reward function is not feasible. Notable recent examples arise in preference alignment for large language models, including in reinforcement learning from human feedback (RLHF) and direct preference optimization (DPO). For many applications of preference alignment, the cost of acquiring human feedback can be substantial. In this work, we take advantage of the fact that one can often choose contexts at which to obtain human feedback to most efficiently identify a good policy, and formalize the setting as an active contextual dueling bandit problem. We propose an active exploration algorithm to efficiently select the data and provide theoretical proof that it has a polynomial worst-case regret bound. We extend the setting and methodology for practical use in preference alignment of large language models. We provide two extensions, an online and an offline approach. Our method outperforms the baselines with limited samples of human preferences on several language models and four real-world datasets including two new datasets that we contribute to the literature.",
+        "authors": [
+          "Viraj Mehta",
+          "Syrine Belakaria",
+          "Vikramjeet Das",
+          "Ojash Neopane",
+          "Yijia Dai",
+          "Ilija Bogunovic",
+          "Barbara Elizabeth Engelhardt",
+          "Stefano Ermon",
+          "Jeff Schneider",
+          "Willie Neiswanger"
+        ],
+        "venue": "arXiv",
+        "citations": 35,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2312.00267",
+        "pdf_url": "https://arxiv.org/pdf/2312.00267",
+        "references": [
+          "https://openalex.org/W582134693",
+          "https://openalex.org/W1757796397",
+          "https://openalex.org/W1951936954",
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2044493620",
+          "https://openalex.org/W2075806862",
+          "https://openalex.org/W2144902422",
+          "https://openalex.org/W2154023516",
+          "https://openalex.org/W2311870199",
+          "https://openalex.org/W2605172573",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2798047776",
+          "https://openalex.org/W2798299685",
+          "https://openalex.org/W2883737864",
+          "https://openalex.org/W2963190151",
+          "https://openalex.org/W2963325985",
+          "https://openalex.org/W2970409664",
+          "https://openalex.org/W2970630590",
+          "https://openalex.org/W2973379954",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3090049000",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4308243057",
+          "https://openalex.org/W4312051992",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4362655426",
+          "https://openalex.org/W4391833260",
+          "https://openalex.org/W4391871179",
+          "https://openalex.org/W4399198765",
+          "https://openalex.org/W4399317978",
+          "https://openalex.org/W4414544662",
+          "https://openalex.org/W6966427115",
+          "https://openalex.org/W7019882953",
+          "https://openalex.org/W7133208539",
+          "https://openalex.org/W7133211372",
+          "https://openalex.org/W7133224204",
+          "https://openalex.org/W7133239970",
+          "https://openalex.org/W7143677223"
+        ],
+        "arxiv_id": "2312.00267",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?"
+        ],
+        "criteria": [
+          {
+            "criterion_id": "c1",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c2",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          },
+          {
+            "criterion_id": "c3",
+            "status": "uncertain",
+            "quote": "",
+            "quote_verified": false,
+            "reason": "Insufficient source evidence; full-paper verification may be needed."
+          }
+        ],
+        "rrf": 0.013513513513513514,
+        "aliases": [
+          "https://openalex.org/W4389325783"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 2.0885,
+        "score": 2.0885
+      },
+      {
+        "id": "https://arxiv.org/abs/2305.18290",
+        "arxiv_id": "2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "abstract": "While large-scale unsupervised language models (LMs) learn broad world knowledge and some reasoning skills, achieving precise control of their behavior is difficult due to the completely unsupervised nature of their training. Existing methods for gaining such steerability collect human labels of the relative quality of model generations and fine-tune the unsupervised LM to align with these preferences, often with reinforcement learning from human feedback (RLHF). However, RLHF is a complex and often unstable procedure, first fitting a reward model that reflects the human preferences, and then fine-tuning the large unsupervised LM using reinforcement learning to maximize this estimated reward without drifting too far from the original model. In this paper we introduce a new parameterization of the reward model in RLHF that enables extraction of the corresponding optimal policy in closed form, allowing us to solve the standard RLHF problem with only a simple classification loss. The resulting algorithm, which we call Direct Preference Optimization (DPO), is stable, performant, and computationally lightweight, eliminating the need for sampling from the LM during fine-tuning or performing significant hyperparameter tuning. Our experiments show that DPO can fine-tune LMs to align with human preferences as well as or better than existing methods. Notably, fine-tuning with DPO exceeds PPO-based RLHF in ability to control sentiment of generations, and matches or improves response quality in summarization and single-turn dialogue while being substantially simpler to implement and train.",
+        "year": 2023,
+        "published": "2023-05-29T17:57:46Z",
+        "authors": [
+          "Rafael Rafailov",
+          "Archit Sharma",
+          "Eric Mitchell",
+          "Stefano Ermon",
+          "Christopher D. Manning",
+          "Chelsea Finn"
+        ],
+        "doi": "https://doi.org/10.52202/075280-2338",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2305.18290",
+        "pdf_url": "https://arxiv.org/pdf/2305.18290",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W43928053",
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2032950725",
+          "https://openalex.org/W2044493620",
+          "https://openalex.org/W2109169869",
+          "https://openalex.org/W2113459411",
+          "https://openalex.org/W2119717200",
+          "https://openalex.org/W2176263492",
+          "https://openalex.org/W2302703641",
+          "https://openalex.org/W2591984255",
+          "https://openalex.org/W2612675303",
+          "https://openalex.org/W2735318784",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2760781482",
+          "https://openalex.org/W2799082722",
+          "https://openalex.org/W2799151646",
+          "https://openalex.org/W2962762898",
+          "https://openalex.org/W2963929190",
+          "https://openalex.org/W2968297680",
+          "https://openalex.org/W2973379954",
+          "https://openalex.org/W2978455699",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3092995464",
+          "https://openalex.org/W3187255235",
+          "https://openalex.org/W3196731672",
+          "https://openalex.org/W3205068155",
+          "https://openalex.org/W3210246763",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4224308101",
+          "https://openalex.org/W4224685053",
+          "https://openalex.org/W4226399820",
+          "https://openalex.org/W4302305863",
+          "https://openalex.org/W4307079201",
+          "https://openalex.org/W4311991106",
+          "https://openalex.org/W4321348716",
+          "https://openalex.org/W4322718191",
+          "https://openalex.org/W4360836968",
+          "https://openalex.org/W4392669905",
+          "https://openalex.org/W6969036009"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: direct preference optimization language model",
+          "keyword: direct preference optimization language model",
+          "semantic: Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?",
+          "keyword: preference learning without reward model reinforcement learning",
+          "keyword: direct preference optimization preference pairs"
+        ],
+        "criteria": [],
+        "rrf": 0.07267891809568097,
+        "aliases": [
+          "https://arxiv.org/abs/2305.18290",
+          "https://openalex.org/W7133208539"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 2.08331,
+        "score": 2.08331
+      },
+      {
+        "id": "https://openalex.org/W4415798152",
+        "title": "Unpacking DPO and PPO: Disentangling Best Practices for Learning from Preference Feedback",
+        "doi": "https://doi.org/10.52202/079017-1154",
+        "year": 2024,
+        "abstract": "Learning from preference feedback has emerged as an essential step for improving the generation quality and performance of modern language models (LMs). Despite its widespread use, the way preference-based learning is applied varies wildly, with differing data, learning algorithms, and evaluations used, making disentangling the impact of each aspect difficult. In this work, we identify four core aspects of preference-based learning: preference data, learning algorithm, reward model, and policy training prompts, systematically investigate the impact of these components on downstream model performance, and suggest a recipe for strong learning for preference feedback. Our findings indicate that all aspects are important for performance, with better preference data leading to the largest improvements, followed by the choice of learning algorithm, the use of improved reward models, and finally the use of additional unlabeled prompts for policy training. Notably, PPO outperforms DPO by up to 2.5% in math and 1.2% in general domains. High-quality preference data leads to improvements of up to 8% in instruction following and truthfulness. Despite significant gains of up to 5% in mathematical evaluation when scaling up reward models, we surprisingly observe marginal improvements in other categories. We publicly release the code used for training (https://github.com/hamishivi/EasyLM) and evaluating (https://github.com/allenai/open-instruct) our models, along with the models and datasets themselves (https://huggingface.co/collections/allenai/tulu-v25-suite-66676520fd578080e126f618).",
+        "authors": [
+          "Hamish Ivison",
+          "Yizhong Wang",
+          "Jiacheng Liu",
+          "Zeqiu Wu",
+          "Valentina Pyatkin",
+          "Nathan Lambert",
+          "Noah A. Smith",
+          "Yejin Choi",
+          "Hannaneh Hajishirzi"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 174,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/079017-1154",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W2155027007",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2973379954",
+          "https://openalex.org/W3121904249",
+          "https://openalex.org/W3177813494",
+          "https://openalex.org/W3195140297",
+          "https://openalex.org/W3201174429",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4221166075",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4226278401",
+          "https://openalex.org/W4306808908",
+          "https://openalex.org/W4307001524",
+          "https://openalex.org/W4379089709",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385567121",
+          "https://openalex.org/W4385849242",
+          "https://openalex.org/W4386977707",
+          "https://openalex.org/W4387322976",
+          "https://openalex.org/W4387390070",
+          "https://openalex.org/W4387801352",
+          "https://openalex.org/W4387994989",
+          "https://openalex.org/W4388718089",
+          "https://openalex.org/W4388890574",
+          "https://openalex.org/W4389520367",
+          "https://openalex.org/W4390723197",
+          "https://openalex.org/W4390963024",
+          "https://openalex.org/W4391159098",
+          "https://openalex.org/W4391555989",
+          "https://openalex.org/W4392616695",
+          "https://openalex.org/W4392822465",
+          "https://openalex.org/W4393063868",
+          "https://openalex.org/W4393967327",
+          "https://openalex.org/W4394708144",
+          "https://openalex.org/W4394906585",
+          "https://openalex.org/W4395444023",
+          "https://openalex.org/W4396945613",
+          "https://openalex.org/W4401042900",
+          "https://openalex.org/W4402671689"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?"
+        ],
+        "criteria": [],
+        "rrf": 0.015625,
+        "aliases": [
+          "https://openalex.org/W4415798152"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.99482,
+        "score": 1.99482
+      },
+      {
+        "id": "https://openalex.org/W7140127495",
+        "title": "Causal Direct Preference Optimization for Language Model Alignment",
+        "doi": "https://doi.org/10.18653/v1/2026.findings-eacl.58",
+        "year": 2026,
+        "abstract": "Direct Preference Optimization (DPO) is a powerful approach for aligning large language models (LLMs) with human preferences by formulating preference learning as a supervised classification problem over pairwise human-labeled outputs, thereby enabling stable and efficient training. We show that DPO inherits bias from confounders (e.g., topic, style, user objectives) that shape data generation and carry through to training, hindering recovery of true human preferences. We address this from a causal perspective, proposing Causal Direct Preference Optimization (CDPO), a general framework that incorporates causal inference principles to mitigate the influence of confounders and sharpen the signal of genuine human preferences. Our approach preserves the tractability of direct optimization while enhancing robustness to spurious correlations and annotation biases. Empirical evaluations on benchmark datasets show that CDPO surpasses DPO-based baselines by achieving unbiased fine-tuning through causal reasoning, confirming the effectiveness of confounder-aware preference optimization.",
+        "authors": [
+          "Uyen Le",
+          "Thin Nguyen",
+          "Toan Nguyen",
+          "Toan Doan",
+          "Trung Le",
+          "Bac Le"
+        ],
+        "venue": "Findings of the Association for Computational Linguistics: EACL",
+        "citations": 2,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2026.findings-eacl.58",
+        "pdf_url": "https://aclanthology.org/2026.findings-eacl.58.pdf",
+        "references": [
+          "https://openalex.org/W2067177016",
+          "https://openalex.org/W2109169869",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2754517384",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W3098425262",
+          "https://openalex.org/W4212863985",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4321348716",
+          "https://openalex.org/W4376167329",
+          "https://openalex.org/W4385562549",
+          "https://openalex.org/W4385570088",
+          "https://openalex.org/W4390632065",
+          "https://openalex.org/W4393156804",
+          "https://openalex.org/W4399363436",
+          "https://openalex.org/W4402672021",
+          "https://openalex.org/W4405655184",
+          "https://openalex.org/W4415795501",
+          "https://openalex.org/W4415795724",
+          "https://openalex.org/W4415797312",
+          "https://openalex.org/W4415800635",
+          "https://openalex.org/W4416036315",
+          "https://openalex.org/W4417097574",
+          "https://openalex.org/W6941323178",
+          "https://openalex.org/W7075292137",
+          "https://openalex.org/W7133185140",
+          "https://openalex.org/W7133208539",
+          "https://openalex.org/W7133211372",
+          "https://openalex.org/W7133224126",
+          "https://openalex.org/W7133231369",
+          "https://openalex.org/W7133233775"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: direct preference optimization language model"
+        ],
+        "criteria": [],
+        "rrf": 0.029211087420042643,
+        "aliases": [
+          "https://openalex.org/W7140127495",
+          "https://openalex.org/W7155384984"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.97567,
+        "score": 1.97567
+      },
+      {
+        "id": "https://openalex.org/W4415796776",
+        "title": "Improving Context-Aware Preference Modeling for Language Models",
+        "doi": "https://doi.org/10.52202/079017-2262",
+        "year": 2024,
+        "abstract": "While finetuning language models from pairwise preferences has proven remarkably effective, the underspecified nature of natural language presents critical challenges. Direct preference feedback is uninterpretable, difficult to provide where multidimensional criteria may apply, and often inconsistent, either because it is based on incomplete instructions or provided by diverse principals. To address these challenges, we consider the two-step preference modeling procedure that first resolves the under-specification by selecting a context, and then evaluates preference with respect to the chosen context. We decompose reward modeling error according to these two steps, which suggests that supervising context in addition to context-specific preference may be a viable approach to aligning models with diverse human preferences. For this to work, the ability of models to evaluate context-specific preference is critical. To this end, we contribute context-conditioned preference datasets and accompanying experiments that investigate the ability of language models to evaluate context-specific preference. We use our datasets to (1) show that existing preference models benefit from, but fail to fully consider, added context, (2) finetune a context-aware reward model with context-specific performance exceeding that of GPT-4 and Llama 3 70B on tested datasets, and (3) investigate the value of context-aware preference modeling.",
+        "authors": [
+          "Silviu Pitis",
+          "Ziang Xiao",
+          "Nicolas Le Roux",
+          "Alessandro Sordoni"
+        ],
+        "venue": "neural information processing systems",
+        "citations": 36,
+        "open_access": true,
+        "url": "https://doi.org/10.52202/079017-2262",
+        "pdf_url": null,
+        "references": [
+          "https://openalex.org/W1583953806",
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2798877128",
+          "https://openalex.org/W2973379954",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3172205429",
+          "https://openalex.org/W3175257734",
+          "https://openalex.org/W3195577433",
+          "https://openalex.org/W3201174429",
+          "https://openalex.org/W3215698779",
+          "https://openalex.org/W4220993274",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4224912663",
+          "https://openalex.org/W4225006216",
+          "https://openalex.org/W4243419638",
+          "https://openalex.org/W4311991106",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385006113",
+          "https://openalex.org/W4385436553",
+          "https://openalex.org/W4385571444",
+          "https://openalex.org/W4385571776",
+          "https://openalex.org/W4385572754",
+          "https://openalex.org/W4386554585",
+          "https://openalex.org/W4387322976",
+          "https://openalex.org/W4387560550",
+          "https://openalex.org/W4387561528",
+          "https://openalex.org/W4387635896",
+          "https://openalex.org/W4387800281",
+          "https://openalex.org/W4387838992",
+          "https://openalex.org/W4387892197",
+          "https://openalex.org/W4388739079",
+          "https://openalex.org/W4389072749",
+          "https://openalex.org/W4389520696",
+          "https://openalex.org/W4389520773",
+          "https://openalex.org/W4389523675",
+          "https://openalex.org/W4389761023",
+          "https://openalex.org/W4391670400"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?"
+        ],
+        "criteria": [],
+        "rrf": 0.0136986301369863,
+        "aliases": [
+          "https://openalex.org/W4415796776"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.97297,
+        "score": 1.97297
+      },
+      {
+        "id": "https://arxiv.org/abs/2404.13846",
+        "arxiv_id": "2404.13846",
+        "title": "Filtered Direct Preference Optimization",
+        "abstract": "Reinforcement learning from human feedback (RLHF) plays a crucial role in aligning language models with human preferences. While the significance of dataset quality is generally recognized, explicit investigations into its impact within the RLHF framework, to our knowledge, have been limited. This paper addresses the issue of text quality within the preference dataset by focusing on direct preference optimization (DPO), an increasingly adopted reward-model-free RLHF method. We confirm that text quality significantly influences the performance of models optimized with DPO more than those optimized with reward-model-based RLHF. Building on this new insight, we propose an extension of DPO, termed filtered direct preference optimization (fDPO). fDPO uses a trained reward model to monitor the quality of texts within the preference dataset during DPO training. Samples of lower quality are discarded based on comparisons with texts generated by the model being optimized, resulting in a more accurate dataset. Experimental results demonstrate that fDPO enhances the final model performance. Our code is available at https://github.com/CyberAgentAILab/filtered-dpo.",
+        "year": 2024,
+        "published": "2024-04-22T03:05:19Z",
+        "authors": [
+          "Tetsuro Morimura",
+          "Mitsuki Sakamoto",
+          "Yuu Jinnai",
+          "Kenshi Abe",
+          "Kaito Ariu"
+        ],
+        "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.1266",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2404.13846",
+        "pdf_url": "https://arxiv.org/pdf/2404.13846",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W2119717200",
+          "https://openalex.org/W2560313346",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W3022566517",
+          "https://openalex.org/W3038822267",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3133702157",
+          "https://openalex.org/W3201174429",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4226227340",
+          "https://openalex.org/W4307001524",
+          "https://openalex.org/W4362655426",
+          "https://openalex.org/W4377121527",
+          "https://openalex.org/W4387215929",
+          "https://openalex.org/W4387561082",
+          "https://openalex.org/W4387801352",
+          "https://openalex.org/W4389115197",
+          "https://openalex.org/W4389821477",
+          "https://openalex.org/W4390437503",
+          "https://openalex.org/W4391047180",
+          "https://openalex.org/W4391158949",
+          "https://openalex.org/W4391591751",
+          "https://openalex.org/W4391673254",
+          "https://openalex.org/W4391709950",
+          "https://openalex.org/W4391941798",
+          "https://openalex.org/W4392019816",
+          "https://openalex.org/W4392680698",
+          "https://openalex.org/W4393336101",
+          "https://openalex.org/W7133208539",
+          "https://openalex.org/W7133211372",
+          "https://openalex.org/W7133220558",
+          "https://openalex.org/W3030163527",
+          "https://openalex.org/W4226278401",
+          "https://openalex.org/W4404782091"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: direct preference optimization language model",
+          "keyword: direct preference optimization preference pairs",
+          "semantic: direct preference optimization preference pairs"
+        ],
+        "criteria": [],
+        "rrf": 0.03954175905395418,
+        "aliases": [
+          "https://arxiv.org/abs/2404.13846",
+          "https://openalex.org/W4404782091",
+          "https://openalex.org/W4408466245"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.96774,
+        "score": 1.96774
+      },
+      {
+        "id": "https://openalex.org/W7224108813",
+        "title": "Exploring the Limits of the Delta Learning Hypothesis: Single-Pair Generator Biases in Direct Preference Optimization",
+        "doi": "https://doi.org/10.48550/arxiv.2610.37058",
+        "year": 2026,
+        "abstract": "Direct Preference Optimization (DPO) typically relies on preference pairs generated from diverse model pools and ranked by an external LLM judge. The recently proposed delta-learning hypothesis suggests that comparable supervision can instead be obtained from a single pair of models by treating the larger model's response as preferred. We investigate the limits of this approach across model families and scales. We show, both theoretically and empirically, that fixed model pairs introduce systematic, generator-dependent biases that are predictive of the preference label independent of response quality. Consequently, DPO trained on single-pair data consistently underperforms multi-model preference data, despite the larger generator producing higher-quality responses, and we trace this gap to training dynamics consistent with reward hacking on these biases. We further show that simply increasing the number of generators, even without an external judge, is enough to partially mitigate this effect. Our results highlight generator diversity as a critical factor in preference-data construction.",
+        "authors": [
+          "Giuseppe Curci",
+          "Stefano Simonazzi",
+          "Andrea Molinari",
+          "Andrea Zugarini"
+        ],
+        "venue": "arXiv",
+        "citations": 0,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2610.37058",
+        "pdf_url": "https://arxiv.org/pdf/2610.37058",
+        "references": [
+          "https://openalex.org/W2908510526",
+          "https://openalex.org/W3129831491",
+          "https://openalex.org/W3201174429",
+          "https://openalex.org/W4379089709",
+          "https://openalex.org/W4387321091",
+          "https://openalex.org/W4387561528",
+          "https://openalex.org/W4388718089",
+          "https://openalex.org/W4392539477",
+          "https://openalex.org/W4394906585",
+          "https://openalex.org/W4400343320",
+          "https://openalex.org/W4401306979",
+          "https://openalex.org/W4401660192",
+          "https://openalex.org/W4402670301",
+          "https://openalex.org/W4404987838",
+          "https://openalex.org/W4406032137",
+          "https://openalex.org/W4407176798",
+          "https://openalex.org/W4407631943",
+          "https://openalex.org/W4412889876",
+          "https://openalex.org/W4412945242",
+          "https://openalex.org/W4415275260",
+          "https://openalex.org/W4415332573",
+          "https://openalex.org/W4415800635",
+          "https://openalex.org/W4416062455",
+          "https://openalex.org/W4417156119",
+          "https://openalex.org/W4417465430",
+          "https://openalex.org/W7133208539",
+          "https://openalex.org/W7133224126",
+          "https://openalex.org/W7154070249",
+          "https://openalex.org/W7196938767",
+          "https://openalex.org/W7203479702"
+        ],
+        "arxiv_id": "2610.37058",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: direct preference optimization preference pairs"
+        ],
+        "criteria": [],
+        "rrf": 0.015873015873015872,
+        "aliases": [
+          "https://openalex.org/W7224108813"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.9418,
+        "score": 1.9418
+      },
+      {
+        "id": "https://openalex.org/W7214106624",
+        "title": "Preference-Based Alignment: Reward Modeling and Reinforcement Learning for LLMs",
+        "doi": "https://doi.org/10.1201/9781003668268-5",
+        "year": 2026,
+        "abstract": "Classical reinforcement learning assumes the reward is already defined; alignment makes that assumption the problem. This chapter studies how language models are adapted when the desired behavior must be inferred from human preferences rather than specified by a hand-written objective. It begins with the modern LLM lifecycle of pretraining, supervised fine-tuning, and alignment, then frames the target behavior through the Three Hs: helpfulness, harmlessness, and honesty. From there, the chapter develops the main machinery of preference-based RL, including Bradley–Terry reward modeling, PPO with a clipped surrogate objective, the full RLHF pipeline, and Direct Preference Optimization as a reward-model-free alternative. Particular attention is given to reward hacking, overoptimization, and the regularization strategies needed to keep aligned models useful without drifting into brittle or unsafe behavior. The chapter closes with an end-to-end alignment case study on a small instruction-following model, comparing SFT, DPO, vanilla PPO, and regularized PPO on helpfulness and safety using HH-RLHF-style preference data.",
+        "authors": [
+          "Uday Kamath",
+          "Vedant Vajre"
+        ],
+        "venue": "CRC Press eBooks",
+        "citations": 0,
+        "open_access": false,
+        "url": "https://doi.org/10.1201/9781003668268-5",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?",
+          "keyword: preference learning without reward model reinforcement learning"
+        ],
+        "criteria": [],
+        "rrf": 0.02438307873090482,
+        "aliases": [
+          "https://openalex.org/W7214106624"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.90794,
+        "score": 1.90794
+      },
+      {
+        "id": "https://openalex.org/W7148179564",
+        "title": "Preference learning without explicit reward modeling: core principles from a controlled testbed",
+        "doi": null,
+        "year": 2026,
+        "abstract": "Aligning autonomous systems with complex human intent remains a central challenge in Artificial Intelligence. Reinforcement Learning from Human Feedback (RLHF) has become a prominent paradigm for this purpose, but it typically relies on multi-stage pipelines involving explicit reward modeling and online reinforcement learning, which can be computationally demanding and difficult to stabilize. This thesis investigates whether core principles of preference learning can be studied without explicit reward modeling in a controlled setting. To this end, a DPO-inspired offline preference-learning approach is developed in which the canonical logistic Direct Preference Optimization objective is replaced by a large-margin ranking surrogate, referred to as DPO-Margin. The resulting method learns an implicit scoring function directly from pairwise preferences and is coupled with a gradient-free local planner. While the preference labels are generated offline by a synthetic oracle derived from a feature-engineered cost function, the controller itself is not optimized by directly maximizing that cost. Instead, preference learning and policy representation are unified in a single implicit scoring mechanism, avoiding the conventional separation between reward modeling and policy optimization. A non-convex continuous maze environment is used as a controlled testbed to analyze the behavior of the resulting system. The experiments show that preference-based score learning can support navigation in this simplified embodied setting, while also revealing broader regularities of preference learning. In particular, the results show that high ranking accuracy can be maintained even under quantized feedback, but that closed-loop reliability depends strongly on signal coherence. They further show that behavioral trade-offs, such as efficiency versus safety, can be steered through dataset design, although excessive safety bias can lead to conservative paralysis. Finally, the study finds stronglinear extrapolation into unseen regions when boundary gradients remain coherent, challengingthe expectation that performance must necessarily collapse in sparse areas of thestate space. Overall, the thesis identifies three core principles from this controlled testbed: preferencelearning can induce meaningful global structure without explicit reward modeling;extrapolation beyond the observed data is possible when local preference geometry isconsistent; and downstream behavior is highly sensitive to the coherence of the feedbacksignal. These findings clarify both the potential and the limits of direct preferencelearning, and motivate its study beyond standard reward-centric alignment pipelines.",
+        "authors": [
+          "Giovanni Filomeno"
+        ],
+        "venue": "University Library Linz repository (Johannes Kepler Universitat Linz)",
+        "citations": 0,
+        "open_access": false,
+        "url": "https://resolver.obvsg.at/urn:nbn:at:at-ubl:1-101382",
+        "pdf_url": null,
+        "references": [],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?",
+          "semantic: preference learning without reward model reinforcement learning"
+        ],
+        "criteria": [],
+        "rrf": 0.02341091602014428,
+        "aliases": [
+          "https://openalex.org/W7148179564"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.84275,
+        "score": 1.84275
+      },
+      {
+        "id": "https://arxiv.org/abs/2412.14516",
+        "arxiv_id": "2412.14516",
+        "title": "Cal-DPO: Calibrated Direct Preference Optimization for Language Model Alignment",
+        "abstract": "We study the problem of aligning large language models (LLMs) with human preference data. Contrastive preference optimization has shown promising results in aligning LLMs with available preference data by optimizing the implicit reward associated with the policy. However, the contrastive objective focuses mainly on the relative values of implicit rewards associated with two responses while ignoring their actual values, resulting in suboptimal alignment with human preferences. To address this limitation, we propose calibrated direct preference optimization (Cal-DPO), a simple yet effective algorithm. We show that substantial improvement in alignment with the given preferences can be achieved simply by calibrating the implicit reward to ensure that the learned implicit rewards are comparable in scale to the ground-truth rewards. We demonstrate the theoretical advantages of Cal-DPO over existing approaches. The results of our experiments on a variety of standard benchmarks show that Cal-DPO remarkably improves off-the-shelf methods.",
+        "year": 2024,
+        "published": "2024-12-19T04:31:56Z",
+        "authors": [
+          "Teng Xiao",
+          "Yige Yuan",
+          "Huaisheng Zhu",
+          "Mingxiao Li",
+          "Vasant G Honavar"
+        ],
+        "doi": "https://doi.org/10.52202/079017-3630",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2412.14516",
+        "pdf_url": "https://arxiv.org/pdf/2412.14516",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W1503398984",
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2113459411",
+          "https://openalex.org/W2508728158",
+          "https://openalex.org/W2558251412",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2626967530",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2760781482",
+          "https://openalex.org/W2794325560",
+          "https://openalex.org/W2890487780",
+          "https://openalex.org/W2917052767",
+          "https://openalex.org/W2944847804",
+          "https://openalex.org/W3032398409",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3134642945",
+          "https://openalex.org/W3169350676",
+          "https://openalex.org/W3173984942",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4285429195",
+          "https://openalex.org/W4290928026",
+          "https://openalex.org/W4306808908",
+          "https://openalex.org/W4362655426",
+          "https://openalex.org/W4377121527",
+          "https://openalex.org/W4379539376",
+          "https://openalex.org/W4386080611",
+          "https://openalex.org/W4386793209",
+          "https://openalex.org/W4387215929",
+          "https://openalex.org/W4387322976",
+          "https://openalex.org/W4387561082",
+          "https://openalex.org/W4387994989",
+          "https://openalex.org/W4388718089",
+          "https://openalex.org/W4388926373",
+          "https://openalex.org/W4389470731",
+          "https://openalex.org/W4389520477",
+          "https://openalex.org/W4389983419",
+          "https://openalex.org/W4390573302",
+          "https://openalex.org/W4390963024",
+          "https://openalex.org/W4391047180"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: direct preference optimization language model",
+          "keyword: direct preference optimization language model"
+        ],
+        "criteria": [],
+        "rrf": 0.03149801587301587,
+        "aliases": [
+          "https://arxiv.org/abs/2412.14516",
+          "https://openalex.org/W4415795724"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.83754,
+        "score": 1.83754
+      },
+      {
+        "id": "https://arxiv.org/abs/2505.12435",
+        "arxiv_id": "2505.12435",
+        "title": "SGDPO: Self-Guided Direct Preference Optimization for Language Model Alignment",
+        "abstract": "Direct Preference Optimization (DPO) is broadly utilized for aligning Large Language Models (LLMs) with human values because of its flexibility. Despite its effectiveness, it has been observed that the capability of DPO to generate human-preferred response is limited and the results of DPO are far from resilient. To address these limitations, in this paper we propose a novel Self-Guided Direct Preference Optimization algorithm, i.e., SGDPO, which incorporates a pilot term to steer the gradient flow during the optimization process, allowing for fine-grained control over the updates of chosen and rejected rewards. We provide a detailed theoretical analysis of our proposed method and elucidate its operational mechanism. Furthermore, we conduct comprehensive experiments on various models and benchmarks. The extensive experimental results demonstrate the consistency between the empirical results and our theoretical analysis and confirm the effectiveness of our proposed approach (up to 9.19% higher score).",
+        "year": 2025,
+        "published": "2025-05-18T14:19:23Z",
+        "authors": [
+          "Wenqiao Zhu",
+          "Ji Liu",
+          "Lulu Wang",
+          "Jun Wu",
+          "Yulun Zhang"
+        ],
+        "doi": "https://doi.org/10.18653/v1/2025.findings-acl.639",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2505.12435",
+        "pdf_url": "https://arxiv.org/pdf/2505.12435",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W1974752004",
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2794325560",
+          "https://openalex.org/W2989588035",
+          "https://openalex.org/W2995894173",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3083410900",
+          "https://openalex.org/W3159168343",
+          "https://openalex.org/W3201174429",
+          "https://openalex.org/W3210904070",
+          "https://openalex.org/W4200630381",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4285603559",
+          "https://openalex.org/W4312191413",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4360616856",
+          "https://openalex.org/W4378979503",
+          "https://openalex.org/W4387322976",
+          "https://openalex.org/W4387801352",
+          "https://openalex.org/W4388718089",
+          "https://openalex.org/W4389519291",
+          "https://openalex.org/W4389520700",
+          "https://openalex.org/W4390963024",
+          "https://openalex.org/W4391228751",
+          "https://openalex.org/W4391555989",
+          "https://openalex.org/W4392019816",
+          "https://openalex.org/W4393160503",
+          "https://openalex.org/W4393729321",
+          "https://openalex.org/W4394654134",
+          "https://openalex.org/W4394708144",
+          "https://openalex.org/W4394717655",
+          "https://openalex.org/W4394973490",
+          "https://openalex.org/W4395464408",
+          "https://openalex.org/W4401660192",
+          "https://openalex.org/W4402128566",
+          "https://openalex.org/W4402670301",
+          "https://openalex.org/W4403564074",
+          "https://openalex.org/W4403623502",
+          "https://openalex.org/W4404739159",
+          "https://openalex.org/W4404782689"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: direct preference optimization language model",
+          "keyword: direct preference optimization language model"
+        ],
+        "criteria": [],
+        "rrf": 0.02651914295749912,
+        "aliases": [
+          "https://arxiv.org/abs/2505.12435",
+          "https://openalex.org/W4412888233"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.83401,
+        "score": 1.83401
+      },
+      {
+        "id": "https://arxiv.org/abs/2407.07880",
+        "arxiv_id": "2407.07880",
+        "title": "Towards Robust Alignment of Language Models: Distributionally Robustifying Direct Preference Optimization",
+        "abstract": "This study addresses the challenge of noise in training datasets for Direct Preference Optimization (DPO), a method for aligning Large Language Models (LLMs) with human preferences. We categorize noise into pointwise noise, which includes low-quality data points, and pairwise noise, which encompasses erroneous data pair associations that affect preference rankings. Utilizing Distributionally Robust Optimization (DRO), we enhance DPO's resilience to these types of noise. Our theoretical insights reveal that DPO inherently embeds DRO principles, conferring robustness to pointwise noise, with the regularization coefficient $β$ playing a critical role in its noise resistance. Extending this framework, we introduce Distributionally Robustifying DPO (Dr. DPO), which integrates pairwise robustness by optimizing against worst-case pairwise scenarios. The novel hyperparameter $β'$ in Dr. DPO allows for fine-tuned control over data pair reliability, providing a strategic balance between exploration and exploitation in noisy training environments. Empirical evaluations demonstrate that Dr. DPO substantially improves the quality of generated text and response accuracy in preference datasets, showcasing enhanced performance in both noisy and noise-free settings. The code is available at https://github.com/junkangwu/Dr_DPO.",
+        "year": 2024,
+        "published": "2024-07-10T17:48:25Z",
+        "authors": [
+          "Junkang Wu",
+          "Yuexiang Xie",
+          "Zhengyi Yang",
+          "Jiancan Wu",
+          "Jiawei Chen",
+          "Jinyang Gao",
+          "Bolin Ding",
+          "Xiang Wang",
+          "Xiangnan He"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2407.07880",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2407.07880",
+        "pdf_url": "https://arxiv.org/pdf/2407.07880",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W1976406849",
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2113459411",
+          "https://openalex.org/W2116200501",
+          "https://openalex.org/W2166944917",
+          "https://openalex.org/W2296319761",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2767075075",
+          "https://openalex.org/W2896534181",
+          "https://openalex.org/W2944407464",
+          "https://openalex.org/W2965373594",
+          "https://openalex.org/W2970789589",
+          "https://openalex.org/W2997352934",
+          "https://openalex.org/W3012952868",
+          "https://openalex.org/W3095328311",
+          "https://openalex.org/W3095727144",
+          "https://openalex.org/W3129197554",
+          "https://openalex.org/W3167402184",
+          "https://openalex.org/W3214393452",
+          "https://openalex.org/W4223892507",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4283168218",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4360836968",
+          "https://openalex.org/W4362655426",
+          "https://openalex.org/W4365211596",
+          "https://openalex.org/W4366196653",
+          "https://openalex.org/W4376132596",
+          "https://openalex.org/W4377121527",
+          "https://openalex.org/W4381586770",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4386793209",
+          "https://openalex.org/W4387215929",
+          "https://openalex.org/W4387322976",
+          "https://openalex.org/W4387801352",
+          "https://openalex.org/W4387892136",
+          "https://openalex.org/W4388890574",
+          "https://openalex.org/W4389520781",
+          "https://openalex.org/W4390041933"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: direct preference optimization language model",
+          "keyword: direct preference optimization language model",
+          "keyword: direct preference optimization preference pairs"
+        ],
+        "criteria": [],
+        "rrf": 0.04193173212160554,
+        "aliases": [
+          "https://arxiv.org/abs/2407.07880",
+          "https://openalex.org/W4400601305"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.80858,
+        "score": 1.80858
+      },
+      {
+        "id": "https://arxiv.org/abs/2305.15363",
+        "arxiv_id": "2305.15363",
+        "title": "Inverse Preference Learning: Preference-based RL without a Reward Function",
+        "abstract": "Reward functions are difficult to design and often hard to align with human intent. Preference-based Reinforcement Learning (RL) algorithms address these problems by learning reward functions from human feedback. However, the majority of preference-based RL methods naïvely combine supervised reward models with off-the-shelf RL algorithms. Contemporary approaches have sought to improve performance and query complexity by using larger and more complex reward architectures such as transformers. Instead of using highly complex architectures, we develop a new and parameter-efficient algorithm, Inverse Preference Learning (IPL), specifically designed for learning from offline preference data. Our key insight is that for a fixed policy, the $Q$-function encodes all information about the reward function, effectively making them interchangeable. Using this insight, we completely eliminate the need for a learned reward function. Our resulting algorithm is simpler and more parameter-efficient. Across a suite of continuous control and robotics benchmarks, IPL attains competitive performance compared to more complex approaches that leverage transformer-based and non-Markovian reward functions while having fewer algorithmic hyperparameters and learned network parameters. Our code is publicly released.",
+        "year": 2023,
+        "published": "2023-05-24T17:14:10Z",
+        "authors": [
+          "Joey Hejna",
+          "Dorsa Sadigh"
+        ],
+        "doi": "https://doi.org/10.52202/075280-0825",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2305.15363",
+        "pdf_url": "https://arxiv.org/pdf/2305.15363",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W122021961",
+          "https://openalex.org/W187005120",
+          "https://openalex.org/W1155403144",
+          "https://openalex.org/W1757796397",
+          "https://openalex.org/W1999874108",
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2110064869",
+          "https://openalex.org/W2116671302",
+          "https://openalex.org/W2185657542",
+          "https://openalex.org/W2434014514",
+          "https://openalex.org/W2462906003",
+          "https://openalex.org/W2531280530",
+          "https://openalex.org/W2591681106",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2735318784",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2781726626",
+          "https://openalex.org/W2889659926",
+          "https://openalex.org/W2925362180",
+          "https://openalex.org/W2939047085",
+          "https://openalex.org/W2974048616",
+          "https://openalex.org/W2978455699",
+          "https://openalex.org/W2981344907",
+          "https://openalex.org/W2995058766",
+          "https://openalex.org/W2995894173",
+          "https://openalex.org/W3008082783",
+          "https://openalex.org/W3016525976",
+          "https://openalex.org/W3039563104",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3167658443",
+          "https://openalex.org/W3176646154",
+          "https://openalex.org/W3183467098",
+          "https://openalex.org/W3187722890",
+          "https://openalex.org/W3189373776",
+          "https://openalex.org/W3200980294",
+          "https://openalex.org/W3202454639",
+          "https://openalex.org/W3205794883",
+          "https://openalex.org/W3215946589",
+          "https://openalex.org/W4221163700",
+          "https://openalex.org/W4225537626"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: preference learning without reward model reinforcement learning",
+          "keyword: preference learning without reward model reinforcement learning",
+          "semantic: preference learning without reward model reinforcement learning"
+        ],
+        "criteria": [],
+        "rrf": 0.040971357409713575,
+        "aliases": [
+          "https://arxiv.org/abs/2305.15363",
+          "https://openalex.org/W7133188834"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.78103,
+        "score": 1.78103
+      },
+      {
+        "id": "https://arxiv.org/abs/2407.14477",
+        "arxiv_id": "2407.14477",
+        "title": "Data-Centric Human Preference with Rationales for Direct Preference Alignment",
+        "abstract": "Aligning language models with human preferences through reinforcement learning from human feedback is crucial for their safe and effective deployment. The human preference is typically represented through comparison where one response is chosen over another for a given prompt. However, standard preference datasets often lack explicit information on why a particular choice was made, presenting an ambiguity that can hinder efficient learning and robust alignment, especially given the high cost of acquiring extensive human annotations. While many studies focus on algorithmic improvements, this work adopts a data-centric perspective, exploring how to enhance learning from existing preference data. We propose augmenting standard preference pairs with rationales that explain the reasoning behind the human preference. Specifically, we introduce a simple and principled framework that leverages machine-generated rationales to enrich preference data for preference optimization algorithms. Our comprehensive analysis demonstrates that incorporating rationales improves learning efficiency. Extensive experiments reveal some advantages: rationale-augmented learning accelerates convergence and can achieve higher final model performance. Furthermore, this approach is versatile and compatible with various direct preference optimization algorithms. Our findings showcase the potential of thoughtful data design in preference learning, demonstrating that enriching existing datasets with explanatory rationales can help unlock improvements in model alignment and annotation efficiency.",
+        "year": 2024,
+        "published": "2024-07-19T17:27:52Z",
+        "authors": [
+          "Hoang Anh Just",
+          "Ming Jin",
+          "Anit Sahu",
+          "Huy Phan",
+          "Ruoxi Jia"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2407.14477",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2407.14477",
+        "pdf_url": "https://arxiv.org/pdf/2407.14477",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2153332911",
+          "https://openalex.org/W2154348687",
+          "https://openalex.org/W2158241055",
+          "https://openalex.org/W2171827266",
+          "https://openalex.org/W2180885055",
+          "https://openalex.org/W2462906003",
+          "https://openalex.org/W2595017202",
+          "https://openalex.org/W2612431505",
+          "https://openalex.org/W2617539226",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2948036864",
+          "https://openalex.org/W3023690688",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3093530468",
+          "https://openalex.org/W3110300144",
+          "https://openalex.org/W3126739176",
+          "https://openalex.org/W4221161695",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4303648545",
+          "https://openalex.org/W4312045629",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4365211596",
+          "https://openalex.org/W4379539933",
+          "https://openalex.org/W4385436553",
+          "https://openalex.org/W4385571011",
+          "https://openalex.org/W4385571219",
+          "https://openalex.org/W4385571944",
+          "https://openalex.org/W4387322976",
+          "https://openalex.org/W4387561528",
+          "https://openalex.org/W4387801352",
+          "https://openalex.org/W4387994989",
+          "https://openalex.org/W4389470731",
+          "https://openalex.org/W4389523706",
+          "https://openalex.org/W4390723302",
+          "https://openalex.org/W4391555989",
+          "https://openalex.org/W4391941798",
+          "https://openalex.org/W4392019816",
+          "https://openalex.org/W4392223203"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: direct preference optimization language model",
+          "semantic: Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?"
+        ],
+        "criteria": [],
+        "rrf": 0.028298204527712725,
+        "aliases": [
+          "https://arxiv.org/abs/2407.14477",
+          "https://openalex.org/W4406055323"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.77777,
+        "score": 1.77777
+      },
+      {
+        "id": "https://openalex.org/W4416037084",
+        "title": "Direct Judgement Preference Optimization",
+        "doi": "https://doi.org/10.18653/v1/2025.emnlp-main.103",
+        "year": 2025,
+        "abstract": "To meet the increasing need for timely and accurate evaluation of large language model (LLM) responses, training LLM-as-judges to evaluate and critique other model responses has emerged as a popular paradigm. However, existing judge models are largely trained with supervised finetuning (SFT) on small data scales to perform limited types of evaluation tasks, fundamentally limiting generalization. To meet the need for strong, generalized judge models, we explore training foundational judge models at large data scales (680K) with direct preference optimization (DPO). Using four training tasks, we form three types of DPO preference pairs targeting different aspects of evaluation: Generating meaningful critiques, making accurate judgements, and understanding what comprises good and bad responses. To demonstrate the effectiveness of our method, we train judge models of three sizes: 8B parameters, 12B, and 70B, and evaluate on a comprehensive suite of 13 benchmarks (7 pairwise, 4 single rating, and 2 classification). Our models achieve the best aggregate performance, with even our 8B model outperforming GPT-4o in pairwise benchmarks. Further analysis shows that our judge models produce factual and actionable critiques and serve as strong foundational judges for continued finetuning.",
+        "authors": [
+          "PeiFeng Wang",
+          "Austin Xu",
+          "Yilun Zhou",
+          "Caiming Xiong",
+          "Shafiq Joty"
+        ],
+        "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "citations": 73,
+        "open_access": true,
+        "url": "https://doi.org/10.18653/v1/2025.emnlp-main.103",
+        "pdf_url": "https://aclanthology.org/2025.emnlp-main.103.pdf",
+        "references": [
+          "https://openalex.org/W2964212609",
+          "https://openalex.org/W2981852735",
+          "https://openalex.org/W2997677713",
+          "https://openalex.org/W3037307810",
+          "https://openalex.org/W3205068155",
+          "https://openalex.org/W3213879237",
+          "https://openalex.org/W3215698779",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4319453300",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4380136478",
+          "https://openalex.org/W4385006113",
+          "https://openalex.org/W4385571189",
+          "https://openalex.org/W4385571232",
+          "https://openalex.org/W4385571412",
+          "https://openalex.org/W4385572248",
+          "https://openalex.org/W4385749965",
+          "https://openalex.org/W4385849242",
+          "https://openalex.org/W4387322976",
+          "https://openalex.org/W4387323597",
+          "https://openalex.org/W4387560040",
+          "https://openalex.org/W4387596586",
+          "https://openalex.org/W4387635896",
+          "https://openalex.org/W4388685483",
+          "https://openalex.org/W4388748450",
+          "https://openalex.org/W4389518784",
+          "https://openalex.org/W4389519254",
+          "https://openalex.org/W4389520749",
+          "https://openalex.org/W4389520773",
+          "https://openalex.org/W4390041933",
+          "https://openalex.org/W4390723197",
+          "https://openalex.org/W4391047180",
+          "https://openalex.org/W4392019816",
+          "https://openalex.org/W4393063868",
+          "https://openalex.org/W4393284539",
+          "https://openalex.org/W4399597856",
+          "https://openalex.org/W4399795412",
+          "https://openalex.org/W4401042573",
+          "https://openalex.org/W4401043863",
+          "https://openalex.org/W4401306886"
+        ],
+        "arxiv_id": null,
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "keyword: direct preference optimization preference pairs"
+        ],
+        "criteria": [],
+        "rrf": 0.02481203007518797,
+        "aliases": [
+          "https://openalex.org/W4416037084",
+          "https://openalex.org/W7106835146"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.76862,
+        "score": 1.76862
+      },
+      {
+        "id": "https://arxiv.org/abs/2310.13639",
+        "arxiv_id": "2310.13639",
+        "title": "Contrastive Preference Learning: Learning from Human Feedback without RL",
+        "abstract": "Reinforcement Learning from Human Feedback (RLHF) has emerged as a popular paradigm for aligning models with human intent. Typically RLHF algorithms operate in two phases: first, use human preferences to learn a reward function and second, align the model by optimizing the learned reward via reinforcement learning (RL). This paradigm assumes that human preferences are distributed according to reward, but recent work suggests that they instead follow the regret under the user's optimal policy. Thus, learning a reward function from feedback is not only based on a flawed assumption of human preference, but also leads to unwieldy optimization challenges that stem from policy gradients or bootstrapping in the RL phase. Because of these optimization challenges, contemporary RLHF methods restrict themselves to contextual bandit settings (e.g., as in large language models) or limit observation dimensionality (e.g., state-based robotics). We overcome these limitations by introducing a new family of algorithms for optimizing behavior from human feedback using the regret-based model of human preferences. Using the principle of maximum entropy, we derive Contrastive Preference Learning (CPL), an algorithm for learning optimal policies from preferences without learning reward functions, circumventing the need for RL. CPL is fully off-policy, uses only a simple contrastive objective, and can be applied to arbitrary MDPs. This enables CPL to elegantly scale to high-dimensional and sequential RLHF problems while being simpler than prior methods.",
+        "year": 2023,
+        "published": "2023-10-20T16:37:56Z",
+        "authors": [
+          "Joey Hejna",
+          "Rafael Rafailov",
+          "Harshit Sikchi",
+          "Chelsea Finn",
+          "Scott Niekum",
+          "W. Bradley Knox",
+          "Dorsa Sadigh"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2310.13639",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2310.13639",
+        "pdf_url": "https://arxiv.org/pdf/2310.13639",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W43928053",
+          "https://openalex.org/W122021961",
+          "https://openalex.org/W1155403144",
+          "https://openalex.org/W1554366315",
+          "https://openalex.org/W1583953806",
+          "https://openalex.org/W1777239053",
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2104733512",
+          "https://openalex.org/W2116671302",
+          "https://openalex.org/W2152790380",
+          "https://openalex.org/W2154023516",
+          "https://openalex.org/W2594103415",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2735318784",
+          "https://openalex.org/W2781726626",
+          "https://openalex.org/W2889659926",
+          "https://openalex.org/W2902098903",
+          "https://openalex.org/W2925362180",
+          "https://openalex.org/W2939047085",
+          "https://openalex.org/W2962762898",
+          "https://openalex.org/W2973379954",
+          "https://openalex.org/W2981344907",
+          "https://openalex.org/W3008082783",
+          "https://openalex.org/W3016525976",
+          "https://openalex.org/W3022566517",
+          "https://openalex.org/W3034978746",
+          "https://openalex.org/W3035524453",
+          "https://openalex.org/W3039563104",
+          "https://openalex.org/W3082115681",
+          "https://openalex.org/W3091940082",
+          "https://openalex.org/W3098053103",
+          "https://openalex.org/W3135367836",
+          "https://openalex.org/W3167658443",
+          "https://openalex.org/W3183467098",
+          "https://openalex.org/W3186672455",
+          "https://openalex.org/W3187722890",
+          "https://openalex.org/W3205794883",
+          "https://openalex.org/W4226227340",
+          "https://openalex.org/W4226278401",
+          "https://openalex.org/W4226326927"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: preference learning without reward model reinforcement learning",
+          "keyword: preference learning without reward model reinforcement learning"
+        ],
+        "criteria": [],
+        "rrf": 0.028083267871170464,
+        "aliases": [
+          "https://arxiv.org/abs/2310.13639",
+          "https://openalex.org/W4387892246"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.76524,
+        "score": 1.76524
+      },
+      {
+        "id": "https://arxiv.org/abs/2402.18571",
+        "arxiv_id": "2402.18571",
+        "title": "Arithmetic Control of LLMs for Diverse User Preferences: Directional Preference Alignment with Multi-Objective Rewards",
+        "abstract": "Fine-grained control over large language models (LLMs) remains a significant challenge, hindering their adaptability to diverse user needs. While Reinforcement Learning from Human Feedback (RLHF) shows promise in aligning LLMs, its reliance on scalar rewards often limits its ability to capture diverse user preferences in real-world applications. To address this limitation, we introduce the Directional Preference Alignment (DPA) framework. Unlike the scalar-reward RLHF, DPA incorporates multi-objective reward modeling to represent diverse preference profiles. Additionally, DPA models user preferences as directions (i.e., unit vectors) in the reward space to achieve user-dependent preference control. Our method involves training a multi-objective reward model and then fine-tuning the LLM with a preference-conditioned variant of Rejection Sampling Finetuning (RSF), an RLHF method adopted by Llama 2. This method enjoys a better performance trade-off across various reward objectives. In comparison with the scalar-reward RLHF, DPA offers users intuitive control over LLM generation: they can arithmetically specify their desired trade-offs (e.g., more helpfulness with less verbosity). We also validate the effectiveness of DPA with real-world alignment experiments on Mistral-7B. Our method provides straightforward arithmetic control over the trade-off between helpfulness and verbosity while maintaining competitive performance with strong baselines such as Direct Preference Optimization (DPO).",
+        "year": 2024,
+        "published": "2024-02-28T18:58:25Z",
+        "authors": [
+          "Haoxiang Wang",
+          "Yong Lin",
+          "Wei Xiong",
+          "Rui Yang",
+          "Shizhe Diao",
+          "Shuang Qiu",
+          "Han Zhao",
+          "Tong Zhang"
+        ],
+        "doi": null,
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2402.18571",
+        "pdf_url": "https://arxiv.org/pdf/2402.18571",
+        "source": "arXiv",
+        "references": [],
+        "retracted": false,
+        "provenance": [
+          "arXiv: direct preference optimization language model"
+        ],
+        "criteria": [],
+        "rrf": 0.016129032258064516,
+        "aliases": [
+          "https://arxiv.org/abs/2402.18571"
+        ],
+        "sources": [
+          "arXiv"
+        ],
+        "neural_score": 1.76494,
+        "score": 1.76494
+      },
+      {
+        "id": "https://arxiv.org/abs/2502.14187",
+        "arxiv_id": "2502.14187",
+        "title": "Federated Fine-Tuning of Large Language Models: Kahneman-Tversky vs. Direct Preference Optimization",
+        "abstract": "We evaluate Kahneman-Tversky Optimization (KTO) as a fine-tuning method for large language models (LLMs) in federated learning (FL) settings, comparing it against Direct Preference Optimization (DPO). Using Alpaca-7B as the base model, we fine-tune on a realistic dataset under both methods and evaluate performance using MT-Bench-1, Vicuna, and AdvBench benchmarks. Additionally, we introduce a redistributed dataset setup, where only KTO is applicable due to its ability to handle single-response feedback, unlike DPO's reliance on paired responses. Our results demonstrate that KTO, in both its original (KTOO) and redistributed (KTOR) configurations, consistently outperforms DPO across all benchmarks. In the redistributed setup, KTO further validates its flexibility and resilience by maintaining superior performance in scenarios where DPO cannot be applied. These findings establish KTO as a robust and scalable fine-tuning method for FL, motivating its adoption for privacy-preserving, decentralized, and heterogeneous environments.",
+        "year": 2025,
+        "published": "2025-02-20T01:44:21Z",
+        "authors": [
+          "Fernando Spadea",
+          "Oshani Seneviratne"
+        ],
+        "doi": "https://doi.org/10.1145/3701716.3717647",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2502.14187",
+        "pdf_url": "https://arxiv.org/pdf/2502.14187",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W2541884796",
+          "https://openalex.org/W2618494520",
+          "https://openalex.org/W2798812533",
+          "https://openalex.org/W2914328083",
+          "https://openalex.org/W2972570881",
+          "https://openalex.org/W2995022099",
+          "https://openalex.org/W3006555759",
+          "https://openalex.org/W3083410900",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W3195577433",
+          "https://openalex.org/W4385374425",
+          "https://openalex.org/W4387994739",
+          "https://openalex.org/W4391555989",
+          "https://openalex.org/W4391988255",
+          "https://openalex.org/W4401857637",
+          "https://openalex.org/W4415795789",
+          "https://openalex.org/W7133208539",
+          "https://openalex.org/W7133239970"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: direct preference optimization language model",
+          "keyword: direct preference optimization language model"
+        ],
+        "criteria": [],
+        "rrf": 0.02333469000135667,
+        "aliases": [
+          "https://arxiv.org/abs/2502.14187",
+          "https://openalex.org/W4410636849"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.75232,
+        "score": 1.75232
+      },
+      {
+        "id": "https://openalex.org/W4387892630",
+        "title": "Compositional preference models for aligning LMs",
+        "doi": "https://doi.org/10.48550/arxiv.2310.13011",
+        "year": 2024,
+        "abstract": "As language models (LMs) become more capable, it is increasingly important to align them with human preferences. However, the dominant paradigm for training Preference Models (PMs) for that purpose suffers from fundamental limitations, such as lack of transparency and scalability, along with susceptibility to overfitting the preference dataset. We propose Compositional Preference Models (CPMs), a novel PM framework that decomposes one global preference assessment into several interpretable features, obtains scalar scores for these features from a prompted LM, and aggregates these scores using a logistic regression classifier. Through these simple steps, CPMs allow to control which properties of the preference data are used to train the preference model and to build it based on features that are believed to underlie the human preference judgment. Our experiments show that CPMs not only improve generalization and are more robust to overoptimization than standard PMs, but also that best-of-n samples obtained using CPMs tend to be preferred over samples obtained using conventional PMs. Overall, our approach demonstrates the benefits of endowing PMs with priors about which features determine human preferences while relying on LM capabilities to extract those features in a scalable and robust way.",
+        "authors": [
+          "Dongyoung Go",
+          "Tomasz Korbak",
+          "Germán Kruszewski",
+          "Jos Rozen",
+          "Marc Dymetman"
+        ],
+        "venue": "International Conference on Learning Representations",
+        "citations": 32,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2310.13011",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/8fd10360ac9de462ffd36155d87ee999-Paper-Conference.pdf",
+        "references": [
+          "https://openalex.org/W2462906003",
+          "https://openalex.org/W2472097883",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2798877128",
+          "https://openalex.org/W2901707424",
+          "https://openalex.org/W2908510526",
+          "https://openalex.org/W2946249608",
+          "https://openalex.org/W2970971581",
+          "https://openalex.org/W2973379954",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W3033187248",
+          "https://openalex.org/W3041011740",
+          "https://openalex.org/W4223908421",
+          "https://openalex.org/W4226227340",
+          "https://openalex.org/W4281483047",
+          "https://openalex.org/W4298181573",
+          "https://openalex.org/W4307001524",
+          "https://openalex.org/W4307079201",
+          "https://openalex.org/W4308615640",
+          "https://openalex.org/W4312050653",
+          "https://openalex.org/W4313559133",
+          "https://openalex.org/W4313680079",
+          "https://openalex.org/W4315705774",
+          "https://openalex.org/W4317437963",
+          "https://openalex.org/W4321348716",
+          "https://openalex.org/W4321392329",
+          "https://openalex.org/W4327810158",
+          "https://openalex.org/W4361866126",
+          "https://openalex.org/W4379539933",
+          "https://openalex.org/W4384918448",
+          "https://openalex.org/W4385291106",
+          "https://openalex.org/W4386494224",
+          "https://openalex.org/W4387892136",
+          "https://openalex.org/W4389519254",
+          "https://openalex.org/W4401042461",
+          "https://openalex.org/W7008022658",
+          "https://openalex.org/W7133208539",
+          "https://openalex.org/W7133211372",
+          "https://openalex.org/W7133224126",
+          "https://openalex.org/W7133230429"
+        ],
+        "arxiv_id": "2310.13011",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?"
+        ],
+        "criteria": [],
+        "rrf": 0.013157894736842105,
+        "aliases": [
+          "https://openalex.org/W4387892630"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.751,
+        "score": 1.751
+      },
+      {
+        "id": "https://arxiv.org/abs/2605.04874",
+        "arxiv_id": "2605.04874",
+        "title": "Uncertainty-Aware Exploratory Direct Preference Optimization for Multimodal Large Language Models",
+        "abstract": "Direct Preference Optimization (DPO) has proven to be an effective solution for mitigating hallucination in Multimodal Large Language Models (MLLMs) by learning from preference pairs. One of its key challenges lies in how to transfer the sequence-level preference into fine-grained supervision on visual fidelity. To safeguard vision-related tokens that are prone to hallucination, existing methods typically allocate training emphasis according to the model's self-assessed visual sensitivity signals. However, such sensitivity, estimated by a model still under training, introduces self-referential bias: reinforcing already well-learned visual cues while neglecting hard-to-perceive but critical details, thereby limiting deeper alignment. In this work, we propose an Uncertainty-aware Exploratory Direct Preference Optimization (UE-DPO) method for MLLMs, which enables the model to uncover its cognitive deficiencies and actively explore for self-correction, guided by token-level epistemic uncertainty. Specifically, we first quantify the uncertainty from the model's failure to ground token predictions in the given image. Then, based on an uncertainty-aware exploration intensity, we encourage more learning pressure on visually deficient tokens in preferred samples, and alleviate the over-penalization of beneficial knowledge in dispreferred samples. Further, we provide a theoretical justification for our method, and extensive experiments demonstrate its effectiveness and robustness.",
+        "year": 2026,
+        "published": "2026-05-06T13:08:12Z",
+        "authors": [
+          "Huatian Zhang",
+          "Zhendong Mao",
+          "Lei Zhang",
+          "Yongdong Zhang"
+        ],
+        "doi": "https://doi.org/10.48550/arxiv.2605.04874",
+        "venue": "arXiv",
+        "citations": null,
+        "open_access": true,
+        "url": "https://arxiv.org/abs/2605.04874",
+        "pdf_url": "https://arxiv.org/pdf/2605.04874",
+        "source": "arXiv",
+        "references": [
+          "https://openalex.org/W2892087592",
+          "https://openalex.org/W3168867926",
+          "https://openalex.org/W4321594373",
+          "https://openalex.org/W4387323833",
+          "https://openalex.org/W4388685586",
+          "https://openalex.org/W4389157024",
+          "https://openalex.org/W4391832481",
+          "https://openalex.org/W4392011670",
+          "https://openalex.org/W4393153278",
+          "https://openalex.org/W4394972204",
+          "https://openalex.org/W4399197990",
+          "https://openalex.org/W4401043235",
+          "https://openalex.org/W4402670231",
+          "https://openalex.org/W4402670859",
+          "https://openalex.org/W4402727405",
+          "https://openalex.org/W4402727764",
+          "https://openalex.org/W4402727851",
+          "https://openalex.org/W4402753774",
+          "https://openalex.org/W4403575216",
+          "https://openalex.org/W4403726885",
+          "https://openalex.org/W4404305266",
+          "https://openalex.org/W4404330874",
+          "https://openalex.org/W4404569270",
+          "https://openalex.org/W4404781537",
+          "https://openalex.org/W4404782590",
+          "https://openalex.org/W4404783238",
+          "https://openalex.org/W4405596328",
+          "https://openalex.org/W4406093522",
+          "https://openalex.org/W4407123482",
+          "https://openalex.org/W4407185481",
+          "https://openalex.org/W4407244610",
+          "https://openalex.org/W4407386347",
+          "https://openalex.org/W4407794264",
+          "https://openalex.org/W4413144618",
+          "https://openalex.org/W4413146946",
+          "https://openalex.org/W4413147297",
+          "https://openalex.org/W4413156530",
+          "https://openalex.org/W4413157833",
+          "https://openalex.org/W4414198367",
+          "https://openalex.org/W4415342222"
+        ],
+        "retracted": false,
+        "provenance": [
+          "arXiv: direct preference optimization language model",
+          "keyword: direct preference optimization language model"
+        ],
+        "criteria": [],
+        "rrf": 0.027149321266968326,
+        "aliases": [
+          "https://arxiv.org/abs/2605.04874",
+          "https://openalex.org/W7160515398"
+        ],
+        "sources": [
+          "arXiv",
+          "OpenAlex"
+        ],
+        "neural_score": 1.74432,
+        "score": 1.74432
+      },
+      {
+        "id": "https://openalex.org/W4403882543",
+        "title": "Beyond Bradley-Terry Models: A General Preference Model for Language Model Alignment",
+        "doi": "https://doi.org/10.48550/arxiv.2410.02197",
+        "year": 2025,
+        "abstract": "Modeling human preferences is crucial for aligning foundation models with human values. Traditional reward modeling methods, such as the Bradley-Terry (BT) reward model, fall short in expressiveness, particularly in addressing intransitive preferences. In this paper, we introduce preference embedding, an approach that embeds responses into a latent space to capture intricate preference structures efficiently, achieving linear query complexity. Additionally, we propose preference score-based General Preference Optimization (GPO), which generalizes reward-based reinforcement learning from human feedback (RLHF). Experimental results show that our General Preference embedding Model (GPM) consistently outperforms the BT reward model on the RewardBench benchmark and effectively models cyclic preferences where any BT reward model behaves like a random guess. Furthermore, evaluations on downstream tasks such as AlpacaEval2.0, following the language model post-training with GPO and our general preference model, reveal performance improvements over BT models. These findings indicate that our method may enhance the alignment of foundation models with nuanced human values. The code is available at https://github.com/general-preference/general-preference-model.",
+        "authors": [
+          "Yifan Zhang",
+          "Ge Zhang",
+          "Yue Wu",
+          "Xu, Kangping",
+          "Quanquan Gu"
+        ],
+        "venue": "International Conference on Machine Learning",
+        "citations": 46,
+        "open_access": true,
+        "url": "https://doi.org/10.48550/arxiv.2410.02197",
+        "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25de/zhang25de.pdf",
+        "references": [
+          "https://openalex.org/W1125407600",
+          "https://openalex.org/W2013784666",
+          "https://openalex.org/W2034637506",
+          "https://openalex.org/W2106887613",
+          "https://openalex.org/W2153579005",
+          "https://openalex.org/W2163922914",
+          "https://openalex.org/W2263771924",
+          "https://openalex.org/W2626804490",
+          "https://openalex.org/W2736601468",
+          "https://openalex.org/W2889659926",
+          "https://openalex.org/W2913409451",
+          "https://openalex.org/W2973379954",
+          "https://openalex.org/W2979826702",
+          "https://openalex.org/W3016722131",
+          "https://openalex.org/W3034978746",
+          "https://openalex.org/W3135367836",
+          "https://openalex.org/W3196318247",
+          "https://openalex.org/W4238904555",
+          "https://openalex.org/W4252841025",
+          "https://openalex.org/W4327673755",
+          "https://openalex.org/W4379089709",
+          "https://openalex.org/W4382322369",
+          "https://openalex.org/W4385571189",
+          "https://openalex.org/W4385849242",
+          "https://openalex.org/W4387322976",
+          "https://openalex.org/W4387596586",
+          "https://openalex.org/W4387801352",
+          "https://openalex.org/W4388979610",
+          "https://openalex.org/W4389470731",
+          "https://openalex.org/W4390723302",
+          "https://openalex.org/W4394591101",
+          "https://openalex.org/W4394708144",
+          "https://openalex.org/W4396650433",
+          "https://openalex.org/W4401042900",
+          "https://openalex.org/W4401306886",
+          "https://openalex.org/W4401306979",
+          "https://openalex.org/W4401307656",
+          "https://openalex.org/W4404792842",
+          "https://openalex.org/W4406492615",
+          "https://openalex.org/W4411113083"
+        ],
+        "arxiv_id": "2410.02197",
+        "source": "OpenAlex",
+        "retracted": false,
+        "provenance": [
+          "semantic: Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?"
+        ],
+        "criteria": [],
+        "rrf": 0.013888888888888888,
+        "aliases": [
+          "https://openalex.org/W4403882543"
+        ],
+        "sources": [
+          "OpenAlex"
+        ],
+        "neural_score": 1.73544,
+        "score": 1.73544
+      }
+    ],
+    "usage": {
+      "api_calls": 9,
+      "cache_hits": 0,
+      "llm_calls": 3,
+      "models_used": [
+        "gemini-3.6-flash"
+      ]
+    },
+    "ranker": "cross-encoder + RRF candidates",
+    "gaps": [],
+    "repaired": false,
+    "warnings": [],
+    "citation_edges": [
+      {
+        "source": "https://openalex.org/W4391941798",
+        "target": "https://arxiv.org/abs/2305.18290"
+      },
+      {
+        "source": "https://openalex.org/W4396650433",
+        "target": "https://openalex.org/W4394591101"
+      },
+      {
+        "source": "https://openalex.org/W4389072749",
+        "target": "https://arxiv.org/abs/2305.18290"
+      },
+      {
+        "source": "https://openalex.org/W4391833260",
+        "target": "https://arxiv.org/abs/2305.18290"
+      },
+      {
+        "source": "https://arxiv.org/abs/2407.13928",
+        "target": "https://arxiv.org/abs/2305.18290"
+      },
+      {
+        "source": "https://arxiv.org/abs/2603.19741",
+        "target": "https://arxiv.org/abs/2305.18290"
+      },
+      {
+        "source": "https://openalex.org/W4389325783",
+        "target": "https://openalex.org/W4391833260"
+      },
+      {
+        "source": "https://openalex.org/W4389325783",
+        "target": "https://arxiv.org/abs/2305.18290"
+      },
+      {
+        "source": "https://openalex.org/W7140127495",
+        "target": "https://arxiv.org/abs/2412.14516"
+      },
+      {
+        "source": "https://openalex.org/W7140127495",
+        "target": "https://arxiv.org/abs/2305.18290"
+      },
+      {
+        "source": "https://openalex.org/W4415796776",
+        "target": "https://openalex.org/W4389072749"
+      },
+      {
+        "source": "https://arxiv.org/abs/2404.13846",
+        "target": "https://openalex.org/W4391941798"
+      },
+      {
+        "source": "https://arxiv.org/abs/2404.13846",
+        "target": "https://arxiv.org/abs/2305.18290"
+      },
+      {
+        "source": "https://openalex.org/W7224108813",
+        "target": "https://arxiv.org/abs/2305.18290"
+      },
+      {
+        "source": "https://arxiv.org/abs/2407.14477",
+        "target": "https://openalex.org/W4391941798"
+      },
+      {
+        "source": "https://arxiv.org/abs/2502.14187",
+        "target": "https://arxiv.org/abs/2305.18290"
+      },
+      {
+        "source": "https://openalex.org/W4387892630",
+        "target": "https://arxiv.org/abs/2305.18290"
+      },
+      {
+        "source": "https://openalex.org/W4403882543",
+        "target": "https://openalex.org/W4394591101"
+      },
+      {
+        "source": "https://openalex.org/W4403882543",
+        "target": "https://openalex.org/W4396650433"
+      }
+    ],
+    "evidence_basis": "Title and abstract; no full text read",
+    "ablations": {
+      "single_semantic": [
+        "https://openalex.org/W7133208539",
+        "https://openalex.org/W2973379954",
+        "https://openalex.org/W4396650433",
+        "https://openalex.org/W4415798152",
+        "https://openalex.org/W4323066584",
+        "https://openalex.org/W4281963856",
+        "https://openalex.org/W7133217330",
+        "https://openalex.org/W4391833260",
+        "https://openalex.org/W4399198758",
+        "https://openalex.org/W4391158949",
+        "https://openalex.org/W4378942429",
+        "https://openalex.org/W4403882543",
+        "https://openalex.org/W4415796776",
+        "https://openalex.org/W4389325783",
+        "https://openalex.org/W4393153278",
+        "https://openalex.org/W4387892630",
+        "https://openalex.org/W4389072749",
+        "https://openalex.org/W4401042519",
+        "https://openalex.org/W4417159287",
+        "https://openalex.org/W4404261782",
+        "https://openalex.org/W4417114736",
+        "https://openalex.org/W4403346144",
+        "https://openalex.org/W4416036158",
+        "https://openalex.org/W4406055323",
+        "https://openalex.org/W7166827766",
+        "https://openalex.org/W4416246362",
+        "https://openalex.org/W7123905171",
+        "https://openalex.org/W7138363763",
+        "https://openalex.org/W7222918198",
+        "https://openalex.org/W4415031506",
+        "https://openalex.org/W4403444230",
+        "https://openalex.org/W7214106624",
+        "https://openalex.org/W7148179564",
+        "https://openalex.org/W4390437190",
+        "https://openalex.org/W4403852125",
+        "https://openalex.org/W4415950366",
+        "https://openalex.org/W4414978697",
+        "https://openalex.org/W7161715535",
+        "https://openalex.org/W4400667828",
+        "https://openalex.org/W7160824374"
+      ],
+      "rrf": [
+        "https://arxiv.org/abs/2305.18290",
+        "https://openalex.org/W7133217330",
+        "https://openalex.org/W4391941798",
+        "https://arxiv.org/abs/1811.06521",
+        "https://openalex.org/W2785324569",
+        "https://arxiv.org/abs/2407.07880",
+        "https://openalex.org/W4281963856",
+        "https://arxiv.org/abs/2305.15363",
+        "https://openalex.org/W4378942429",
+        "https://arxiv.org/abs/2404.13846",
+        "https://arxiv.org/abs/2301.04741",
+        "https://openalex.org/W4399198758",
+        "https://arxiv.org/abs/2503.01143",
+        "https://arxiv.org/abs/2601.17918",
+        "https://arxiv.org/abs/2608.02951",
+        "https://arxiv.org/abs/2412.14516",
+        "https://openalex.org/W2626804490",
+        "https://openalex.org/W2973379954",
+        "https://arxiv.org/abs/2407.13928",
+        "https://arxiv.org/abs/2305.14343",
+        "https://arxiv.org/abs/2406.09920",
+        "https://arxiv.org/abs/2007.12904",
+        "https://openalex.org/W7140127495",
+        "https://arxiv.org/abs/2106.04316",
+        "https://arxiv.org/abs/2407.14477",
+        "https://arxiv.org/abs/2404.01258",
+        "https://arxiv.org/abs/2310.13639",
+        "https://arxiv.org/abs/2408.10075",
+        "https://openalex.org/W2573393487",
+        "https://arxiv.org/abs/2411.10436",
+        "https://arxiv.org/abs/2603.19741",
+        "https://arxiv.org/abs/2605.04874",
+        "https://openalex.org/W4393153278",
+        "https://arxiv.org/abs/2505.12435",
+        "https://openalex.org/W2129297552",
+        "https://openalex.org/W3213126186",
+        "https://openalex.org/W4394591101",
+        "https://openalex.org/W4404261782",
+        "https://openalex.org/W4416037084",
+        "https://openalex.org/W7214106624",
+        "https://arxiv.org/abs/2602.08244",
+        "https://openalex.org/W4416037075",
+        "https://openalex.org/W2938421504",
+        "https://arxiv.org/abs/2405.18688",
+        "https://openalex.org/W7148179564",
+        "https://arxiv.org/abs/2502.14187",
+        "https://openalex.org/W4416036823",
+        "https://arxiv.org/abs/2412.21001",
+        "https://arxiv.org/abs/2506.22008",
+        "https://openalex.org/W7163209113",
+        "https://openalex.org/W2736601468",
+        "https://arxiv.org/abs/2402.18571",
+        "https://openalex.org/W2154023516",
+        "https://openalex.org/W7164031171",
+        "https://openalex.org/W1939789287",
+        "https://openalex.org/W2781726626",
+        "https://openalex.org/W4396650433",
+        "https://arxiv.org/abs/2012.08984",
+        "https://openalex.org/W7224108813",
+        "https://openalex.org/W1600378142",
+        "https://openalex.org/W4415798152",
+        "https://openalex.org/W4323066584",
+        "https://openalex.org/W4391833260",
+        "https://openalex.org/W4391158949",
+        "https://openalex.org/W4403882543",
+        "https://openalex.org/W4415796776",
+        "https://openalex.org/W4389325783",
+        "https://openalex.org/W4387892630",
+        "https://openalex.org/W4389072749",
+        "https://openalex.org/W4401042519",
+        "https://openalex.org/W4417159287"
+      ],
+      "rerank": [
+        "https://openalex.org/W4404261782",
+        "https://openalex.org/W4391941798",
+        "https://openalex.org/W7133217330",
+        "https://openalex.org/W4401042519",
+        "https://openalex.org/W4394591101",
+        "https://arxiv.org/abs/2404.01258",
+        "https://openalex.org/W4396650433",
+        "https://openalex.org/W4399198758",
+        "https://openalex.org/W4391158949",
+        "https://openalex.org/W2973379954",
+        "https://openalex.org/W4389072749",
+        "https://openalex.org/W4391833260",
+        "https://arxiv.org/abs/2407.13928",
+        "https://arxiv.org/abs/2603.19741",
+        "https://openalex.org/W4389325783",
+        "https://arxiv.org/abs/2305.18290",
+        "https://openalex.org/W4415798152",
+        "https://openalex.org/W7140127495",
+        "https://openalex.org/W4415796776",
+        "https://arxiv.org/abs/2404.13846",
+        "https://openalex.org/W7224108813",
+        "https://openalex.org/W7214106624",
+        "https://openalex.org/W7148179564",
+        "https://arxiv.org/abs/2412.14516",
+        "https://arxiv.org/abs/2505.12435",
+        "https://arxiv.org/abs/2407.07880",
+        "https://arxiv.org/abs/2305.15363",
+        "https://arxiv.org/abs/2407.14477",
+        "https://openalex.org/W4416037084",
+        "https://arxiv.org/abs/2310.13639",
+        "https://arxiv.org/abs/2402.18571",
+        "https://arxiv.org/abs/2502.14187",
+        "https://openalex.org/W4387892630",
+        "https://arxiv.org/abs/2605.04874",
+        "https://openalex.org/W4403882543",
+        "https://arxiv.org/abs/2602.08244",
+        "https://openalex.org/W4417159287",
+        "https://arxiv.org/abs/2411.10436",
+        "https://openalex.org/W4393153278",
+        "https://openalex.org/W2785324569",
+        "https://openalex.org/W4416037075",
+        "https://openalex.org/W4323066584",
+        "https://openalex.org/W4416036823",
+        "https://openalex.org/W2154023516",
+        "https://openalex.org/W2573393487",
+        "https://arxiv.org/abs/2412.21001",
+        "https://openalex.org/W2129297552",
+        "https://arxiv.org/abs/2408.10075",
+        "https://openalex.org/W2626804490",
+        "https://openalex.org/W4378942429",
+        "https://arxiv.org/abs/2012.08984",
+        "https://arxiv.org/abs/2406.09920",
+        "https://arxiv.org/abs/2503.01143",
+        "https://openalex.org/W3213126186",
+        "https://arxiv.org/abs/2608.02951",
+        "https://openalex.org/W7164031171",
+        "https://arxiv.org/abs/2405.18688",
+        "https://arxiv.org/abs/2601.17918",
+        "https://arxiv.org/abs/2301.04741",
+        "https://arxiv.org/abs/2506.22008",
+        "https://arxiv.org/abs/1811.06521",
+        "https://openalex.org/W7163209113",
+        "https://arxiv.org/abs/2007.12904",
+        "https://openalex.org/W2781726626",
+        "https://openalex.org/W4281963856",
+        "https://openalex.org/W2736601468",
+        "https://openalex.org/W2938421504",
+        "https://arxiv.org/abs/2106.04316",
+        "https://arxiv.org/abs/2305.14343",
+        "https://openalex.org/W1600378142",
+        "https://openalex.org/W1939789287"
+      ]
+    },
+    "candidate_index": {
+      "https://arxiv.org/abs/2407.14477": {
+        "title": "Data-Centric Human Preference with Rationales for Direct Preference Alignment",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2402.18571": {
+        "title": "Arithmetic Control of LLMs for Diverse User Preferences: Directional Preference Alignment with Multi-Objective Rewards",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2412.14516": {
+        "title": "Cal-DPO: Calibrated Direct Preference Optimization for Language Model Alignment",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2407.13928": {
+        "title": "BiasDPO: Mitigating Bias in Language Models through Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2605.04874": {
+        "title": "Uncertainty-Aware Exploratory Direct Preference Optimization for Multimodal Large Language Models",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2603.19741": {
+        "title": "FedPDPO: Federated Personalized Direct Preference Optimization for Large Language Model Alignment",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2406.09920": {
+        "title": "Knowledge Editing in Language Models via Adapted Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2405.16388": {
+        "title": "Multi-Reference Preference Optimization for Large Language Models",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2411.10436": {
+        "title": "Mitigating Hallucination in Multimodal Large Language Model via Hallucination-targeted Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2409.02392": {
+        "title": "Building Math Agents with Multi-Turn Iterative Preference Learning",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2406.14868": {
+        "title": "Direct Multi-Turn Preference Optimization for Language Agents",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2407.07880": {
+        "title": "Towards Robust Alignment of Language Models: Distributionally Robustifying Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2505.12435": {
+        "title": "SGDPO: Self-Guided Direct Preference Optimization for Language Model Alignment",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2401.10580": {
+        "title": "PHOENIX: Open-Source Language Adaption for Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2410.06293": {
+        "title": "Accelerated Preference Optimization for Large Language Model Alignment",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2406.11839": {
+        "title": "mDPO: Conditional Preference Optimization for Multimodal Large Language Models",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2305.18290": {
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2508.04149": {
+        "title": "Difficulty-Based Preference Data Selection by DPO Implicit Reward Gap",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2409.17791": {
+        "title": "Self-supervised Preference Optimization: Enhance Your Language Model with Preference Degree Awareness",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2602.24082": {
+        "title": "Preference Packing: Efficient Preference Optimization for Large Language Models",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2502.14187": {
+        "title": "Federated Fine-Tuning of Large Language Models: Kahneman-Tversky vs. Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2404.13846": {
+        "title": "Filtered Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2404.01258": {
+        "title": "Direct Preference Optimization of Video Large Multimodal Models from Language Model Reward",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2601.17918": {
+        "title": "Benchmarking Direct Preference Optimization for Medical Large Vision-Language Models",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2503.17928": {
+        "title": "Debiasing Multimodal Large Language Models via Noise-Aware Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W7133208539": {
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "year": 2023
+      },
+      "https://openalex.org/W4411120590": {
+        "title": "Direct Preference Optimization of Video Large Multimodal Models from Language Model Reward",
+        "year": 2025
+      },
+      "https://openalex.org/W4394591101": {
+        "title": "Direct Nash Optimization: Teaching Language Models to Self-Improve with General Preferences",
+        "year": 2024
+      },
+      "https://openalex.org/W4415795724": {
+        "title": "Cal-DPO: Calibrated Direct Preference Optimization for Language Model Alignment",
+        "year": 2024
+      },
+      "https://openalex.org/W4400601305": {
+        "title": "Towards Robust Alignment of Language Models: Distributionally Robustifying Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4402671359": {
+        "title": "BiasDPO: Mitigating Bias in Language Models through Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://openalex.org/W7140127495": {
+        "title": "Causal Direct Preference Optimization for Language Model Alignment",
+        "year": 2026
+      },
+      "https://openalex.org/W4404781943": {
+        "title": "Knowledge Editing in Language Models via Adapted Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://openalex.org/W4406495567": {
+        "title": "Mitigating Sycophancy in Large Language Models via Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://openalex.org/W7155384984": {
+        "title": "Causal Direct Preference Optimization for Language Model Alignment",
+        "year": 2026
+      },
+      "https://openalex.org/W4404781537": {
+        "title": "V-DPO: Mitigating Hallucination in Large Vision Language Models via Vision-Guided Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://openalex.org/W4404305266": {
+        "title": "MIA-DPO: Multi-Image Augmented Direct Preference Optimization For Large Vision-Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4403582742": {
+        "title": "Aligning Large Language Model with Direct Multi-Preference Optimization for Recommendation",
+        "year": 2024
+      },
+      "https://openalex.org/W4416037075": {
+        "title": "Re-Align: Aligning Vision Language Models via Retrieval-Augmented Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4401042987": {
+        "title": "RS-DPO: A Hybrid Rejection Sampling and Direct Preference Optimization Method for Alignment of Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4412888054": {
+        "title": "Mitigating Hallucination in Multimodal Large Language Model via Hallucination-targeted Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4410515544": {
+        "title": "The Development of Small-Scale Language Models for Low-Resource Languages, with a Focus on Kazakh and Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4412888233": {
+        "title": "SGDPO: Self-Guided Direct Preference Optimization for Language Model Alignment",
+        "year": 2025
+      },
+      "https://openalex.org/W7140101284": {
+        "title": "Benchmarking Direct Preference Optimization for Medical Large Vision–Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7167052268": {
+        "title": "Efficient Summarization with Small Language Models via Direct Preference Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W7140103778": {
+        "title": "FedPDPO: Federated Personalized Direct Preference Optimization for Large Language Model Alignment",
+        "year": 2026
+      },
+      "https://openalex.org/W4403752124": {
+        "title": "Fine Tuning Large Language Models for Medicine: The Role and Importance of Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://openalex.org/W7155389146": {
+        "title": "Benchmarking Direct Preference Optimization for Medical Large Vision-Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7164668968": {
+        "title": "Direct Preference Optimization for Robust Counter-Speech Models in Low-Resource Languages",
+        "year": 2026
+      },
+      "https://openalex.org/W7160515398": {
+        "title": "Uncertainty-Aware Exploratory Direct Preference Optimization for Multimodal Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4408275666": {
+        "title": "Mitigating Multimodal Large Language Model Hallucinations Through Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W7133229252": {
+        "title": "Aligning Large Vision-Language Models by Deep Reinforcement Learning and Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W7134904769": {
+        "title": "Adaptive-β Direct Preference Optimization for Stable Alignment of Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4415976080": {
+        "title": "DiaTool-DPO: Multi-Turn Direct Preference Optimization for Tool-Augmented Large Language Models",
+        "year": 2025
+      },
+      "https://openalex.org/W7220836760": {
+        "title": "Fine-Tuning Large Language Models for Financial Applications Using Direct Preference Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W4410636849": {
+        "title": "Federated Fine-Tuning of Large Language Models: Kahneman-Tversky vs. Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4399795506": {
+        "title": "Iterative Length-Regularized Direct Preference Optimization: A Case Study on Improving 7B Language Models to GPT-4 Level",
+        "year": 2024
+      },
+      "https://openalex.org/W7214804461": {
+        "title": "BA-DPO: Bias-Adjusted Direct Preference Optimization for Language Model Alignment",
+        "year": 2026
+      },
+      "https://openalex.org/W7106823281": {
+        "title": "Re-Align: Aligning Vision Language Models via Retrieval-Augmented Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4413161995": {
+        "title": "Large language models for ingredient substitution in food recipes using supervised fine-tuning and direct preference optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W7204079942": {
+        "title": "VA-DPO: Valence-Arousal Direct Preference Optimization for Controllable Emotion Generation in Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7225243725": {
+        "title": "Aligning Language Models with General Preferences: An Empirical Study of Direct Nash Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W4416246682": {
+        "title": "Difficulty-Controllable Multiple-Choice Question Generation Using Large Language Models and Direct Preference Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W7171616528": {
+        "title": "SQL-Commenter: Aligning Large Language Models for SQL Comment Generation with Direct Preference Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W4415708084": {
+        "title": "Mitigating Object Hallucination in Large Vision-Language Models via Visual Attention Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W2973379954": {
+        "title": "Fine-Tuning Language Models from Human Preferences",
+        "year": 2019
+      },
+      "https://openalex.org/W4396650433": {
+        "title": "Self-Play Preference Optimization for Language Model Alignment",
+        "year": 2025
+      },
+      "https://openalex.org/W4415798152": {
+        "title": "Unpacking DPO and PPO: Disentangling Best Practices for Learning from Preference Feedback",
+        "year": 2024
+      },
+      "https://openalex.org/W4323066584": {
+        "title": "Preference Transformer: Modeling Human Preferences using Transformers for RL",
+        "year": 2023
+      },
+      "https://openalex.org/W4281963856": {
+        "title": "Models of human preference for learning reward functions",
+        "year": 2024
+      },
+      "https://openalex.org/W7133217330": {
+        "title": "Direct Preference-based Policy Optimization without Reward Modeling",
+        "year": 2023
+      },
+      "https://openalex.org/W4391833260": {
+        "title": "Active Preference Learning for Large Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4399198758": {
+        "title": "Robust Preference Optimization through Reward Model Distillation",
+        "year": 2025
+      },
+      "https://openalex.org/W4391158949": {
+        "title": "West-of-N: Synthetic Preferences for Self-Improving Reward Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4378942429": {
+        "title": "Provable Reward-Agnostic Preference-Based Reinforcement Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W4403882543": {
+        "title": "Beyond Bradley-Terry Models: A General Preference Model for Language Model Alignment",
+        "year": 2025
+      },
+      "https://openalex.org/W4415796776": {
+        "title": "Improving Context-Aware Preference Modeling for Language Models",
+        "year": 2024
+      },
+      "https://openalex.org/W4389325783": {
+        "title": "Sample Efficient Preference Alignment in LLMs via Active Exploration",
+        "year": 2023
+      },
+      "https://openalex.org/W4393153278": {
+        "title": "Learning Optimal Advantage from Preferences and Mistaking It for Reward",
+        "year": 2024
+      },
+      "https://openalex.org/W4387892630": {
+        "title": "Compositional preference models for aligning LMs",
+        "year": 2024
+      },
+      "https://openalex.org/W4389072749": {
+        "title": "A density estimation perspective on learning from pairwise human preferences",
+        "year": 2024
+      },
+      "https://openalex.org/W4401042519": {
+        "title": "Fine-Tuning Language Models with Reward Learning on Policy",
+        "year": 2024
+      },
+      "https://openalex.org/W4417159287": {
+        "title": "Capturing Individual Human Preferences with Reward Features",
+        "year": 2025
+      },
+      "https://openalex.org/W4404261782": {
+        "title": "ICPL: Few-shot In-context Preference Learning via LLMs",
+        "year": 2024
+      },
+      "https://openalex.org/W4417114736": {
+        "title": "Flattery, Fluff, and Fog: Diagnosing and Mitigating Idiosyncratic Biases in Preference Models",
+        "year": 2026
+      },
+      "https://openalex.org/W4403346144": {
+        "title": "Reward Learning From Preference With Ties",
+        "year": 2024
+      },
+      "https://openalex.org/W4416036158": {
+        "title": "MiCRo: Mixture Modeling and Context-aware Routing for Personalized Preference Learning",
+        "year": 2025
+      },
+      "https://openalex.org/W4406055323": {
+        "title": "Data-Centric Human Preference with Rationales for Direct Preference Alignment",
+        "year": 2024
+      },
+      "https://openalex.org/W7166827766": {
+        "title": "PaTaRM: Bridging Pairwise and Pointwise Signals via Preference-Aware Task-Adaptive Reward Modeling",
+        "year": 2026
+      },
+      "https://openalex.org/W4416246362": {
+        "title": "Rectifying Shortcut Behaviors in Preference-based Reward Learning",
+        "year": 2025
+      },
+      "https://openalex.org/W7123905171": {
+        "title": "From RLHF to Direct Alignment: A Theoretical Unification of Preference Learning for Large Language Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7138363763": {
+        "title": "SparseRM: A Lightweight Preference Modeling with Sparse Autoencoder",
+        "year": 2026
+      },
+      "https://openalex.org/W7222918198": {
+        "title": "Working paper on preference-based training of language models",
+        "year": 2026
+      },
+      "https://openalex.org/W4415031506": {
+        "title": "SIMPLEMIX: Frustratingly Simple Mixing of Off- and On-policy Data in Language Model Preference Learning",
+        "year": 2025
+      },
+      "https://openalex.org/W4403444230": {
+        "title": "Simultaneous Reward Distillation and Preference Learning: Get You a Language Model Who Can Do Both",
+        "year": 2024
+      },
+      "https://openalex.org/W7214106624": {
+        "title": "Preference-Based Alignment: Reward Modeling and Reinforcement Learning for LLMs",
+        "year": 2026
+      },
+      "https://openalex.org/W7148179564": {
+        "title": "Preference learning without explicit reward modeling: core principles from a controlled testbed",
+        "year": 2026
+      },
+      "https://openalex.org/W4390437190": {
+        "title": "Preference as Reward, Maximum Preference Optimization with Importance Sampling",
+        "year": 2023
+      },
+      "https://openalex.org/W4403852125": {
+        "title": "Investigating on RLHF methodology",
+        "year": 2024
+      },
+      "https://openalex.org/W4415950366": {
+        "title": "Alignment is Localized: A Causal Probe into Preference Layers",
+        "year": 2025
+      },
+      "https://openalex.org/W4414978697": {
+        "title": "Provably Efficient Direct Primal-Dual Optimization for Constrained Preference Learning: From Bradley-Terry to General Preferences",
+        "year": 2025
+      },
+      "https://openalex.org/W7161715535": {
+        "title": "General Preference Reinforcement Learning",
+        "year": 2026
+      },
+      "https://openalex.org/W4400667828": {
+        "title": "New Desiderata for Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W7160824374": {
+        "title": "Beyond Pairs: Your Language Model is Secretly Optimizing a Preference Graph",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2506.22008": {
+        "title": "TROFI: Trajectory-Ranked Offline Inverse Reinforcement Learning",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2503.01143": {
+        "title": "Diffusion Classifier-Driven Reward for Offline Preference-based Reinforcement Learning",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2012.08984": {
+        "title": "Batch-Constrained Distributional Reinforcement Learning for Session-based Recommendation",
+        "year": 2020
+      },
+      "https://arxiv.org/abs/2007.12904": {
+        "title": "Weak Human Preference Supervision For Deep Reinforcement Learning",
+        "year": 2020
+      },
+      "https://arxiv.org/abs/2608.00175": {
+        "title": "Inference-Time Policy Alignment for Fair Reinforcement Learning",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2608.02951": {
+        "title": "SP3O: Reinforcement Learning from Segment Preferences without Reward Modeling",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2106.04316": {
+        "title": "Exploration and preference satisfaction trade-off in reward-free learning",
+        "year": 2021
+      },
+      "https://arxiv.org/abs/2409.17401": {
+        "title": "Zeroth-Order Policy Gradient for Reinforcement Learning from Human Feedback without Reward Inference",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/1811.06521": {
+        "title": "Reward learning from human preferences and demonstrations in Atari",
+        "year": 2018
+      },
+      "https://arxiv.org/abs/2305.15363": {
+        "title": "Inverse Preference Learning: Preference-based RL without a Reward Function",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2305.14343": {
+        "title": "Video Prediction Models as Rewards for Reinforcement Learning",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2607.01721": {
+        "title": "CoRe: Combined Rewards with Vision-Language Model Feedback for Preference-Aligned Reinforcement Learning",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2301.04741": {
+        "title": "Efficient Preference-Based Reinforcement Learning Using Learned Dynamics Models",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2301.12842": {
+        "title": "Direct Preference-based Policy Optimization without Reward Modeling",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2406.07455": {
+        "title": "Reinforcement Learning from Human Feedback without Reward Inference: Model-Free Algorithm and Instance-Dependent Analysis",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2310.13639": {
+        "title": "Contrastive Preference Learning: Learning from Human Feedback without RL",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2412.21001": {
+        "title": "LEASE: Offline Preference-based Reinforcement Learning with High Sample Efficiency",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2306.03615": {
+        "title": "PEARL: Zero-shot Cross-task Preference Alignment and Robust Reward Learning for Robotic Manipulation",
+        "year": 2023
+      },
+      "https://arxiv.org/abs/2602.08244": {
+        "title": "Learning in Context, Guided by Choice: A Reward-Free Paradigm for Reinforcement Learning with Transformers",
+        "year": 2026
+      },
+      "https://arxiv.org/abs/2506.15651": {
+        "title": "AutoRule: Reasoning Chain-of-thought Extracted Rule-based Rewards Improve Preference Learning",
+        "year": 2025
+      },
+      "https://arxiv.org/abs/2405.19316": {
+        "title": "Robust Preference Optimization through Reward Model Distillation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2408.10075": {
+        "title": "Personalizing Reinforcement Learning from Human Feedback with Variational Preference Learning",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2405.12421": {
+        "title": "A Unified Linear Programming Framework for Offline Reward Learning from Human Demonstrations and Feedback",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2405.18688": {
+        "title": "Efficient Preference-based Reinforcement Learning via Aligned Experience Estimation",
+        "year": 2024
+      },
+      "https://arxiv.org/abs/2502.11918": {
+        "title": "VLP: Vision-Language Preference Learning for Embodied Manipulation",
+        "year": 2025
+      },
+      "https://openalex.org/W7172531320": {
+        "title": "SP3O: Reinforcement Learning from Segment Preferences without Reward Modeling",
+        "year": 2026
+      },
+      "https://openalex.org/W2889659926": {
+        "title": "Reward learning from human preferences and demonstrations in Atari",
+        "year": 2018
+      },
+      "https://openalex.org/W4415797665": {
+        "title": "Personalizing Reinforcement Learning from Human Feedback with Variational Preference Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W7133189841": {
+        "title": "Video Prediction Models as Rewards for Reinforcement Learning",
+        "year": 2023
+      },
+      "https://openalex.org/W2626804490": {
+        "title": "Deep reinforcement learning from human preferences",
+        "year": 2017
+      },
+      "https://openalex.org/W4281800227": {
+        "title": "Reward Uncertainty for Exploration in Preference-based Reinforcement Learning",
+        "year": 2022
+      },
+      "https://openalex.org/W4387892246": {
+        "title": "Contrastive Preference Learning: Learning from Human Feedback without RL",
+        "year": 2024
+      },
+      "https://openalex.org/W4387839182": {
+        "title": "Vision-Language Models are Zero-Shot Reward Models for Reinforcement Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W4407466734": {
+        "title": "Preference-Based Multi-Objective Reinforcement Learning with Explicit Reward Modeling",
+        "year": 2024
+      },
+      "https://openalex.org/W4386977020": {
+        "title": "Text2Reward: Reward Shaping with Language Models for Reinforcement Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W3169375224": {
+        "title": "Weak Human Preference Supervision for Deep Reinforcement Learning",
+        "year": 2021
+      },
+      "https://openalex.org/W4378464471": {
+        "title": "Training Diffusion Models with Reinforcement Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W4386242333": {
+        "title": "Reward Reports for Reinforcement Learning",
+        "year": 2023
+      },
+      "https://openalex.org/W3092156990": {
+        "title": "Reward Machines: Exploiting Reward Function Structure in Reinforcement Learning",
+        "year": 2022
+      },
+      "https://openalex.org/W7133188834": {
+        "title": "Inverse Preference Learning: Preference-based RL without a Reward Function",
+        "year": 2023
+      },
+      "https://openalex.org/W2785324569": {
+        "title": "A survey of preference-based reinforcement learning methods",
+        "year": 2017
+      },
+      "https://openalex.org/W2938421504": {
+        "title": "End-To-End Robotic Reinforcement Learning without Reward Engineering",
+        "year": 2019
+      },
+      "https://openalex.org/W2573393487": {
+        "title": "Model-Free Preference-Based Reinforcement Learning",
+        "year": 2016
+      },
+      "https://openalex.org/W2617069179": {
+        "title": "Reinforcement Learning with a Corrupted Reward Channel",
+        "year": 2017
+      },
+      "https://openalex.org/W4221163700": {
+        "title": "SURF: Semi-supervised Reward Learning with Data Augmentation for Feedback-efficient Preference-based Reinforcement Learning",
+        "year": 2022
+      },
+      "https://openalex.org/W4392617563": {
+        "title": "Teaching Large Language Models to Reason with Reinforcement Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W4383066631": {
+        "title": "Efficient Preference-Based Reinforcement Learning Using Learned Dynamics Models",
+        "year": 2023
+      },
+      "https://openalex.org/W7128512856": {
+        "title": "Learning in Context, Guided by Choice: A Reward-Free Paradigm for Reinforcement Learning with Transformers",
+        "year": 2026
+      },
+      "https://openalex.org/W2129297552": {
+        "title": "Preference-Based Policy Iteration: Leveraging Preference Learning for Reinforcement Learning",
+        "year": 2011
+      },
+      "https://openalex.org/W2966564143": {
+        "title": "End-to-End Robotic Reinforcement Learning without Reward Engineering",
+        "year": 2019
+      },
+      "https://openalex.org/W4391631669": {
+        "title": "RL-VLM-F: Reinforcement Learning from Vision Language Foundation Model Feedback",
+        "year": 2024
+      },
+      "https://openalex.org/W2735318784": {
+        "title": "Active Preference-Based Learning of Reward Functions",
+        "year": 2017
+      },
+      "https://openalex.org/W3212637808": {
+        "title": "Decision Transformer: Reinforcement Learning via Sequence Modeling",
+        "year": 2021
+      },
+      "https://openalex.org/W7162871232": {
+        "title": "Diffusion classifier-driven reward for offline preference-based reinforcement learning",
+        "year": 2026
+      },
+      "https://openalex.org/W4387801352": {
+        "title": "A General Theoretical Paradigm to Understand Learning from Human Preferences",
+        "year": 2024
+      },
+      "https://openalex.org/W3213126186": {
+        "title": "Dueling RL: Reinforcement Learning with Trajectory Preferences",
+        "year": 2021
+      },
+      "https://openalex.org/W7127149034": {
+        "title": "Diffusion Classifier-Driven Reward for Offline Preference-based Reinforcement Learning",
+        "year": 2026
+      },
+      "https://openalex.org/W1977655452": {
+        "title": "Reinforcement learning in robotics: A survey",
+        "year": 2013
+      },
+      "https://openalex.org/W3216656735": {
+        "title": "Reinforcement Learning in Healthcare: A Survey",
+        "year": 2021
+      },
+      "https://openalex.org/W4416651815": {
+        "title": "R1-Reward: Training Multimodal Reward Model Through Stable Reinforcement Learning",
+        "year": 2026
+      },
+      "https://openalex.org/W2154023516": {
+        "title": "Preference-based reinforcement learning: a formal framework and a policy iteration algorithm",
+        "year": 2012
+      },
+      "https://openalex.org/W4313598235": {
+        "title": "Benchmarks and Algorithms for Offline Preference-Based Reward Learning",
+        "year": 2023
+      },
+      "https://openalex.org/W4378505203": {
+        "title": "Beyond Reward: Offline Preference-guided Policy Optimization",
+        "year": 2023
+      },
+      "https://openalex.org/W4401024730": {
+        "title": "Reinforcement Learning from Diverse Human Preferences",
+        "year": 2024
+      },
+      "https://openalex.org/W3168182227": {
+        "title": "Exploration and preference satisfaction trade-off in reward-free learning",
+        "year": 2021
+      },
+      "https://openalex.org/W120470225": {
+        "title": "A Policy Iteration Algorithm for Learning from Preference-Based Feedback",
+        "year": 2013
+      },
+      "https://openalex.org/W3126077502": {
+        "title": "Prior preference learning from experts: Designing a reward with active inference",
+        "year": 2021
+      },
+      "https://openalex.org/W2290967747": {
+        "title": "Preference-Based Reinforcement Learning: A Preliminary Survey",
+        "year": 2013
+      },
+      "https://openalex.org/W4394867389": {
+        "title": "Hindsight PRIORs for Reward Learning from Human Preferences",
+        "year": 2024
+      },
+      "https://openalex.org/W4400434765": {
+        "title": "Hindsight Preference Learning for Offline Preference-based Reinforcement Learning",
+        "year": 2024
+      },
+      "https://openalex.org/W4309129276": {
+        "title": "Rewards Encoding Environment Dynamics Improves Preference-based Reinforcement Learning",
+        "year": 2022
+      },
+      "https://openalex.org/W4288805330": {
+        "title": "Modelling non-reinforced preferences using selective attention",
+        "year": 2022
+      },
+      "https://openalex.org/W4306808673": {
+        "title": "Symbol Guided Hindsight Priors for Reward Learning from Human Preferences",
+        "year": 2022
+      },
+      "https://openalex.org/W4399198034": {
+        "title": "Efficient Preference-based Reinforcement Learning via Aligned Experience Estimation",
+        "year": 2024
+      },
+      "https://openalex.org/W2773896370": {
+        "title": "Efficient Preference-based Reinforcement Learning",
+        "year": 2017
+      },
+      "https://openalex.org/W7163185517": {
+        "title": "From Reward-Free Representations to Preferences: Rethinking Offline Preference-Based Reinforcement Learning",
+        "year": 2026
+      },
+      "https://openalex.org/W7221577007": {
+        "title": "JPRL: Joint-Preference Based Reward Learning with Latent Representation",
+        "year": 2026
+      },
+      "https://openalex.org/W2745784579": {
+        "title": "Reinforcement Learning with Preferences",
+        "year": 2015
+      },
+      "https://openalex.org/W4220970626": {
+        "title": "The Method of Learning Personal Preference with Reinforcement Learning",
+        "year": 2022
+      },
+      "https://openalex.org/W7160183869": {
+        "title": "PrefMoE: Robust Preference Modeling with Mixture-of-Experts Reward Learning",
+        "year": 2026
+      },
+      "https://openalex.org/W2182994081": {
+        "title": "Probabilistic Models for Preference Learning",
+        "year": 2011
+      },
+      "https://openalex.org/W4407683665": {
+        "title": "Preference learning made easy: Everything should be understood through win rate",
+        "year": 2025
+      },
+      "https://openalex.org/W2341149847": {
+        "title": "Preference Learning: A Tutorial Introduction",
+        "year": null
+      },
+      "https://openalex.org/W4416050872": {
+        "title": "Search-Based Credit Assignment for Offline Preference-Based Reinforcement Learning",
+        "year": 2025
+      },
+      "https://openalex.org/W4400104922": {
+        "title": "Preference Elicitation for Offline Reinforcement Learning",
+        "year": 2025
+      },
+      "https://openalex.org/W7164388637": {
+        "title": "PAWS: Preference Learning with Advantage-Weighted Segments",
+        "year": 2026
+      },
+      "https://openalex.org/W7134137142": {
+        "title": "LEASE: Offline Preference-Based Reinforcement Learning With High Sample Efficiency",
+        "year": 2026
+      },
+      "https://openalex.org/W2295496969": {
+        "title": "Learning from Trajectory-Based Action Preferences",
+        "year": 2013
+      },
+      "https://openalex.org/W7163209113": {
+        "title": "Rationale-Enhanced Preference Pairs Improve Direct Preference Optimization in LLaVA-Bench",
+        "year": 2026
+      },
+      "https://openalex.org/W7164031171": {
+        "title": "DP 2 O: Dual-Pair Direct Preference Optimization for Preference-Guided Adversarial Robustness in Vision Models",
+        "year": 2026
+      },
+      "https://openalex.org/W7224108813": {
+        "title": "Exploring the Limits of the Delta Learning Hypothesis: Single-Pair Generator Biases in Direct Preference Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W7117703275": {
+        "title": "Direct Diffusion Score Preference Optimization via Stepwise Contrastive Policy-Pair Supervision",
+        "year": 2026
+      },
+      "https://openalex.org/W4416017753": {
+        "title": "Reg-DPO: SFT-Regularized Direct Preference Optimization with GT-Pair for Improving Video Generation",
+        "year": 2025
+      },
+      "https://openalex.org/W4391941798": {
+        "title": "Direct Preference Optimization with an Offset",
+        "year": 2024
+      },
+      "https://openalex.org/W4402670121": {
+        "title": "Direct Preference Optimization with an Offset",
+        "year": 2024
+      },
+      "https://openalex.org/W4415798040": {
+        "title": "On Softmax Direct Preference Optimization for Recommendation",
+        "year": 2024
+      },
+      "https://openalex.org/W4386793209": {
+        "title": "Statistical Rejection Sampling Improves Preference Optimization",
+        "year": 2024
+      },
+      "https://openalex.org/W4416037084": {
+        "title": "Direct Judgement Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4389157024": {
+        "title": "Beyond Hallucinations: Enhancing LVLMs through Hallucination-Aware Direct Preference Optimization",
+        "year": 2023
+      },
+      "https://openalex.org/W4406950799": {
+        "title": "CHiP: Cross-modal Hierarchical Direct Preference Optimization for Multimodal LLMs",
+        "year": 2025
+      },
+      "https://openalex.org/W4402753790": {
+        "title": "Diffusion Model Alignment Using Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://openalex.org/W4413145940": {
+        "title": "Aesthetic Post-Training Diffusion Models from Generic Preferences with Step-by-step Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4413157670": {
+        "title": "Curriculum Direct Preference Optimization for Diffusion and Consistency Models",
+        "year": 2025
+      },
+      "https://openalex.org/W4402670165": {
+        "title": "Beyond One-Preference-Fits-All Alignment: Multi-Objective Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://openalex.org/W4402670301": {
+        "title": "Disentangling Length from Quality in Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://openalex.org/W4403780831": {
+        "title": "Tango 2: Aligning Diffusion-based Text-to-Audio Generations through Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://openalex.org/W4416036823": {
+        "title": "Ambiguity Awareness Optimization: Towards Semantic Disambiguation for Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4404782091": {
+        "title": "Filtered Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://openalex.org/W4400141325": {
+        "title": "Step-DPO: Step-wise Preference Optimization for Long-chain Reasoning of LLMs",
+        "year": 2024
+      },
+      "https://openalex.org/W4408354728": {
+        "title": "Emo-DPO: Controllable Emotional Speech Synthesis through Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W7140288970": {
+        "title": "Improving Safety Alignment via Balanced Direct Preference Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W4404346290": {
+        "title": "Accelerating Direct Preference Optimization with Prefix Sharing",
+        "year": 2024
+      },
+      "https://openalex.org/W4404987361": {
+        "title": "Preference Optimization for Reasoning with Pseudo Feedback",
+        "year": 2025
+      },
+      "https://openalex.org/W4399061767": {
+        "title": "Direct Preference Optimization With Unobserved Preference Heterogeneity: The Necessity of Ternary Preferences",
+        "year": 2026
+      },
+      "https://openalex.org/W4415800635": {
+        "title": "$\\beta$-DPO: Direct Preference Optimization with Dynamic $\\beta$",
+        "year": 2024
+      },
+      "https://openalex.org/W4394973490": {
+        "title": "Token-level Direct Preference Optimization",
+        "year": 2024
+      },
+      "https://openalex.org/W7106801511": {
+        "title": "Ambiguity Awareness Optimization: Towards Semantic Disambiguation for Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4415274449": {
+        "title": "On the Role of Preference Variance in Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4402855424": {
+        "title": "Decomposed Direct Preference Optimization for Structure-Based Drug Design",
+        "year": 2025
+      },
+      "https://openalex.org/W7106835146": {
+        "title": "Direct Judgement Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W4407764016": {
+        "title": "KL Penalty Control via Perturbation for Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W7202037724": {
+        "title": "Cross model transfer of Direct Preference Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W4412889550": {
+        "title": "FocalPO: Enhancing Preference Optimizing by Focusing on Correct Preference Rankings",
+        "year": 2025
+      },
+      "https://openalex.org/W7127419999": {
+        "title": "Continuous-Utility Direct Preference Optimization",
+        "year": 2026
+      },
+      "https://openalex.org/W1939789287": {
+        "title": "PriEsT: an interactive decision support tool to estimate priorities from pairwise comparison judgments",
+        "year": 2013
+      },
+      "https://openalex.org/W1600378142": {
+        "title": "Optimization of relational preference queries",
+        "year": 2005
+      },
+      "https://openalex.org/W2103180510": {
+        "title": "Preference elicitation from inconsistent judgments using multi-objective optimization",
+        "year": 2012
+      },
+      "https://openalex.org/W196736290": {
+        "title": "Preference and utility",
+        "year": 1998
+      },
+      "https://openalex.org/W4408466245": {
+        "title": "Filtered Direct Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W2539055544": {
+        "title": "Preference optimization : computation, bounds and applications",
+        "year": 1981
+      },
+      "https://openalex.org/W2022942635": {
+        "title": "Duality between direct and indirect preferences",
+        "year": 1993
+      },
+      "https://openalex.org/W2794872781": {
+        "title": "A computationally intensive ranking system for paired comparison data",
+        "year": 2018
+      },
+      "https://openalex.org/W2974377482": {
+        "title": "Preference-based Evolutionary Direct Policy Search",
+        "year": 2013
+      },
+      "https://openalex.org/W4403795724": {
+        "title": "On Extending Direct Preference Optimization to Accommodate Ties",
+        "year": 2025
+      },
+      "https://openalex.org/W2478008949": {
+        "title": "Integration of Expert's Preferences in Pareto Optimization by Desirability Function Techniques",
+        "year": 2006
+      },
+      "https://openalex.org/W7164531872": {
+        "title": "Boosting Direct Preference Optimization with Penalization",
+        "year": 2026
+      },
+      "https://openalex.org/W29392426": {
+        "title": "Optimization of Preference Queries with Multiple Constraints",
+        "year": 2008
+      },
+      "https://openalex.org/W273239619": {
+        "title": "Estimating Preferences from Pairwise Comparisons using Multi-objective Optimization",
+        "year": 2010
+      },
+      "https://openalex.org/W1978613825": {
+        "title": "The direct social preference relation in the theory of public expenditure",
+        "year": 1986
+      },
+      "https://openalex.org/W1765805971": {
+        "title": "Algebraic Optimization of Relational Queries with Various Kinds of Preferences",
+        "year": 2008
+      },
+      "https://openalex.org/W2784129058": {
+        "title": "Sequential Preference-Based Optimization",
+        "year": 2018
+      },
+      "https://openalex.org/W2189003154": {
+        "title": "PREFERENCE-BASED ROUTING",
+        "year": 2005
+      },
+      "https://openalex.org/W4414581619": {
+        "title": "Optimal Transport-Based Token Weighting scheme for Enhanced Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W2147204211": {
+        "title": "Finding a Global Preference Order from Pairwise Boolean Comparisons",
+        "year": 2009
+      },
+      "https://openalex.org/W2000220850": {
+        "title": "Optimization with mode-directed preferences",
+        "year": 2005
+      },
+      "https://openalex.org/W4415896019": {
+        "title": "Reward-guided direct preference optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W7239377709": {
+        "title": "Sparse Hodge Preference Optimization: Fine-Tuning Language Models toward Alignment beyond Transitive Preferences",
+        "year": 2026
+      },
+      "https://openalex.org/W438815439": {
+        "title": "Preference directed reasoning in decision support systems",
+        "year": 1986
+      },
+      "https://openalex.org/W7165355835": {
+        "title": "Beyond Uniform Forgetting: A Study of Sequential Direct Preference Optimization Across Preference Settings",
+        "year": 2026
+      },
+      "https://openalex.org/W2539616006": {
+        "title": "2. Preference theories",
+        "year": 1987
+      },
+      "https://openalex.org/W7128353964": {
+        "title": "Provably avoiding over-optimization in Direct Preference Optimization without knowing the data distribution",
+        "year": 2026
+      },
+      "https://openalex.org/W4416034990": {
+        "title": "DCRM: A Heuristic to Measure Response Pair Quality in Preference Optimization",
+        "year": 2025
+      },
+      "https://openalex.org/W2623023439": {
+        "title": "Course Scheduling with Preference Optimization",
+        "year": 2015
+      },
+      "https://openalex.org/W7213531526": {
+        "title": "A Zeroth-Order Paradigm for LLM Preference Alignment",
+        "year": 2026
+      },
+      "https://openalex.org/W112121752": {
+        "title": "Preferred constraints as optimization.",
+        "year": 1993
+      },
+      "https://openalex.org/W2575218687": {
+        "title": "Improving Pairwise Preference Mining Algorithms using Preference Degrees.",
+        "year": 2014
+      },
+      "https://openalex.org/W13682412": {
+        "title": "The impact of direction-of-comparison on the formation of preference",
+        "year": 1993
+      },
+      "https://openalex.org/W4234364185": {
+        "title": "Preference for the short path as a function of the difference between the alternatives",
+        "year": 1965
+      },
+      "https://openalex.org/W2337533372": {
+        "title": "Preference Optimality Conditions in Multi-objective Optimization with Applications",
+        "year": 2005
+      },
+      "https://openalex.org/W1427773481": {
+        "title": "Preference order and the decision makers point-of-view",
+        "year": 1987
+      },
+      "https://openalex.org/W2479226904": {
+        "title": "PREFERENCES",
+        "year": 2016
+      },
+      "https://openalex.org/W7127961901": {
+        "title": "A large-scale geophysics preference dataset for direct preference optimization and reusable scientific explanations",
+        "year": 2026
+      },
+      "https://openalex.org/W7225390155": {
+        "title": "When Scores Conflict with Preferences: Pre-Alignment Diagnosis and Adaptive Correction of Constraint Drift in DPO",
+        "year": 2026
+      },
+      "https://openalex.org/W2736601468": {
+        "title": "Proximal Policy Optimization Algorithms",
+        "year": 2017
+      },
+      "https://openalex.org/W2781726626": {
+        "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+        "year": 2018
+      }
+    },
+    "ordering": "All criteria supported, then incomplete evidence, then explicit counter-evidence; similarity breaks ties",
+    "joint_gap": false,
+    "model": "gemini-3.6-flash",
+    "reranker_model": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "reranker_backend": "onnx"
+  },
+  "events": [
+    {
+      "at": "2026-12-05T03:43:43.224924+00:00",
+      "step": "retrieve",
+      "message": "25 papers from arXiv",
+      "query": "direct preference optimization language model",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:43:46.076597+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "direct preference optimization language model",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:43:49.934883+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "Which paper learns language-model preferences directly from preference pairs without fitting a separate reward model or using reinforcement learning?",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:43:51.295103+00:00",
+      "step": "retrieve",
+      "message": "25 papers from arXiv",
+      "query": "preference learning without reward model reinforcement learning",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:43:53.875802+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "preference learning without reward model reinforcement learning",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:43:57.545065+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "preference learning without reward model reinforcement learning",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:44:00.926463+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from keyword search",
+      "query": "direct preference optimization preference pairs",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:44:03.702711+00:00",
+      "step": "retrieve",
+      "message": "40 candidates from semantic search",
+      "query": "direct preference optimization preference pairs",
+      "cache_hit": false
+    },
+    {
+      "at": "2026-12-05T03:44:36.226872+00:00",
+      "step": "rank",
+      "message": "Ranked 70 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:44:38.387521+00:00",
+      "step": "citations",
+      "message": "Explored 16 cited works; metadata constraints remain enforced"
+    },
+    {
+      "at": "2026-12-05T03:44:39.458866+00:00",
+      "step": "rank",
+      "message": "Ranked 71 unique candidates",
+      "ranker": "cross-encoder + RRF candidates"
+    },
+    {
+      "at": "2026-12-05T03:44:39.472940+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 1–5"
+    },
+    {
+      "at": "2026-12-05T03:45:02.554741+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 6–10"
+    },
+    {
+      "at": "2026-12-05T03:45:28.241671+00:00",
+      "step": "evidence",
+      "message": "Checking source evidence for candidates 11–15"
+    },
+    {
+      "at": "2026-12-05T03:45:47.910626+00:00",
+      "step": "evidence",
+      "message": "Assessed top 15 papers; 0 criteria have no supported match",
+      "evidence_basis": "title and abstract only"
+    },
+    {
+      "at": "2026-12-05T03:45:47.934758+00:00",
+      "step": "complete",
+      "message": "Returned 30 papers with provenance and exportable evidence"
+    },
+    {
+      "at": "2026-12-05T03:45:47.950828+00:00",
+      "step": "timing",
+      "message": "Search finished",
+      "elapsed_seconds": 129.01
+    }
+  ],
+  "feedback": {},
+  "task_id": "dpo",
+  "elapsed_seconds": 131.97
+}

@@ -1,0 +1,319 @@
+{
+  "arxiv_id": "2106.09685",
+  "elapsed_seconds": 26.27,
+  "abstract": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Freezes the pretrained model weights during adaptation"
+      },
+      {
+        "id": "c2",
+        "text": "Evaluates RoBERTa and DeBERTa on the GLUE benchmark"
+      },
+      {
+        "id": "c3",
+        "text": "Can reduce trainable parameters by 10,000 times compared with GPT-3 175B full fine-tuning"
+      },
+      {
+        "id": "c4",
+        "text": "Introduces additional inference latency compared with the unadapted model"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "criterion_id": "c1",
+        "criterion": "Freezes the pretrained model weights during adaptation",
+        "before": "uncertain",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "abstract",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": null,
+            "url": "https://arxiv.org/abs/2106.09685",
+            "quote": "freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture"
+          }
+        ],
+        "reason": "LoRA freezes the pre-trained model weights during adaptation."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "criterion_id": "c2",
+        "criterion": "Evaluates RoBERTa and DeBERTa on the GLUE benchmark",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The abstract mentions evaluating RoBERTa and DeBERTa, but does not state that they were evaluated on the GLUE benchmark."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "criterion_id": "c3",
+        "criterion": "Can reduce trainable parameters by 10,000 times compared with GPT-3 175B full fine-tuning",
+        "before": "uncertain",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "abstract",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": null,
+            "url": "https://arxiv.org/abs/2106.09685",
+            "quote": "Compared to GPT-3 175B fine-tuned with Adam, LoRA can reduce the number of trainable parameters by 10,000 times"
+          }
+        ],
+        "reason": "LoRA can reduce trainable parameters by 10,000 times compared to GPT-3 175B full fine-tuning with Adam."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "criterion_id": "c4",
+        "criterion": "Introduces additional inference latency compared with the unadapted model",
+        "before": "uncertain",
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "abstract",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": null,
+            "url": "https://arxiv.org/abs/2106.09685",
+            "quote": "despite having fewer trainable parameters, a higher training throughput, and, unlike adapters, no additional inference latency."
+          }
+        ],
+        "reason": "The paper explicitly states that LoRA has no additional inference latency."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "criterion_id": "c5",
+        "criterion": "Reports training energy consumption in kilowatt-hours",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The provided passage does not report training energy consumption or mention kilowatt-hours."
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "decision": "exclude",
+        "changed_cells": 3
+      }
+    ],
+    "changed_cells": 3,
+    "resolved_cells": 3,
+    "unresolved_criteria": [
+      {
+        "id": "c2",
+        "text": "Evaluates RoBERTa and DeBERTa on the GLUE benchmark"
+      },
+      {
+        "id": "c4",
+        "text": "Introduces additional inference latency compared with the unadapted model"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "url": "https://arxiv.org/abs/2106.09685",
+        "basis": "Abstract only",
+        "context_pages": [],
+        "pages_total": null,
+        "pages_read": 0
+      }
+    ],
+    "model": "gemini-3.6-flash",
+    "sections": [],
+    "citation_check": "Quotations checked against selected passages; eligibility is an AI assessment, not a systematic-review verdict."
+  },
+  "pdf": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Freezes the pretrained model weights during adaptation"
+      },
+      {
+        "id": "c2",
+        "text": "Evaluates RoBERTa and DeBERTa on the GLUE benchmark"
+      },
+      {
+        "id": "c3",
+        "text": "Can reduce trainable parameters by 10,000 times compared with GPT-3 175B full fine-tuning"
+      },
+      {
+        "id": "c4",
+        "text": "Introduces additional inference latency compared with the unadapted model"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "criterion_id": "c1",
+        "criterion": "Freezes the pretrained model weights during adaptation",
+        "before": "supported",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "page-1",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": 1,
+            "url": "https://arxiv.org/pdf/2106.09685#page=1",
+            "quote": "We propose Low-Rank Adaptation, or LoRA, which freezes the pretrained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture"
+          }
+        ],
+        "reason": "LoRA freezes the pretrained model weights during task adaptation."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "criterion_id": "c2",
+        "criterion": "Evaluates RoBERTa and DeBERTa on the GLUE benchmark",
+        "before": "uncertain",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "page-5",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": 5,
+            "url": "https://arxiv.org/pdf/2106.09685#page=5",
+            "quote": "Specifically, we evaluate on the GLUE (Wang et al., 2019) benchmark for RoBERTa and DeBERTa."
+          }
+        ],
+        "reason": "The paper evaluates both RoBERTa and DeBERTa on the GLUE benchmark."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "criterion_id": "c3",
+        "criterion": "Can reduce trainable parameters by 10,000 times compared with GPT-3 175B full fine-tuning",
+        "before": "supported",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "page-1",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": 1,
+            "url": "https://arxiv.org/pdf/2106.09685#page=1",
+            "quote": "Compared to GPT-3 175B fine-tuned with Adam, LoRA can reduce the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times."
+          }
+        ],
+        "reason": "LoRA reduces the number of trainable parameters by 10,000 times relative to full fine-tuning on GPT-3 175B."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "criterion_id": "c4",
+        "criterion": "Introduces additional inference latency compared with the unadapted model",
+        "before": "contradicted",
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "page-1",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": 1,
+            "url": "https://arxiv.org/pdf/2106.09685#page=1",
+            "quote": "LoRA performs on-par or better than finetuning in model quality on RoBERTa, DeBERTa, GPT-2, and GPT-3, despite having fewer trainable parameters, a higher training throughput, and, unlike adapters, no additional inference latency ."
+          }
+        ],
+        "reason": "The paper explicitly states that LoRA introduces no additional inference latency."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "criterion_id": "c5",
+        "criterion": "Reports training energy consumption in kilowatt-hours",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The paper does not report training energy consumption in kilowatt-hours."
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "decision": "exclude",
+        "changed_cells": 1
+      }
+    ],
+    "changed_cells": 1,
+    "resolved_cells": 1,
+    "unresolved_criteria": [
+      {
+        "id": "c4",
+        "text": "Introduces additional inference latency compared with the unadapted model"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "url": "https://arxiv.org/abs/2106.09685",
+        "pdf_url": "https://arxiv.org/pdf/2106.09685",
+        "basis": "PDF excerpts",
+        "pages_total": 26,
+        "pages_read": 26,
+        "context_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          18,
+          20,
+          21,
+          22,
+          24
+        ]
+      }
+    ],
+    "model": "gemini-3.6-flash",
+    "sections": [],
+    "citation_check": "Quotations checked against selected passages; eligibility is an AI assessment, not a systematic-review verdict."
+  },
+  "source_hash_verified": true,
+  "reference_pages_in_context": {
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true
+  }
+}

@@ -1,0 +1,133 @@
+[
+  {
+    "task_id": "lora",
+    "titles": [
+      "Lora: Low-rank adaptation of large language models",
+      "Low-rank adaptation for foundation models: A comprehensive review",
+      "Lora-xs: Low-rank adaptation with extremely small number of parameters",
+      "DyLoRA: Parameter-efficient tuning of pre-trained models using dynamic search-free low-rank adaptation",
+      "The expressive power of low-rank adaptation",
+      "Nora: Nested low-rank adaptation for efficient fine-tuning large models",
+      "La-LoRA: Parameter-efficient fine-tuning with layer-wise adaptive low-rank adaptation",
+      "Aflora: Adaptive freezing of low rank adaptation in parameter efficient fine-tuning of large models",
+      "Autolora: Automatically tuning matrix ranks in low-rank adaptation based on meta learning",
+      "Lora+: Efficient low rank adaptation of large models"
+    ],
+    "observed_at": "2026-12-05T03:41:22.991Z",
+    "query": "LoRA low rank adaptation frozen pretrained weights"
+  },
+  {
+    "task_id": "dpo",
+    "titles": [
+      "Direct preference optimization: Your language model is secretly a reward model",
+      "A survey of direct preference optimization",
+      "Direct preference-based policy optimization without reward modeling",
+      "Aligning large vision-language models by deep reinforcement learning and direct preference optimization",
+      "Explicit preference optimization: No need for an implicit reward model",
+      "Direct preference optimization with an offset",
+      "Robust preference optimization through reward model distillation",
+      "Reward Guided Direct Preference Optimization",
+      "Disentangling length from quality in direct preference optimization",
+      "Alphadpo: Adaptive reward margin for direct preference optimization"
+    ],
+    "observed_at": "2026-12-05T03:43:27.384Z",
+    "query": "direct preference optimization without reward model reinforcement learning"
+  },
+  {
+    "task_id": "rag",
+    "titles": [
+      "Retrieval-augmented generation for knowledge-intensive nlp tasks"
+    ],
+    "observed_at": "2026-12-05T03:45:47.745Z",
+    "query": "retrieval augmented generation knowledge intensive NLP tasks Wikipedia"
+  },
+  {
+    "task_id": "alphafold",
+    "titles": [
+      "Highly accurate protein structure prediction with AlphaFold",
+      "Applying and improving AlphaFold at CASP14",
+      "High‐accuracy protein structure prediction in CASP14",
+      "Critical assessment of methods of protein structure prediction (CASP)—Round XIV",
+      "Topology evaluation of models for difficult targets in the 14th round of the critical assessment of protein structure prediction (CASP14)",
+      "The breakthrough in protein structure prediction",
+      "Assessment of prediction methods for protein structures determined by NMR in CASP14: Impact of AlphaFold2",
+      "[HTML][HTML] Progress at protein structure prediction, as seen in CASP15",
+      "From CASP13 to the Nobel Prize: deepMind's AlphaFold journey in revolutionizing protein structure prediction and beyond",
+      "Critical assessment of methods of protein structure prediction (CASP)—Round XV"
+    ],
+    "observed_at": "2026-12-05T03:48:22.757Z",
+    "query": "AlphaFold CASP14 highly accurate protein structure prediction"
+  },
+  {
+    "task_id": "rrf",
+    "titles": [
+      "Reciprocal rank fusion outperforms condorcet and individual rank learning methods",
+      "[PDF][PDF] A Survey on Rank Aggregation.",
+      "Risk-reward trade-offs in rank fusion",
+      "Learning to rank by aggregating expert preferences",
+      "Learning to rank academic experts",
+      "[PDF][PDF] NovaSearch at TREC 2013 Federated Web Search Track: Experiments with rank fusion.",
+      "When Rerankers Work Together: Better and Faster Reranking without Joint Training",
+      "Revisiting condorcet fusion",
+      "Rank-Level Fusion of Multiple Biological Characteristics in Markov Chain",
+      "Analyzing Fusion Methods Using the Condorcet Rule"
+    ],
+    "observed_at": "2026-12-05T03:50:54.730Z",
+    "query": "reciprocal rank fusion Condorcet individual rank learning"
+  },
+  {
+    "task_id": "dropout",
+    "titles": [
+      "[PDF][PDF] Dropout: a simple way to prevent neural networks from overfitting",
+      "[HTML][HTML] A review on dropout regularization approaches for deep neural networks within the scholarly domain",
+      "Stacked denoising autoencoder and dropout together to prevent overfitting in deep neural network",
+      "Dropout reduces underfitting",
+      "An overview of overfitting and its solutions",
+      "[PDF][PDF] Mechanism of overfitting avoidance techniques for training deep neural networks.",
+      "[PDF][PDF] Improving neural networks with dropout",
+      "A study on dropout techniques to reduce overfitting in deep neural networks",
+      "Neuron-specific dropout: A deterministic regularization technique to prevent neural networks from overfitting & reduce dependence on large training samples",
+      "Weight dropout for preventing neural networks from overfitting"
+    ],
+    "observed_at": "2026-12-05T03:53:24.065Z",
+    "query": "dropout simple way prevent neural networks overfitting"
+  },
+  {
+    "task_id": "constraints-gnn",
+    "titles": [
+      "Parameterized explainer for graph neural network",
+      "Evaluating explainability for graph neural networks",
+      "Explainability in graph neural networks: A taxonomic survey",
+      "Gnnexplainer: Generating explanations for graph neural networks",
+      "Graph neural network causal explanation via neural causal models",
+      "Explainability in graph neural networks: An experimental survey",
+      "Xgnn: Towards model-level explanations of graph neural networks",
+      "Train once and explain everywhere: Pre-training interpretable graph neural networks",
+      "Graphlime: Local interpretable model explanations for graph neural networks",
+      "Gnes: Learning to explain graph neural networks"
+    ],
+    "observed_at": "2026-12-05T03:58:20.591Z",
+    "query": "graph neural network explanation real world datasets",
+    "year_from": 2018,
+    "year_to": 2024
+  },
+  {
+    "task_id": "constraints-rag",
+    "titles": [
+      "Generation-augmented retrieval for open-domain question answering",
+      "Rear: A relevance-aware retrieval-augmented framework for open-domain question answering",
+      "Recitation-augmented language models",
+      "Retrieval-generation synergy augmented large language models",
+      "Retrieval-augmented generation for knowledge-intensive nlp tasks",
+      "[HTML][HTML] Retrieval-Augmented Generation: Architectures, Advances, and Real-World Applications",
+      "Rankrag: Unifying context ranking with retrieval-augmented generation in llms",
+      "Time-sensitve retrieval-augmented generation for question answering",
+      "You make me feel like a natural question: Training QA systems on transformed trivia questions",
+      "QuIM-RAG: Advancing retrieval-augmented generation with inverted question matching for enhanced QA performance"
+    ],
+    "observed_at": "2026-12-05T04:00:41.507Z",
+    "query": "retrieval augmented generation Natural Questions TriviaQA",
+    "year_from": 2020,
+    "year_to": 2024
+  }
+]

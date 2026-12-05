@@ -1,0 +1,138 @@
+[
+  {
+    "task_id": "litsearch-109",
+    "titles": [
+      "Large Language Models as Optimizers",
+      "System Prompt Optimization with Meta-Learning",
+      "A framework for assessing the capabilities of code generation of constraint domain-specific languages with large language models",
+      "MOMPO: Multi-Operator Mutation Prompt Optimization for Code Generation",
+      "From Failing to Passing: Evolving Natural Language Prompt Optimization Rules for LLM Code Generation",
+      "SI-Agent: An Agentic Framework for Feedback-Driven Generation and Tuning of Human-Readable System Instructions for Large Language Models",
+      "Automatic Prompt Optimization with \"Gradient Descent\" and Beam Search",
+      "Large Language Models Are Human-Level Prompt Engineers",
+      "Connecting Large Language Models with Evolutionary Algorithms Yields Powerful Prompt Optimizers",
+      "Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution"
+    ],
+    "observed_at": "2026-12-05T04:05:21.224Z",
+    "research_timer": "56 seconds"
+  },
+  {
+    "task_id": "litsearch-111",
+    "titles": [
+      "Multimodal Routing for Interpretable, Robust, and Auditable Clinical Prediction",
+      "Emerging trends in multi-modal artificial intelligence for clinical decision support: A narrative review",
+      "MedPatch: Confidence-Guided Multi-Stage Fusion for Multimodal Clinical Data",
+      "MedFusionAI: A Deep Learning Framework for Multi-Modal Health Data Fusion to Predict Chronic Disease Risks",
+      "Beyond Coding: AI-Driven Clinical Intelligence using NLP, Radiology Data, and Multi-Modal Learning",
+      "A Multimodal Deep Learning Framework for Predicting Cardiovascular Deterioration Based on MIMIC-IV Dataset",
+      "Multimodal graph neural networks for integrating heterogeneous medical data in clinical decision making",
+      "MultiCardioNet: A Multimodal Deep Learning Model for Early Cardiovascular Deterioration Prediction in ICU Patients",
+      "A Multimodal Transformer: Fusing Clinical Notes with Structured EHR Data for Interpretable In-Hospital Mortality Prediction",
+      "ICU mortality prediction via multimodal learning on MIMIC-IV clinical data"
+    ],
+    "observed_at": "2026-12-05T04:09:28.011Z",
+    "research_timer": "1m 28s"
+  },
+  {
+    "task_id": "litsearch-112",
+    "titles": [
+      "CONTaiNER: Few-Shot Named Entity Recognition via Contrastive Learning",
+      "A Unified Label-Aware Contrastive Learning Framework for Few-Shot Named Entity Recognition",
+      "Few-shot Slot Tagging with Collapsed Dependency Transfer and Label-enhanced Task-adaptive Projection Network",
+      "Inverse is Better! Fast and Accurate Prompt for Few-shot Slot Tagging",
+      "Frustratingly Simple Few-Shot Named Entity Recognition with Structured Nearest Neighbor Learning",
+      "Few-Shot NLU with Vector Projection Distance and Abstract Triangular CRF",
+      "ConVEx: Data-Efficient and Few-Shot Slot Labeling",
+      "A Domain-Transfer Meta Task Design Paradigm for Few-Shot Slot Tagging",
+      "MCML: A Novel Memory-based Contrastive Meta-Learning Method for Few Shot Slot Tagging",
+      "Vector Projection Network for Few-shot Slot Tagging in Natural Language Understanding"
+    ],
+    "observed_at": "2026-12-05T04:11:18.032Z",
+    "research_timer": "57 seconds"
+  },
+  {
+    "task_id": "litsearch-378",
+    "titles": [
+      "Extracting Training Data from Diffusion Models",
+      "Diffusion Art or Digital Forgery? Investigating Data Replication in Diffusion Models",
+      "Understanding and Mitigating Copying in Diffusion Models",
+      "Black-box Membership Inference Attacks against Fine-tuned Diffusion Models",
+      "Testing Relational Understanding in Text-Guided Image Generation",
+      "The Journey, Not the Destination: How Data Guides Diffusion Models",
+      "The Emergence of Reproducibility and Generalizability in Diffusion Models",
+      "Exposing flaws of generative model evaluation metrics and their unfair treatment of diffusion models",
+      "Unlearning or Concealment? A Critical Analysis and Evaluation Metrics for Unlearning in Diffusion Models",
+      "Replication in Visual Diffusion Models: A Survey and Outlook"
+    ],
+    "observed_at": "2026-12-05T04:12:58.907Z",
+    "research_timer": "57 seconds"
+  },
+  {
+    "task_id": "litsearch-387",
+    "titles": [
+      "Multi-Level Knowledge Distillation for Out-of-Distribution Detection in Text",
+      "Detecting Miscitation on the Scholarly Web through LLM-Augmented Text-Rich Graph Learning",
+      "An Anomaly Detection Model Training Method Based on LLM Knowledge Distillation",
+      "KDDT: Knowledge Distillation-Empowered Digital Twin for Anomaly Detection",
+      "Distilling the Unknown to Unveil Certainty",
+      "Asymmetric Privileged Distillation for Weakly Supervised Video Anomaly Detection",
+      "Anomaly Detection via Reverse Distillation from One-Class Embedding",
+      "Lightning fast video anomaly detection via multi-scale adversarial distillation",
+      "A swin transformer enhanced reverse knowledge distillation model for industrial anomaly detection via window-aware stochastic local perturbation",
+      "Unsupervised Industrial Anomaly Detection Based on Feature Mask Generation and Reverse Distillation"
+    ],
+    "observed_at": "2026-12-05T04:15:47.317Z",
+    "research_timer": "54 seconds"
+  },
+  {
+    "task_id": "litsearch-512",
+    "titles": [
+      "Learning to Relax: Setting Solver Parameters Across a Sequence of Linear System Instances",
+      "One-shot acceleration of transient PDE solvers via online-learned preconditioners",
+      "Learning Over-Relaxation Policies for ADMM with Convergence Guarantees",
+      "Online and Distribution-Free Robustness: Regression and Contextual Bandits with Huber Contamination",
+      "Sequential operator learning under dependent data",
+      "Follow the Approximate Sparse Leader for No-Regret Online Sparse Linear Approximation",
+      "The{dollar}p{dollar}-Norm Generalization of the LMS Algorithm for Adaptive Filtering",
+      "The p-norm generalization of the LMS algorithm for adaptive filtering",
+      "Adaptive scale-invariant online algorithms for learning linear models",
+      "Online Infinite-Dimensional Regression: Learning Linear Operators"
+    ],
+    "observed_at": "2026-12-05T04:21:05.624Z",
+    "research_timer": "1m 31s"
+  },
+  {
+    "task_id": "litsearch-519",
+    "titles": [
+      "AlphaTrans: A Neuro-Symbolic Compositional Approach for Repository-Level Code Translation and Validation",
+      "CoTran: An LLM-Based Code Translator Using Reinforcement Learning with Feedback from Compiler and Symbolic Execution",
+      "LLMigrate: Transforming \"Lazy\" Large Language Models into Efficient Source Code Migrators",
+      "Beyond Code Pairs: Dialogue-Based Data Generation for LLM Code Translation",
+      "A comparison of large language models and model-driven reverse engineering for reverse engineering",
+      "A Pilot Study on LLM-Based Agentic Translation from Android to iOS: Pitfalls and Insights",
+      "End-to-End Constrained Optimization Learning: A Survey",
+      "Concrete Type Inference for Code Optimization using Machine Learning with SMT Solving",
+      "Code Translation with Compiler Representations",
+      "Natural Language Generation and Understanding of Big Code for AI-Assisted Programming: A Review"
+    ],
+    "observed_at": "2026-12-05T04:23:25.942Z",
+    "research_timer": "57 seconds"
+  },
+  {
+    "task_id": "litsearch-579",
+    "titles": [
+      "When can transformers reason with abstract symbols?",
+      "Reasoning by Superposition: A Theoretical Perspective on Chain of Continuous Thought",
+      "ALPINE: Unveiling the Planning Capability of Autoregressive Learning in Language Models",
+      "Relational Reasoning via Set Transformers: Provable Efficiency and Applications to MARL",
+      "Limit Analysis for Symbolic Multi-step Reasoning Tasks with Information Propagation Rules Based on Transformers",
+      "Transformers Can Learn Connectivity in Some Graphs but Not Others",
+      "One-Layer Transformers Provably Learn In-Context K-Nearest Neighbor Prediction with Chain-of-Thought",
+      "Towards Revealing the Mystery behind Chain of Thought: a Theoretical Perspective",
+      "Transformers learn in-context by gradient descent",
+      "Transformers Implement Functional Gradient Descent to Learn Non-Linear Functions In Context"
+    ],
+    "observed_at": "2026-12-05T04:26:06.788Z",
+    "research_timer": "53 seconds"
+  }
+]

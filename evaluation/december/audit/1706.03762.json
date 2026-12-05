@@ -1,0 +1,314 @@
+{
+  "arxiv_id": "1706.03762",
+  "elapsed_seconds": 23.23,
+  "abstract": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Reports 28.4 BLEU on WMT 2014 English-to-German translation"
+      },
+      {
+        "id": "c2",
+        "text": "Uses Adam with beta2 equal to 0.98"
+      },
+      {
+        "id": "c3",
+        "text": "Uses 4000 warmup steps"
+      },
+      {
+        "id": "c4",
+        "text": "Uses recurrence as a component of the proposed Transformer architecture"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "criterion_id": "c1",
+        "criterion": "Reports 28.4 BLEU on WMT 2014 English-to-German translation",
+        "before": "uncertain",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1706.03762",
+            "passage_id": "abstract",
+            "title": "Attention Is All You Need",
+            "page": null,
+            "url": "https://arxiv.org/abs/1706.03762",
+            "quote": "Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task"
+          }
+        ],
+        "reason": "The abstract explicitly reports that the model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "criterion_id": "c2",
+        "criterion": "Uses Adam with beta2 equal to 0.98",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The provided passage does not mention optimizer hyperparameter settings such as Adam's beta2 value."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "criterion_id": "c3",
+        "criterion": "Uses 4000 warmup steps",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The provided passage does not mention the learning rate schedule or warmup steps."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "criterion_id": "c4",
+        "criterion": "Uses recurrence as a component of the proposed Transformer architecture",
+        "before": "uncertain",
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1706.03762",
+            "passage_id": "abstract",
+            "title": "Attention Is All You Need",
+            "page": null,
+            "url": "https://arxiv.org/abs/1706.03762",
+            "quote": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely."
+          }
+        ],
+        "reason": "The paper explicitly states that the proposed Transformer architecture dispenses with recurrence entirely."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "criterion_id": "c5",
+        "criterion": "Reports training energy consumption in kilowatt-hours",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The provided passage does not mention training energy consumption in kilowatt-hours."
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "decision": "exclude",
+        "changed_cells": 2
+      }
+    ],
+    "changed_cells": 2,
+    "resolved_cells": 2,
+    "unresolved_criteria": [
+      {
+        "id": "c2",
+        "text": "Uses Adam with beta2 equal to 0.98"
+      },
+      {
+        "id": "c3",
+        "text": "Uses 4000 warmup steps"
+      },
+      {
+        "id": "c4",
+        "text": "Uses recurrence as a component of the proposed Transformer architecture"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "url": "https://arxiv.org/abs/1706.03762",
+        "basis": "Abstract only",
+        "context_pages": [],
+        "pages_total": null,
+        "pages_read": 0
+      }
+    ],
+    "model": "gemini-3.6-flash",
+    "sections": [],
+    "citation_check": "Quotations checked against selected passages; eligibility is an AI assessment, not a systematic-review verdict."
+  },
+  "pdf": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Reports 28.4 BLEU on WMT 2014 English-to-German translation"
+      },
+      {
+        "id": "c2",
+        "text": "Uses Adam with beta2 equal to 0.98"
+      },
+      {
+        "id": "c3",
+        "text": "Uses 4000 warmup steps"
+      },
+      {
+        "id": "c4",
+        "text": "Uses recurrence as a component of the proposed Transformer architecture"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "criterion_id": "c1",
+        "criterion": "Reports 28.4 BLEU on WMT 2014 English-to-German translation",
+        "before": "supported",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1706.03762",
+            "passage_id": "page-1",
+            "title": "Attention Is All You Need",
+            "page": 1,
+            "url": "https://arxiv.org/pdf/1706.03762#page=1",
+            "quote": "Our model achieves 28.4 BLEU on the WMT 2014 Englishto-German translation task, improving over the existing best results"
+          }
+        ],
+        "reason": "The paper reports that the model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "criterion_id": "c2",
+        "criterion": "Uses Adam with beta2 equal to 0.98",
+        "before": "uncertain",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1706.03762",
+            "passage_id": "page-7",
+            "title": "Attention Is All You Need",
+            "page": 7,
+            "url": "https://arxiv.org/pdf/1706.03762#page=7",
+            "quote": "We used the Adam optimizer [20] with β1 = 0.9, β2 = 0.98 and ε = 10−9."
+          }
+        ],
+        "reason": "The paper explicitly states using the Adam optimizer with beta2 set to 0.98."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "criterion_id": "c3",
+        "criterion": "Uses 4000 warmup steps",
+        "before": "uncertain",
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1706.03762",
+            "passage_id": "page-7",
+            "title": "Attention Is All You Need",
+            "page": 7,
+            "url": "https://arxiv.org/pdf/1706.03762#page=7",
+            "quote": "This corresponds to increasing the learning rate linearly for the first warmup_steps training steps, and decreasing it thereafter proportionally to the inverse square root of the step number. We used warmup_steps = 4000."
+          }
+        ],
+        "reason": "The paper states that warmup_steps equals 4000 for the learning rate schedule."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "criterion_id": "c4",
+        "criterion": "Uses recurrence as a component of the proposed Transformer architecture",
+        "before": "contradicted",
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1706.03762",
+            "passage_id": "page-1",
+            "title": "Attention Is All You Need",
+            "page": 1,
+            "url": "https://arxiv.org/pdf/1706.03762#page=1",
+            "quote": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely."
+          }
+        ],
+        "reason": "The proposed Transformer architecture explicitly dispenses with recurrence entirely."
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "criterion_id": "c5",
+        "criterion": "Reports training energy consumption in kilowatt-hours",
+        "before": "uncertain",
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The paper reports training cost in FLOPs and GPU time, but does not report energy consumption in kilowatt-hours."
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "decision": "exclude",
+        "changed_cells": 2
+      }
+    ],
+    "changed_cells": 2,
+    "resolved_cells": 2,
+    "unresolved_criteria": [
+      {
+        "id": "c4",
+        "text": "Uses recurrence as a component of the proposed Transformer architecture"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/1706.03762",
+        "title": "Attention Is All You Need",
+        "url": "https://arxiv.org/abs/1706.03762",
+        "pdf_url": "https://arxiv.org/pdf/1706.03762",
+        "basis": "PDF excerpts",
+        "pages_total": 15,
+        "pages_read": 15,
+        "context_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    ],
+    "model": "gemini-3.6-flash",
+    "sections": [],
+    "citation_check": "Quotations checked against selected passages; eligibility is an AI assessment, not a systematic-review verdict."
+  },
+  "source_hash_verified": true,
+  "reference_pages_in_context": {
+    "c1": true,
+    "c2": true,
+    "c3": true,
+    "c4": true
+  }
+}

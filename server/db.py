@@ -1,7 +1,7 @@
 import hashlib
 import time
 from datetime import datetime, timezone
-from sqlalchemy import create_engine, Column, String, JSON, Float
+from sqlalchemy import create_engine, Column, String, JSON, Float, LargeBinary
 from sqlalchemy.orm import declarative_base, sessionmaker
 from server.config import ROOT, settings
 
@@ -48,6 +48,16 @@ class Analysis(Base):
     status = Column(String, default='queued')
     request = Column(JSON, default=dict)
     result = Column(JSON, default=dict)
+
+class Document(Base):
+    __tablename__ = 'documents'
+    id = Column(String, primary_key=True)
+    workspace_id = Column(String, index=True, nullable=False)
+    created_at = Column(String, default=now)
+    title = Column(String, nullable=False)
+    digest = Column(String, index=True, nullable=False)
+    content = Column(LargeBinary, nullable=False)
+    extracted = Column(JSON, nullable=False)
 
 def token_hash(token):
     return hashlib.sha256(token.encode()).hexdigest()
