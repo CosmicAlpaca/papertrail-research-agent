@@ -1,0 +1,636 @@
+{
+  "arxiv_id": "2005.11401",
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "domain": "NLP / Information Retrieval",
+  "elapsed_seconds": 71.03,
+  "abstract_only": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Evaluates on Natural Questions and TriviaQA benchmarks"
+      },
+      {
+        "id": "c2",
+        "text": "Uses the December 2018 Wikipedia dump for experiments"
+      },
+      {
+        "id": "c3",
+        "text": "Keeps the BART generator fixed during fine-tuning"
+      },
+      {
+        "id": "c4",
+        "text": "Fine-tunes the document encoder BERT_d jointly with the generator to update the document index during training"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c1",
+        "criterion": "Evaluates on Natural Questions and TriviaQA benchmarks",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The abstract mentions evaluating on open domain QA tasks and knowledge-intensive tasks, but does not explicitly name Natural Questions and TriviaQA benchmarks.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c2",
+        "criterion": "Uses the December 2018 Wikipedia dump for experiments",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The abstract mentions Wikipedia as a dense vector index, but does not specify the December 2018 Wikipedia dump.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c3",
+        "criterion": "Keeps the BART generator fixed during fine-tuning",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The provided abstract does not mention keeping the BART generator fixed during fine-tuning.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c4",
+        "criterion": "Fine-tunes the document encoder BERT_d jointly with the generator to update the document index during training",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The provided abstract mentions fine-tuning RAG models and a pre-trained neural retriever, but does not specifically detail fine-tuning a document encoder BERT_d jointly with the generator to update the document index.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c5",
+        "criterion": "Reports training energy consumption in kilowatt-hours",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The abstract does not report training energy consumption in kilowatt-hours.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "decision": "review",
+        "changed_cells": 0
+      }
+    ],
+    "changed_cells": 0,
+    "resolved_cells": 0,
+    "unresolved_criteria": [
+      {
+        "id": "c1",
+        "text": "Evaluates on Natural Questions and TriviaQA benchmarks"
+      },
+      {
+        "id": "c2",
+        "text": "Uses the December 2018 Wikipedia dump for experiments"
+      },
+      {
+        "id": "c3",
+        "text": "Keeps the BART generator fixed during fine-tuning"
+      },
+      {
+        "id": "c4",
+        "text": "Fine-tunes the document encoder BERT_d jointly with the generator to update the document index during training"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "verification": {
+      "verifier_ran": false,
+      "verifier_model": null,
+      "entailed": 0,
+      "qualified": 0,
+      "downgraded": 0,
+      "refuted": 0,
+      "attributed_only": 0,
+      "section_warnings": 0
+    },
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "url": "https://arxiv.org/abs/2005.11401",
+        "basis": "Abstract only",
+        "context_pages": [],
+        "pages_total": null,
+        "pages_read": 0
+      }
+    ],
+    "model": "gemini-2.5-flash",
+    "sections": [],
+    "citation_check": "Two-stage verification: deterministic quote/section check plus independent entailment and counter-evidence audit."
+  },
+  "pdf_quote_v1": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Evaluates on Natural Questions and TriviaQA benchmarks"
+      },
+      {
+        "id": "c2",
+        "text": "Uses the December 2018 Wikipedia dump for experiments"
+      },
+      {
+        "id": "c3",
+        "text": "Keeps the BART generator fixed during fine-tuning"
+      },
+      {
+        "id": "c4",
+        "text": "Fine-tunes the document encoder BERT_d jointly with the generator to update the document index during training"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c1",
+        "criterion": "Evaluates on Natural Questions and TriviaQA benchmarks",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "section_role": "experiments",
+            "context_before": "… where answers are extracted spans from retrieved documents, relying primarily on non-parametric knowledge. We also compare to “Closed-Book QA” approaches [52], which, like RAG, generate answers, but which do not exploit retrieval, instead relying purely on parametric knowledge. ",
+            "context_after": " WebQuestions (WQ) [3] and CuratedTrec (CT) [2]. As CT and WQ are small, we follow DPR [26] by initializing CT and WQ models with our NQ RAG model. We use the same train/dev/test splits as prior work [ 31, 26] and report Exact Match (EM) scores. For TQA, to compare with T5 [52], …",
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "We consider four popular open-domain QA datasets: Natural Questions (NQ) [29], TriviaQA (TQA) [24].",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper explicitly states that it evaluates models on Natural Questions and TriviaQA benchmarks.",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c2",
+        "criterion": "Uses the December 2018 Wikipedia dump for experiments",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "section_role": "experiments",
+            "context_before": "…es once the candidate set Y has been generated. We refer to this decoding procedure as “Fast Decoding.” 3 Experiments We experiment with RAG in a wide range of knowledge-intensive tasks. For all experiments, we use a single Wikipedia dump for our non-parametric knowledge source. ",
+            "context_after": " Each Wikipedia article is split into disjoint 100-word chunks, to make a total of 21M documents. We use the document encoder to compute an embedding for each document, and build a single MIPS index using FAISS [23] with a Hierarchical Navigable Small World approximation for fast…",
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "Following Lee et al. [31] and Karpukhin et al. [26], we use the December 2018 dump.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": true
+          }
+        ],
+        "reason": "The paper notes the use of the December 2018 Wikipedia dump for experiments.",
+        "section_warning": true,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c3",
+        "criterion": "Keeps the BART generator fixed during fine-tuning",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "section_role": "experiments",
+            "context_before": "…he negative marginal log-likelihood of each target,∑j− logp(yj|xj) using stochastic gradient descent with Adam [28]. Updating the document encoder BERTd during training is costly as it requires the document index to be periodically updated as REALM does during pre-training [20]. ",
+            "context_after": " 2.5 Decoding At test time, RAG-Sequence and RAG-Token require different ways to approximatearg maxyp(y|x). RAG-Token The RAG-Token model can be seen as a standard, autoregressive seq2seq generator with transition probability: p′θ(yi|x,y 1:i−1) = ∑z∈top-k(p(·|x))pη(zi|x)pθ(yi|x,z…",
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "We do not find this step necessary for strong performance, and keep the document encoder (and index) fixed, only fine-tuning the query encoder BERTq and the BART generator.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper explicitly states that it fine-tunes the BART generator during training.",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c4",
+        "criterion": "Fine-tunes the document encoder BERT_d jointly with the generator to update the document index during training",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "section_role": "experiments",
+            "context_before": "minimize the negative marginal log-likelihood of each target,∑j− logp(yj|xj) using stochastic gradient descent with Adam [28]. ",
+            "context_after": ", only fine-tuning the query encoder BERTq and the BART generator. 2.5 Decoding At test time, RAG-Sequence and RAG-Token require different ways to approximatearg maxyp(y|x). RAG-Token The RAG-Token model can be seen as a standard, autoregressive seq2seq generator with transition …",
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "Updating the document encoder BERTd during training is costly as it requires the document index to be periodically updated as REALM does during pre-training [20]. We do not find this step necessary for strong performance, and keep the document encoder (and index) fixed",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper explicitly states that it keeps the document encoder fixed and does not update it during training.",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c5",
+        "criterion": "Reports training energy consumption in kilowatt-hours",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The paper mentions hardware and GPU usage but does not report training energy consumption in kilowatt-hours.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "decision": "exclude",
+        "changed_cells": 4
+      }
+    ],
+    "changed_cells": 4,
+    "resolved_cells": 4,
+    "unresolved_criteria": [
+      {
+        "id": "c3",
+        "text": "Keeps the BART generator fixed during fine-tuning"
+      },
+      {
+        "id": "c4",
+        "text": "Fine-tunes the document encoder BERT_d jointly with the generator to update the document index during training"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "verification": {
+      "verifier_ran": false,
+      "verifier_model": null,
+      "entailed": 0,
+      "qualified": 0,
+      "downgraded": 0,
+      "refuted": 0,
+      "attributed_only": 4,
+      "section_warnings": 1
+    },
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "url": "https://arxiv.org/abs/2005.11401",
+        "pdf_url": "https://arxiv.org/pdf/2005.11401",
+        "basis": "PDF excerpts",
+        "pages_total": 19,
+        "pages_read": 19,
+        "skipped_pages": [],
+        "tables_detected": 0,
+        "context_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          13,
+          17,
+          18,
+          19
+        ]
+      }
+    ],
+    "model": "gemini-2.5-flash",
+    "sections": [],
+    "citation_check": "Two-stage verification: deterministic quote/section check plus independent entailment and counter-evidence audit."
+  },
+  "pdf_verified_v2": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Evaluates on Natural Questions and TriviaQA benchmarks"
+      },
+      {
+        "id": "c2",
+        "text": "Uses the December 2018 Wikipedia dump for experiments"
+      },
+      {
+        "id": "c3",
+        "text": "Keeps the BART generator fixed during fine-tuning"
+      },
+      {
+        "id": "c4",
+        "text": "Fine-tunes the document encoder BERT_d jointly with the generator to update the document index during training"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c1",
+        "criterion": "Evaluates on Natural Questions and TriviaQA benchmarks",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "section_role": "experiments",
+            "context_before": "… where answers are extracted spans from retrieved documents, relying primarily on non-parametric knowledge. We also compare to “Closed-Book QA” approaches [52], which, like RAG, generate answers, but which do not exploit retrieval, instead relying purely on parametric knowledge. ",
+            "context_after": " WebQuestions (WQ) [3] and CuratedTrec (CT) [2]. As CT and WQ are small, we follow DPR [26] by initializing CT and WQ models with our NQ RAG model. We use the same train/dev/test splits as prior work [ 31, 26] and report Exact Match (EM) scores. For TQA, to compare with T5 [52], …",
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "We consider four popular open-domain QA datasets: Natural Questions (NQ) [29], TriviaQA (TQA) [24].",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper explicitly states that it evaluates models on Natural Questions and TriviaQA benchmarks.",
+        "section_warning": false,
+        "verification_status": "entailed",
+        "verification_reason": "The text explicitly states that the paper evaluates on four open-domain QA datasets including Natural Questions and TriviaQA.",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c2",
+        "criterion": "Uses the December 2018 Wikipedia dump for experiments",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "section_role": "experiments",
+            "context_before": "…es once the candidate set Y has been generated. We refer to this decoding procedure as “Fast Decoding.” 3 Experiments We experiment with RAG in a wide range of knowledge-intensive tasks. For all experiments, we use a single Wikipedia dump for our non-parametric knowledge source. ",
+            "context_after": " Each Wikipedia article is split into disjoint 100-word chunks, to make a total of 21M documents. We use the document encoder to compute an embedding for each document, and build a single MIPS index using FAISS [23] with a Hierarchical Navigable Small World approximation for fast…",
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "Following Lee et al. [31] and Karpukhin et al. [26], we use the December 2018 dump.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": true
+          }
+        ],
+        "reason": "The paper notes the use of the December 2018 Wikipedia dump for experiments.",
+        "section_warning": true,
+        "verification_status": "entailed",
+        "verification_reason": "The passage directly confirms that the December 2018 Wikipedia dump is used as the knowledge source for all experiments.",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c3",
+        "criterion": "Keeps the BART generator fixed during fine-tuning",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "section_role": "experiments",
+            "context_before": "…he negative marginal log-likelihood of each target,∑j− logp(yj|xj) using stochastic gradient descent with Adam [28]. Updating the document encoder BERTd during training is costly as it requires the document index to be periodically updated as REALM does during pre-training [20]. ",
+            "context_after": " 2.5 Decoding At test time, RAG-Sequence and RAG-Token require different ways to approximatearg maxyp(y|x). RAG-Token The RAG-Token model can be seen as a standard, autoregressive seq2seq generator with transition probability: p′θ(yi|x,y 1:i−1) = ∑z∈top-k(p(·|x))pη(zi|x)pθ(yi|x,z…",
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "We do not find this step necessary for strong performance, and keep the document encoder (and index) fixed, only fine-tuning the query encoder BERTq and the BART generator.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper explicitly states that it fine-tunes the BART generator during training.",
+        "section_warning": false,
+        "verification_status": "entailed",
+        "verification_reason": ", The text explicitly states that the BART generator is fine-tuned rather than kept fixed, establishing the contradicted status.",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c4",
+        "criterion": "Fine-tunes the document encoder BERT_d jointly with the generator to update the document index during training",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "section_role": "experiments",
+            "context_before": "minimize the negative marginal log-likelihood of each target,∑j− logp(yj|xj) using stochastic gradient descent with Adam [28]. ",
+            "context_after": ", only fine-tuning the query encoder BERTq and the BART generator. 2.5 Decoding At test time, RAG-Sequence and RAG-Token require different ways to approximatearg maxyp(y|x). RAG-Token The RAG-Token model can be seen as a standard, autoregressive seq2seq generator with transition …",
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "Updating the document encoder BERTd during training is costly as it requires the document index to be periodically updated as REALM does during pre-training [20]. We do not find this step necessary for strong performance, and keep the document encoder (and index) fixed",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper explicitly states that it keeps the document encoder fixed and does not update it during training.",
+        "section_warning": false,
+        "verification_status": "entailed",
+        "verification_reason": "The text explicitly confirms that the document encoder BERT_d and index are kept fixed rather than fine-tuned, entailing the contradicted status.",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "criterion_id": "c5",
+        "criterion": "Reports training energy consumption in kilowatt-hours",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The paper mentions hardware and GPU usage but does not report training energy consumption in kilowatt-hours.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "decision": "exclude",
+        "changed_cells": 4
+      }
+    ],
+    "changed_cells": 4,
+    "resolved_cells": 4,
+    "unresolved_criteria": [
+      {
+        "id": "c3",
+        "text": "Keeps the BART generator fixed during fine-tuning"
+      },
+      {
+        "id": "c4",
+        "text": "Fine-tunes the document encoder BERT_d jointly with the generator to update the document index during training"
+      },
+      {
+        "id": "c5",
+        "text": "Reports training energy consumption in kilowatt-hours"
+      }
+    ],
+    "verification": {
+      "verifier_ran": true,
+      "verifier_model": "gemini-3.6-flash",
+      "entailed": 4,
+      "qualified": 0,
+      "downgraded": 0,
+      "refuted": 0,
+      "attributed_only": 0,
+      "section_warnings": 1
+    },
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "url": "https://arxiv.org/abs/2005.11401",
+        "pdf_url": "https://arxiv.org/pdf/2005.11401",
+        "basis": "PDF excerpts",
+        "pages_total": 19,
+        "pages_read": 19,
+        "skipped_pages": [],
+        "tables_detected": 0,
+        "context_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          13,
+          17,
+          18,
+          19
+        ]
+      }
+    ],
+    "model": "gemini-2.5-flash",
+    "sections": [],
+    "citation_check": "Two-stage verification: deterministic quote/section check plus independent entailment and counter-evidence audit."
+  },
+  "context_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    13,
+    17,
+    18,
+    19
+  ]
+}

@@ -21,7 +21,7 @@ from server.schemas import PlanRequest, Plan, Criterion, SearchRequest, Feedback
 from server import agent, llm
 from server import grounded_chat
 from server import analysis as research_analysis
-from server import audit, reading
+from server import audit, reading, knowledge_graph
 from typing import Literal
 
 executor = ThreadPoolExecutor(max_workers=2)
@@ -138,7 +138,7 @@ def read_run(run_id: str, workspace_id: str = Depends(current_workspace)):
 class AnalysisRequest(BaseModel):
     question: str = Field(default='Explain the methods, compare the evaluation evidence, and identify limitations.',min_length=5,max_length=1200)
     paper_ids: list[str] = Field(default_factory=list,max_length=4)
-    mode: Literal['explain','audit'] = 'explain'
+    mode: Literal['explain','audit','graph'] = 'explain'
     criteria: list[Criterion] = Field(default_factory=list,max_length=5)
 
 def note_json(row):
@@ -166,13 +166,16 @@ def start_analysis(run_id: str,payload: AnalysisRequest,workspace_id: str=Depend
             if lookup[id].get('document_id'):
                 doc=db.get(Document,lookup[id]['document_id'])
                 if not doc or doc.workspace_id!=workspace_id:raise HTTPException(404,'Document not available in this workspace.')
-        db.add(Analysis(id=note_id,run_id=run_id,workspace_id=workspace_id,request={'question':'Eligibility audit' if payload.mode=='audit' else payload.question,'paper_ids':ids,'mode':payload.mode,'criteria':audit_criteria},result={}))
+        req_question='Eligibility audit' if payload.mode=='audit' else ('Research evidence graph' if payload.mode=='graph' else payload.question)
+        db.add(Analysis(id=note_id,run_id=run_id,workspace_id=workspace_id,request={'question':req_question,'paper_ids':ids,'mode':payload.mode,'criteria':audit_criteria},result={}))
         db.commit()
     if payload.mode=='audit':
         original={c['id']:c['text'] for c in row.request['plan']['criteria']}
         comparable={c['id'] for c in audit_criteria if original.get(c['id'])==c['text']}
         selected=[{**lookup[id],'criteria':[c for c in lookup[id].get('criteria',[]) if c['criterion_id'] in comparable]} for id in ids]
         executor.submit(audit.execute,note_id,selected,audit_criteria)
+    elif payload.mode=='graph':
+        executor.submit(knowledge_graph.execute,note_id,[lookup[id] for id in ids])
     else:executor.submit(research_analysis.execute,note_id,[lookup[id] for id in ids],payload.question)
     return {'id':note_id}
 
@@ -209,8 +212,22 @@ def upload_document(file: UploadFile=File(...),workspace_id: str=Depends(current
 @app.get('/api/documents')
 def list_documents(workspace_id: str=Depends(current_workspace)):
     with Session() as db:
-        return [{'id':d.id,'title':d.title,'pages':d.extracted['pages_total'],'created_at':d.created_at}
-            for d in db.query(Document).filter_by(workspace_id=workspace_id).order_by(Document.created_at.desc()).limit(20)]
+        return [{
+            'id':d.id,'title':d.title,'pages':d.extracted['pages_total'],
+            'pages_read':d.extracted.get('pages_read',d.extracted['pages_total']),
+            'skipped_pages':len(d.extracted.get('skipped_pages',[])),
+            'tables_detected':d.extracted.get('tables_detected',0),
+            'size_bytes':len(d.content or b''),
+            'created_at':d.created_at,
+        } for d in db.query(Document).filter_by(workspace_id=workspace_id).order_by(Document.created_at.desc()).limit(20)]
+
+@app.delete('/api/documents/{document_id}')
+def delete_document(document_id: str,workspace_id: str=Depends(current_workspace)):
+    with Session() as db:
+        doc=db.get(Document,document_id)
+        if not doc or doc.workspace_id!=workspace_id:raise HTTPException(404,'Document not found.')
+        db.delete(doc);db.commit()
+        return {'deleted':True,'id':document_id}
 
 @app.get('/api/documents/{document_id}/pdf')
 def get_document_pdf(document_id: str,workspace_id: str=Depends(current_workspace)):
@@ -265,6 +282,8 @@ def save_feedback(run_id: str, payload: Feedback, workspace_id: str = Depends(cu
 
 class ChatRequest(BaseModel):
     question: str = Field(min_length=5, max_length=1200)
+    paper_ids: list[str] = Field(default_factory=list, max_length=4)
+    read_pdfs: bool = False
 
 @app.post('/api/runs/{run_id}/chat')
 def chat_with_results(run_id: str, payload: ChatRequest, workspace_id: str = Depends(current_workspace)):
@@ -273,11 +292,21 @@ def chat_with_results(run_id: str, payload: ChatRequest, workspace_id: str = Dep
     if row.status != 'complete': raise HTTPException(409, 'Wait for the investigation to finish.')
     try:
         papers = row.result.get('papers', [])
+        if payload.paper_ids:
+            lookup = {p['id']: p for p in papers}
+            selected = [lookup[pid] for pid in dict.fromkeys(payload.paper_ids) if pid in lookup]
+            if not selected: raise HTTPException(404, 'Selected papers not found in this search.')
+            with Session() as db:
+                for p in selected:
+                    if p.get('document_id'):
+                        doc = db.get(Document, p['document_id'])
+                        if not doc or doc.workspace_id != workspace_id: raise HTTPException(404, 'Document not available in this workspace.')
+            return grounded_chat.answer(payload.question, selected, read_pdfs=payload.read_pdfs)
         try:
             scores = agent.neural_scores(payload.question, papers) if papers else None
             if scores: papers = [p for _, p in sorted(zip(scores, papers), key=lambda pair: pair[0], reverse=True)]
         except Exception: pass
-        return grounded_chat.answer(payload.question, papers)
+        return grounded_chat.answer(payload.question, papers, read_pdfs=False)
     except llm.LLMUnavailable as exc:
         raise HTTPException(503, str(exc)) from None
 

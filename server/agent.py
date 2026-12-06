@@ -35,6 +35,46 @@ def warm_reranker():
         finally: _warming = False
     Thread(target=load, daemon=True).start()
 
+def score_texts(query, texts):
+    """Score arbitrary (query, text) pairs with the local CPU ONNX cross-encoder (cached)."""
+    if _model is None or not texts:
+        if _model is None:
+            warm_reranker()
+        return None
+    pairs = [(query, t) for t in texts]
+    prefix = f'neural:txt:v1:{settings.reranker_model}:{settings.reranker_revision}:{settings.reranker_backend}:'
+    keys = [hashlib.sha256((prefix + q + '\0' + text).encode()).hexdigest() for q, text in pairs]
+    with _inference_lock:
+        cached = {}
+        try:
+            with Session() as db:
+                cached = {
+                    r.key: r.payload['score']
+                    for r in db.query(Cache).filter(Cache.key.in_(['neural:' + k for k in keys])).all()
+                    if isinstance(r.payload, dict) and isinstance(r.payload.get('score'), (float, int)) and math.isfinite(r.payload['score'])
+                }
+        except Exception:
+            pass
+        missing = [i for i, k in enumerate(keys) if 'neural:' + k not in cached]
+        values = [None] * len(pairs)
+        if missing:
+            computed = [float(x) for x in _model.predict([pairs[i] for i in missing], batch_size=4)]
+            if len(computed) != len(missing) or not all(math.isfinite(x) for x in computed):
+                return None
+            try:
+                with Session() as db:
+                    for key, value in dict(('neural:' + keys[i], value) for i, value in zip(missing, computed)).items():
+                        db.add(Cache(key=key, payload={'score': value}))
+                    db.commit()
+            except Exception:
+                pass
+            for i, value in zip(missing, computed):
+                values[i] = value
+        for i, k in enumerate(keys):
+            if values[i] is None:
+                values[i] = cached['neural:' + k]
+    return values
+
 def neural_scores(query, papers):
     if _model is None:
         warm_reranker()
@@ -193,16 +233,33 @@ def rank(state: State):
 
 def explore(state: State):
     if state['request']['plan']['mode'] == 'fast' or not state['papers'] or state['usage']['api_calls'] >= settings.max_api_calls: return state
+    plan = state['request']['plan']
     refs = []
-    for p in state['papers'][:3]: refs.extend(p.get('references', [])[:6])
+    for p in state['papers'][:3]: refs.extend(p.get('references', [])[:8])
+    added = False
     try:
         rows, hit = providers.citation_neighbors(list(dict.fromkeys(refs)))
-        state['usage']['cache_hits' if hit else 'api_calls'] += 1
-        state['lists'].append(('citation neighbors of top-ranked papers', rows))
-        event(state['run_id'], 'citations', f'Explored {len(rows)} cited works; metadata constraints remain enforced')
-        rank(state)
+        if rows:
+            state['usage']['cache_hits' if hit else 'api_calls'] += 1
+            state['lists'].append(('backward citations of top-ranked papers', rows))
+            event(state['run_id'], 'citations', f'Backward snowballing: explored {len(rows)} cited foundations; filters remain enforced')
+            added = True
     except Exception as exc:
         state['usage']['api_calls'] += 1; state['warnings'].append(str(exc))
+    if state['usage']['api_calls'] < settings.max_api_calls:
+        seed_oa_ids = [a for p in state['papers'][:2] for a in [p['id'], *p.get('aliases', [])] if str(a).startswith('https://openalex.org/W')]
+        if seed_oa_ids:
+            try:
+                fwd_rows, hit = providers.citing_neighbors(list(dict.fromkeys(seed_oa_ids)), plan)
+                if fwd_rows:
+                    state['usage']['cache_hits' if hit else 'api_calls'] += 1
+                    state['lists'].append(('forward citations of top-ranked papers', fwd_rows))
+                    event(state['run_id'], 'citations', f'Forward snowballing: explored {len(fwd_rows)} high-impact citing works')
+                    added = True
+            except Exception as exc:
+                state['usage']['api_calls'] += 1; state['warnings'].append(str(exc))
+    if added:
+        rank(state)
     return state
 
 def assess(state: State):
@@ -256,10 +313,28 @@ def finish(state):
     papers = ranked[:30]
     alias_map = {alias: p['id'] for p in papers for alias in p.get('aliases', [p['id']])}
     edges = []
+    in_degree = defaultdict(int)
     for p in papers:
         for ref in p.get('references', []):
             if ref in alias_map and alias_map[ref] != p['id']:
                 edges.append({'source': p['id'], 'target': alias_map[ref]})
+                in_degree[alias_map[ref]] += 1
+    for p in papers:
+        channels = []
+        for prov in p.get('provenance', []):
+            if prov.startswith('arXiv:'): channels.append('arXiv')
+            elif prov.startswith('semantic:'): channels.append('OpenAlex semantic')
+            elif prov.startswith('keyword:'): channels.append('OpenAlex keyword')
+            elif 'backward citations' in prov or 'citation neighbors' in prov: channels.append('Backward citation')
+            elif 'forward citations' in prov: channels.append('Forward citation')
+            elif 'coverage repair' in prov: channels.append('Coverage repair')
+        p['why_ranked'] = {
+            'channels': list(dict.fromkeys(channels)),
+            'neural_score': p.get('neural_score'),
+            'rrf': round(p.get('rrf', 0.0), 4),
+            'in_pool_citations': in_degree.get(p['id'], 0),
+            'citations': p.get('citations'),
+        }
     result = {'papers': papers, 'usage': state['usage'], 'ranker': state['ranker'], 'gaps': state['gaps'],
               'repaired': state['repaired'], 'warnings': list(dict.fromkeys(state['warnings'])),
               'citation_edges': edges, 'evidence_basis': 'Title and abstract; no full text read',

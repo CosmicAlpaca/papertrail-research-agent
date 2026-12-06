@@ -54,7 +54,7 @@ def _complete(system: str, payload: dict) -> dict:
             if delay>0:time.sleep(delay)
             _last_request=time.monotonic()
             attempts += 1
-            with httpx.Client(timeout=35 if model==settings.llm_model and settings.llm_fallback_model else 65) as client:
+            with httpx.Client(timeout=65 if model==settings.llm_model and settings.llm_fallback_model else 85) as client:
                 response = client.post(settings.llm_base_url.rstrip('/') + '/chat/completions',
                     headers={'Authorization': 'Bearer ' + settings.llm_api_key},
                     json={'model': model, 'temperature': 0, 'max_completion_tokens': 8000,

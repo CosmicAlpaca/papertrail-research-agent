@@ -1,0 +1,803 @@
+{
+  "collection_id": "llm-methods",
+  "name": "LLM Adaptation, Retrieval & Alignment",
+  "arxiv_ids": [
+    "2106.09685",
+    "2005.11401",
+    "2305.18290"
+  ],
+  "elapsed_seconds": 96.5,
+  "graph": {
+    "kind": "graph",
+    "title": "Parameter-Efficient Adaptation, Retrieval-Augmentation, and Preference Optimization in Language Models",
+    "nodes": [
+      {
+        "id": "https://arxiv.org/abs/2106.09685",
+        "type": "paper",
+        "label": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "detail": "2021 · PDF excerpts",
+        "year": 2021,
+        "url": "https://arxiv.org/pdf/2106.09685",
+        "evidence": [],
+        "papers": [
+          "https://arxiv.org/abs/2106.09685"
+        ]
+      },
+      {
+        "id": "https://arxiv.org/abs/2005.11401",
+        "type": "paper",
+        "label": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "detail": "2020 · PDF excerpts",
+        "year": 2020,
+        "url": "https://arxiv.org/pdf/2005.11401",
+        "evidence": [],
+        "papers": [
+          "https://arxiv.org/abs/2005.11401"
+        ]
+      },
+      {
+        "id": "https://arxiv.org/abs/2305.18290",
+        "type": "paper",
+        "label": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "detail": "2023 · PDF excerpts",
+        "year": 2023,
+        "url": "https://arxiv.org/pdf/2305.18290",
+        "evidence": [],
+        "papers": [
+          "https://arxiv.org/abs/2305.18290"
+        ]
+      },
+      {
+        "id": "method:1",
+        "type": "method",
+        "label": "LoRA",
+        "detail": "Low-Rank Adaptation freezes pretrained model weights and injects trainable rank decomposition matrices into Transformer layers.",
+        "papers": [
+          "https://arxiv.org/abs/2106.09685"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "page-1",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": 1,
+            "section_role": "method",
+            "section_label": "Method",
+            "url": "https://arxiv.org/pdf/2106.09685#page=1",
+            "quote": "We propose Low-Rank Adaptation, or LoRA, which freezes the pretrained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture",
+            "context_before": "…particular tasks or domains. As we pre-train larger models, full fine-tuning, which retrains all model parameters, becomes less feasible. Using GPT-3 175B as an example – deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive. ",
+            "context_after": ", greatly reducing the number of trainable parameters for downstream tasks. Compared to GPT-3 175B fine-tuned with Adam, LoRA can reduce the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times. LoRA performs on-par or better than finetuning in…"
+          }
+        ]
+      },
+      {
+        "id": "dataset:2",
+        "type": "dataset",
+        "label": "GLUE",
+        "detail": "A multi-task benchmark and analysis platform for natural language understanding.",
+        "papers": [
+          "https://arxiv.org/abs/2106.09685"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "page-7",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": 7,
+            "section_role": "experiments",
+            "section_label": "Experiments",
+            "url": "https://arxiv.org/pdf/2106.09685#page=7",
+            "quote": "leaderboards such as the GLUE benchmark (Wang et al., 2019) in recent years",
+            "context_before": "…BASE /LARGE RoBERTa (Liu et al., 2019) optimized the pre-training recipe originally proposed in BERT (Devlin et al., 2019a) and boosted the latter’s task performance without introducing many more trainable parameters. While RoBERTa has been overtaken by much larger models on NLP ",
+            "context_after": ", it remains a competitive and popular pre-trained model for its size among practitioners. We take the pre-trained RoBERTa base (125M) and RoBERTa large (355M) from the HuggingFace Transformers library (Wolf et al., 2020) and evaluate the performance of different efficient adapta…"
+          }
+        ]
+      },
+      {
+        "id": "claim:3",
+        "type": "claim",
+        "label": "LoRA Inference Latency Claim",
+        "detail": "LoRA introduces no additional inference latency compared to a fully fine-tuned model by construction.",
+        "papers": [
+          "https://arxiv.org/abs/2106.09685"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "page-5",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": 5,
+            "section_role": "limitations",
+            "section_label": "Limitations",
+            "url": "https://arxiv.org/pdf/2106.09685#page=5",
+            "quote": "guarantees that we do not introduce any additional latency during inference compared to a fine-tuned model by construction.",
+            "context_before": "",
+            "context_after": " 4.2 A PPLYING LORA TO TRANSFORMER In principle, we can apply LoRA to any subset of weight matrices in a neural network to reduce the number of trainable parameters. In the Transformer architecture, there are four weight matrices in the self-attention module (Wq,Wk,Wv,Wo) and two…"
+          }
+        ]
+      },
+      {
+        "id": "limitation:4",
+        "type": "limitation",
+        "label": "Adapter Layer Inference Latency Limitation",
+        "detail": "Adapter layers introduce noticeable inference latency increases in online inference settings due to sequential processing.",
+        "papers": [
+          "https://arxiv.org/abs/2106.09685"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "page-3",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": 3,
+            "section_role": "limitations",
+            "section_label": "Limitations",
+            "url": "https://arxiv.org/pdf/2106.09685#page=3",
+            "quote": "we see a noticeable increase in latency when using adapters, even with a very small bottleneck dimension",
+            "context_before": "…er layers have to be processed sequentially. This makes a difference in the online inference setting where the batch size is typically as small as one. In a generic scenario without model parallelism, such as running inference on GPT-2 (Radford et al., b) medium on a single GPU, ",
+            "context_after": " (Table 1). This problem gets worse when we need to shard the model as done in Shoeybi et al. (2020); Lepikhin et al. (2020), because the additional depth requires more synchronous GPU operations such as AllReduce and Broadcast, unless we store the adapter parameters redundantly …"
+          }
+        ]
+      },
+      {
+        "id": "method:5",
+        "type": "method",
+        "label": "RAG",
+        "detail": "Retrieval-Augmented Generation combines pre-trained parametric memory (seq2seq) and non-parametric memory (dense vector index).",
+        "papers": [
+          "https://arxiv.org/abs/2005.11401"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-1",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 1,
+            "section_role": "abstract",
+            "section_label": "Abstract",
+            "url": "https://arxiv.org/pdf/2005.11401#page=1",
+            "quote": "We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) — models which combine pre-trained parametric and non-parametric memory for language generation.",
+            "context_before": "…Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pretrained models with a differentiable access mechanism to explicit non-parametric memory have so far been only investigated for extractive downstream tasks. ",
+            "context_after": " We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passag…"
+          }
+        ]
+      },
+      {
+        "id": "dataset:6",
+        "type": "dataset",
+        "label": "Natural Questions",
+        "detail": "An open-domain question answering dataset used to evaluate extractive and generative QA models.",
+        "papers": [
+          "https://arxiv.org/abs/2005.11401"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-2",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 2,
+            "section_role": "method",
+            "section_label": "Method",
+            "url": "https://arxiv.org/pdf/2005.11401#page=2",
+            "quote": "Our RAG models achieve state-of-the-art results on open Natural Questions [29]",
+            "context_before": "…s present without additional training. Our results highlight the benefits of combining parametric and non-parametric memory with generation for knowledge-intensive tasks—tasks that humans could not reasonably be expected to perform without access to an external knowledge source. ",
+            "context_after": ", WebQuestions [3] and CuratedTrec [2] and strongly outperform recent approaches that use specialised pre-training objectives on TriviaQA [24]. Despite these being extractive tasks, we find that unconstrained generation outperforms previous extractive approaches. For knowledge-in…"
+          }
+        ]
+      },
+      {
+        "id": "claim:7",
+        "type": "claim",
+        "label": "RAG Generation Factuality Claim",
+        "detail": "RAG models generate more specific, diverse, and factual language than parametric-only seq2seq baselines like BART.",
+        "papers": [
+          "https://arxiv.org/abs/2005.11401"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-1",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 1,
+            "section_role": "abstract",
+            "section_label": "Abstract",
+            "url": "https://arxiv.org/pdf/2005.11401#page=1",
+            "quote": "For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+            "context_before": "…ch can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledgeintensive NLP tasks and set the state of the art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. ",
+            "context_after": " 1 Introduction Pre-trained neural language models have been shown to learn a substantial amount of in-depth knowledge from data [47]. They can do so without any access to an external memory, as a parameterized implicit knowledge base [51, 52]. While this development is exciting,…"
+          }
+        ]
+      },
+      {
+        "id": "limitation:8",
+        "type": "limitation",
+        "label": "Document Encoder Update Cost Limitation",
+        "detail": "Updating the document encoder BERTd during training is costly as it requires the document index to be periodically updated.",
+        "papers": [
+          "https://arxiv.org/abs/2005.11401"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "section_role": "experiments",
+            "section_label": "Experiments",
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "Updating the document encoder BERTd during training is costly as it requires the document index to be periodically updated as REALM does during pre-training",
+            "context_before": "minimize the negative marginal log-likelihood of each target,∑j− logp(yj|xj) using stochastic gradient descent with Adam [28]. ",
+            "context_after": " [20]. We do not find this step necessary for strong performance, and keep the document encoder (and index) fixed, only fine-tuning the query encoder BERTq and the BART generator. 2.5 Decoding At test time, RAG-Sequence and RAG-Token require different ways to approximatearg maxyp…"
+          }
+        ]
+      },
+      {
+        "id": "method:9",
+        "type": "method",
+        "label": "DPO",
+        "detail": "Direct Preference Optimization directly optimizes language model policies from preferences using a classification objective without RL.",
+        "papers": [
+          "https://arxiv.org/abs/2305.18290"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2305.18290",
+            "passage_id": "page-1",
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "page": 1,
+            "section_role": "experiments",
+            "section_label": "Experiments",
+            "url": "https://arxiv.org/pdf/2305.18290#page=1",
+            "quote": "The resulting algorithm, which we call Direct Preference Optimization (DPO), is stable, performant, and computationally lightweight, eliminating the need for sampling from the LM during fine-tuning",
+            "context_before": "…fting too far from the original model. In this paper we introduce a new parameterization of the reward model in RLHF that enables extraction of the corresponding optimal policy in closed form, allowing us to solve the standard RLHF problem with only a simple classification loss. ",
+            "context_after": " or performing significant hyperparameter tuning. Our experiments show that DPO can fine-tune LMs to align with human preferences as well as or better than existing methods. Notably, fine-tuning with DPO exceeds PPO-based RLHF in ability to control sentiment of generations, and m…"
+          }
+        ]
+      },
+      {
+        "id": "claim:10",
+        "type": "claim",
+        "label": "DPO vs PPO Frontier Claim",
+        "detail": "DPO produces the most efficient reward-KL frontier, achieving higher reward and lower KL than PPO.",
+        "papers": [
+          "https://arxiv.org/abs/2305.18290"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2305.18290",
+            "passage_id": "page-8",
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "page": 8,
+            "section_role": "experiments",
+            "section_label": "Experiments",
+            "url": "https://arxiv.org/pdf/2305.18290#page=8",
+            "quote": "We find that DPO produces by far the most efficient frontier, achieving the highest reward while still achieving low KL.",
+            "context_before": "…his sweep includes 22 runs in total. After each 100 training steps until convergence, we evaluate each policy on a set of test prompts, computing the average reward under the true reward function as well as the average sequence-level KL3 with the reference policy KL (π || πref). ",
+            "context_after": " This result is particularly notable for multiple reasons. First, DPO and PPO optimize the same objective, but DPO is notably more efficient; 3That is, the sum of the per-timestep KL-divergences. 8"
+          }
+        ]
+      },
+      {
+        "id": "limitation:11",
+        "type": "limitation",
+        "label": "RLHF Pipeline Complexity Limitation",
+        "detail": "Existing RLHF methods involve complex and unstable procedures of fitting reward models and using reinforcement learning.",
+        "papers": [
+          "https://arxiv.org/abs/2305.18290"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2305.18290",
+            "passage_id": "page-1",
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "page": 1,
+            "section_role": "experiments",
+            "section_label": "Experiments",
+            "url": "https://arxiv.org/pdf/2305.18290#page=1",
+            "quote": "However, RLHF is a complex and often unstable procedure, first fitting a reward model that reflects the human preferences, and then fine-tuning the large unsupervised LM using reinforcement learning",
+            "context_before": "…nsupervised nature of their training. Existing methods for gaining such steerability collect human labels of the relative quality of model generations and fine-tune the unsupervised LM to align with these preferences, often with reinforcement learning from human feedback (RLHF). ",
+            "context_after": " to maximize this estimated reward without drifting too far from the original model. In this paper we introduce a new parameterization of the reward model in RLHF that enables extraction of the corresponding optimal policy in closed form, allowing us to solve the standard RLHF pr…"
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge-1",
+        "source": "https://arxiv.org/abs/2106.09685",
+        "target": "method:1",
+        "relation": "PROPOSES",
+        "metric": "",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "page-1",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": 1,
+            "section_role": "method",
+            "section_label": "Method",
+            "url": "https://arxiv.org/pdf/2106.09685#page=1",
+            "quote": "We propose Low-Rank Adaptation, or LoRA, which freezes the pretrained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture",
+            "context_before": "…particular tasks or domains. As we pre-train larger models, full fine-tuning, which retrains all model parameters, becomes less feasible. Using GPT-3 175B as an example – deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive. ",
+            "context_after": ", greatly reducing the number of trainable parameters for downstream tasks. Compared to GPT-3 175B fine-tuned with Adam, LoRA can reduce the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times. LoRA performs on-par or better than finetuning in…"
+          }
+        ]
+      },
+      {
+        "id": "edge-2",
+        "source": "https://arxiv.org/abs/2106.09685",
+        "target": "dataset:2",
+        "relation": "EVALUATES_ON",
+        "metric": "",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "page-7",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": 7,
+            "section_role": "experiments",
+            "section_label": "Experiments",
+            "url": "https://arxiv.org/pdf/2106.09685#page=7",
+            "quote": "evaluate the performance of different efficient adaptation approaches on tasks from the GLUE benchmark.",
+            "context_before": "…the GLUE benchmark (Wang et al., 2019) in recent years, it remains a competitive and popular pre-trained model for its size among practitioners. We take the pre-trained RoBERTa base (125M) and RoBERTa large (355M) from the HuggingFace Transformers library (Wolf et al., 2020) and ",
+            "context_after": " We also replicate Houlsby et al. (2019) and Pfeiffer et al. (2021) according to their setup. To ensure a fair comparison, we make two crucial changes to how we evaluate LoRA when comparing with adapters. First, we use the same batch size for all tasks and use a sequence length o…"
+          }
+        ]
+      },
+      {
+        "id": "edge-3",
+        "source": "https://arxiv.org/abs/2106.09685",
+        "target": "claim:3",
+        "relation": "REPORTS_CLAIM",
+        "metric": "",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "page-5",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": 5,
+            "section_role": "limitations",
+            "section_label": "Limitations",
+            "url": "https://arxiv.org/pdf/2106.09685#page=5",
+            "quote": "guarantees that we do not introduce any additional latency during inference compared to a fine-tuned model by construction.",
+            "context_before": "",
+            "context_after": " 4.2 A PPLYING LORA TO TRANSFORMER In principle, we can apply LoRA to any subset of weight matrices in a neural network to reduce the number of trainable parameters. In the Transformer architecture, there are four weight matrices in the self-attention module (Wq,Wk,Wv,Wo) and two…"
+          }
+        ]
+      },
+      {
+        "id": "edge-4",
+        "source": "https://arxiv.org/abs/2106.09685",
+        "target": "limitation:4",
+        "relation": "HAS_LIMITATION",
+        "metric": "",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "page-3",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": 3,
+            "section_role": "limitations",
+            "section_label": "Limitations",
+            "url": "https://arxiv.org/pdf/2106.09685#page=3",
+            "quote": "we see a noticeable increase in latency when using adapters, even with a very small bottleneck dimension",
+            "context_before": "…er layers have to be processed sequentially. This makes a difference in the online inference setting where the batch size is typically as small as one. In a generic scenario without model parallelism, such as running inference on GPT-2 (Radford et al., b) medium on a single GPU, ",
+            "context_after": " (Table 1). This problem gets worse when we need to shard the model as done in Shoeybi et al. (2020); Lepikhin et al. (2020), because the additional depth requires more synchronous GPU operations such as AllReduce and Broadcast, unless we store the adapter parameters redundantly …"
+          }
+        ]
+      },
+      {
+        "id": "edge-5",
+        "source": "https://arxiv.org/abs/2005.11401",
+        "target": "method:5",
+        "relation": "PROPOSES",
+        "metric": "",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-1",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 1,
+            "section_role": "abstract",
+            "section_label": "Abstract",
+            "url": "https://arxiv.org/pdf/2005.11401#page=1",
+            "quote": "We explore a general-purpose fine-tuning recipe for retrieval-augmented generation (RAG) — models which combine pre-trained parametric and non-parametric memory for language generation.",
+            "context_before": "…Additionally, providing provenance for their decisions and updating their world knowledge remain open research problems. Pretrained models with a differentiable access mechanism to explicit non-parametric memory have so far been only investigated for extractive downstream tasks. ",
+            "context_after": " We introduce RAG models where the parametric memory is a pre-trained seq2seq model and the non-parametric memory is a dense vector index of Wikipedia, accessed with a pre-trained neural retriever. We compare two RAG formulations, one which conditions on the same retrieved passag…"
+          }
+        ]
+      },
+      {
+        "id": "edge-6",
+        "source": "https://arxiv.org/abs/2005.11401",
+        "target": "dataset:6",
+        "relation": "EVALUATES_ON",
+        "metric": "44.5 EM (RAG-Seq)",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-2",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 2,
+            "section_role": "method",
+            "section_label": "Method",
+            "url": "https://arxiv.org/pdf/2005.11401#page=2",
+            "quote": "Our RAG models achieve state-of-the-art results on open Natural Questions [29]",
+            "context_before": "…s present without additional training. Our results highlight the benefits of combining parametric and non-parametric memory with generation for knowledge-intensive tasks—tasks that humans could not reasonably be expected to perform without access to an external knowledge source. ",
+            "context_after": ", WebQuestions [3] and CuratedTrec [2] and strongly outperform recent approaches that use specialised pre-training objectives on TriviaQA [24]. Despite these being extractive tasks, we find that unconstrained generation outperforms previous extractive approaches. For knowledge-in…"
+          }
+        ]
+      },
+      {
+        "id": "edge-7",
+        "source": "https://arxiv.org/abs/2005.11401",
+        "target": "claim:7",
+        "relation": "REPORTS_CLAIM",
+        "metric": "",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-1",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 1,
+            "section_role": "abstract",
+            "section_label": "Abstract",
+            "url": "https://arxiv.org/pdf/2005.11401#page=1",
+            "quote": "For language generation tasks, we find that RAG models generate more specific, diverse and factual language than a state-of-the-art parametric-only seq2seq baseline.",
+            "context_before": "…ch can use different passages per token. We fine-tune and evaluate our models on a wide range of knowledgeintensive NLP tasks and set the state of the art on three open domain QA tasks, outperforming parametric seq2seq models and task-specific retrieve-and-extract architectures. ",
+            "context_after": " 1 Introduction Pre-trained neural language models have been shown to learn a substantial amount of in-depth knowledge from data [47]. They can do so without any access to an external memory, as a parameterized implicit knowledge base [51, 52]. While this development is exciting,…"
+          }
+        ]
+      },
+      {
+        "id": "edge-8",
+        "source": "https://arxiv.org/abs/2005.11401",
+        "target": "limitation:8",
+        "relation": "HAS_LIMITATION",
+        "metric": "",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "section_role": "experiments",
+            "section_label": "Experiments",
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "Updating the document encoder BERTd during training is costly as it requires the document index to be periodically updated as REALM does during pre-training",
+            "context_before": "minimize the negative marginal log-likelihood of each target,∑j− logp(yj|xj) using stochastic gradient descent with Adam [28]. ",
+            "context_after": " [20]. We do not find this step necessary for strong performance, and keep the document encoder (and index) fixed, only fine-tuning the query encoder BERTq and the BART generator. 2.5 Decoding At test time, RAG-Sequence and RAG-Token require different ways to approximatearg maxyp…"
+          }
+        ]
+      },
+      {
+        "id": "edge-9",
+        "source": "https://arxiv.org/abs/2305.18290",
+        "target": "method:9",
+        "relation": "PROPOSES",
+        "metric": "",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2305.18290",
+            "passage_id": "page-1",
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "page": 1,
+            "section_role": "experiments",
+            "section_label": "Experiments",
+            "url": "https://arxiv.org/pdf/2305.18290#page=1",
+            "quote": "The resulting algorithm, which we call Direct Preference Optimization (DPO), is stable, performant, and computationally lightweight, eliminating the need for sampling from the LM during fine-tuning",
+            "context_before": "…fting too far from the original model. In this paper we introduce a new parameterization of the reward model in RLHF that enables extraction of the corresponding optimal policy in closed form, allowing us to solve the standard RLHF problem with only a simple classification loss. ",
+            "context_after": " or performing significant hyperparameter tuning. Our experiments show that DPO can fine-tune LMs to align with human preferences as well as or better than existing methods. Notably, fine-tuning with DPO exceeds PPO-based RLHF in ability to control sentiment of generations, and m…"
+          }
+        ]
+      },
+      {
+        "id": "edge-10",
+        "source": "https://arxiv.org/abs/2305.18290",
+        "target": "claim:10",
+        "relation": "REPORTS_CLAIM",
+        "metric": "",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2305.18290",
+            "passage_id": "page-8",
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "page": 8,
+            "section_role": "experiments",
+            "section_label": "Experiments",
+            "url": "https://arxiv.org/pdf/2305.18290#page=8",
+            "quote": "We find that DPO produces by far the most efficient frontier, achieving the highest reward while still achieving low KL.",
+            "context_before": "…his sweep includes 22 runs in total. After each 100 training steps until convergence, we evaluate each policy on a set of test prompts, computing the average reward under the true reward function as well as the average sequence-level KL3 with the reference policy KL (π || πref). ",
+            "context_after": " This result is particularly notable for multiple reasons. First, DPO and PPO optimize the same objective, but DPO is notably more efficient; 3That is, the sum of the per-timestep KL-divergences. 8"
+          }
+        ]
+      },
+      {
+        "id": "edge-11",
+        "source": "https://arxiv.org/abs/2305.18290",
+        "target": "limitation:11",
+        "relation": "HAS_LIMITATION",
+        "metric": "",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2305.18290",
+            "passage_id": "page-1",
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "page": 1,
+            "section_role": "experiments",
+            "section_label": "Experiments",
+            "url": "https://arxiv.org/pdf/2305.18290#page=1",
+            "quote": "However, RLHF is a complex and often unstable procedure, first fitting a reward model that reflects the human preferences, and then fine-tuning the large unsupervised LM using reinforcement learning",
+            "context_before": "…nsupervised nature of their training. Existing methods for gaining such steerability collect human labels of the relative quality of model generations and fine-tune the unsupervised LM to align with these preferences, often with reinforcement learning from human feedback (RLHF). ",
+            "context_after": " to maximize this estimated reward without drifting too far from the original model. In this paper we introduce a new parameterization of the reward model in RLHF that enables extraction of the corresponding optimal policy in closed form, allowing us to solve the standard RLHF pr…"
+          }
+        ]
+      }
+    ],
+    "conflicts": [],
+    "agreements": [],
+    "gap_matrix": [
+      {
+        "method_id": "method:1",
+        "method_label": "LoRA",
+        "cells": [
+          {
+            "dataset_id": "dataset:2",
+            "dataset_label": "GLUE",
+            "status": "evaluated",
+            "metric": "Evaluated",
+            "page": 7
+          },
+          {
+            "dataset_id": "dataset:6",
+            "dataset_label": "Natural Questions",
+            "status": "untested",
+            "metric": "",
+            "page": null
+          }
+        ]
+      },
+      {
+        "method_id": "method:5",
+        "method_label": "RAG",
+        "cells": [
+          {
+            "dataset_id": "dataset:2",
+            "dataset_label": "GLUE",
+            "status": "untested",
+            "metric": "",
+            "page": null
+          },
+          {
+            "dataset_id": "dataset:6",
+            "dataset_label": "Natural Questions",
+            "status": "evaluated",
+            "metric": "44.5 EM (RAG-Seq)",
+            "page": 2
+          }
+        ]
+      },
+      {
+        "method_id": "method:9",
+        "method_label": "DPO",
+        "cells": [
+          {
+            "dataset_id": "dataset:2",
+            "dataset_label": "GLUE",
+            "status": "untested",
+            "metric": "",
+            "page": null
+          },
+          {
+            "dataset_id": "dataset:6",
+            "dataset_label": "Natural Questions",
+            "status": "untested",
+            "metric": "",
+            "page": null
+          }
+        ]
+      }
+    ],
+    "datasets": [
+      {
+        "id": "dataset:2",
+        "label": "GLUE"
+      },
+      {
+        "id": "dataset:6",
+        "label": "Natural Questions"
+      }
+    ],
+    "untested_gaps": [
+      {
+        "method": "LoRA",
+        "dataset": "Natural Questions",
+        "suggested_query": "Find papers evaluating LoRA on Natural Questions"
+      },
+      {
+        "method": "RAG",
+        "dataset": "GLUE",
+        "suggested_query": "Find papers evaluating RAG on GLUE"
+      },
+      {
+        "method": "DPO",
+        "dataset": "GLUE",
+        "suggested_query": "Find papers evaluating DPO on GLUE"
+      },
+      {
+        "method": "DPO",
+        "dataset": "Natural Questions",
+        "suggested_query": "Find papers evaluating DPO on Natural Questions"
+      }
+    ],
+    "limitations": [
+      {
+        "id": "limitation:4",
+        "type": "limitation",
+        "label": "Adapter Layer Inference Latency Limitation",
+        "detail": "Adapter layers introduce noticeable inference latency increases in online inference settings due to sequential processing.",
+        "papers": [
+          "https://arxiv.org/abs/2106.09685"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2106.09685",
+            "passage_id": "page-3",
+            "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+            "page": 3,
+            "section_role": "limitations",
+            "section_label": "Limitations",
+            "url": "https://arxiv.org/pdf/2106.09685#page=3",
+            "quote": "we see a noticeable increase in latency when using adapters, even with a very small bottleneck dimension",
+            "context_before": "…er layers have to be processed sequentially. This makes a difference in the online inference setting where the batch size is typically as small as one. In a generic scenario without model parallelism, such as running inference on GPT-2 (Radford et al., b) medium on a single GPU, ",
+            "context_after": " (Table 1). This problem gets worse when we need to shard the model as done in Shoeybi et al. (2020); Lepikhin et al. (2020), because the additional depth requires more synchronous GPU operations such as AllReduce and Broadcast, unless we store the adapter parameters redundantly …"
+          }
+        ]
+      },
+      {
+        "id": "limitation:8",
+        "type": "limitation",
+        "label": "Document Encoder Update Cost Limitation",
+        "detail": "Updating the document encoder BERTd during training is costly as it requires the document index to be periodically updated.",
+        "papers": [
+          "https://arxiv.org/abs/2005.11401"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2005.11401",
+            "passage_id": "page-4",
+            "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+            "page": 4,
+            "section_role": "experiments",
+            "section_label": "Experiments",
+            "url": "https://arxiv.org/pdf/2005.11401#page=4",
+            "quote": "Updating the document encoder BERTd during training is costly as it requires the document index to be periodically updated as REALM does during pre-training",
+            "context_before": "minimize the negative marginal log-likelihood of each target,∑j− logp(yj|xj) using stochastic gradient descent with Adam [28]. ",
+            "context_after": " [20]. We do not find this step necessary for strong performance, and keep the document encoder (and index) fixed, only fine-tuning the query encoder BERTq and the BART generator. 2.5 Decoding At test time, RAG-Sequence and RAG-Token require different ways to approximatearg maxyp…"
+          }
+        ]
+      },
+      {
+        "id": "limitation:11",
+        "type": "limitation",
+        "label": "RLHF Pipeline Complexity Limitation",
+        "detail": "Existing RLHF methods involve complex and unstable procedures of fitting reward models and using reinforcement learning.",
+        "papers": [
+          "https://arxiv.org/abs/2305.18290"
+        ],
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2305.18290",
+            "passage_id": "page-1",
+            "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+            "page": 1,
+            "section_role": "experiments",
+            "section_label": "Experiments",
+            "url": "https://arxiv.org/pdf/2305.18290#page=1",
+            "quote": "However, RLHF is a complex and often unstable procedure, first fitting a reward model that reflects the human preferences, and then fine-tuning the large unsupervised LM using reinforcement learning",
+            "context_before": "…nsupervised nature of their training. Existing methods for gaining such steerability collect human labels of the relative quality of model generations and fine-tune the unsupervised LM to align with these preferences, often with reinforcement learning from human feedback (RLHF). ",
+            "context_after": " to maximize this estimated reward without drifting too far from the original model. In this paper we introduce a new parameterization of the reward model in RLHF that enables extraction of the corresponding optimal policy in closed form, allowing us to solve the standard RLHF pr…"
+          }
+        ]
+      }
+    ],
+    "grounding_stats": {
+      "proposed_entities": 12,
+      "verified_entities": 11,
+      "dropped_entities": 1,
+      "proposed_edges": 12,
+      "verified_edges": 11,
+      "dropped_edges": 1,
+      "proposed_links": 0,
+      "verified_links": 0,
+      "dropped_links": 0
+    },
+    "mermaid": "flowchart LR\n  N1[\"Paper: LoRA: Low-Rank Adaptation of Large Language Mode\"]\n  N2[\"Paper: Retrieval-Augmented Generation for Knowledge-Int\"]\n  N3[\"Paper: Direct Preference Optimization: Your Language Mo\"]\n  N4([\"Method: LoRA\"])\n  N5[(\"Dataset: GLUE\")]\n  N6[\"Claim: LoRA Inference Latency Claim\"]\n  N7{\"Limit: Adapter Layer Inference Latency Limitation\"}\n  N8([\"Method: RAG\"])\n  N9[(\"Dataset: Natural Questions\")]\n  N10[\"Claim: RAG Generation Factuality Claim\"]\n  N11{\"Limit: Document Encoder Update Cost Limitation\"}\n  N12([\"Method: DPO\"])\n  N13[\"Claim: DPO vs PPO Frontier Claim\"]\n  N14{\"Limit: RLHF Pipeline Complexity Limitation\"}\n  N1 -->|PROPOSES| N4\n  N1 -->|EVALUATES ON| N5\n  N1 -->|REPORTS CLAIM| N6\n  N1 -->|HAS LIMITATION| N7\n  N2 -->|PROPOSES| N8\n  N2 -->|EVALUATES ON| N9\n  N2 -->|REPORTS CLAIM| N10\n  N2 -->|HAS LIMITATION| N11\n  N3 -->|PROPOSES| N12\n  N3 -->|REPORTS CLAIM| N13\n  N3 -->|HAS LIMITATION| N14",
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/2106.09685",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "url": "https://arxiv.org/abs/2106.09685",
+        "pdf_url": "https://arxiv.org/pdf/2106.09685",
+        "basis": "PDF excerpts",
+        "pages_total": 26,
+        "pages_read": 26,
+        "skipped_pages": [],
+        "tables_detected": 0,
+        "context_pages": [
+          1,
+          3,
+          5,
+          7,
+          8,
+          9,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          24
+        ]
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "url": "https://arxiv.org/abs/2005.11401",
+        "pdf_url": "https://arxiv.org/pdf/2005.11401",
+        "basis": "PDF excerpts",
+        "pages_total": 19,
+        "pages_read": 19,
+        "skipped_pages": [],
+        "tables_detected": 0,
+        "context_pages": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          9,
+          10,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2305.18290",
+        "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+        "url": "https://arxiv.org/abs/2305.18290",
+        "pdf_url": "https://arxiv.org/pdf/2305.18290",
+        "basis": "PDF excerpts",
+        "pages_total": 27,
+        "pages_read": 27,
+        "skipped_pages": [],
+        "tables_detected": 0,
+        "context_pages": [
+          1,
+          2,
+          3,
+          5,
+          7,
+          8,
+          9,
+          10,
+          14,
+          15,
+          20,
+          24,
+          27
+        ]
+      }
+    ],
+    "model": "gemini-2.5-flash",
+    "sections": [],
+    "citation_check": "Every graph node, edge, and cross-paper conflict requires a verified verbatim source quote."
+  }
+}

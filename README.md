@@ -1,22 +1,18 @@
-# PaperTrail
+# PaperTrail 2.0
 
-Search arXiv and OpenAlex, then read and compare papers with page-cited AI analysis. A local int8 GTE ModernBERT reranker selects relevant papers; a hosted model explains methods, evaluation results and limitations from available PDF text. The interface offers accessible day and night themes with a white/blue and navy/blue palette.
+Search arXiv and OpenAlex with bidirectional citation snowballing, then audit full-text PDFs with **two-stage adversarial entailment verification**, map claims, conflicts and research gaps in a **provenance-backed Research Evidence Graph**, and ask page-cited questions in **Ask Papers**. A pinned local CPU int8 GTE ModernBERT ONNX cross-encoder handles candidate reranking, neural PDF page selection, and counter-evidence passage retrieval; a hosted Gemini model handles planning, entailment critique, Q&A, and graph extraction. Accessible Day (white/blue) and Night (navy/blue) themes.
 
 **Live app:** https://papertrail-production-da48fd85.up.railway.app
 
-[Watch the silent feature tour](docs/PaperTrail-Feature-Tour.mp4) · [Current research report](docs/PaperTrail-Research-Report.pdf) · [Speaking script](docs/PaperTrail-Presentation-Script.txt) · [Historical pilot report](docs/archive/PaperTrail-Pilot-2026-11-25.pdf)
+[Watch the 5-minute narrated live navigation demo](docs/PaperTrail-Feature-Tour.mp4) · [Final research report (8 pages + refs)](docs/PaperTrail-Research-Report.pdf) · [Historical pilot report](docs/archive/PaperTrail-Pilot-2026-11-25.pdf)
 
-## What works
+## What works in PaperTrail 2.0
 
-- Review/edit LLM-generated queries, inclusion criteria, publication years, and access filters before searching.
-- arXiv search plus OpenAlex keyword + native semantic search; DOI/title deduplication; reciprocal-rank fusion; real local neural reranking.
-- A bounded LangGraph workflow with citation exploration and one criterion-driven repair round when evidence coverage is incomplete.
-- Per-paper criterion ledger: supported, contradicted, or uncertain. Non-uncertain judgments require an exact source quote found independently in the supplied metadata.
-- Criteria-first results, source quotation inspector, actual reference links, discovery trace, and JSON/CSV/BibTeX exports.
-- Select up to four papers for saved analyses: plain-English explanations, method comparisons, datasets, results and limitations. Each finding needs a checked source quote and an actual PDF page or an abstract reference.
-- A page-grounded eligibility audit compares original abstract checks with PDF evidence, preserves counter-evidence and uncertainty, and exports saved decision notes.
-- An explicit **Search goal** control separates specific-paper anchoring from topical discovery. Automatic intent switching was tested and rejected after a frozen extension regression.
-- Separate workspaces, private PDF storage, saved analyses, durable PostgreSQL in production and SQLite locally. Settings provide day/night mode and an optional private access-file transfer.
+- **Bidirectional citation snowballing & transparent discovery:** arXiv Atom + OpenAlex keyword & semantic search, DOI/title deduplication, RRF, pinned local CPU GTE-ModernBERT reranking, **backward & forward citation expansion**, Why-Ranked provenance pills, explicit **Search Goal** (`Explore a topic` / `Find a specific paper`) on the main search bar, and a **Compare Table** view alongside paper cards.
+- **Layout-aware neural PDF reading:** PyMuPDF extraction (with pypdf fallback) detecting section roles (`Abstract`, `Related Work`, `Method`, `Experiments`, `Limitations`, `References`) and tables, paired with local CPU GTE-ModernBERT ONNX passage selection (**8/10 vs 3/10** tight-budget gold-page recall at zero extra LLM cost).
+- **Two-stage adversarial entailment & counter-evidence audit:** Stage-1 full-text PDF checks + Stage-2 isolated entailment critic inspecting surrounding paragraph context, Related Work misattribution cues, and a cross-encoder-retrieved counter-passage. Evaluated on 30 multi-domain checks across 6 papers (**29/30 vs 21/30** abstract-only, +26.7 pp) and a 12-case adversarial verbatim-quote stress test (**12/12 vs 6/12** quote-only, 0 false accepts).
+- **Provenance-backed Research Evidence Graph:** Extracts typed `Paper`, `Method`, `Dataset`, `Claim`, and `Limitation` nodes with deterministic ungrounded pruning, an interactive **Conflict Radar** (verified opposing quotes from both papers), a **Method × Dataset Coverage & Gap Matrix** with one-click follow-up search, and Graph JSON / Mermaid export.
+- **Ask Papers (live grounded Q&A) & complete PDF lifecycle:** Live full-PDF or abstract Q&A with highlighted quote context, private PDF upload (up to 20 PDFs / 20 MB each), storage quota meter, table/coverage counts, workspace-scoped `DELETE /api/documents/{id}`, and BibTeX / CSV / JSON exports.
 
 Analysis reads bounded excerpts from available **arXiv PDFs**, with page citations. Other papers use explicitly labelled abstracts. Source matching checks attribution, not logical entailment. Private text-based PDFs can be uploaded to the workspace (20 MB each, up to 20 stored PDFs); select up to four for analysis. Image-only scans require external OCR. No overall superiority over Google Scholar or Asta is claimed. The pilot findings and comparison limitations are documented under `docs/` and `evaluation/`.
 
@@ -125,19 +121,19 @@ Inspired by the user's original Automated-Literature-Review-with-Multi-Agent-AI 
 
 Primary API documentation: https://info.arxiv.org/help/api/user-manual.html ; https://info.arxiv.org/help/api/tou.html . The archived November pilot describes the earlier implementation. The current six-page report and `evaluation/december/` preserve new cross-system observations, a frozen official LitSearch extension, a paired abstract/PDF audit study, and a rejected automatic-ranking experiment. These small studies do not establish overall superiority over Scholar or Asta.
 
-## December 5 review and reproduction
+## December 6 (v2) review and reproduction
 
-The supplied brief was rechecked criterion by criterion; see `docs/acceptance-review.md`. The updated report has six main pages plus references. The silent MP4 is five minutes; the separate speaking script follows its timestamps.
+All December 5 baselines remain preserved unmodified under `evaluation/december/`. PaperTrail 2.0 multi-domain, adversarial stress-test, Research Evidence Graph, and neural passage-selection evaluations live under `evaluation/v2/`.
 
 ```powershell
 python -m pytest -q
 python -m evaluation.december_metrics
 python -m evaluation.december_metrics --extension
 python -m evaluation.ranking_policy_replay
-# Fresh API/inference runs require your own keys and a running local API:
-python -m evaluation.run_december
-python -m evaluation.run_december --extension
-python -m evaluation.run_audit_study
+# PaperTrail 2.0 evaluations (require user-owned keys in private .env for fresh runs):
+python -m evaluation.v2.run_v2_suite
+python -m evaluation.v2.run_adversarial_stress
+python docs/build_submission.py
 ```
 
 Frozen search outputs are preserved and runners skip existing files. To obtain genuinely new runs, copy the protocol and runner to a separate evaluation directory; do not overwrite first observations. All Scholar/Asta observations were collected through their visible UIs. Scholar receives expert keyword queries and explicit year controls. The official extension includes one empty gold title: that task remains in the observations but is excluded from every system's exact-title metric denominator. No independent human relevance study or human time-saving study is claimed.

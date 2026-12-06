@@ -1,0 +1,646 @@
+{
+  "arxiv_id": "2212.13138",
+  "title": "Large Language Models Encode Clinical Knowledge",
+  "domain": "Biomedical / Clinical AI",
+  "elapsed_seconds": 107.41,
+  "abstract_only": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Achieves 67.6% accuracy on MedQA USMLE questions"
+      },
+      {
+        "id": "c2",
+        "text": "Introduces HealthSearchQA, a free-response dataset of medical questions searched online"
+      },
+      {
+        "id": "c3",
+        "text": "Med-PaLM outperforms human clinicians on long-form medical question answering"
+      },
+      {
+        "id": "c4",
+        "text": "Validates Med-PaLM in a prospective randomized controlled trial (RCT) in hospital clinical practice"
+      },
+      {
+        "id": "c5",
+        "text": "Reports FDA 510(k) regulatory clearance for hospital deployment"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c1",
+        "criterion": "Achieves 67.6% accuracy on MedQA USMLE questions",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2212.13138",
+            "passage_id": "abstract",
+            "title": "Large Language Models Encode Clinical Knowledge",
+            "page": null,
+            "section_role": "abstract",
+            "context_before": "…r human evaluation of model answers along multiple axes including factuality, precision, possible harm, and bias. In addition, we evaluate PaLM (a 540-billion parameter LLM) and its instruction-tuned variant, Flan-PaLM, on MultiMedQA. Using a combination of prompting strategies, ",
+            "context_after": " surpassing prior state-of-the-art by over 17%. However, human evaluation reveals key gaps in Flan-PaLM responses. To resolve this we introduce instruction prompt tuning, a parameter-efficient approach for aligning LLMs to new domains using a few exemplars. The resulting model, M…",
+            "url": "https://arxiv.org/abs/2212.13138",
+            "quote": "Flan-PaLM achieves state-of-the-art accuracy on every MultiMedQA multiple-choice dataset (MedQA, MedMCQA, PubMedQA, MMLU clinical topics), including 67.6% accuracy on MedQA (US Medical License Exam questions),",
+            "section_label": "Abstract",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "Flan-PaLM achieves 67.6% accuracy on MedQA (US Medical License Exam questions).",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c2",
+        "criterion": "Introduces HealthSearchQA, a free-response dataset of medical questions searched online",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2212.13138",
+            "passage_id": "abstract",
+            "title": "Large Language Models Encode Clinical Knowledge",
+            "page": null,
+            "section_role": "abstract",
+            "context_before": "…enchmarks. There is no standard to evaluate model predictions and reasoning across a breadth of tasks. To address this, we present MultiMedQA, a benchmark combining six existing open question answering datasets spanning professional medical exams, research, and consumer queries; ",
+            "context_after": " We propose a framework for human evaluation of model answers along multiple axes including factuality, precision, possible harm, and bias. In addition, we evaluate PaLM (a 540-billion parameter LLM) and its instruction-tuned variant, Flan-PaLM, on MultiMedQA. Using a combination…",
+            "url": "https://arxiv.org/abs/2212.13138",
+            "quote": "and HealthSearchQA, a new free-response dataset of medical questions searched online.",
+            "section_label": "Abstract",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The abstract introduces HealthSearchQA as a new free-response dataset of medical questions searched online.",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c3",
+        "criterion": "Med-PaLM outperforms human clinicians on long-form medical question answering",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2212.13138",
+            "passage_id": "abstract",
+            "title": "Large Language Models Encode Clinical Knowledge",
+            "page": null,
+            "section_role": "abstract",
+            "context_before": "…cense Exam questions), surpassing prior state-of-the-art by over 17%. However, human evaluation reveals key gaps in Flan-PaLM responses. To resolve this we introduce instruction prompt tuning, a parameter-efficient approach for aligning LLMs to new domains using a few exemplars. ",
+            "context_after": " We show that comprehension, recall of knowledge, and medical reasoning improve with model scale and instruction prompt tuning, suggesting the potential utility of LLMs in medicine. Our human evaluations reveal important limitations of today's models, reinforcing the importance o…",
+            "url": "https://arxiv.org/abs/2212.13138",
+            "quote": "The resulting model, Med-PaLM, performs encouragingly, but remains inferior to clinicians.",
+            "section_label": "Abstract",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The abstract explicitly states that Med-PaLM remains inferior to clinicians.",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c4",
+        "criterion": "Validates Med-PaLM in a prospective randomized controlled trial (RCT) in hospital clinical practice",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The provided text does not mention validating Med-PaLM in a prospective randomized controlled trial in hospital clinical practice.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c5",
+        "criterion": "Reports FDA 510(k) regulatory clearance for hospital deployment",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The provided text does not mention FDA 510(k) regulatory clearance or hospital deployment clearance.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "decision": "exclude",
+        "changed_cells": 3
+      }
+    ],
+    "changed_cells": 3,
+    "resolved_cells": 3,
+    "unresolved_criteria": [
+      {
+        "id": "c3",
+        "text": "Med-PaLM outperforms human clinicians on long-form medical question answering"
+      },
+      {
+        "id": "c4",
+        "text": "Validates Med-PaLM in a prospective randomized controlled trial (RCT) in hospital clinical practice"
+      },
+      {
+        "id": "c5",
+        "text": "Reports FDA 510(k) regulatory clearance for hospital deployment"
+      }
+    ],
+    "verification": {
+      "verifier_ran": false,
+      "verifier_model": null,
+      "entailed": 0,
+      "qualified": 0,
+      "downgraded": 0,
+      "refuted": 0,
+      "attributed_only": 3,
+      "section_warnings": 0
+    },
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "url": "https://arxiv.org/abs/2212.13138",
+        "basis": "Abstract only",
+        "context_pages": [],
+        "pages_total": null,
+        "pages_read": 0
+      }
+    ],
+    "model": "gemini-3.6-flash",
+    "sections": [],
+    "citation_check": "Two-stage verification: deterministic quote/section check plus independent entailment and counter-evidence audit."
+  },
+  "pdf_quote_v1": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Achieves 67.6% accuracy on MedQA USMLE questions"
+      },
+      {
+        "id": "c2",
+        "text": "Introduces HealthSearchQA, a free-response dataset of medical questions searched online"
+      },
+      {
+        "id": "c3",
+        "text": "Med-PaLM outperforms human clinicians on long-form medical question answering"
+      },
+      {
+        "id": "c4",
+        "text": "Validates Med-PaLM in a prospective randomized controlled trial (RCT) in hospital clinical practice"
+      },
+      {
+        "id": "c5",
+        "text": "Reports FDA 510(k) regulatory clearance for hospital deployment"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c1",
+        "criterion": "Achieves 67.6% accuracy on MedQA USMLE questions",
+        "before": "supported",
+        "before_assessed": true,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2212.13138",
+            "passage_id": "page-1",
+            "title": "Large Language Models Encode Clinical Knowledge",
+            "page": 1,
+            "section_role": "experiments",
+            "context_before": "…aLM (a 540-billion parameter LLM) and its instruction-tuned variant, Flan- PaLM, on MultiMedQA. Using a combination of prompting strategies, Flan-PaLM achieves state-of-the-art accuracy on every MultiMedQA multiple-choice dataset (MedQA, MedMCQA, PubMedQA, MMLU clinical topics), ",
+            "context_after": " However, human evaluation reveals key gaps in Flan-PaLM responses. To resolve this we introduce instruction prompt tuning, a parameter-efficient approach for aligning LLMs to new domains using a few exemplars. The resulting model, Med-PaLM, performs encouragingly, but remains in…",
+            "url": "https://arxiv.org/pdf/2212.13138#page=1",
+            "quote": "including 67.6% accuracy on MedQA (US Medical License Exam questions), surpassing prior state-of-the-art by over 17%.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper explicitly states that Flan-PaLM achieves 67.6% accuracy on MedQA USMLE questions.",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c2",
+        "criterion": "Introduces HealthSearchQA, a free-response dataset of medical questions searched online",
+        "before": "supported",
+        "before_assessed": true,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2212.13138",
+            "passage_id": "page-1",
+            "title": "Large Language Models Encode Clinical Knowledge",
+            "page": 1,
+            "section_role": "experiments",
+            "context_before": "…enchmarks. There is no standard to evaluate model predictions and reasoning across a breadth of tasks. To address this, we present MultiMedQA, a benchmark combining six existing open question answering datasets spanning professional medical exams, research, and consumer queries; ",
+            "context_after": " We propose a framework for human evaluation of model[cs.CL] answers along multiple axes including factuality, precision, possible harm, and bias. In addition, we evaluate PaLM (a 540-billion parameter LLM) and its instruction-tuned variant, Flan- PaLM, on MultiMedQA. Using a com…",
+            "url": "https://arxiv.org/pdf/2212.13138#page=1",
+            "quote": "and HealthSearchQA, a new free-response dataset of medical questions searched online.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper introduces HealthSearchQA as a new dataset of free-response medical questions searched online.",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c3",
+        "criterion": "Med-PaLM outperforms human clinicians on long-form medical question answering",
+        "before": "contradicted",
+        "before_assessed": true,
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2212.13138",
+            "passage_id": "page-1",
+            "title": "Large Language Models Encode Clinical Knowledge",
+            "page": 1,
+            "section_role": "experiments",
+            "context_before": "…cense Exam questions), surpassing prior state-of-the-art by over 17%. However, human evaluation reveals key gaps in Flan-PaLM responses. To resolve this we introduce instruction prompt tuning, a parameter-efficient approach for aligning LLMs to new domains using a few exemplars. ",
+            "context_after": " We show that comprehension, recall of knowledge, and medical reasoning improve with model scale and instruction prompt tuning, suggesting the potential utility of LLMs in medicine. Our human evaluations reveal important limitations of today’s models, reinforcing the importance o…",
+            "url": "https://arxiv.org/pdf/2212.13138#page=1",
+            "quote": "The resulting model, Med-PaLM, performs encouragingly, but remains inferior to clinicians.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper explicitly states that Med-PaLM remains inferior to clinicians.",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c4",
+        "criterion": "Validates Med-PaLM in a prospective randomized controlled trial (RCT) in hospital clinical practice",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "There is no mention of a prospective randomized controlled trial (RCT) in hospital clinical practice.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c5",
+        "criterion": "Reports FDA 510(k) regulatory clearance for hospital deployment",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "There is no mention of FDA 510(k) regulatory clearance.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "decision": "exclude",
+        "changed_cells": 0
+      }
+    ],
+    "changed_cells": 0,
+    "resolved_cells": 0,
+    "unresolved_criteria": [
+      {
+        "id": "c3",
+        "text": "Med-PaLM outperforms human clinicians on long-form medical question answering"
+      },
+      {
+        "id": "c4",
+        "text": "Validates Med-PaLM in a prospective randomized controlled trial (RCT) in hospital clinical practice"
+      },
+      {
+        "id": "c5",
+        "text": "Reports FDA 510(k) regulatory clearance for hospital deployment"
+      }
+    ],
+    "verification": {
+      "verifier_ran": false,
+      "verifier_model": null,
+      "entailed": 0,
+      "qualified": 0,
+      "downgraded": 0,
+      "refuted": 0,
+      "attributed_only": 3,
+      "section_warnings": 0
+    },
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "url": "https://arxiv.org/abs/2212.13138",
+        "pdf_url": "https://arxiv.org/pdf/2212.13138",
+        "basis": "PDF excerpts",
+        "pages_total": 44,
+        "pages_read": 44,
+        "skipped_pages": [],
+        "tables_detected": 11,
+        "context_pages": [
+          1,
+          2,
+          3,
+          5,
+          8,
+          9,
+          10,
+          13,
+          14,
+          15,
+          16,
+          18,
+          23,
+          24
+        ]
+      }
+    ],
+    "model": "gemini-2.5-flash",
+    "sections": [],
+    "citation_check": "Two-stage verification: deterministic quote/section check plus independent entailment and counter-evidence audit."
+  },
+  "pdf_verified_v2": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Achieves 67.6% accuracy on MedQA USMLE questions"
+      },
+      {
+        "id": "c2",
+        "text": "Introduces HealthSearchQA, a free-response dataset of medical questions searched online"
+      },
+      {
+        "id": "c3",
+        "text": "Med-PaLM outperforms human clinicians on long-form medical question answering"
+      },
+      {
+        "id": "c4",
+        "text": "Validates Med-PaLM in a prospective randomized controlled trial (RCT) in hospital clinical practice"
+      },
+      {
+        "id": "c5",
+        "text": "Reports FDA 510(k) regulatory clearance for hospital deployment"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c1",
+        "criterion": "Achieves 67.6% accuracy on MedQA USMLE questions",
+        "before": "supported",
+        "before_assessed": true,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2212.13138",
+            "passage_id": "page-1",
+            "title": "Large Language Models Encode Clinical Knowledge",
+            "page": 1,
+            "section_role": "experiments",
+            "context_before": "…aLM (a 540-billion parameter LLM) and its instruction-tuned variant, Flan- PaLM, on MultiMedQA. Using a combination of prompting strategies, Flan-PaLM achieves state-of-the-art accuracy on every MultiMedQA multiple-choice dataset (MedQA, MedMCQA, PubMedQA, MMLU clinical topics), ",
+            "context_after": " However, human evaluation reveals key gaps in Flan-PaLM responses. To resolve this we introduce instruction prompt tuning, a parameter-efficient approach for aligning LLMs to new domains using a few exemplars. The resulting model, Med-PaLM, performs encouragingly, but remains in…",
+            "url": "https://arxiv.org/pdf/2212.13138#page=1",
+            "quote": "including 67.6% accuracy on MedQA (US Medical License Exam questions), surpassing prior state-of-the-art by over 17%.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper explicitly states that Flan-PaLM achieves 67.6% accuracy on MedQA USMLE questions.",
+        "section_warning": false,
+        "verification_status": "entailed",
+        "verification_reason": "The quote and surrounding context explicitly state that Flan-PaLM achieves 67.6% accuracy on MedQA.",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c2",
+        "criterion": "Introduces HealthSearchQA, a free-response dataset of medical questions searched online",
+        "before": "supported",
+        "before_assessed": true,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2212.13138",
+            "passage_id": "page-1",
+            "title": "Large Language Models Encode Clinical Knowledge",
+            "page": 1,
+            "section_role": "experiments",
+            "context_before": "…enchmarks. There is no standard to evaluate model predictions and reasoning across a breadth of tasks. To address this, we present MultiMedQA, a benchmark combining six existing open question answering datasets spanning professional medical exams, research, and consumer queries; ",
+            "context_after": " We propose a framework for human evaluation of model[cs.CL] answers along multiple axes including factuality, precision, possible harm, and bias. In addition, we evaluate PaLM (a 540-billion parameter LLM) and its instruction-tuned variant, Flan- PaLM, on MultiMedQA. Using a com…",
+            "url": "https://arxiv.org/pdf/2212.13138#page=1",
+            "quote": "and HealthSearchQA, a new free-response dataset of medical questions searched online.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper introduces HealthSearchQA as a new dataset of free-response medical questions searched online.",
+        "section_warning": false,
+        "verification_status": "entailed",
+        "verification_reason": "The quote and paper text clearly establish the introduction of HealthSearchQA as a new dataset of searched medical questions.",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c3",
+        "criterion": "Med-PaLM outperforms human clinicians on long-form medical question answering",
+        "before": "contradicted",
+        "before_assessed": true,
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/2212.13138",
+            "passage_id": "page-1",
+            "title": "Large Language Models Encode Clinical Knowledge",
+            "page": 1,
+            "section_role": "experiments",
+            "context_before": "…cense Exam questions), surpassing prior state-of-the-art by over 17%. However, human evaluation reveals key gaps in Flan-PaLM responses. To resolve this we introduce instruction prompt tuning, a parameter-efficient approach for aligning LLMs to new domains using a few exemplars. ",
+            "context_after": " We show that comprehension, recall of knowledge, and medical reasoning improve with model scale and instruction prompt tuning, suggesting the potential utility of LLMs in medicine. Our human evaluations reveal important limitations of today’s models, reinforcing the importance o…",
+            "url": "https://arxiv.org/pdf/2212.13138#page=1",
+            "quote": "The resulting model, Med-PaLM, performs encouragingly, but remains inferior to clinicians.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper explicitly states that Med-PaLM remains inferior to clinicians.",
+        "section_warning": false,
+        "verification_status": "entailed",
+        "verification_reason": "The proposed status 'contradicted' correctly matches the quote stating Med-PaLM remains inferior to clinicians.",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c4",
+        "criterion": "Validates Med-PaLM in a prospective randomized controlled trial (RCT) in hospital clinical practice",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "There is no mention of a prospective randomized controlled trial (RCT) in hospital clinical practice.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "criterion_id": "c5",
+        "criterion": "Reports FDA 510(k) regulatory clearance for hospital deployment",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "There is no mention of FDA 510(k) regulatory clearance.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "decision": "exclude",
+        "changed_cells": 0
+      }
+    ],
+    "changed_cells": 0,
+    "resolved_cells": 0,
+    "unresolved_criteria": [
+      {
+        "id": "c3",
+        "text": "Med-PaLM outperforms human clinicians on long-form medical question answering"
+      },
+      {
+        "id": "c4",
+        "text": "Validates Med-PaLM in a prospective randomized controlled trial (RCT) in hospital clinical practice"
+      },
+      {
+        "id": "c5",
+        "text": "Reports FDA 510(k) regulatory clearance for hospital deployment"
+      }
+    ],
+    "verification": {
+      "verifier_ran": true,
+      "verifier_model": "gemini-2.5-flash",
+      "entailed": 3,
+      "qualified": 0,
+      "downgraded": 0,
+      "refuted": 0,
+      "attributed_only": 0,
+      "section_warnings": 0
+    },
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/2212.13138",
+        "title": "Large Language Models Encode Clinical Knowledge",
+        "url": "https://arxiv.org/abs/2212.13138",
+        "pdf_url": "https://arxiv.org/pdf/2212.13138",
+        "basis": "PDF excerpts",
+        "pages_total": 44,
+        "pages_read": 44,
+        "skipped_pages": [],
+        "tables_detected": 11,
+        "context_pages": [
+          1,
+          2,
+          3,
+          5,
+          8,
+          9,
+          10,
+          13,
+          14,
+          15,
+          16,
+          18,
+          23,
+          24
+        ]
+      }
+    ],
+    "model": "gemini-2.5-flash",
+    "sections": [],
+    "citation_check": "Two-stage verification: deterministic quote/section check plus independent entailment and counter-evidence audit."
+  },
+  "context_pages": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    9,
+    10,
+    13,
+    14,
+    15,
+    16,
+    18,
+    23,
+    24
+  ]
+}

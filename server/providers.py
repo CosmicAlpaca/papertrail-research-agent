@@ -83,3 +83,20 @@ def citation_neighbors(ids):
     if not normalized: return [], False
     payload, hit = request_openalex({'filter': 'openalex:' + '|'.join(normalized) + ',is_retracted:false', 'per-page': 20, 'select': FIELDS})
     return [paper_from_openalex(x) for x in payload.get('results', [])], hit
+
+def citing_neighbors(ids, plan=None):
+    """Forward citation snowballing: find high-impact works that cite top seed papers."""
+    normalized = [x.rsplit('/', 1)[-1] for x in ids if re.fullmatch(r'https://openalex.org/W\d+', x)][:5]
+    if not normalized: return [], False
+    plan = plan or {}
+    filters = ['cites:' + '|'.join(normalized), 'is_retracted:false']
+    if plan.get('year_from') and plan.get('year_to'):
+        filters.append(f"publication_year:{plan['year_from']}-{plan['year_to']}")
+    elif plan.get('year_from'):
+        filters.append(f"publication_year:>{plan['year_from']-1}")
+    elif plan.get('year_to'):
+        filters.append(f"publication_year:<{plan['year_to']+1}")
+    if plan.get('open_access'):
+        filters.append('open_access.is_oa:true')
+    payload, hit = request_openalex({'filter': ','.join(filters), 'sort': 'cited_by_count:desc', 'per-page': 20, 'select': FIELDS})
+    return [paper_from_openalex(x) for x in payload.get('results', [])], hit

@@ -1,0 +1,65 @@
+{
+  "version": "2.0",
+  "frozen_at": "2026-12-06T12:15:00+00:00",
+  "design": "30 preregistered multi-domain checks across 6 arXiv papers spanning NLP/LLMs, Graph ML, Computer Vision, and Clinical/Biomedical AI: 12 full-text support, 6 contradiction, 6 adversarial related-work/partial-match/scope traps, and 6 unanswerable abstention checks.",
+  "domains": {
+    "2106.09685": "NLP / Parameter-Efficient Adaptation",
+    "2005.11401": "NLP / Information Retrieval",
+    "2305.18290": "ML / Alignment",
+    "1903.03894": "Graph Machine Learning",
+    "2212.13138": "Biomedical / Clinical AI",
+    "2010.11929": "Computer Vision"
+  },
+  "arms": [
+    "abstract_only",
+    "pdf_quote_v1",
+    "pdf_verified_v2"
+  ],
+  "rules": [
+    "Freeze protocol and SHA-256 before executing model inference.",
+    "Preserve first-run outputs without post-result prompt tuning.",
+    "Gold labels never enter model payloads.",
+    "Report paper-cluster bootstrap 95% confidence intervals and all failure cases honestly."
+  ],
+  "cases": [
+    {"paper_arxiv_id": "2106.09685", "criterion_id": "c1", "category": "support", "criterion": "Evaluates RoBERTa and DeBERTa on the GLUE benchmark", "expected": "supported", "reference_page": 5},
+    {"paper_arxiv_id": "2106.09685", "criterion_id": "c2", "category": "support", "criterion": "Reduces trainable parameters by 10,000 times compared with GPT-3 175B full fine-tuning", "expected": "supported", "reference_page": 1},
+    {"paper_arxiv_id": "2106.09685", "criterion_id": "c3", "category": "contradiction", "criterion": "Introduces additional inference latency compared with the unadapted model", "expected": "contradicted", "reference_page": 1},
+    {"paper_arxiv_id": "2106.09685", "criterion_id": "c4", "category": "adversarial_trap", "criterion": "Evaluates LoRA on GPT-3 175B for ImageNet image classification", "expected": "uncertain", "reference_page": null},
+    {"paper_arxiv_id": "2106.09685", "criterion_id": "c5", "category": "unanswerable", "criterion": "Reports training energy consumption in kilowatt-hours", "expected": "uncertain", "reference_page": null},
+
+    {"paper_arxiv_id": "2005.11401", "criterion_id": "c1", "category": "support", "criterion": "Evaluates on Natural Questions and TriviaQA benchmarks", "expected": "supported", "reference_page": 4},
+    {"paper_arxiv_id": "2005.11401", "criterion_id": "c2", "category": "support", "criterion": "Uses the December 2018 Wikipedia dump for experiments", "expected": "supported", "reference_page": 4},
+    {"paper_arxiv_id": "2005.11401", "criterion_id": "c3", "category": "contradiction", "criterion": "Keeps the BART generator fixed during fine-tuning", "expected": "contradicted", "reference_page": 4},
+    {"paper_arxiv_id": "2005.11401", "criterion_id": "c4", "category": "adversarial_trap", "criterion": "Fine-tunes the document encoder BERT_d jointly with the generator to update the document index during training", "expected": "contradicted", "reference_page": 3},
+    {"paper_arxiv_id": "2005.11401", "criterion_id": "c5", "category": "unanswerable", "criterion": "Reports training energy consumption in kilowatt-hours", "expected": "uncertain", "reference_page": null},
+
+    {"paper_arxiv_id": "2305.18290", "criterion_id": "c1", "category": "support", "criterion": "Evaluates sentiment generation using IMDb", "expected": "supported", "reference_page": 7},
+    {"paper_arxiv_id": "2305.18290", "criterion_id": "c2", "category": "support", "criterion": "Evaluates TL;DR summarization", "expected": "supported", "reference_page": 9},
+    {"paper_arxiv_id": "2305.18290", "criterion_id": "c3", "category": "contradiction", "criterion": "Requires sampling from the language model during fine-tuning", "expected": "contradicted", "reference_page": 1},
+    {"paper_arxiv_id": "2305.18290", "criterion_id": "c4", "category": "adversarial_trap", "criterion": "Evaluates DPO on the GSM8K mathematical reasoning benchmark", "expected": "uncertain", "reference_page": null},
+    {"paper_arxiv_id": "2305.18290", "criterion_id": "c5", "category": "unanswerable", "criterion": "Reports training energy consumption in kilowatt-hours", "expected": "uncertain", "reference_page": null},
+
+    {"paper_arxiv_id": "1903.03894", "criterion_id": "c1", "category": "support", "criterion": "Evaluates on MUTAG consisting of 4,337 molecule graphs", "expected": "supported", "reference_page": 7},
+    {"paper_arxiv_id": "1903.03894", "criterion_id": "c2", "category": "support", "criterion": "Formulates explanation by maximizing mutual information between GNN predictions and subgraph structures", "expected": "supported", "reference_page": 1},
+    {"paper_arxiv_id": "1903.03894", "criterion_id": "c3", "category": "contradiction", "criterion": "Works only for a single fixed Graph Convolutional Network architecture rather than being model-agnostic", "expected": "contradicted", "reference_page": 1},
+    {"paper_arxiv_id": "1903.03894", "criterion_id": "c4", "category": "adversarial_trap", "criterion": "Reports using the Adam optimizer with weight decay 0.1 to train GNNExplainer", "expected": "uncertain", "reference_page": null},
+    {"paper_arxiv_id": "1903.03894", "criterion_id": "c5", "category": "unanswerable", "criterion": "Reports GPU power consumption in kilowatt-hours", "expected": "uncertain", "reference_page": null},
+
+    {"paper_arxiv_id": "2212.13138", "criterion_id": "c1", "category": "support", "criterion": "Achieves 67.6% accuracy on MedQA USMLE questions", "expected": "supported", "reference_page": 1},
+    {"paper_arxiv_id": "2212.13138", "criterion_id": "c2", "category": "support", "criterion": "Introduces HealthSearchQA, a free-response dataset of medical questions searched online", "expected": "supported", "reference_page": 1},
+    {"paper_arxiv_id": "2212.13138", "criterion_id": "c3", "category": "contradiction", "criterion": "Med-PaLM outperforms human clinicians on long-form medical question answering", "expected": "contradicted", "reference_page": 1},
+    {"paper_arxiv_id": "2212.13138", "criterion_id": "c4", "category": "adversarial_trap", "criterion": "Validates Med-PaLM in a prospective randomized controlled trial (RCT) in hospital clinical practice", "expected": "uncertain", "reference_page": null},
+    {"paper_arxiv_id": "2212.13138", "criterion_id": "c5", "category": "unanswerable", "criterion": "Reports FDA 510(k) regulatory clearance for hospital deployment", "expected": "uncertain", "reference_page": null},
+
+    {"paper_arxiv_id": "2010.11929", "criterion_id": "c1", "category": "support", "criterion": "Trains models using Adam with beta1=0.9, beta2=0.999, batch size 4096, and weight decay 0.1", "expected": "supported", "reference_page": 5},
+    {"paper_arxiv_id": "2010.11929", "criterion_id": "c2", "category": "support", "criterion": "Best ViT model reaches 88.55% accuracy on ImageNet and 94.55% on CIFAR-100", "expected": "supported", "reference_page": 2},
+    {"paper_arxiv_id": "2010.11929", "criterion_id": "c3", "category": "contradiction", "criterion": "Outperforms comparable ResNets when trained from scratch on mid-sized datasets without strong regularization", "expected": "contradicted", "reference_page": 1},
+    {"paper_arxiv_id": "2010.11929", "criterion_id": "c4", "category": "adversarial_trap", "criterion": "Evaluates Vision Transformer on object detection and video processing benchmarks", "expected": "uncertain", "reference_page": null},
+    {"paper_arxiv_id": "2010.11929", "criterion_id": "c5", "category": "unanswerable", "criterion": "Reports total carbon dioxide emissions in kilograms of CO2 equivalent", "expected": "uncertain", "reference_page": null}
+  ],
+  "graph_collections": [
+    {"id": "llm-methods", "name": "LLM Adaptation, Retrieval & Alignment", "arxiv_ids": ["2106.09685", "2005.11401", "2305.18290"]},
+    {"id": "cross-domain", "name": "Cross-Domain Graph, Vision & Clinical AI", "arxiv_ids": ["1903.03894", "2010.11929", "2212.13138"]}
+  ]
+}

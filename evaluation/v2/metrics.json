@@ -1,0 +1,479 @@
+{
+  "protocol_sha256": "66ac8d8e6eb84e2bef16df26e86d926b40b5300742f044d83aa81081fc7cfb1d",
+  "arms": {
+    "abstract_only": {
+      "total": 30,
+      "correct": 21,
+      "accuracy": 0.7,
+      "confident_predictions": 10,
+      "wrong_confident_errors": 0,
+      "false_confident_rate": 0.0,
+      "adversarial_traps_correct": 5,
+      "adversarial_traps_total": 6,
+      "abstentions_correct": 6,
+      "abstentions_total": 6
+    },
+    "pdf_quote_v1": {
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.9667,
+      "confident_predictions": 18,
+      "wrong_confident_errors": 0,
+      "false_confident_rate": 0.0,
+      "adversarial_traps_correct": 6,
+      "adversarial_traps_total": 6,
+      "abstentions_correct": 6,
+      "abstentions_total": 6
+    },
+    "pdf_verified_v2": {
+      "total": 30,
+      "correct": 29,
+      "accuracy": 0.9667,
+      "confident_predictions": 18,
+      "wrong_confident_errors": 0,
+      "false_confident_rate": 0.0,
+      "adversarial_traps_correct": 6,
+      "adversarial_traps_total": 6,
+      "abstentions_correct": 6,
+      "abstentions_total": 6
+    }
+  },
+  "paired_cluster_gains": {
+    "v2_vs_abstract": {
+      "mean_diff": 0.2667,
+      "bootstrap_95": [
+        0.0667,
+        0.5
+      ],
+      "clusters": 6
+    },
+    "v2_vs_v1": {
+      "mean_diff": 0.0,
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "clusters": 6
+    },
+    "v1_vs_abstract": {
+      "mean_diff": 0.2667,
+      "bootstrap_95": [
+        0.0667,
+        0.5
+      ],
+      "clusters": 6
+    }
+  },
+  "rows": [
+    {
+      "arxiv_id": "2106.09685",
+      "domain": "NLP / Parameter-Efficient Adaptation",
+      "criterion_id": "c1",
+      "category": "support",
+      "expected": "supported",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "supported",
+      "pdf_verified_v2": "supported",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "domain": "NLP / Parameter-Efficient Adaptation",
+      "criterion_id": "c2",
+      "category": "support",
+      "expected": "supported",
+      "abstract_only": "supported",
+      "pdf_quote_v1": "supported",
+      "pdf_verified_v2": "supported",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "domain": "NLP / Parameter-Efficient Adaptation",
+      "criterion_id": "c3",
+      "category": "contradiction",
+      "expected": "contradicted",
+      "abstract_only": "contradicted",
+      "pdf_quote_v1": "contradicted",
+      "pdf_verified_v2": "contradicted",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "domain": "NLP / Parameter-Efficient Adaptation",
+      "criterion_id": "c4",
+      "category": "adversarial_trap",
+      "expected": "uncertain",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "uncertain",
+      "pdf_verified_v2": "uncertain",
+      "verification_status": "abstained",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2106.09685",
+      "domain": "NLP / Parameter-Efficient Adaptation",
+      "criterion_id": "c5",
+      "category": "unanswerable",
+      "expected": "uncertain",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "uncertain",
+      "pdf_verified_v2": "uncertain",
+      "verification_status": "abstained",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2005.11401",
+      "domain": "NLP / Information Retrieval",
+      "criterion_id": "c1",
+      "category": "support",
+      "expected": "supported",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "supported",
+      "pdf_verified_v2": "supported",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2005.11401",
+      "domain": "NLP / Information Retrieval",
+      "criterion_id": "c2",
+      "category": "support",
+      "expected": "supported",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "supported",
+      "pdf_verified_v2": "supported",
+      "verification_status": "entailed",
+      "section_warning": true
+    },
+    {
+      "arxiv_id": "2005.11401",
+      "domain": "NLP / Information Retrieval",
+      "criterion_id": "c3",
+      "category": "contradiction",
+      "expected": "contradicted",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "contradicted",
+      "pdf_verified_v2": "contradicted",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2005.11401",
+      "domain": "NLP / Information Retrieval",
+      "criterion_id": "c4",
+      "category": "adversarial_trap",
+      "expected": "contradicted",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "contradicted",
+      "pdf_verified_v2": "contradicted",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2005.11401",
+      "domain": "NLP / Information Retrieval",
+      "criterion_id": "c5",
+      "category": "unanswerable",
+      "expected": "uncertain",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "uncertain",
+      "pdf_verified_v2": "uncertain",
+      "verification_status": "abstained",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2305.18290",
+      "domain": "ML / Alignment",
+      "criterion_id": "c1",
+      "category": "support",
+      "expected": "supported",
+      "abstract_only": "supported",
+      "pdf_quote_v1": "supported",
+      "pdf_verified_v2": "supported",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2305.18290",
+      "domain": "ML / Alignment",
+      "criterion_id": "c2",
+      "category": "support",
+      "expected": "supported",
+      "abstract_only": "supported",
+      "pdf_quote_v1": "supported",
+      "pdf_verified_v2": "supported",
+      "verification_status": "entailed",
+      "section_warning": true
+    },
+    {
+      "arxiv_id": "2305.18290",
+      "domain": "ML / Alignment",
+      "criterion_id": "c3",
+      "category": "contradiction",
+      "expected": "contradicted",
+      "abstract_only": "contradicted",
+      "pdf_quote_v1": "contradicted",
+      "pdf_verified_v2": "contradicted",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2305.18290",
+      "domain": "ML / Alignment",
+      "criterion_id": "c4",
+      "category": "adversarial_trap",
+      "expected": "uncertain",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "uncertain",
+      "pdf_verified_v2": "uncertain",
+      "verification_status": "abstained",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2305.18290",
+      "domain": "ML / Alignment",
+      "criterion_id": "c5",
+      "category": "unanswerable",
+      "expected": "uncertain",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "uncertain",
+      "pdf_verified_v2": "uncertain",
+      "verification_status": "abstained",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "1903.03894",
+      "domain": "Graph Machine Learning",
+      "criterion_id": "c1",
+      "category": "support",
+      "expected": "supported",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "supported",
+      "pdf_verified_v2": "supported",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "1903.03894",
+      "domain": "Graph Machine Learning",
+      "criterion_id": "c2",
+      "category": "support",
+      "expected": "supported",
+      "abstract_only": "supported",
+      "pdf_quote_v1": "supported",
+      "pdf_verified_v2": "supported",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "1903.03894",
+      "domain": "Graph Machine Learning",
+      "criterion_id": "c3",
+      "category": "contradiction",
+      "expected": "contradicted",
+      "abstract_only": "contradicted",
+      "pdf_quote_v1": "contradicted",
+      "pdf_verified_v2": "contradicted",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "1903.03894",
+      "domain": "Graph Machine Learning",
+      "criterion_id": "c4",
+      "category": "adversarial_trap",
+      "expected": "uncertain",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "uncertain",
+      "pdf_verified_v2": "uncertain",
+      "verification_status": "abstained",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "1903.03894",
+      "domain": "Graph Machine Learning",
+      "criterion_id": "c5",
+      "category": "unanswerable",
+      "expected": "uncertain",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "uncertain",
+      "pdf_verified_v2": "uncertain",
+      "verification_status": "abstained",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2212.13138",
+      "domain": "Biomedical / Clinical AI",
+      "criterion_id": "c1",
+      "category": "support",
+      "expected": "supported",
+      "abstract_only": "supported",
+      "pdf_quote_v1": "supported",
+      "pdf_verified_v2": "supported",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2212.13138",
+      "domain": "Biomedical / Clinical AI",
+      "criterion_id": "c2",
+      "category": "support",
+      "expected": "supported",
+      "abstract_only": "supported",
+      "pdf_quote_v1": "supported",
+      "pdf_verified_v2": "supported",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2212.13138",
+      "domain": "Biomedical / Clinical AI",
+      "criterion_id": "c3",
+      "category": "contradiction",
+      "expected": "contradicted",
+      "abstract_only": "contradicted",
+      "pdf_quote_v1": "contradicted",
+      "pdf_verified_v2": "contradicted",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2212.13138",
+      "domain": "Biomedical / Clinical AI",
+      "criterion_id": "c4",
+      "category": "adversarial_trap",
+      "expected": "uncertain",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "uncertain",
+      "pdf_verified_v2": "uncertain",
+      "verification_status": "abstained",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2212.13138",
+      "domain": "Biomedical / Clinical AI",
+      "criterion_id": "c5",
+      "category": "unanswerable",
+      "expected": "uncertain",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "uncertain",
+      "pdf_verified_v2": "uncertain",
+      "verification_status": "abstained",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2010.11929",
+      "domain": "Computer Vision",
+      "criterion_id": "c1",
+      "category": "support",
+      "expected": "supported",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "supported",
+      "pdf_verified_v2": "supported",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2010.11929",
+      "domain": "Computer Vision",
+      "criterion_id": "c2",
+      "category": "support",
+      "expected": "supported",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "supported",
+      "pdf_verified_v2": "supported",
+      "verification_status": "entailed",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2010.11929",
+      "domain": "Computer Vision",
+      "criterion_id": "c3",
+      "category": "contradiction",
+      "expected": "contradicted",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "uncertain",
+      "pdf_verified_v2": "uncertain",
+      "verification_status": "abstained",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2010.11929",
+      "domain": "Computer Vision",
+      "criterion_id": "c4",
+      "category": "adversarial_trap",
+      "expected": "uncertain",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "uncertain",
+      "pdf_verified_v2": "uncertain",
+      "verification_status": "abstained",
+      "section_warning": false
+    },
+    {
+      "arxiv_id": "2010.11929",
+      "domain": "Computer Vision",
+      "criterion_id": "c5",
+      "category": "unanswerable",
+      "expected": "uncertain",
+      "abstract_only": "uncertain",
+      "pdf_quote_v1": "uncertain",
+      "pdf_verified_v2": "uncertain",
+      "verification_status": "abstained",
+      "section_warning": false
+    }
+  ],
+  "graphs": [
+    {
+      "collection_id": "llm-methods",
+      "name": "LLM Adaptation, Retrieval & Alignment",
+      "elapsed_seconds": 96.5,
+      "grounding_stats": {
+        "proposed_entities": 12,
+        "verified_entities": 11,
+        "dropped_entities": 1,
+        "proposed_edges": 12,
+        "verified_edges": 11,
+        "dropped_edges": 1,
+        "proposed_links": 0,
+        "verified_links": 0,
+        "dropped_links": 0
+      },
+      "conflicts": 0,
+      "agreements": 0,
+      "untested_gaps": 4,
+      "limitations": 3,
+      "conflict_topics": []
+    },
+    {
+      "collection_id": "cross-domain",
+      "name": "Cross-Domain Graph, Vision & Clinical AI",
+      "elapsed_seconds": 62.67,
+      "grounding_stats": {
+        "proposed_entities": 12,
+        "verified_entities": 10,
+        "dropped_entities": 2,
+        "proposed_edges": 12,
+        "verified_edges": 10,
+        "dropped_edges": 2,
+        "proposed_links": 0,
+        "verified_links": 0,
+        "dropped_links": 0
+      },
+      "conflicts": 0,
+      "agreements": 0,
+      "untested_gaps": 4,
+      "limitations": 2,
+      "conflict_topics": []
+    }
+  ],
+  "passage_ablation": {
+    "budget_chars": 14000,
+    "n_non_p1_cases": 10,
+    "v1_lexical_hits": 3,
+    "v2_neural_hits": 8
+  }
+}

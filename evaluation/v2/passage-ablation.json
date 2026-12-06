@@ -1,0 +1,215 @@
+{
+  "budget_chars": 14000,
+  "n_non_p1_cases": 10,
+  "v1_lexical_hits": 3,
+  "v2_neural_hits": 8,
+  "rows": [
+    {
+      "paper_arxiv_id": "2106.09685",
+      "criterion_id": "c1",
+      "criterion": "Evaluates RoBERTa and DeBERTa on the GLUE benchmark",
+      "reference_page": 5,
+      "v1_pages": [
+        1,
+        5,
+        7,
+        18
+      ],
+      "v2_pages": [
+        1,
+        7,
+        18,
+        19,
+        20
+      ],
+      "v1_hit": true,
+      "v2_hit": false
+    },
+    {
+      "paper_arxiv_id": "2005.11401",
+      "criterion_id": "c1",
+      "criterion": "Evaluates on Natural Questions and TriviaQA benchmarks",
+      "reference_page": 4,
+      "v1_pages": [
+        1,
+        13,
+        17,
+        18,
+        19
+      ],
+      "v2_pages": [
+        1,
+        5,
+        6,
+        18,
+        19
+      ],
+      "v1_hit": false,
+      "v2_hit": false
+    },
+    {
+      "paper_arxiv_id": "2005.11401",
+      "criterion_id": "c2",
+      "criterion": "Uses the December 2018 Wikipedia dump for experiments",
+      "reference_page": 4,
+      "v1_pages": [
+        1,
+        13,
+        17,
+        18,
+        19
+      ],
+      "v2_pages": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "v1_hit": false,
+      "v2_hit": true
+    },
+    {
+      "paper_arxiv_id": "2005.11401",
+      "criterion_id": "c3",
+      "criterion": "Keeps the BART generator fixed during fine-tuning",
+      "reference_page": 4,
+      "v1_pages": [
+        1,
+        13,
+        17,
+        18,
+        19
+      ],
+      "v2_pages": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "v1_hit": false,
+      "v2_hit": true
+    },
+    {
+      "paper_arxiv_id": "2005.11401",
+      "criterion_id": "c4",
+      "criterion": "Fine-tunes the document encoder BERT_d jointly with the generator to update the document index during training",
+      "reference_page": 3,
+      "v1_pages": [
+        1,
+        13,
+        17,
+        18,
+        19
+      ],
+      "v2_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "v1_hit": false,
+      "v2_hit": true
+    },
+    {
+      "paper_arxiv_id": "2305.18290",
+      "criterion_id": "c1",
+      "criterion": "Evaluates sentiment generation using IMDb",
+      "reference_page": 7,
+      "v1_pages": [
+        1,
+        7,
+        8,
+        20
+      ],
+      "v2_pages": [
+        1,
+        7,
+        9,
+        20
+      ],
+      "v1_hit": true,
+      "v2_hit": true
+    },
+    {
+      "paper_arxiv_id": "2305.18290",
+      "criterion_id": "c2",
+      "criterion": "Evaluates TL;DR summarization",
+      "reference_page": 9,
+      "v1_pages": [
+        1,
+        7,
+        8,
+        9
+      ],
+      "v2_pages": [
+        1,
+        7,
+        9,
+        10
+      ],
+      "v1_hit": true,
+      "v2_hit": true
+    },
+    {
+      "paper_arxiv_id": "1903.03894",
+      "criterion_id": "c1",
+      "criterion": "Evaluates on MUTAG consisting of 4,337 molecule graphs",
+      "reference_page": 7,
+      "v1_pages": [
+        1,
+        8,
+        9,
+        13
+      ],
+      "v2_pages": [
+        1,
+        7,
+        9,
+        13
+      ],
+      "v1_hit": false,
+      "v2_hit": true
+    },
+    {
+      "paper_arxiv_id": "2010.11929",
+      "criterion_id": "c1",
+      "criterion": "Trains models using Adam with beta1=0.9, beta2=0.999, batch size 4096, and weight decay 0.1",
+      "reference_page": 5,
+      "v1_pages": [
+        1,
+        6,
+        14,
+        16
+      ],
+      "v2_pages": [
+        1,
+        5,
+        13,
+        14
+      ],
+      "v1_hit": false,
+      "v2_hit": true
+    },
+    {
+      "paper_arxiv_id": "2010.11929",
+      "criterion_id": "c2",
+      "criterion": "Best ViT model reaches 88.55% accuracy on ImageNet and 94.55% on CIFAR-100",
+      "reference_page": 2,
+      "v1_pages": [
+        1,
+        6,
+        7,
+        14,
+        15
+      ],
+      "v2_pages": [
+        1,
+        2,
+        6,
+        14
+      ],
+      "v1_hit": false,
+      "v2_hit": true
+    }
+  ]
+}

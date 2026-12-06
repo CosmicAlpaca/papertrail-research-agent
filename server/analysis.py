@@ -42,8 +42,11 @@ def validate(raw,sources):
                     if passage is None or quote.casefold() not in reading.normalize(passage['text']).casefold():
                         passage=next((p for p in source['passages'] if quote.casefold() in reading.normalize(p['text']).casefold()),None)
                     if passage is None:continue
+                    ctx=reading.locate_quote_context([passage],quote)
                     evidence.append({'paper_id':key[0],'passage_id':passage['id'],'title':source['title'],
-                        'page':passage['page'],'url':source.get('pdf_url',source['url'])+(f'#page={passage["page"]}' if passage['page'] else ''),'quote':quote})
+                        'page':passage['page'],'section_role':(ctx or {}).get('section_role') or passage.get('section_role') or ('abstract' if passage['page'] is None else 'body'),
+                        'context_before':(ctx or {}).get('context_before',''),'context_after':(ctx or {}).get('context_after',''),
+                        'url':source.get('pdf_url',source['url'])+(f'#page={passage["page"]}' if passage['page'] else ''),'quote':quote})
             # A missing citation must not leave the rest of a comparison looking verified.
             enough_sources=item.get('scope')!='cross_paper' or len({e['paper_id'] for e in evidence})>=2
             if evidence and len(evidence)==len(proposed) and enough_sources and str(item.get('text') or '').strip():

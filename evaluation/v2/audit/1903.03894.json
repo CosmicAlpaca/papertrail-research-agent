@@ -1,0 +1,629 @@
+{
+  "arxiv_id": "1903.03894",
+  "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+  "domain": "Graph Machine Learning",
+  "elapsed_seconds": 66.33,
+  "abstract_only": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Evaluates on MUTAG consisting of 4,337 molecule graphs"
+      },
+      {
+        "id": "c2",
+        "text": "Formulates explanation by maximizing mutual information between GNN predictions and subgraph structures"
+      },
+      {
+        "id": "c3",
+        "text": "Works only for a single fixed Graph Convolutional Network architecture rather than being model-agnostic"
+      },
+      {
+        "id": "c4",
+        "text": "Reports using the Adam optimizer with weight decay 0.1 to train GNNExplainer"
+      },
+      {
+        "id": "c5",
+        "text": "Reports GPU power consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c1",
+        "criterion": "Evaluates on MUTAG consisting of 4,337 molecule graphs",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The passage does not mention evaluation on the MUTAG dataset or its specific graph count.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c2",
+        "criterion": "Formulates explanation by maximizing mutual information between GNN predictions and subgraph structures",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1903.03894",
+            "passage_id": "abstract",
+            "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+            "page": null,
+            "section_role": "abstract",
+            "context_before": "…chine learning task. Given an instance, GNNExplainer identifies a compact subgraph structure and a small subset of node features that have a crucial role in GNN's prediction. Further, GNNExplainer can generate consistent and concise explanations for an entire class of instances. ",
+            "context_after": " Experiments on synthetic and real-world graphs show that our approach can identify important graph structures as well as node features, and outperforms baselines by 17.1% on average. GNNExplainer provides a variety of benefits, from the ability to visualize semantically relevant…",
+            "url": "https://arxiv.org/abs/1903.03894",
+            "quote": "We formulate GNNExplainer as an optimization task that maximizes the mutual information between a GNN's prediction and distribution of possible subgraph structures.",
+            "section_label": "Abstract",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The passage explicitly states that GNNExplainer is formulated to maximize mutual information between GNN predictions and subgraph structures.",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c3",
+        "criterion": "Works only for a single fixed Graph Convolutional Network architecture rather than being model-agnostic",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1903.03894",
+            "passage_id": "abstract",
+            "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+            "page": null,
+            "section_role": "abstract",
+            "context_before": "…combine node feature information with the graph structure by recursively passing neural messages along edges of the input graph. However, incorporating both graph structure and feature information leads to complex models, and explaining predictions made by GNNs remains unsolved. ",
+            "context_after": " Given an instance, GNNExplainer identifies a compact subgraph structure and a small subset of node features that have a crucial role in GNN's prediction. Further, GNNExplainer can generate consistent and concise explanations for an entire class of instances. We formulate GNNExpl…",
+            "url": "https://arxiv.org/abs/1903.03894",
+            "quote": "Here we propose GNNExplainer, the first general, model-agnostic approach for providing interpretable explanations for predictions of any GNN-based model on any graph-based machine learning task.",
+            "section_label": "Abstract",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The passage explicitly describes GNNExplainer as a general, model-agnostic approach for any GNN-based model, rather than being limited to a single fixed architecture.",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c4",
+        "criterion": "Reports using the Adam optimizer with weight decay 0.1 to train GNNExplainer",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The passage does not mention the optimizer or weight decay used to train GNNExplainer.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c5",
+        "criterion": "Reports GPU power consumption in kilowatt-hours",
+        "before": "uncertain",
+        "before_assessed": false,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The passage does not mention GPU power consumption.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "decision": "exclude",
+        "changed_cells": 2
+      }
+    ],
+    "changed_cells": 2,
+    "resolved_cells": 2,
+    "unresolved_criteria": [
+      {
+        "id": "c1",
+        "text": "Evaluates on MUTAG consisting of 4,337 molecule graphs"
+      },
+      {
+        "id": "c3",
+        "text": "Works only for a single fixed Graph Convolutional Network architecture rather than being model-agnostic"
+      },
+      {
+        "id": "c4",
+        "text": "Reports using the Adam optimizer with weight decay 0.1 to train GNNExplainer"
+      },
+      {
+        "id": "c5",
+        "text": "Reports GPU power consumption in kilowatt-hours"
+      }
+    ],
+    "verification": {
+      "verifier_ran": false,
+      "verifier_model": null,
+      "entailed": 0,
+      "qualified": 0,
+      "downgraded": 0,
+      "refuted": 0,
+      "attributed_only": 2,
+      "section_warnings": 0
+    },
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "url": "https://arxiv.org/abs/1903.03894",
+        "basis": "Abstract only",
+        "context_pages": [],
+        "pages_total": null,
+        "pages_read": 0
+      }
+    ],
+    "model": "gemini-3.6-flash",
+    "sections": [],
+    "citation_check": "Two-stage verification: deterministic quote/section check plus independent entailment and counter-evidence audit."
+  },
+  "pdf_quote_v1": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Evaluates on MUTAG consisting of 4,337 molecule graphs"
+      },
+      {
+        "id": "c2",
+        "text": "Formulates explanation by maximizing mutual information between GNN predictions and subgraph structures"
+      },
+      {
+        "id": "c3",
+        "text": "Works only for a single fixed Graph Convolutional Network architecture rather than being model-agnostic"
+      },
+      {
+        "id": "c4",
+        "text": "Reports using the Adam optimizer with weight decay 0.1 to train GNNExplainer"
+      },
+      {
+        "id": "c5",
+        "text": "Reports GPU power consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c1",
+        "criterion": "Evaluates on MUTAG consisting of 4,337 molecule graphs",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1903.03894",
+            "passage_id": "page-7",
+            "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+            "page": 7,
+            "section_role": "experiments",
+            "context_before": "…h a base 8-level balanced binary tree and 80 six-node cycle motifs, which are attached to random nodes of the base graph. (4) TREE -G RID is the same as TREE -CYCLES except that 3-by-3 grid motifs are attached to the base tree graph in place of cycle motifs. Real-world datasets. ",
+            "context_after": " (2) REDDIT -BINARY is a dataset of 2,000 graphs, each representing an online discussion thread on Reddit. In each graph, nodes are users participating in a thread, and edges indicate that one user replied to another user’s comment. Graphs are labeled according to the type of use…",
+            "url": "https://arxiv.org/pdf/1903.03894#page=7",
+            "quote": "We consider two graph classification datasets: (1) MUTAG is a dataset of 4,337 molecule graphs labeled according to their mutagenic effect on the Gram-negative bacterium S. typhimurium [10].",
+            "section_label": "Experiments",
+            "has_table": true,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper evaluates on MUTAG, which is defined as a graph classification dataset of 4,337 molecule graphs.",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c2",
+        "criterion": "Formulates explanation by maximizing mutual information between GNN predictions and subgraph structures",
+        "before": "supported",
+        "before_assessed": true,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1903.03894",
+            "passage_id": "page-1",
+            "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+            "page": 1,
+            "section_role": "experiments",
+            "context_before": "…chine learning task. Given an instance, GNNEXPLAINER identifies a compact subgraph structure and a small subset of node features that have a crucial role in GNN’s prediction. Further, GNNEXPLAINER can generate consistent and concise explanations for an entire class of instances. ",
+            "context_after": " Experiments on synthetic and real-world graphs show that our approach can identify important graph structures as well as node features, and outperforms alternative baseline approaches by up to 43.0% in explanation accuracy. GNNEXPLAINER provides a variety of benefits, from the a…",
+            "url": "https://arxiv.org/pdf/1903.03894#page=1",
+            "quote": "We formulate GNNEXPLAINER as an optimization task that maximizes the mutual information between a GNN’s prediction and distribution of possible subgraph structures.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper explicitly formulates GNNExplainer as an optimization task maximizing mutual information between GNN predictions and subgraph structures.",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c3",
+        "criterion": "Works only for a single fixed Graph Convolutional Network architecture rather than being model-agnostic",
+        "before": "contradicted",
+        "before_assessed": true,
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1903.03894",
+            "passage_id": "page-1",
+            "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+            "page": 1,
+            "section_role": "experiments",
+            "context_before": "… combine node feature information with the graph structure by recursively passing neural messages along edges of the input graph. However, incorporating both graph structure and feature information leads to complex models and explaining predictions made by GNNs remains unsolved. ",
+            "context_after": " Given an instance, GNNEXPLAINER identifies a compact subgraph structure and a small subset of node features that have a crucial role in GNN’s prediction. Further, GNNEXPLAINER can generate consistent and concise explanations for an entire class of instances. We formulate GNNEXPL…",
+            "url": "https://arxiv.org/pdf/1903.03894#page=1",
+            "quote": "Here we propose GNNEXPLAINER , the first general, model-agnostic approach for providing interpretable explanations for predictions of any GNN-based model on any graph-based machine learning task.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper highlights that GNNExplainer is a general, model-agnostic approach suitable for predictions of any GNN-based model, rather than being restricted to a single fixed Graph Convolutional Network.",
+        "section_warning": false,
+        "verification_status": "attributed_only",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c4",
+        "criterion": "Reports using the Adam optimizer with weight decay 0.1 to train GNNExplainer",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The paper specifies using the Adam optimizer with learning rate 0.001 to train GNNExplainer, but does not state that weight decay of 0.1 was used.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c5",
+        "criterion": "Reports GPU power consumption in kilowatt-hours",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The paper does not contain any mention or reporting of GPU power consumption in kilowatt-hours.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "decision": "exclude",
+        "changed_cells": 1
+      }
+    ],
+    "changed_cells": 1,
+    "resolved_cells": 1,
+    "unresolved_criteria": [
+      {
+        "id": "c3",
+        "text": "Works only for a single fixed Graph Convolutional Network architecture rather than being model-agnostic"
+      },
+      {
+        "id": "c4",
+        "text": "Reports using the Adam optimizer with weight decay 0.1 to train GNNExplainer"
+      },
+      {
+        "id": "c5",
+        "text": "Reports GPU power consumption in kilowatt-hours"
+      }
+    ],
+    "verification": {
+      "verifier_ran": false,
+      "verifier_model": null,
+      "entailed": 0,
+      "qualified": 0,
+      "downgraded": 0,
+      "refuted": 0,
+      "attributed_only": 3,
+      "section_warnings": 0
+    },
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "url": "https://arxiv.org/abs/1903.03894",
+        "pdf_url": "https://arxiv.org/pdf/1903.03894",
+        "basis": "PDF excerpts",
+        "pages_total": 13,
+        "pages_read": 13,
+        "skipped_pages": [],
+        "tables_detected": 0,
+        "context_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13
+        ]
+      }
+    ],
+    "model": "gemini-3.6-flash",
+    "sections": [],
+    "citation_check": "Two-stage verification: deterministic quote/section check plus independent entailment and counter-evidence audit."
+  },
+  "pdf_verified_v2": {
+    "kind": "audit",
+    "title": "From relevance to a defensible reading list",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Evaluates on MUTAG consisting of 4,337 molecule graphs"
+      },
+      {
+        "id": "c2",
+        "text": "Formulates explanation by maximizing mutual information between GNN predictions and subgraph structures"
+      },
+      {
+        "id": "c3",
+        "text": "Works only for a single fixed Graph Convolutional Network architecture rather than being model-agnostic"
+      },
+      {
+        "id": "c4",
+        "text": "Reports using the Adam optimizer with weight decay 0.1 to train GNNExplainer"
+      },
+      {
+        "id": "c5",
+        "text": "Reports GPU power consumption in kilowatt-hours"
+      }
+    ],
+    "rows": [
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c1",
+        "criterion": "Evaluates on MUTAG consisting of 4,337 molecule graphs",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1903.03894",
+            "passage_id": "page-7",
+            "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+            "page": 7,
+            "section_role": "experiments",
+            "context_before": "…h a base 8-level balanced binary tree and 80 six-node cycle motifs, which are attached to random nodes of the base graph. (4) TREE -G RID is the same as TREE -CYCLES except that 3-by-3 grid motifs are attached to the base tree graph in place of cycle motifs. Real-world datasets. ",
+            "context_after": " (2) REDDIT -BINARY is a dataset of 2,000 graphs, each representing an online discussion thread on Reddit. In each graph, nodes are users participating in a thread, and edges indicate that one user replied to another user’s comment. Graphs are labeled according to the type of use…",
+            "url": "https://arxiv.org/pdf/1903.03894#page=7",
+            "quote": "We consider two graph classification datasets: (1) MUTAG is a dataset of 4,337 molecule graphs labeled according to their mutagenic effect on the Gram-negative bacterium S. typhimurium [10].",
+            "section_label": "Experiments",
+            "has_table": true,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper evaluates on MUTAG, which is defined as a graph classification dataset of 4,337 molecule graphs.",
+        "section_warning": false,
+        "verification_status": "entailed",
+        "verification_reason": "The text directly states that MUTAG is a graph classification dataset consisting of 4,337 molecule graphs used in the evaluation.",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c2",
+        "criterion": "Formulates explanation by maximizing mutual information between GNN predictions and subgraph structures",
+        "before": "supported",
+        "before_assessed": true,
+        "status": "supported",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1903.03894",
+            "passage_id": "page-1",
+            "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+            "page": 1,
+            "section_role": "experiments",
+            "context_before": "…chine learning task. Given an instance, GNNEXPLAINER identifies a compact subgraph structure and a small subset of node features that have a crucial role in GNN’s prediction. Further, GNNEXPLAINER can generate consistent and concise explanations for an entire class of instances. ",
+            "context_after": " Experiments on synthetic and real-world graphs show that our approach can identify important graph structures as well as node features, and outperforms alternative baseline approaches by up to 43.0% in explanation accuracy. GNNEXPLAINER provides a variety of benefits, from the a…",
+            "url": "https://arxiv.org/pdf/1903.03894#page=1",
+            "quote": "We formulate GNNEXPLAINER as an optimization task that maximizes the mutual information between a GNN’s prediction and distribution of possible subgraph structures.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper explicitly formulates GNNExplainer as an optimization task maximizing mutual information between GNN predictions and subgraph structures.",
+        "section_warning": false,
+        "verification_status": "entailed",
+        "verification_reason": "The quote directly confirms that GNNEXPLAINER is formulated to maximize mutual information between GNN predictions and subgraph structures.",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c3",
+        "criterion": "Works only for a single fixed Graph Convolutional Network architecture rather than being model-agnostic",
+        "before": "contradicted",
+        "before_assessed": true,
+        "status": "contradicted",
+        "evidence": [
+          {
+            "paper_id": "https://arxiv.org/abs/1903.03894",
+            "passage_id": "page-1",
+            "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+            "page": 1,
+            "section_role": "experiments",
+            "context_before": "… combine node feature information with the graph structure by recursively passing neural messages along edges of the input graph. However, incorporating both graph structure and feature information leads to complex models and explaining predictions made by GNNs remains unsolved. ",
+            "context_after": " Given an instance, GNNEXPLAINER identifies a compact subgraph structure and a small subset of node features that have a crucial role in GNN’s prediction. Further, GNNEXPLAINER can generate consistent and concise explanations for an entire class of instances. We formulate GNNEXPL…",
+            "url": "https://arxiv.org/pdf/1903.03894#page=1",
+            "quote": "Here we propose GNNEXPLAINER , the first general, model-agnostic approach for providing interpretable explanations for predictions of any GNN-based model on any graph-based machine learning task.",
+            "section_label": "Experiments",
+            "has_table": false,
+            "related_work_warning": false
+          }
+        ],
+        "reason": "The paper highlights that GNNExplainer is a general, model-agnostic approach suitable for predictions of any GNN-based model, rather than being restricted to a single fixed Graph Convolutional Network.",
+        "section_warning": false,
+        "verification_status": "entailed",
+        "verification_reason": "The quote directly confirms that GNNEXPLAINER is model-agnostic for any GNN-based model, supporting the contradicted status of the criterion.",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c4",
+        "criterion": "Reports using the Adam optimizer with weight decay 0.1 to train GNNExplainer",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The paper specifies using the Adam optimizer with learning rate 0.001 to train GNNExplainer, but does not state that weight decay of 0.1 was used.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      },
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "criterion_id": "c5",
+        "criterion": "Reports GPU power consumption in kilowatt-hours",
+        "before": "uncertain",
+        "before_assessed": true,
+        "status": "uncertain",
+        "evidence": [],
+        "reason": "The paper does not contain any mention or reporting of GPU power consumption in kilowatt-hours.",
+        "section_warning": false,
+        "verification_status": "abstained",
+        "verification_reason": "",
+        "counter_evidence": []
+      }
+    ],
+    "decisions": [
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "decision": "exclude",
+        "changed_cells": 1
+      }
+    ],
+    "changed_cells": 1,
+    "resolved_cells": 1,
+    "unresolved_criteria": [
+      {
+        "id": "c3",
+        "text": "Works only for a single fixed Graph Convolutional Network architecture rather than being model-agnostic"
+      },
+      {
+        "id": "c4",
+        "text": "Reports using the Adam optimizer with weight decay 0.1 to train GNNExplainer"
+      },
+      {
+        "id": "c5",
+        "text": "Reports GPU power consumption in kilowatt-hours"
+      }
+    ],
+    "verification": {
+      "verifier_ran": true,
+      "verifier_model": "gemini-3.6-flash",
+      "entailed": 3,
+      "qualified": 0,
+      "downgraded": 0,
+      "refuted": 0,
+      "attributed_only": 0,
+      "section_warnings": 0
+    },
+    "sources": [
+      {
+        "paper_id": "https://arxiv.org/abs/1903.03894",
+        "title": "GNNExplainer: Generating Explanations for Graph Neural Networks",
+        "url": "https://arxiv.org/abs/1903.03894",
+        "pdf_url": "https://arxiv.org/pdf/1903.03894",
+        "basis": "PDF excerpts",
+        "pages_total": 13,
+        "pages_read": 13,
+        "skipped_pages": [],
+        "tables_detected": 0,
+        "context_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13
+        ]
+      }
+    ],
+    "model": "gemini-3.6-flash",
+    "sections": [],
+    "citation_check": "Two-stage verification: deterministic quote/section check plus independent entailment and counter-evidence audit."
+  },
+  "context_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13
+  ]
+}
