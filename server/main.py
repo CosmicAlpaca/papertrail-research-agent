@@ -15,8 +15,8 @@ from fastapi import Depends, FastAPI, Header, HTTPException, Request, UploadFile
 from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
-from server.config import ROOT, settings
-from server.db import Base, engine, Session, Workspace, Run, Analysis, Document, token_hash
+from server.config import ROOT, IS_VERCEL, settings
+from server.db import Base, engine, Session, Workspace, Run, Analysis, Document, token_hash, ensure_schema
 from server.schemas import PlanRequest, Plan, Criterion, SearchRequest, Feedback
 from server import agent, llm
 from server import grounded_chat
@@ -37,19 +37,21 @@ def rate_limit(key, count=20, window=3600):
 
 @asynccontextmanager
 async def lifespan(app):
-    Base.metadata.create_all(engine)
-    with Session() as db:
-        for run in db.query(Run).filter(Run.status.in_(['queued', 'running'])).all():
-            run.status = 'failed'; run.result = {'error': 'The server restarted during this run. Your search plan is preserved; run it again.'}
-        for note in db.query(Analysis).filter(Analysis.status.in_(['queued','running'])).all():
-            note.status='failed';note.result={'error':'Analysis was interrupted. Your paper selection is saved; please retry.'}
-        db.commit()
+    ensure_schema(engine)
+    if not IS_VERCEL:
+        with Session() as db:
+            for run in db.query(Run).filter(Run.status.in_(['queued', 'running'])).all():
+                run.status = 'failed'; run.result = {'error': 'The server restarted during this run. Your search plan is preserved; run it again.'}
+            for note in db.query(Analysis).filter(Analysis.status.in_(['queued','running'])).all():
+                note.status='failed';note.result={'error':'Analysis was interrupted. Your paper selection is saved; please retry.'}
+            db.commit()
     agent.warm_reranker()
     yield
 
 app = FastAPI(title='PaperTrail', lifespan=lifespan)
 
 def current_workspace(authorization: str | None = Header(default=None)):
+    ensure_schema(engine)
     if not authorization or not authorization.startswith('Bearer '): raise HTTPException(401, 'Create or restore a workspace first.')
     with Session() as db:
         workspace = db.query(Workspace).filter_by(token_hash=token_hash(authorization[7:])).first()
@@ -68,7 +70,9 @@ def run_json(row):
 
 @app.get('/api/status')
 def status():
-    return {'app': 'PaperTrail', 'arxiv_available':True, 'openalex_configured': bool(settings.openalex_api_key),
+    ensure_schema(engine)
+    return {'app': 'PaperTrail', 'platform': 'Vercel Fluid Compute' if IS_VERCEL else 'Server',
+            'arxiv_available':True, 'openalex_configured': bool(settings.openalex_api_key),
             'llm_configured': bool(settings.llm_api_key), 'llm_model': settings.llm_model if settings.llm_api_key else None,
             'reranker_ready': agent._model is not None, 'reranker_enabled': settings.reranker_enabled,
             'reranker_model': settings.reranker_model, 'reranker_backend': settings.reranker_backend,
@@ -80,6 +84,7 @@ class WorkspaceRequest(BaseModel):
 
 @app.post('/api/workspaces', status_code=201)
 def create_workspace(payload: WorkspaceRequest, request: Request):
+    ensure_schema(engine)
     rate_limit('workspace:' + (request.client.host if request.client else 'unknown'), count=10)
     if settings.access_code and not hmac.compare_digest(payload.access_code, settings.access_code):
         raise HTTPException(403, 'Enter the workspace access code.')
@@ -122,8 +127,18 @@ def create_run(payload: SearchRequest, workspace_id: str = Depends(current_works
         run_id = str(uuid4())
         db.add(Run(id=run_id, workspace_id=workspace_id, request=payload.model_dump(), result={}, events=[], feedback={}))
         db.commit()
+    if IS_VERCEL:
+        return {'id': run_id, 'deferred': True}
     executor.submit(agent.execute, run_id, payload.model_dump())
     return {'id': run_id}
+
+@app.post('/api/runs/{run_id}/execute')
+def execute_run_inline(run_id: str, workspace_id: str = Depends(current_workspace)):
+    """Serverless-safe execution endpoint kept alive inside a single Fluid Compute invocation."""
+    row = owned_run(run_id, workspace_id)
+    if row.status == 'queued':
+        agent.execute(run_id, row.request)
+    return run_json(owned_run(run_id, workspace_id))
 
 @app.get('/api/runs')
 def list_runs(workspace_id: str = Depends(current_workspace)):
@@ -169,6 +184,8 @@ def start_analysis(run_id: str,payload: AnalysisRequest,workspace_id: str=Depend
         req_question='Eligibility audit' if payload.mode=='audit' else ('Research evidence graph' if payload.mode=='graph' else payload.question)
         db.add(Analysis(id=note_id,run_id=run_id,workspace_id=workspace_id,request={'question':req_question,'paper_ids':ids,'mode':payload.mode,'criteria':audit_criteria},result={}))
         db.commit()
+    if IS_VERCEL:
+        return {'id':note_id,'deferred':True}
     if payload.mode=='audit':
         original={c['id']:c['text'] for c in row.request['plan']['criteria']}
         comparable={c['id'] for c in audit_criteria if original.get(c['id'])==c['text']}
@@ -179,7 +196,34 @@ def start_analysis(run_id: str,payload: AnalysisRequest,workspace_id: str=Depend
     else:executor.submit(research_analysis.execute,note_id,[lookup[id] for id in ids],payload.question)
     return {'id':note_id}
 
-MAX_UPLOAD=20_000_000
+@app.post('/api/runs/{run_id}/analysis/{note_id}/execute')
+def execute_analysis_inline(run_id: str, note_id: str, workspace_id: str = Depends(current_workspace)):
+    """Serverless-safe inline execution for audit, evidence graph, and explain analyses."""
+    row = owned_run(run_id, workspace_id)
+    with Session() as db:
+        note = db.get(Analysis, note_id)
+        if not note or note.run_id != run_id or note.workspace_id != workspace_id:
+            raise HTTPException(404, 'Analysis not found.')
+        if note.status != 'queued':
+            return note_json(note)
+        req = note.request
+    lookup = {p['id']: p for p in row.result.get('papers', [])}
+    ids = req.get('paper_ids', [])
+    mode = req.get('mode', 'explain')
+    audit_criteria = req.get('criteria', [])
+    if mode == 'audit':
+        original = {c['id']: c['text'] for c in row.request.get('plan', {}).get('criteria', [])}
+        comparable = {c['id'] for c in audit_criteria if original.get(c['id']) == c['text']}
+        selected = [{**lookup[i], 'criteria': [c for c in lookup[i].get('criteria', []) if c['criterion_id'] in comparable]} for i in ids if i in lookup]
+        audit.execute(note_id, selected, audit_criteria)
+    elif mode == 'graph':
+        knowledge_graph.execute(note_id, [lookup[i] for i in ids if i in lookup])
+    else:
+        research_analysis.execute(note_id, [lookup[i] for i in ids if i in lookup], req.get('question', ''))
+    with Session() as db:
+        return note_json(db.get(Analysis, note_id))
+
+MAX_UPLOAD = 4_200_000 if IS_VERCEL else 20_000_000
 
 def document_paper(doc):
     return {'id':'document:'+doc.id,'document_id':doc.id,'title':doc.title,'authors':[],

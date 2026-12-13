@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.git
+.pytest_cache
+__pycache__
+*.pyc
+*.sqlite3
+outputs/
+work/
+docs/
+evaluation/
+tests/
+web/node_modules/
+web/dist/

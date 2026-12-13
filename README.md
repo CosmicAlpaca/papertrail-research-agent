@@ -2,7 +2,7 @@
 
 Search arXiv and OpenAlex with bidirectional citation snowballing, then audit full-text PDFs with **two-stage adversarial entailment verification**, map claims, conflicts and research gaps in a **provenance-backed Research Evidence Graph**, and ask page-cited questions in **Ask Papers**. A pinned local CPU int8 GTE ModernBERT ONNX cross-encoder handles candidate reranking, neural PDF page selection, and counter-evidence passage retrieval; a hosted Gemini model handles planning, entailment critique, Q&A, and graph extraction. Accessible Day (white/blue) and Night (navy/blue) themes.
 
-**Live app:** https://papertrail-production-da48fd85.up.railway.app
+**Live app (Vercel):** https://papertrail-six-kappa.vercel.app *(migrated from Railway after free-trial expiry; runs on Vercel Services + Fluid Compute + Neon Postgres)*
 
 [Watch the 5-minute narrated live navigation demo](docs/PaperTrail-Feature-Tour.mp4) · [Final research report (8 pages + refs)](docs/PaperTrail-Research-Report.pdf) · [Historical pilot report](docs/archive/PaperTrail-Pilot-2026-11-25.pdf)
 

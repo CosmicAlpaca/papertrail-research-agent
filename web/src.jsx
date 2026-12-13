@@ -329,7 +329,7 @@ function App(){
   async function loadNotes(id,latest=true){try{const data=await api(`/runs/${id}/analysis`);if(current.current===id){setNotes(data);if(latest)selectNote(data[0]||null);}}catch(e){setError(e.message);}}
   async function loadRun(id,reset=true){if(reset){current.current=id;setLibrary(false);setPlan(null);setInspected(null);setTab('papers');setFilter('all');setNote(null);setNotes([]);setError('');}try{const data=await api('/runs/'+id);if(current.current!==id)return;setRun(data);setQuestion(data.request.plan.question);if(reset)setAuditText(data.request.plan.criteria.map(c=>c.text).join('\n'));if(data.status==='complete'&&initialized.current!==id){setSelected(data.result.papers.slice(0,3).map(p=>p.id));initialized.current=id;}if(reset){window.scrollTo({top:0,behavior:'auto'});loadNotes(id);}if(['complete','failed'].includes(data.status))loadRuns();}catch(e){setError(e.message);}}
   function newSearch(){current.current=null;initialized.current=null;setRun(null);setPlan(null);setQuestion('');setFilter('all');setAnalysisMode('explain');setAuditText('');setLibrary(false);setInspected(null);setSelected([]);setNote(null);setNotes([]);setError('');window.scrollTo({top:0,behavior:'auto'});}
-  async function executeSearch(p){const data=await api('/runs',{method:'POST',body:JSON.stringify({plan:p,rerank:true,repair:true})});setPlan(null);await loadRun(data.id);loadRuns();}
+  async function executeSearch(p){const data=await api('/runs',{method:'POST',body:JSON.stringify({plan:p,rerank:true,repair:true})});setPlan(null);if(data.deferred){api(`/runs/${data.id}/execute`,{method:'POST'}).catch(()=>{});}await loadRun(data.id);loadRuns();}
   async function search(e){e.preventDefault();if(question.trim().length<5)return;setBusy(true);setError('');try{await ensureWorkspace();const p=await api('/plan',{method:'POST',body:JSON.stringify({question})});await executeSearch({...p,mode:depth,intent:searchIntent});}catch(e){setError(e.message);if(e.status===403){setAccessRequired(true);setSettings(true);}}finally{setBusy(false);}}
   async function runPlan(){setBusy(true);setError('');try{await executeSearch(plan);}catch(e){setError(e.message);}finally{setBusy(false);}}
   function choose(p){setSelected(ids=>{if(ids.includes(p.id))return ids.filter(id=>id!==p.id);if(ids.length>=4){setError('Choose up to four papers for one analysis.');return ids;}return[...ids,p.id];});}
@@ -342,6 +342,7 @@ function App(){
     try{
       const auditCriteria=auditText.split('\n').map(t=>t.trim()).filter(Boolean).slice(0,5).map((text,i)=>({id:run.request.plan.criteria.find(c=>c.text===text)?.id||`audit-${i+1}`,text}));
       const data=await api(`/runs/${id}/analysis`,{method:'POST',body:JSON.stringify({paper_ids:selected,question:analysisQuestion,mode,criteria:mode==='audit'?auditCriteria:[]})});
+      if(data.deferred){api(`/runs/${id}/analysis/${data.id}/execute`,{method:'POST'}).catch(()=>{});}
       const row=await api(`/runs/${id}/analysis/${data.id}`);
       if(current.current===id){setNote(row);loadNotes(id,false);}
     }catch(e){setError(e.message);}finally{setReadingBusy(false);}

@@ -12,3 +12,6 @@ web/dist/
 *.pyc
 evaluation/pilot-papertrail.json
 evaluation/pilot-gemini-initial.json
+
+.vercel
+.env*
