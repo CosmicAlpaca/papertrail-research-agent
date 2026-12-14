@@ -54,22 +54,27 @@ Local default: `sqlite:///./work/papertrail.sqlite3`. Production accepts `postgr
 
 The browser stores a random workspace capability. The access file contains that private capability; do not share it publicly. Only its SHA-256 hash is stored server-side. Use **Settings -> Access on another device -> Save access file** and keep the file private. A lost key cannot be recovered from the database. Workspace authorization applies to reads, feedback, chat, and exports. Optional `ACCESS_CODE` limits workspace creation.
 
-Current Railway project `6817ba60-5ba4-49d2-a073-6719f0787de1` is in **Hai Nguyen's Projects**, with separate `papertrail` and `Postgres` services. Manage it at https://railway.com/project/6817ba60-5ba4-49d2-a073-6719f0787de1 . Database access, backups, variables, billing, and service lifecycle remain under that account. The original literature-review deployment is separate.
+Production deployment runs on **Vercel** (`nguyn-99ea/papertrail`, live at https://papertrail-six-kappa.vercel.app) using **Vercel Services** (Vite SPA frontend + FastAPI Python 3.12 Fluid Compute backend) and a managed **Neon Postgres** database (`papertrail-db`) provisioned via Vercel Marketplace.
 
-## Deploy on Railway
+## Deploy on Vercel
 
-The multistage Dockerfile builds React and installs ONNX Runtime for CPU inference. Model weights and tokenizer are pinned to revision `f7481e6055501a30fb19d090657df9ec1f79ab2c`. For a different ONNX model, set its compatible `RERANKER_MODEL` and `RERANKER_REVISION` explicitly. Set service variables privately:
+`vercel.json` configures two coupled Vercel Services (`frontend` for Vite and `backend` for FastAPI on Fluid Compute with 300s max duration and `VERCEL_SUPPORT_LARGE_FUNCTIONS=1`):
 
-```text
-DATABASE_URL=${{Postgres.DATABASE_URL}}
-OPENALEX_API_KEY=<your key>
-LLM_API_KEY=<your inference key>
-LLM_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai
-LLM_MODEL=gemini-3.6-flash
-LLM_FALLBACK_MODEL=gemini-2.5-flash
+```bash
+npm i -g vercel
+vercel login
+vercel link --yes --project papertrail
+vercel install neon --name papertrail-db --billing-plan free_v3 --meta region=iad1 --meta auth=false
+# Add private API keys as Vercel Secrets / Config:
+# OPENALEX_API_KEY, LLM_API_KEY, LLM_BASE_URL, LLM_MODEL, LLM_FALLBACK_MODEL, VERCEL_SUPPORT_LARGE_FUNCTIONS=1
+vercel --prod
 ```
 
-Then `railway up --service papertrail --detach` and generate a domain targeting port 8080. Health check: `/api/status`. Run **one application replica/worker**: the bounded job queue and rate limits are process-local. PostgreSQL persists finished runs; interrupted jobs are marked failed after restart with their plan preserved. Production scale requires a durable worker queue and shared rate limiter. No database credentials or model keys are embedded in the image.
+On Vercel (`VERCEL=1`), searches and analyses use serverless-safe inline execution endpoints (`/api/runs/{id}/execute` and `/api/runs/{id}/analysis/{note_id}/execute`) inside active Fluid Compute invocations while the UI polls Neon Postgres every 2 seconds for live step progress. Model weights cache under `/tmp/hf_models`, and direct PDF uploads are bounded to 4 MB to fit Vercel's 4.5 MB request body cap.
+
+## Deploy with Docker (self-hosted / container)
+
+The multistage `Dockerfile` builds React and installs ONNX Runtime for CPU inference (model weights pinned to revision `f7481e6055501a30fb19d090657df9ec1f79ab2c`). Provide `DATABASE_URL`, `OPENALEX_API_KEY`, `LLM_API_KEY`, `LLM_BASE_URL`, `LLM_MODEL`, and `LLM_FALLBACK_MODEL` via environment variables. Health check: `/api/status`. When self-hosting with local in-process queues, run one application worker/replica. No database credentials or model keys are embedded in the image.
 
 ## Verification and evaluation
 

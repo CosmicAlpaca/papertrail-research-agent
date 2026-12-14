@@ -206,7 +206,7 @@ plt.close(fig)
 # =====================================================================
 add('PAPERTRAIL 2.0 / PAPER FINDER TRIAL REPORT / 6 DECEMBER 2026', 'label')
 add('From papers to<br/>verified scientific evidence.', 'hero')
-add('An end-to-end agentic literature research system that goes beyond flat link ranking and abstract summaries — combining bidirectional citation snowballing, neural PDF reading, two-stage adversarial entailment verification, and a provenance-backed Research Evidence Graph. Deployed live on Railway with PostgreSQL and rigorously evaluated.')
+add('An end-to-end agentic literature research system that goes beyond flat link ranking and abstract summaries — combining bidirectional citation snowballing, neural PDF reading, two-stage adversarial entailment verification, and a provenance-backed Research Evidence Graph. Deployed live on Vercel (Fluid Compute + Neon Postgres) and rigorously evaluated.')
 
 hero_img = OUT / 'PaperTrail-V2-Evidence-Graph-Hero.jpg'
 story.extend([Image(str(hero_img), width=483, height=302), Spacer(1, 4)])
@@ -367,8 +367,8 @@ page()
 # PAGE 8: DELIVERY, ACCOUNTABILITY, LIVE VERIFICATION & AI TOOL USAGE
 # =====================================================================
 section('07 / Delivery & accountability', 'Reproducible, live-verified, and transparent.')
-add('<b>Live Deployment:</b> https://papertrail-production-da48fd85.up.railway.app &nbsp;·&nbsp; <b>Public Code:</b> https://github.com/CosmicAlpaca/papertrail-research-agent<br/>'
-    '<b>Infrastructure:</b> Railway project <code>6817ba60-5ba4-49d2-a073-6719f0787de1</code> (deployment <code>08da233f-87a9-4d24-bf0d-2a2b330485f5</code>, status <b>SUCCESS</b>; separate <code>papertrail</code> and <code>Postgres</code> services).')
+add('<b>Live Deployment:</b> https://papertrail-six-kappa.vercel.app &nbsp;·&nbsp; <b>Public Code:</b> https://github.com/CosmicAlpaca/papertrail-research-agent<br/>'
+    '<b>Infrastructure:</b> Vercel Services on Fluid Compute (<code>nguyn-99ea/papertrail</code>, Vite frontend + FastAPI Python 3.12 backend) with managed Neon Postgres (<code>papertrail-db</code>), migrated from the earlier Railway trial deployment.')
 
 table([
     ['Trial Brief Criterion', 'Delivered PaperTrail 2.0 evidence and honest scope'],

@@ -1,7 +1,7 @@
 """Record a real, continuous 5-minute live browser navigation video of PaperTrail 2.0 (NOT slides).
 
-Uses Microsoft Edge via Playwright to navigate the live deployed Railway app
-(https://papertrail-production-da48fd85.up.railway.app/), with an animated pointer
+Uses Microsoft Edge via Playwright to navigate the live deployed app
+(https://papertrail-six-kappa.vercel.app/), with an animated pointer
 cursor, click ripples, smooth scrolling, live typing, and real production data.
 Outputs silent H.264 MP4 (PaperTrail-Feature-Tour.mp4) and exact chapter timestamps.
 """
@@ -20,7 +20,7 @@ WORK = ROOT / 'work' / 'live-tour'
 WORK.mkdir(parents=True, exist_ok=True)
 OUT.mkdir(parents=True, exist_ok=True)
 
-BASE_URL = os.environ.get('PAPERTRAIL_URL', 'https://papertrail-production-da48fd85.up.railway.app').rstrip('/')
+BASE_URL = os.environ.get('PAPERTRAIL_URL', 'https://papertrail-six-kappa.vercel.app').rstrip('/')
 
 CURSOR_INIT_JS = """
 (() => {
